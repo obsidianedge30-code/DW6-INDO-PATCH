@@ -1,0 +1,29 @@
+Path,Size_bytes,Keterangan
+SYSTEM.CNF,57,Konfigurasi boot
+SLUS_217.74,2941440,Executable utama PS2 - kemungkinan teks menu hardcoded
+MODULES,,Driver IRX - abaikan
+MODULES\CDVDSTM.IRX,33521,Driver IRX - abaikan
+MODULES\DBCMAN.IRX,15653,Driver IRX - abaikan
+MODULES\DS2O_D.IRX,11885,Driver IRX - abaikan
+MODULES\IOPRP300.IMG,275921,Driver IRX - abaikan
+MODULES\KOEISND.IRX,104549,Driver IRX - abaikan
+MODULES\LIBSD.IRX,30085,Driver IRX - abaikan
+MODULES\MCMAN.IRX,96181,Driver IRX - abaikan
+MODULES\MCSERV.IRX,7385,Driver IRX - abaikan
+MODULES\SDHD.IRX,14685,Driver IRX - abaikan
+MODULES\SIO2D.IRX,11289,Driver IRX - abaikan
+MODULES\SIO2MAN.IRX,6641,Driver IRX - abaikan
+LINKDATA.IDX,23424,Indeks LINKDATA.BIN - wajib untuk memotong per-file
+LINKSE.IDX,5040,Sound effect - abaikan
+LINKBGM.IDX,704,Musik - abaikan
+LINKVOI.IDX,73632,"Voice - subtitle tidak ada di sini, audio saja"
+LINKMOV0.IDX,1872,Movie - abaikan dulu
+LINKMOV1.IDX,2272,Movie - abaikan dulu
+OVL_00.BIN,219136,Overlay executable - periksa string
+OVL_01.BIN,173824,Overlay executable - periksa string
+LINKSE.BIN,16652288,Sound effect - abaikan
+LINKBGM.BIN,293478400,Musik - abaikan
+LINKVOI.BIN,290826240,"Voice - subtitle tidak ada di sini, audio saja"
+LINKDATA.BIN,327786496,Arsip utama ~312 MB - teks/gambar/model diduga di sini
+LINKMOV0.BIN,3056541696,Movie - abaikan dulu
+DUMMY.BIN,33554432,DUMMY - abaikan

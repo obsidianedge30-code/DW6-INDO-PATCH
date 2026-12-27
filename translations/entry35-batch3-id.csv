@@ -1,0 +1,151 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+35,4,300,0x9BE6,45,That is my path. And in that I remain firm. ,Itulah jalanku. Aku tetap teguh di situ.,YES,Batch3 pool idx 300-449
+35,4,301,0x9C13,44,"Ahh... You're as noble as ever, Zhang Liao.","Ahh... Kau mulia seperti biasa, Zhang Liao.",YES,Batch3 pool idx 300-449
+35,4,302,0x9C3F,113,"With you, I expect it will always be so. Will you aid me? With your sword, carve the path to the future we seek!","Bersamamu pasti selalu begitu. Bantulah aku? Dengan pedangmu, ukir jalan ke masa depan kita!",YES,Batch3 pool idx 300-449
+35,4,303,0x9CB0,9,My lord!,Tuanku!,YES,Batch3 pool idx 300-449
+35,4,304,0x9CB9,21,Yo! Grand Commander!,Yo! Panglima Agung!,YES,Batch3 pool idx 300-449
+35,4,305,0x9CCE,70,Master Xiahou Yuan. There is no need for that. I want no such title. ,Tuan Xiahou Yuan. Tak perlu begitu. Aku tak mau gelar seperti itu.,YES,Batch3 pool idx 300-449
+35,4,306,0x9D14,117,"Sorry! Nonetheless, you can't deny it. When it comes to leaders, you're one of the greatest commanders in the land. ","Maaf! Tapi tak bisa kausangkal. Soal pemimpin, kau salah satu komandan terhebat di negeri ini.",YES,Batch3 pool idx 300-449
+35,4,307,0x9D89,64,Allow yourself some satisfaction. You're getting pretty famous.,Izinkan dirimu puas sebentar. Kau jadi cukup terkenal.,YES,Batch3 pool idx 300-449
+35,4,308,0x9DC9,101,"It's so peaceful. With the chaos behind us, the land is beginning to change. I can truly feel that. ","Sangat damai. Dengan kekacauan di belakang kita, negeri mulai berubah. Sungguh kurasakan itu.",YES,Batch3 pool idx 300-449
+35,4,309,0x9E2E,92,"Well, everyone's got to adjust to our lord's new ideas. Soon enough, you and I will change.",Semua harus sesuaikan diri dengan ide baru tuan kita. Kita pun akan berubah.,YES,Batch3 pool idx 300-449
+35,4,310,0x9E8A,75,"True. Then as soon as I can, I will lay down this blade of mine for good. ",Benar. Maka sesegera mungkin kubuang pedangku ini untuk selamanya.,YES,Batch3 pool idx 300-449
+35,4,311,0x9ED5,117,"We must stop Dong Zhuo at any cost! But, even then, I fear that the strength of the Imperial throne will not return.",Dong Zhuo harus dihentikan dengan segala cara! Tapi kutakut kekuatan takhta takkan pulih.,YES,Batch3 pool idx 300-449
+35,4,312,0x9F4A,113,We must beware of despots. Who knows where the next one will come from and if it won't be someone from among us?,"Kita harus waspada pada tiran. Siapa tahu yang berikutnya datang dari mana, dan kalau bukan dari antara kita?",YES,Batch3 pool idx 300-449
+35,4,313,0x9FBB,112,That's really of no concern. It's not a rare thing. Even you have plans to further yourself while we're at war.,Itu sungguh tak jadi masalah. Bukan hal langka. Kau pun punya rencana memajukan diri saat kita berperang.,YES,Batch3 pool idx 300-449
+35,4,314,0xA02B,14,How dare you!,Kurang ajar!,YES,Batch3 pool idx 300-449
+35,4,315,0xA039,99,"I am insulted! As the head of the noble Yuan family, I have a duty to support the Imperial throne!","Aku terhina! Sebagai kepala keluarga Yuan bangsawan, aku wajib mendukung takhta kekaisaran!",YES,Batch3 pool idx 300-449
+35,4,316,0xA09C,85,Now I understand. Your point is that with nobility comes a great need for loyalties.,Kini kupaham. Maksudmu dengan bangsawan datang kebutuhan besar akan kesetiaan.,YES,Batch3 pool idx 300-449
+35,4,317,0xA0F1,30,Yes... You are exactly right.,Ya... Kau tepat sekali.,YES,Batch3 pool idx 300-449
+35,4,318,0xA10F,130,I must find my answers. I will seek them in this battle. He is somewhere out there... The hero with whom I will always be at war.,Aku harus menemukan jawabanku. Kucari dalam perang ini. Ia di luar sana... Pahlawan yang selalu kulawan.,YES,Batch3 pool idx 300-449
+35,4,319,0xA191,85,"Ah, as if there was the slightest doubt that we we'd win. What troubles you, cousin?","Ah, seolah tak ada keraguan kita menang. Apa yang mengganggumu, Sepupu?",YES,Batch3 pool idx 300-449
+35,4,320,0xA1E6,95,"This, Xiahou Dun. There are problems. Things will not go as easily as I had hoped they would. ","Ini, Xiahou Dun. Ada masalah. Keadaan takkan semudah harapanku.",YES,Batch3 pool idx 300-449
+35,4,321,0xA245,99,"First, there is Yuan Shao, who proved his worth by fulfilling his role as leader of our Coalition.","Pertama, Yuan Shao, yang membuktikan nilainya menjalankan peran pemimpin Koalisi kita.",YES,Batch3 pool idx 300-449
+35,4,322,0xA2A8,61,"Sun Jian, proven to be one of the best warriors in the land.","Sun Jian, salah satu kesatria terbaik di negeri.",YES,Batch3 pool idx 300-449
+35,4,323,0xA2E5,85,"And finally, there's that one. Young Liu Bei. He's beginning to draw people to him. ","Dan terakhir, orang itu. Liu Bei muda. Ia mulai menarik orang padanya.",YES,Batch3 pool idx 300-449
+35,4,324,0xA33A,84,"That's true, alright. Who cares? Does that make you falter from the path you chose?",Benar juga. Peduli apa? Apa itu membuatmu goyah dari jalan pilihanmu?,YES,Batch3 pool idx 300-449
+35,4,325,0xA38E,104,"No, of course not. But it tells us, that I am going to have to build up my strength to forge my path.  ","Tidak, tentu saja tidak. Tapi itu memberitahu kita, aku harus bangun kekuatanku menempa jalanku.",YES,Batch3 pool idx 300-449
+35,4,326,0xA3F6,47,"Hmph. We all knew that from the start, Cousin.","Hmph. Kita semua tahu itu dari awal, Sepupu.",YES,Batch3 pool idx 300-449
+35,4,327,0xA425,25,"Are you certain, Cousin?","Kau yakin, Sepupu?",YES,Batch3 pool idx 300-449
+35,4,328,0xA43E,80,You once called Yuan Shao a dear friend. Do you still intend to fight with him?,Dulu kau sebut Yuan Shao teman dekat. Apa kau masih bermaksud melawannya?,YES,Batch3 pool idx 300-449
+35,4,329,0xA48E,47,"That seems to bother you. Does it, Xiahou Dun?","Itu sepertinya mengganggumu. Ya, Xiahou Dun?",YES,Batch3 pool idx 300-449
+35,4,330,0xA4BD,88,"Aah... My feelings aren't important. I've always done my duty in battle, you know that.","Perasaanku tak penting. Selalu kulakukan tugasku dalam perang, kau tahu.",YES,Batch3 pool idx 300-449
+35,4,331,0xA515,96,Preparations are almost finished. I would ask you to say a word to these men who fight for you.,Persiapan hampir selesai. Kuminta kau berkata sepatah kata pada pasukan yang bertarung untukmu.,YES,Batch3 pool idx 300-449
+35,4,332,0xA575,41,"You knew this day would come, Yuan Shao.","Kau tahu hari ini akan tiba, Yuan Shao.",YES,Batch3 pool idx 300-449
+35,4,333,0xA59E,117,It is my destiny to travel far beyond the broken remains of a dying empire that has already been spurned by heaven. ,"Takdirku melampaui jauh sisa-sisa kekaisaran yang sekarat, yang sudah ditolak Langit.",YES,Batch3 pool idx 300-449
+35,4,334,0xA613,65,And so I stand against those relics who cling to the dying past.,Maka kulawan mereka yang berpegang pada masa lalu sekarat itu.,YES,Batch3 pool idx 300-449
+35,4,335,0xA654,50,It is almost time. We approach the final battle. ,Waktunya hampir tiba. Perang terakhir mendekat.,YES,Batch3 pool idx 300-449
+35,4,336,0xA686,120,"Concerning Wu and Liu Bei... their armies are much too small to concern me. We must be wary, however, of their cunning.",Soal Wu dan Liu Bei... pasukan mereka terlalu kecil mengkhawatirkanku. Tapi waspadailah kelicikan mereka.,YES,Batch3 pool idx 300-449
+35,4,337,0xA6FE,102,Oh my. Could those be the words of the man who controls this majestic fleet? Or are you someone else?,"Oh, ya? Apa itu kata-kata pengendali armada megah ini? Atau kau orang lain?",YES,Batch3 pool idx 300-449
+35,4,338,0xA764,133,"Pride can lead one astray, Zhang He. The ships don't go to battle. It is the ones who are in command. It all depends on their skill.","Kesombongan bisa menyesatkan, Zhang He. Kapal tak pergi berperang. Yang memimpinlah. Semua tergantung kemampuan mereka.",YES,Batch3 pool idx 300-449
+35,4,339,0xA7E9,121,"Even the beauty that you seek requires men to color the scene as if they were background in your painting, does it not? ","Bahkan keindahan yang kau cari butuh orang jadi latar lukisanmu, bukan?",YES,Batch3 pool idx 300-449
+35,4,340,0xA862,85,You are right. But of course! Aah! In battle I am a paragon of beauty like no other!,Kau benar. Tentu saja! Aah! Dalam perang aku lambang keindahan tiada tara!,YES,Batch3 pool idx 300-449
+35,4,341,0xA8B7,100,Watch and bear witness! My grace and beauty shall be engraved in the memories of all who oppose us!,Saksikan dan jadilah saksi! Keanggunan dan keindahanku akan terukir dalam ingatan semua lawanku!,YES,Batch3 pool idx 300-449
+35,4,342,0xA91B,85,"Something about this fight is troubling. What, I can't say. I can only wait and see.","Pertarungan ini mengusikku. Apa sebabnya, tak tahu. Hanya bisa menunggu.",YES,Batch3 pool idx 300-449
+35,4,343,0xA970,45,Lord Cao Cao! We won! We really showed them.,Tuan Cao Cao! Kita menang! Hajar mereka!,YES,Batch3 pool idx 300-449
+35,4,344,0xA99D,93,"Yes. But, Liu Bei and Sun Quan still live. Until they are both destroyed, chaos still rules.","Ya. Tapi Liu Bei dan Sun Quan hidup. Selama itu, kekacauan berkuasa.",YES,Batch3 pool idx 300-449
+35,4,345,0xA9FA,79,"Maybe so, but you are still one step closer to gaining total control, my lord.","Mungkin, tapi kau tetap selangkah lebih dekat menguasai segalanya, Tuanku.",YES,Batch3 pool idx 300-449
+35,4,346,0xAA49,67,"Total control? Xu Zhu, what if you controlled the land? All of it.","Kuasai semua? Xu Zhu, bagaimana kalau kau menguasai segalanya?",YES,Batch3 pool idx 300-449
+35,4,347,0xAA8C,5,Hmm?,Hmm?,YES,Batch3 pool idx 300-449
+35,4,348,0xAA91,69,I envision a world filled with possibilities for future generations.,Kubayangkan dunia penuh kemungkinan bagi generasi mendatang.,YES,Batch3 pool idx 300-449
+35,4,349,0xAAD6,109,There is no reason that the one who wears the mantle of conqueror must also be the one to control the land. ,Tak ada alasan pemakai jubah penakluk harus juga yang menguasai negeri.,YES,Batch3 pool idx 300-449
+35,4,350,0xAB43,11,Welcome...,Selamat...,YES,Batch3 pool idx 300-449
+35,4,351,0xAB4E,98,We had thought that it was your wish to sit upon our throne. We have prepared ourselves for that.,Kami kira keinginanmu duduk di takhta kami. Kami sudah menyiapkan diri untuk itu.,YES,Batch3 pool idx 300-449
+35,4,352,0xABB0,66,"Cao Cao, tell me. Why do you not desire our throne? So many have.","Cao Cao, mengapa tak kau inginkan takhta kami? Banyak yang mau.",YES,Batch3 pool idx 300-449
+35,4,353,0xABF2,56,I have never desired the glory of the Imperial throne. ,Aku tak pernah inginkan takhta kekaisaran.,YES,Batch3 pool idx 300-449
+35,4,354,0xAC2A,77,I've fought to forge a new path... One that will spread throughout the land.,Kuperjuangkan jalan baru... Yang menyebar ke seluruh negeri.,YES,Batch3 pool idx 300-449
+35,4,355,0xAC77,89,"And this path will serve as a banner, one to guide all the people in their time of need.","Dan jalan ini akan jadi panji, penuntun rakyat di kala butuh.",YES,Batch3 pool idx 300-449
+35,4,356,0xACD0,114,"Even my death cannot prevent all this from happening. When I'm merely dust, this great vision of mine will go on.","Bahkan kematianku tak bisa mencegah semua ini. Saat aku hanya debu, visi besarku ini akan terus berjalan.",YES,Batch3 pool idx 300-449
+35,4,357,0xAD42,105,"So, you would build a new way? Such a thing is unthinkable. Truly, Cao Cao, you are a man to be feared. ","Jadi kau bangun jalan baru? Itu tak terbayangkan. Sungguh, Cao Cao, kau pria yang harus ditakuti.",YES,Batch3 pool idx 300-449
+35,4,358,0xADAB,58,"So Liu Bei, you will not be defeated so easily, will you?","Jadi kau, Liu Bei, takkan mudah dikalahkan, ya?",YES,Batch3 pool idx 300-449
+35,4,359,0xADE5,107,"My son, I will leave Han Zhong in your care for now. I cannot stay. I shall finish the battle against Wu. ","Anakku, kuserahkan Han Zhong padamu. Aku harus pergi selesaikan perang melawan Wu.",YES,Batch3 pool idx 300-449
+35,4,360,0xAE50,98,"I understand. Don't worry, Father. I know that even alone I can cut down this rootless wanderer. ","Aku paham. Jangan khawatir, Ayah. Aku tahu sendiri pun bisa kuhabisi pengembara tak berakar ini.",YES,Batch3 pool idx 300-449
+35,4,361,0xAEB2,68,Don't misjudge him. Your foe is much more than a rootless wanderer.,Jangan remehkan dia. Lawanmu lebih dari pengembara tak berakar.,YES,Batch3 pool idx 300-449
+35,4,362,0xAEF6,105,"In fact, Liu Bei is more like a quickly growing weed that has been planted in the hearts of the people. ","Sebenarnya, Liu Bei lebih seperti gulma tumbuh cepat yang ditanam di hati rakyat.",YES,Batch3 pool idx 300-449
+35,4,363,0xAF5F,74,"I see. In either case, calling himself the King of Han Zhong was clever. ","Begitu ya. Bagaimanapun, menyebut diri Raja Han Zhong itu cerdik.",YES,Batch3 pool idx 300-449
+35,4,364,0xAFA9,98,Yes. He seeks to gain control over Han Zhong. Then he'll gain the hopes and hearts of the people.,Ya. Ia ingin menguasai Han Zhong. Lalu ia dapat harapan dan hati rakyat.,YES,Batch3 pool idx 300-449
+35,4,365,0xB00B,82,"That is something we must prevent from happening at all costs. Good luck, my son.","Itu harus kita cegah dengan segala cara. Semoga berhasil, anakku.",YES,Batch3 pool idx 300-449
+35,4,366,0xB05D,105,"I beg your forgiveness, Lord Cao Cao. We could not fulfill your trust and take Wu as you ordered us to. ","Mohon maaf, Tuan Cao Cao. Kami tak bisa penuhi kepercayaanmu dan merebut Wu seperti perintahmu.",YES,Batch3 pool idx 300-449
+35,4,367,0xB0C6,80,And now you... you have been forced to come out here to cover for our mistake. ,Dan sekarang kau... kau terpaksa datang ke sini menutupi kesalahan kami.,YES,Batch3 pool idx 300-449
+35,4,368,0xB116,89,There is no need for such talk. I never expected Wu to allow itself to be taken easily. ,Tak perlu bicara begitu. Aku tak pernah berharap Wu mudah direbut.,YES,Batch3 pool idx 300-449
+35,4,369,0xB16F,72,"Ren, it has been some time since you began to call me lord, has it not?","Ren, sudah lama sejak kau mulai memanggilku tuan, bukan?",YES,Batch3 pool idx 300-449
+35,4,370,0xB1B7,96,"It is true we are of the same blood, but we must maintain the proper bounds of lord and vassal.","Memang kita sedarah, tapi kita harus jaga batas tuan dan bawahan yang patut.",YES,Batch3 pool idx 300-449
+35,4,371,0xB217,104,"I would have this chaotic world end, that we might once more sit at a table and share a drink together.","Aku ingin dunia kacau ini berakhir, agar kita bisa duduk semeja lagi dan minum bersama.",YES,Batch3 pool idx 300-449
+35,4,372,0xB27F,34,"I am honored by your words, Lord.","Suatu kehormatan, Tuan.",YES,Batch3 pool idx 300-449
+35,4,373,0xB2A1,76,"To make that day come faster, I shall steel my heart and do what I must do.","Agar hari itu cepat datang, kuteguhkan hati melakukan yang harus kulakukan.",YES,Batch3 pool idx 300-449
+35,4,374,0xB2ED,48,Let us go! We will show Wu the meaning of fear!,Ayo pergi! Kita tunjukkan Wu arti ketakutan!,YES,Batch3 pool idx 300-449
+35,4,375,0xB31D,66,To think that Liu Bei would be the final obstacle to our victory.,Tak kuduga Liu Bei jadi rintangan terakhir kemenangan kita.,YES,Batch3 pool idx 300-449
+35,4,376,0xB35F,83,"No, that it's he who stands in the way of my final conquest seems fitting somehow.","Tidak, entah mengapa pas ia yang menghalangi penaklukan terakhirku.",YES,Batch3 pool idx 300-449
+35,4,377,0xB3B2,76,Is that because he speaks of charity and people are drawn to fight for him?,Karena ia bicara kebaikan dan orang tertarik bertarung untuknya?,YES,Batch3 pool idx 300-449
+35,4,378,0xB3FE,87,"But you must know, cousin. People will always be drawn to those who shine so brightly.","Tapi kau harus tahu, Sepupu. Orang selalu tertarik pada yang bersinar begitu terang.",YES,Batch3 pool idx 300-449
+35,4,379,0xB455,84,It's logical only the talented should govern. But most people trust their feelings.,Wajarnya yang berbakat memerintah. Tapi orang lebih percaya perasaan.,YES,Batch3 pool idx 300-449
+35,4,380,0xB4A9,86,"Let them have their feelings. After all, it is feelings that make life worth living. ",Biarkan perasaan mereka. Toh perasaanlah yang membuat hidup berarti.,YES,Batch3 pool idx 300-449
+35,4,381,0xB4FF,79,However! Those imprisoned by their feelings and the past will miss the future.,Yang terpenjara perasaan dan masa lalu akan lewatkan masa depan!,YES,Batch3 pool idx 300-449
+35,4,382,0xB54E,101,"This land must find a pathway out of the past, so it will never again suffer through years of chaos.","Negeri ini harus cari jalan keluar dari masa lalu, agar tak lagi menderita tahun-tahun kekacauan.",YES,Batch3 pool idx 300-449
+35,4,383,0xB5B3,47,I will do it! My vision shall change the land!,Akan kulakukan! Visiku akan mengubah negeri!,YES,Batch3 pool idx 300-449
+35,4,384,0xB5E2,91,And now. I have given commands to those who will guide this land into its glorious future.,Kini kuperintahkan mereka membimbing negeri ini ke masa depan gemilang.,YES,Batch3 pool idx 300-449
+35,4,385,0xB63D,35,There is still one portion undone.,Masih ada satu bagian tertunda.,YES,Batch3 pool idx 300-449
+35,4,386,0xB660,100,"If I remain in the land, both nobles and commoners alike will look to me for guidance in governing.","Bila aku tetap di negeri, bangsawan dan rakyat sama-sama akan memandangku penuntun pemerintahan.",YES,Batch3 pool idx 300-449
+35,4,387,0xB6C4,50,"As in the past, when they looked to the Emperor. ","Seperti masa lalu, saat mereka memandang Kaisar.",YES,Batch3 pool idx 300-449
+35,4,388,0xB6F6,82,"And so the last thing in this new land of mine that must be gotten rid of, is me.","Maka hal terakhir di negeri baruku yang harus disingkirkan, adalah aku.",YES,Batch3 pool idx 300-449
+35,4,389,0xB748,93,I have walked the path of the conqueror. The time has come to walk the path of the heavens. ,Sudah kujalani jalan penakluk. Kini jalan Langit yang kutempuh.,YES,Batch3 pool idx 300-449
+35,4,390,0xB7A5,51,Let's go! We will pull that despot Dong Zhuo down!,Ayo pergi! Kita jatuhkan tiran Dong Zhuo itu!,YES,Batch3 pool idx 300-449
+35,4,391,0xB7D8,57,Your father's right. You have no thought for your back. ,Ayahmu benar. Kau tak memikirkan punggungmu.,YES,Batch3 pool idx 300-449
+35,4,392,0xB811,14,What's that?!,Apa itu?!,YES,Batch3 pool idx 300-449
+35,4,393,0xB81F,97,"Please do not mind me. I was just asked by Lord Sun Jian to watch your back for him, that's all.","Jangan pedulikan aku. Aku cuma diminta Tuan Sun Jian menjaga belakangmu untuknya, itu saja.",YES,Batch3 pool idx 300-449
+35,4,394,0xB880,44,I realize now why he thought it necessary. ,Kini kupaham kenapa ia pikir perlu.,YES,Batch3 pool idx 300-449
+35,4,395,0xB8AC,75,"Yeah! Well, maybe from my father's point of view I am wet behind the ears!","Ya! Yah, mungkin dari sudut pandang ayahku aku masih ingusan!",YES,Batch3 pool idx 300-449
+35,4,396,0xB8F7,87,He also gave you praise. He said you let nothing and no one deter you from your goal. ,"Ia juga memujimu. Tak ada yang bisa menghalangimu dari tujuanmu, katanya.",YES,Batch3 pool idx 300-449
+35,4,397,0xB94E,35,"Alright! So, what do they call ya?",Baik! Kau dipanggil apa?,YES,Batch3 pool idx 300-449
+35,4,398,0xB971,41,"Zhou Yu. I'm here to aid you, my friend.","Zhou Yu. Aku membantumu, temanku.",YES,Batch3 pool idx 300-449
+35,4,399,0xB99A,72,Wait a second! Father was one of those who fought for the Imperial Han!,Tunggu! Ayahku salah satu pejuang Han kekaisaran!,YES,Batch3 pool idx 300-449
+35,4,400,0xB9E2,64,"Sun Ce... When a tree dies, nature brings it back to the earth.","Sun Ce... Saat pohon mati, alam membawanya kembali ke bumi.",YES,Batch3 pool idx 300-449
+35,4,401,0xBA22,87,"And after its death, a young shoot will grow up from the remains. This too is nature. ","Dan setelah matinya, tunas muda tumbuh dari sisa-sisanya. Ini pun alam.",YES,Batch3 pool idx 300-449
+35,4,402,0xBA79,117,"Hmm... So we are to throw away the shackles of the past? Under Master Sun Ce, we will give birth to a new land. Hah!","Hmm... Jadi kita buang belenggu masa lalu? Di bawah Tuan Sun Ce, kita lahirkan negeri baru. Hah!",YES,Batch3 pool idx 300-449
+35,4,403,0xBAEE,82,"Now I get it. I think Father might even be happy with that. Alright, let's do it!","Kini aku paham. Kurasa Ayah pun mungkin senang dengan itu. Baik, ayo lakukan!",YES,Batch3 pool idx 300-449
+35,4,404,0xBB40,106,It would seem that the first step is to use this Imperial Seal to borrow soldiers and arms from Yuan Shu.,Tampaknya langkah pertama memakai Imperial Seal ini meminjam prajurit dan senjata dari Yuan Shu.,YES,Batch3 pool idx 300-449
+35,4,405,0xBBAA,72,Ohh! The Imperial Seal... Father picked that up from the Imperial City!,Ohh! Imperial Seal... Ayah menemukannya dari Ibu Kota Kekaisaran!,YES,Batch3 pool idx 300-449
+35,4,406,0xBBF2,64,Hmm... Our late lord left behind him a truly wonderful legacy. ,Hmm... Tuan kita wafat meninggalkan warisan luar biasa.,YES,Batch3 pool idx 300-449
+35,4,407,0xBC32,94,The sparkle of this Seal will blind Yuan Shu's eyes. And help to put the land in our control.,Kilau Imperial Seal ini membutakan mata Yuan Shu. Dan membantu kita menguasai negeri.,YES,Batch3 pool idx 300-449
+35,4,408,0xBC90,66,Yes! Now the region of Wu is back in the hands of the Sun family!,Ya! Kini wilayah Wu kembali ke tangan keluarga Sun!,YES,Batch3 pool idx 300-449
+35,4,409,0xBCD2,84,"Thanks for your aid, Liu Bei! We would not have had this victory without your help!","Terima kasih bantuanmu, Liu Bei! Tanpa bantuanmu kemenangan ini takkan ada!",YES,Batch3 pool idx 300-449
+35,4,410,0xBD26,75,"No, the thanks are mine. Together we pulled down the treasonous Yuan Shu. ","Tidak, aku berterima kasih. Bersama kita robohkan Yuan Shu pengkhianat.",YES,Batch3 pool idx 300-449
+35,4,411,0xBD71,39,"Well then, I hope we will meet again. ",Kuharap kita bertemu lagi.,YES,Batch3 pool idx 300-449
+35,4,412,0xBD98,105,"If the Imperial Han have people like him around, then perhaps there is a bit of hope for them after all.","Bila Dinasti Han punya orang seperti dia, mungkin masih ada harapan buat mereka.",YES,Batch3 pool idx 300-449
+35,4,413,0xBE01,55,"Perhaps you trust in people a little too much, Sun Ce.","Mungkin kau terlalu percaya pada orang, Sun Ce.",YES,Batch3 pool idx 300-449
+35,4,414,0xBE38,101,"He said, ""Meet again."" It's plain. In other words, you two are destined to fight against each other.","Dia bilang, ""Sampai jumpa lagi."" Jelas. Artinya, kalian berdua ditakdirkan bertarung satu sama lain.",YES,Batch3 pool idx 300-449
+35,4,415,0xBE9D,70,"Well if that happens, it happens. And when it's over I will have won!","Yah kalau itu terjadi, ya terjadilah. Dan setelahnya aku yang menang!",YES,Batch3 pool idx 300-449
+35,4,416,0xBEE3,86,Hmph... You are right. You needn't worry. There is no one who can slow your momentum.,Hmph... Kau benar. Jangan khawatir. Tak ada yang bisa menghambatmu.,YES,Batch3 pool idx 300-449
+35,4,417,0xBF39,52,"Zhou Yu, tell me, what do you think about Cao Cao? ","Zhou Yu, apa pendapatmu tentang Cao Cao?",YES,Batch3 pool idx 300-449
+35,4,418,0xBF6D,101,"I'm not sure why, but there is something about him that's strange. I just can't put my finger on it.","Entah kenapa, ada yang aneh darinya. Tak bisa kutunjuk apa itu.",YES,Batch3 pool idx 300-449
+35,4,419,0xBFD2,70,"I agree with you. However, I cannot identify that 'something' either.",Aku setuju. Tapi aku pun tak bisa mengenali 'sesuatu' itu.,YES,Batch3 pool idx 300-449
+35,4,420,0xC018,83,I sense he has no desire for any riches or even power. Nor loyalty to the Emperor.,Kurasakan ia tak ingin kekayaan maupun kuasa. Tak setia pada Kaisar.,YES,Batch3 pool idx 300-449
+35,4,421,0xC06B,62,Cao Cao. What is his viewpoint of all the chaos in our world?,Cao Cao. Apa pandangannya tentang kekacauan di dunia kita?,YES,Batch3 pool idx 300-449
+35,4,422,0xC0A9,96,"Hmph! So, neither of us can figure the guy out in any way. Not that it really matters though...",Hmph! Jadi kita tak bisa memahami orang itu. Meski tak terlalu penting...,YES,Batch3 pool idx 300-449
+35,4,423,0xC109,69,Who cares what he thinks about or what he knows? I just want to win!,Peduli apa pikirnya? Aku cuma ingin menang!,YES,Batch3 pool idx 300-449
+35,4,424,0xC14E,92,"Hmph... To move forward, even in the face of uncertainty. That is where your strength lies.","Hmph... Maju terus, bahkan menghadapi ketidakpastian. Di situlah kekuatanmu.",YES,Batch3 pool idx 300-449
+35,4,425,0xC1AA,80,Sun Ce! We must leave here! Cao Cao triumphed at Guan Du and will arrive soon! ,Sun Ce! Kita harus pergi dari sini! Cao Cao menang di Guan Du dan akan tiba!,YES,Batch3 pool idx 300-449
+35,4,426,0xC1FA,126,"He just finished fighting, but he has too many men! We must pull back now!                                                   ","Ia baru selesai bertarung, tapi pasukannya terlalu banyak! Kita harus mundur sekarang!",YES,Batch3 pool idx 300-449
+35,4,427,0xC278,50,What are you saying?! This battle is all but won!,Apa katamu?! Perang ini hampir kita menangkan!,YES,Batch3 pool idx 300-449
+35,4,428,0xC2AA,50,Why should we run away? We should stay and fight!,Kenapa lari? Bertahan dan bertarung saja!,YES,Batch3 pool idx 300-449
+35,4,429,0xC2DC,86,Your blood's running too high! There's a difference between bravery and recklessness!,Darahmu terlalu panas! Beda antara berani dan nekat!,YES,Batch3 pool idx 300-449
+35,4,430,0xC332,56,"I beg you, Sun Ce. You have a tendency to forget that! ","Kumohon, Sun Ce. Kau cenderung melupakan itu!",YES,Batch3 pool idx 300-449
+35,4,431,0xC36A,43,You are right. It's too dangerous to stay.,Kau benar. Berbahaya bertahan di sini.,YES,Batch3 pool idx 300-449
+35,4,432,0xC395,43,"Alright! We've won the battle! Now, we go!","Baik! Kita menang perang! Sekarang, pergi!",YES,Batch3 pool idx 300-449
+35,4,433,0xC3C0,82,"Sun Ce, we made an error. Maybe we should have tried to defeat Cao Cao back then.","Sun Ce, kita keliru. Mungkin harusnya kita kalahkan Cao Cao saat itu.",YES,Batch3 pool idx 300-449
+35,4,434,0xC412,92,"His fleet of ships. If they are not bluffing, then they have an exceptionally large force. ","Armada kapalnya. Bila bukan gertak semata, pasukannya luar biasa besar.",YES,Batch3 pool idx 300-449
+35,4,435,0xC46E,89,"Lord Zhou Yu's decision was not incorrect, I believe. I think it is possible we may win.",Keputusan Tuan Zhou Yu kurasa tak salah. Kurasa kita mungkin bisa menang.,YES,Batch3 pool idx 300-449
+35,4,436,0xC4C7,32,Zhuge Liang. Tell us your plan.,Zhuge Liang. Katakan rencanamu.,YES,Batch3 pool idx 300-449
+35,4,437,0xC4E7,85,"For Wu and for Master Liu Bei, one thing can give them each their victory. Just one.","Untuk Wu dan Liu Bei, satu hal beri keduanya kemenangan. Hanya satu.",YES,Batch3 pool idx 300-449
+35,4,438,0xC53C,23,Each victorious? Each?,Dua-duanya menang?,YES,Batch3 pool idx 300-449
+35,4,439,0xC553,68,"Does it really matter, Zhou Yu? If there's one path, we'll take it!","Pentingkah itu, Zhou Yu? Bila ada satu jalan, kita tempuh!",YES,Batch3 pool idx 300-449
+35,4,440,0xC597,74,"Hmph... When you get that look on your face, it's hard to imagine losing.","Hmph... Bila kau pasang muka begitu, sulit membayangkan kalah.",YES,Batch3 pool idx 300-449
+35,4,441,0xC5E1,80,Then let us go! Let this great river burst forth with the waves of our wisdom! ,Ayo berangkat! Sungai besar ini akan meluapkan gelombang kebijaksanaan kita!,YES,Batch3 pool idx 300-449
+35,4,442,0xC631,95,My lord! Liu Bei's forces have attacked and taken Cao Cao's position throughout Jing province.,Tuanku! Pasukan Liu Bei menyerang dan merebut posisi Cao Cao di seluruh provinsi Jing.,YES,Batch3 pool idx 300-449
+35,4,443,0xC690,81,What's that?! Zhuge Liang! Is this what you meant by giving each their victory?!,Apa?! Zhuge Liang! Ini maksudmu memberi masing-masing kemenangan?!,YES,Batch3 pool idx 300-449
+35,4,444,0xC6E1,64,This is our victory. Liu Bei has a land from which we can grow.,Ini kemenangan kita. Liu Bei punya negeri untuk kita tumbuh.,YES,Batch3 pool idx 300-449
+35,4,445,0xC721,77,"Until we conquer Yi in the west, to stay in Jing is the only thing possible.","Sampai kita taklukkan Yi di barat, bertahan di Jing satu-satunya pilihan.",YES,Batch3 pool idx 300-449
+35,4,446,0xC76E,105,I understand what you mean. I suppose you deserve some credit for this plan. I will let you go in peace.,Aku paham maksudmu. Kurasa kau pantas dipuji atas rencana ini. Kulepas kau dengan damai.,YES,Batch3 pool idx 300-449
+35,4,447,0xC7D7,64,"Of course, with Cao Cao gone, there isn't really anyone else...","Tentu, Cao Cao pergi, sebenarnya tak ada lagi...",YES,Batch3 pool idx 300-449
+35,4,448,0xC817,93,"Yes, there is no one left to fight except each other. Until we meet again. Goodbye, Zhou Yu.","Ya, hanya kita tersisa untuk dilawan. Sampai jumpa. Selamat tinggal, Zhou Yu.",YES,Batch3 pool idx 300-449
+35,4,449,0xC874,79,"Yes, there is only one that I must fight. You, Master Zhuge Liang... Just you.","Ya, hanya satu yang harus kulawan. Kau, Tuan Zhuge Liang... hanya kau.",YES,Batch3 pool idx 300-449

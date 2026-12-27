@@ -1,0 +1,16 @@
+# File game asli / hasil besar: JANGAN diupload ke GitHub
+*.iso
+*.bin
+*.lzp2
+/*.zip
+hasil-*/
+hasil-19/
+hasil-22/
+Unselected files/
+
+# File sampah sistem
+Thumbs.db
+Desktop.ini
+*.tmp
+*.log
+.DS_Store

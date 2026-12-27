@@ -1,0 +1,22 @@
+TES AKHIR DW6-ID.iso DI PCSX2
+============================
+File yang dites: D:\PROJECT-TRANSLATE\DW6-ID.iso
+
+Yang perlu dicek (kirim screenshot bila ada yang aneh):
+1. Layar judul: harus tertulis "TEKAN TOMBOL START",
+   lalu pilihan "GAME BARU / MUAT GAME".
+2. Menu utama & sub-menu: teks Indonesia, tidak gepeng/berantakan.
+3. Pilih mode & tahap (briefing): judul tahap Indonesia,
+   label "PENGARAHAN" di atas briefing.
+4. Hasil perang: label EXP, K.O., Waktu, Evaluasi, rank "TANPA RANK".
+5. Layar Game Over: "PERMAINAN SELESAI".
+
+Sengaja tetap Inggris (bukan kesalahan patch):
+- "MUSOU MODE" = nama mode resmi, tidak diterjemahkan.
+- Copyright © KOEI di layar judul.
+- Sekitar 2.130 fragmen teks sangat pendek di menu/dialog:
+  slot aslinya terlalu pendek untuk terjemahan Indonesia,
+  jadi dibiarkan Inggris agar ISO tidak rusak.
+
+Bila semua aman, patch selesai. Bila ada teks bertumpuk/terpotong
+di layar tertentu, catat layarnya lalu kirim screenshot ke chat.
