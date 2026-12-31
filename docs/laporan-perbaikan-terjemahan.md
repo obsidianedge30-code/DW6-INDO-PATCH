@@ -616,3 +616,22 @@ dialog pertempuran (`10`) serta ensiklopedia:
 | `1450#598` | `Kebajikan R, dan putuskan bahwa dialah harus dipercayakan pada Yi.` | `Atas kebajikan R, ia putuskan dialah yang layak dipercaya memegang Yi.` |
 
 Pemindaian ulang pola `adalah buat/untuk/sejauh` = **0**.
+
+## Lapis kedua puluh: kalimat rusak, tanda kutip nyasar, dan komentar yang menempel
+
+Pemindaian keseimbangan tanda kutip `"` dan kurung `()` antara asli dan terjemahan.
+
+| Baris | Sebelum | Sesudah |
+|---|---|---|
+| `1461#189` | berakhir dengan `…# --- jend -> jend. (singkatan baku) ---` (komentar override menempel ke teks) | `Sementara itu, Cao Cao menyapu negeri dengan memakai wibawa Istana Kekaisaran sebagai tameng. Saat mendengar ini, Diao Chan tahu Cao Cao pengkhianat yang memanfaatkan Kaisar, dan memutuskan menghentikannya. …` |
+| `1450#5695` | berakhir dengan `# --- lapis ketiga belas: bio perwira … ---` | teks utuh sampai `…direbut bergantian oleh` |
+| `10#808` | `(serangan Kami) mereka, yaitu orang.` (kalimat hancur) | `Serangan kita akan cepat dan ganas.` |
+| `10#1893` | `" Tuan " <ESC>C1Cao Cao<ESC>R! Sekarang aku akan bekerja keras dan lebih keras!` (kutip nyasar + kata ganda) | `Hebat, Tuan <ESC>C1Cao Cao<ESC>R! Sekarang aku akan bekerja lebih keras!` |
+| `10#960` | `"Musuh Dikalahkan..."` (kutip ditambahkan, kapital salah) | `Musuh dikalahkan...` |
+| `1450#3576` | `Pedang Luminous` (Inggris) | `Pedang Bercahaya` |
+| `SLUS#8` | `kartu memori slot 1` (keterangan `(PS2)` hilang) | `kartu memori (PS2) slot 1` |
+
+Akar masalah dua baris pertama: blok override baru ditulis tanpa newline di akhir
+sehingga **komentar blok berikutnya menempel** ke nilai terjemahan terakhir. Dua
+baris itu dibersihkan dan `tools/cek-overrides.py` sekarang menolak nilai yang
+mengandung komentar (`# ---`). Peringatan slot-sempit turun 440 → **438**.

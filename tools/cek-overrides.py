@@ -28,6 +28,8 @@ def main() -> int:
             problems.append(f'baris {no}: offset tidak valid {offset!r}')
         if any(ord(c) > 126 for c in text):
             problems.append(f'baris {no}: teks non-ASCII')
+        if '# ---' in text or text.lstrip().startswith('#'):
+            problems.append(f'baris {no}: komentar menempel di nilai terjemahan')
         keys[(entry, section, index, offset)] += 1
     dup = [k for k, n in keys.items() if n > 1]
     total = sum(keys.values())

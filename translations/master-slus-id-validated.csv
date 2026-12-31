@@ -23,7 +23,7 @@ SLUS,0,6,0x2BBE0C,10,PQEnter  ,PQEnter,YES,
 SLUS,0,7,0x2ACCE0,68,There is saved data on the memory card (PS2) in MEMORY CARD slot 1.,Ada data tersimpan di kartu memori (PS2) slot 1.,YES,koreksi-manual
 SLUS,0,7,0x2B1AC0,20,Battle of Chang Ban,Perang Chang Ban,YES,
 SLUS,0,7,0x2BBE16,7,PRBack,PRBack,YES,
-SLUS,0,8,0x2ACD30,71,There is no saved data on the memory card (PS2) in MEMORY CARD slot 1.,Tidak ada data tersimpan di kartu memori slot 1.,YES,koreksi-manual
+SLUS,0,8,0x2ACD30,71,There is no saved data on the memory card (PS2) in MEMORY CARD slot 1.,Tidak ada data tersimpan di kartu memori (PS2) slot 1.,YES,koreksi-manual
 SLUS,0,8,0x2B1AE0,17,Battle of Chi Bi,Perang Chi Bi,YES,
 SLUS,0,8,0x2BBE21,11,PGSelect  ,PGPilih,YES,
 SLUS,0,9,0x2ACD80,18,Format cancelled.,Format batal.,YES,

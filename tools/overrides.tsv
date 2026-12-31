@@ -2897,7 +2897,7 @@ SLUS|0|79|0x2B7EA0|Berkas kosong. Batalkan pilihan?
 1450|0|4645|0x304D6|Perwira R.
 1450|0|4708|0x30EAC|Pengacara R, meninggalkan dirinya di anggur dan wanita. Ketika ia akhirnya sadar, ia dilarang minum di kastel, tapi kehilangan kepercayaan anak buahnya. Dia ditangkap setelah dikhianati oleh
 1450|0|5117|0x33A72|Strategi kastel C1empty
-1461|0|189|0xCFA6|Cao Cao sapu negeri pakai prestise Kastel Kekaisaran sebagai tameng. Tahu ini, Diao Chan tahu Cao Cao pengkhianat manfaatkan Kaisar, putuskan hentikan. Ia dan pasukan isyarat mulai serangan balasan dari Kastel Fan.# --- jend -> jend. (singkatan baku) ---
+1461|0|189|0xCFA6|Cao Cao sapu negeri pakai prestise Kastel Kekaisaran sebagai tameng. Tahu ini, Diao Chan tahu Cao Cao pengkhianat manfaatkan Kaisar, putuskan hentikan. Ia dan pasukan isyarat mulai serangan balasan dari Kastel Fan.
 1450|0|349|0x3F89|R, jend. hebat lainnya di bawah
 10|4|1959|0x240ED|Jend., orang itu! Ada yang salah... Aku akan memusnahkan mereka untukmu!@01959
 1450|0|1870|0x16E15|R 's jend. terkenal
@@ -2944,7 +2944,7 @@ SLUS|0|79|0x2B7EA0|Berkas kosong. Batalkan pilihan?
 1450|0|5862|0x3D63C|R ditunjuk Administrator Besar Chang Sha dan ditugaskan menumpas pemberontak.
 1450|0|5881|0x3D901|R singkirkan Kaisar Shao dan menaikkan Kaisar Xian.
 35|4|723|0x11054|Pikiran itu bikin merinding. Kalau ada uang untukku, berikan pada anak buahku.
-1450|0|5695|0x3B00E|Nama kolektif untuk tiga jabatan eksekutif tertinggi dari Dinasti Han: Menteri Dalam Negeri, Menteri Luar Negeri, dan Komandan Besar. Menteri Dalam Negeri mengawasi negara dan rakyatnya, Menteri Luar Negeri bertanggung jawab untuk pekerjaan publik dan pasokan air, dan Komandan Besar ambil alih urusan militer. Di lalu Han, mereka jabatan kehormatan setelah kekuasaan bergantian disita oleh# --- lapis ketiga belas: bio perwira (entri 1459) ditulis ulang ---
+1450|0|5695|0x3B00E|Nama kolektif untuk tiga jabatan eksekutif tertinggi dari Dinasti Han: Menteri Dalam Negeri, Menteri Luar Negeri, dan Komandan Besar. Menteri Dalam Negeri mengawasi negara dan rakyatnya, Menteri Luar Negeri bertanggung jawab untuk pekerjaan publik dan pasokan air, dan Komandan Besar ambil alih urusan militer. Di lalu Han, mereka jabatan kehormatan setelah kekuasaan bergantian disita oleh
 1459|0|0|0x60|Jenderal bermata satu yang heroik. Ia setia melayani tuan sekaligus sepupunya, Cao Cao, di medan perang.
 1459|0|1|0xC9|Kesatria pemberani yang mudah mengayun bola besi raksasa. Tampak galak dan kasar, tapi setia tanpa batas. Berjuang keras demi Cao Cao dengan kekuatan luar biasa.
 1459|0|2|0x175|Kecerdikan adalah senjatanya. Melihat potensinya, Cao Cao memintanya jadi ahli strategi. Ia kadang pakai taktik kejam demi ambisinya bagi negeri ini.
@@ -3086,3 +3086,15 @@ SLUS|0|17|0x2B1C00|Perang Kastel He Fei
 1450|0|598|0x6D9E|Atas kebajikan R, ia putuskan dialah yang layak dipercaya memegang Yi.
 10|3|1085|0x13BF5|Tak... mustahil. Klanku tak pernah kalah...@01085
 10|5|2853|0x342DB|Kau sendirian? Tak, tanpa nama. Aku kan melupakanmu!@02853
+# --- lapis kedua puluh: kalimat rusak, tanda kutip nyasar, komentar menempel ---
+1461|0|189|0xCFA6|Sementara itu, Cao Cao menyapu negeri dengan memakai wibawa Istana Kekaisaran sebagai tameng. Saat mendengar ini, Diao Chan tahu Cao Cao pengkhianat yang memanfaatkan Kaisar, dan memutuskan menghentikannya. Ia dan pasukannya memberi isyarat serangan balasan dari Kastel Fan.
+1450|0|5695|0x3B00E|Nama kolektif untuk tiga jabatan eksekutif tertinggi dari Dinasti Han: Menteri Dalam Negeri, Menteri Luar Negeri, dan Komandan Besar. Menteri Dalam Negeri mengawasi negara dan rakyatnya, Menteri Luar Negeri bertanggung jawab atas pekerjaan umum dan pasokan air, dan Komandan Besar mengambil alih urusan militer. Di Han Akhir, jabatan itu kehormatan setelah kekuasaan direbut bergantian oleh
+10|3|808|0xED32|Serangan kita akan cepat dan ganas.@00808
+10|3|960|0x11D3F|Musuh dikalahkan...@00960
+10|4|1893|0x26113|Hebat, Tuan <ESC>C1Cao Cao<ESC>R! Sekarang aku akan bekerja lebih keras!@01893
+1450|0|3576|0x2D569|Pedang berharga R, Pedang Bercahaya dan Pedang Kepercayaan. Dia dibunuh di lereng Chang Ban oleh
+SLUS|0|8|0x2ACB40|Tidak ada data tersimpan di kartu memori (PS2) slot 1.
+10|3|808|0xF7E4|Serangan kita akan cepat dan ganas.@00808
+10|3|960|0x11F50|Musuh dikalahkan...@00960
+10|4|1893|0x22EC5|Hebat, Tuan <ESC>C1Cao Cao<ESC>R! Sekarang aku akan bekerja lebih keras!@01893
+SLUS|0|8|0x2ACD30|Tidak ada data tersimpan di kartu memori (PS2) slot 1.

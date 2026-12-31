@@ -27,7 +27,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,805,0xF75D,49,We need to protect this area at all costs.@00805,Kita harus melindungi daerah dengan cara. @00805,YES,Entry10 s3 batch C idx780-1094
 10,3,806,0xF78E,45,We must fall back to our base for now.@00806,Kita harus kembali ke markas sekarang.@00806,YES,Entry10 s3 batch C idx780-1094
 10,3,807,0xF7BB,41,You will not escape from my grasp.@00807,Kau tak akan lolos genggamanku. @00807,YES,Entry10 s3 batch C idx780-1094
-10,3,808,0xF7E4,44,Our attack shall be swift and fierce.@00808,"(serangan Kami) mereka, yaitu orang.@00808",YES,Entry10 s3 batch C idx780-1094
+10,3,808,0xF7E4,44,Our attack shall be swift and fierce.@00808,Serangan kita akan cepat dan ganas.@00808,YES,Entry10 s3 batch C idx780-1094
 10,3,809,0xF810,50,You are too far out. Come back immediately.@00809,Kau terlalu jauh. Kembalilah segera.@00809,YES,Entry10 s3 batch C idx780-1094
 10,3,810,0xF842,43,"Wow, somebody even lazier than I am.@00810","Wow, seseorang bahkan malas aku.@00810",YES,Entry10 s3 batch C idx780-1094
 10,3,811,0xF86D,67,"Now that it belongs to us, who's gonna look after this base?@00811","Sekarang itu milik kita, siapa yang akan menjaga markas ini?@00811",YES,Entry10 s3 batch C idx780-1094
@@ -179,7 +179,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,957,0x11E95,69,Don't run away little one! Why do you deny an old man his fun?@00957,"Jangan lari, nak! Kenapa kau menyangkal kesenangan orang tua?@00957",YES,Entry10 s3 batch C idx780-1094
 10,3,958,0x11EDA,46,"Let's give them a fright, boys! Attack!@00958","Mari kita beri mereka ketakutan, anak!@00958",YES,Entry10 s3 batch C idx780-1094
 10,3,959,0x11F08,72,"Don't go running off ahead, youngin! Get in step with your peers!@00959","Jangan lari ke depan, Bocah! Ikuti langkah kawanmu!@00959",YES,Entry10 s3 batch C idx780-1094
-10,3,960,0x11F50,35,Enemy officer... defeated...@00960,"""Musuh Dikalahkan...""@00960",YES,Entry10 s3 batch C idx780-1094
+10,3,960,0x11F50,35,Enemy officer... defeated...@00960,Musuh dikalahkan...@00960,YES,Entry10 s3 batch C idx780-1094
 10,3,961,0x11F73,25,Capture... base...@00961,Tangkap... @00961,YES,Entry10 s3 batch C idx780-1094
 10,3,962,0x11F8C,46,Difficult... battle... Fight... back...@00962,Sulit... Tempur... Lawan... Lawan...@00962,YES,Entry10 s3 batch C idx780-1094
 10,3,963,0x11FBA,40,Enemy... strong... Me... crush...@00963,Musuh kuat... Aku hancurkan...@00963,YES,Entry10 s3 batch C idx780-1094

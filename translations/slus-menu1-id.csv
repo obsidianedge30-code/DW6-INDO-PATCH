@@ -7,7 +7,7 @@ SLUS,0,4,0x2ACC10,81,There is insufficient free space on the memory card (PS2) i
 SLUS,0,5,0x2ACC61,60,At least 287KB is required to save Dynasty Warriors 6 data.,Minimal 287KB untuk simpan data Dynasty Warriors 6.,YES,Menu SLUS batch1
 SLUS,0,6,0x2ACCA0,60,The memory card (PS2) in MEMORY CARD slot 1 is unformatted.,Kartu memori (PS2) slot 1 belum diformat.,YES,Menu SLUS batch1
 SLUS,0,7,0x2ACCE0,68,There is saved data on the memory card (PS2) in MEMORY CARD slot 1.,Ada data tersimpan di kartu memori (PS2) slot 1.,YES,Menu SLUS batch1
-SLUS,0,8,0x2ACD30,71,There is no saved data on the memory card (PS2) in MEMORY CARD slot 1.,Tidak ada data tersimpan di kartu memori slot 1.,YES,Menu SLUS batch1
+SLUS,0,8,0x2ACD30,71,There is no saved data on the memory card (PS2) in MEMORY CARD slot 1.,Tidak ada data tersimpan di kartu memori (PS2) slot 1.,YES,Menu SLUS batch1
 SLUS,0,9,0x2ACD80,18,Format cancelled.,Format batal.,YES,Menu SLUS batch1
 SLUS,0,10,0x2ACDA0,16,Save cancelled.,Simpan batal.,YES,Menu SLUS batch1
 SLUS,0,11,0x2ACDB0,16,Load cancelled.,Muat batal.,YES,Menu SLUS batch1
