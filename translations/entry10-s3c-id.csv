@@ -79,7 +79,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,857,0x104D0,37,Hey! Where did you come from?!@00857,Hei! Dari mana kau datang?!@00857,YES,Entry10 s3 batch C idx780-1094
 10,3,858,0x104F5,56,"If they keep coming, I'll keep knocking 'em down!@00858","mereka terus datang, aku bakal terus mengetuk @00858",YES,Entry10 s3 batch C idx780-1094
 10,3,859,0x1052D,36,What am I doing way out here?@00859,Apa yang kulakukan di sini?@00859,YES,Entry10 s3 batch C idx780-1094
-10,3,860,0x10551,45,Welcome! Come and face me if you dare!@00860,Selamat datang! @00860,YES,Entry10 s3 batch C idx780-1094
+10,3,860,0x10551,45,Welcome! Come and face me if you dare!@00860,Datanglah! Lawan aku kalau berani!@00860,YES,Entry10 s3 batch C idx780-1094
 10,3,861,0x1057E,73,"I'd love to keep on going, but we need to wait up for our friends.@00861","Aku ingin terus berjalan, tapi kita menunggu teman-teman kita. @00861",YES,Entry10 s3 batch C idx780-1094
 10,3,862,0x105C7,72,Let's go! We'll take the enemy base if it's the last thing we do!@00862,"Ayo! Markas musuh kita rebut, walau itu yang terakhir!@00862",YES,Entry10 s3 batch C idx780-1094
 10,3,863,0x1060F,82,"Prepare to march! Everybody, show the enemy the strength of the Sun family!@00863","Bersiap maju! Semua, tunjukkan kekuatan keluarga Sun!@00863",YES,Entry10 s3 batch C idx780-1094
@@ -175,14 +175,14 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,953,0x11DA4,57,"It's our turn, boys! Form up and mount an assault!@00953",Giliran kita! Rapatkan barisan dan serang!@00953,YES,Entry10 s3 batch C idx780-1094
 10,3,954,0x11DDD,50,Hey! Are you starting already? Wait for me!@00954,Hei! Apa kau sudah mulai? Tunggu aku!@00954,YES,Entry10 s3 batch C idx780-1094
 10,3,955,0x11E0F,66,The enemy will come through here soon. Set up the defenses!@00955,Musuh akan segera datang kemari. Siapkan pertahanan!@00955,YES,Entry10 s3 batch C idx780-1094
-10,3,956,0x11E51,68,It's too hot here. We need to go back to the base to regroup.@00956,Terlalu panas di sini. @00956,YES,Entry10 s3 batch C idx780-1094
+10,3,956,0x11E51,68,It's too hot here. We need to go back to the base to regroup.@00956,Di sini terlalu panas. Kembali ke markas untuk berkumpul.@00956,YES,Entry10 s3 batch C idx780-1094
 10,3,957,0x11E95,69,Don't run away little one! Why do you deny an old man his fun?@00957,"Jangan lari, nak! Kenapa kau menyangkal kesenangan orang tua?@00957",YES,Entry10 s3 batch C idx780-1094
 10,3,958,0x11EDA,46,"Let's give them a fright, boys! Attack!@00958","Mari kita beri mereka ketakutan, anak @00958",YES,Entry10 s3 batch C idx780-1094
 10,3,959,0x11F08,72,"Don't go running off ahead, youngin! Get in step with your peers!@00959","Jangan lari ke depan, Bocah! Ikuti langkah kawanmu!@00959",YES,Entry10 s3 batch C idx780-1094
 10,3,960,0x11F50,35,Enemy officer... defeated...@00960,"""Musuh Dikalahkan...""@00960",YES,Entry10 s3 batch C idx780-1094
 10,3,961,0x11F73,25,Capture... base...@00961,Tangkap... @00961,YES,Entry10 s3 batch C idx780-1094
 10,3,962,0x11F8C,46,Difficult... battle... Fight... back...@00962,Sulit... tempur... Lawan... Lawan...@00962,YES,Entry10 s3 batch C idx780-1094
-10,3,963,0x11FBA,40,Enemy... strong... Me... crush...@00963,Musuh yang kuat... Me... @00963,YES,Entry10 s3 batch C idx780-1094
+10,3,963,0x11FBA,40,Enemy... strong... Me... crush...@00963,Musuh kuat... Aku hancurkan...@00963,YES,Entry10 s3 batch C idx780-1094
 10,3,964,0x11FE2,45,Noooo! Enemy... Strong... Me... Win...@00964,Tidak! Musuh... Kuat... Aku... Win...@00964,YES,Entry10 s3 batch C idx780-1094
 10,3,965,0x1200F,23,Game... Over...?@00965,Permainan @00965,YES,Entry10 s3 batch C idx780-1094
 10,3,966,0x12026,52,Me... True... Warrior... Three... Kingdoms...@00966,Aku...... Prajurit... Tiga... Kerajaan...@00966,YES,Entry10 s3 batch C idx780-1094
@@ -196,7 +196,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,974,0x12120,25,Defend! No... die!@00974,tahan! tak... @00974,YES,Entry10 s3 batch C idx780-1094
 10,3,975,0x12139,22,Grrr... Trap...@00975,Grrr... @00975,YES,Entry10 s3 batch C idx780-1094
 10,3,976,0x1214F,38,No... surprise... <ESC>A0Wei Yan<ESC>R!@00976,tak... Kejutan... <ESC>A0Wei Yan<ESC>R!@00976,YES,Entry10 s3 batch C idx780-1094
-10,3,977,0x12175,49,You... surprise me... Me... defeat... you!@00977,Kau... Mengejutkanku... Aku... @00977,YES,Entry10 s3 batch C idx780-1094
+10,3,977,0x12175,49,You... surprise me... Me... defeat... you!@00977,Kau... Mengejutkan... Aku... Kalahkan!@00977,YES,Entry10 s3 batch C idx780-1094
 10,3,978,0x121A6,44,Many... enemy... Me... defeat... all!@00978,Banyak... Musuh... Aku... @00978,YES,Entry10 s3 batch C idx780-1094
 10,3,979,0x121D2,29,Me... go... too far...@00979,Aku... Pergi... @00979,YES,Entry10 s3 batch C idx780-1094
 10,3,980,0x121EF,21,You... fool...@00980,Kau... @00980,YES,Entry10 s3 batch C idx780-1094

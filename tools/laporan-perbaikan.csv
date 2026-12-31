@@ -720,7 +720,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,659,0xD507,56,55,52,muat-slot,ya,terjemahan-ulang-model,"Do not be foolish! Stay alive, and wait for help!@00659","Jangan bodoh! Tetap hidup, dan tunggu bantuan!@00659"
 10,3,660,0xD53F,53,52,49,muat-slot,ya,terjemahan-ulang-model,Not even fit to share the battlefield with me.@00660,Bahkan tak cocok buat berbagi medan perang @00660
 10,3,661,0xD574,26,25,18,muat-slot,tidak,terjemahan-ulang-model,This belongs to me.@00661,Ini milikku.@00661
-10,3,662,0xD58E,43,42,19,muat-slot,ya,terjemahan-ulang-model,Impressive. Time to turn the tables.@00662,Mengesankan. @00662
+10,3,662,0xD58E,43,42,33,muat-slot,ya,koreksi-manual,Impressive. Time to turn the tables.@00662,Mengesankan. Balik keadaan.@00662
 10,3,663,0xD5B9,52,51,50,muat-slot,ya,terjemahan-ulang-model,At least this battle should keep my interest.@00663,Setidaknya tempur harus menjaga minat saya. @00663
 10,3,664,0xD5ED,52,51,50,muat-slot,ya,terjemahan-ulang-model,"Others may break, but I will stand steadfast.@00664","Orang lain patah semangat, tetapi aku tetap @00664"
 10,3,665,0xD621,21,20,10,muat-slot,ya,terjemahan-ulang-model,Unthinkable...@00665,Tak @00665
@@ -739,7 +739,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,678,0xD918,53,52,38,muat-slot,ya,terjemahan-ulang-model,"Hmm, their timing is remarkably inconvenient. @00678",Waktu mereka sangat tidak tepat.@00678
 10,3,679,0xD94D,75,74,71,muat-slot,ya,terjemahan-ulang-model,Curses! I have overstepped my mark. I must find a way out of this...@00679,Kutukan! Aku melampaui tkau saya. Aku harus mencari jalan keluar @00679
 10,3,680,0xD998,89,88,78,muat-slot,ya,koreksi-manual,"Gone a little too far, have we? I am only glad a fool like you is not in my ranks.@00680","Sudah terlalu jauh, ya? Syukurlah orang bodoh sepertimu bukan pasukanku.@00680"
-10,3,681,0xD9F1,34,33,12,muat-slot,ya,terjemahan-ulang-model,Stop. We will wait for aid.@00681,stop. @00681
+10,3,681,0xD9F1,34,33,31,muat-slot,tidak,koreksi-manual,Stop. We will wait for aid.@00681,Berhenti. Tunggu bantuan.@00681
 10,3,682,0xDA13,55,54,50,muat-slot,ya,koreksi-manual,That enemy base shall be ours. Claim it at once.@00682,Markas musuh itu milik kita. Rebut sekarang.@00682
 10,3,683,0xDA4A,45,44,41,muat-slot,ya,terjemahan-ulang-model,"Move swiftly, before our prey escapes.@00683","Bergerak cepat, mangsa kita kabur. @00683"
 10,3,684,0xDA77,90,89,78,muat-slot,ya,koreksi-manual,They will be insufferable if they get all the credit. I must claim some for myself.@00684,Mereka akan menyebalkan bila dapat semua pujian. Aku harus ambil bagian.@00684
@@ -795,7 +795,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,734,0xE684,83,82,76,muat-slot,ya,terjemahan-ulang-model,Momentum means nothing - we will hold out until the tide turns in our favor!@00734,Momentum berarti apa-apa - kita bakal bertahan sampai pasang berbalik @00734
 10,3,735,0xE6D7,78,77,65,muat-slot,ya,terjemahan-ulang-model,The enemy were lying in wait?! I am clearly not at my sharpest today...@00735,Musuh sedang menunggu?! Aku jelas tidak setajam hari ini...@00735
 10,3,736,0xE725,77,76,76,muat-slot,ya,terjemahan-ulang-model,I saw this coming long ago. Your hotheadedness has dug your own grave.@00736,Aku sudah lama melihatnya. Kekeraskepalaanmu telah menggali kuburanmu @00736
-10,3,737,0xE772,59,58,44,muat-slot,ya,terjemahan-ulang-model,"An ambush?! Stay calm, everyone. Turn and face them!@00737","Penyergapan?! Tetap tenang, semuanya. @00737"
+10,3,737,0xE772,59,58,48,muat-slot,ya,koreksi-manual,"An ambush?! Stay calm, everyone. Turn and face them!@00737",Penyergapan?! Tenang semua. Hadapi mereka!@00737
 10,3,738,0xE7AD,68,67,62,muat-slot,ya,terjemahan-ulang-model,"There are still more of them?! No matter, they will all fall!@00738","Ada banyak dari mereka?! Tak peduli, mereka bakal jatuh!@00738"
 10,3,739,0xE7F1,51,50,49,muat-slot,ya,koreksi-manual,What am I doing?! I've let them draw me out!@00739,Apa yang kulakukan?! Aku terpancing mereka!@00739
 10,3,740,0xE824,79,78,75,muat-slot,ya,terjemahan-ulang-model,Only a barbarian fights like you do - you should learn to use your head.@00740,barbar perkelahian kau lakukan - kau belajar buat menggunakan kepala @00740
@@ -918,7 +918,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,857,0x104D0,37,36,33,muat-slot,ya,terjemahan-ulang-model,Hey! Where did you come from?!@00857,Hei! Dari mana kau datang?!@00857
 10,3,858,0x104F5,56,55,52,muat-slot,ya,terjemahan-ulang-model,"If they keep coming, I'll keep knocking 'em down!@00858","mereka terus datang, aku bakal terus mengetuk @00858"
 10,3,859,0x1052D,36,35,33,muat-slot,ya,terjemahan-ulang-model,What am I doing way out here?@00859,Apa yang kulakukan di sini?@00859
-10,3,860,0x10551,45,44,22,muat-slot,ya,terjemahan-ulang-model,Welcome! Come and face me if you dare!@00860,Selamat datang! @00860
+10,3,860,0x10551,45,44,40,muat-slot,ya,koreksi-manual,Welcome! Come and face me if you dare!@00860,Datanglah! Lawan aku kalau berani!@00860
 10,3,861,0x1057E,73,72,69,muat-slot,ya,terjemahan-ulang-model,"I'd love to keep on going, but we need to wait up for our friends.@00861","Aku ingin terus berjalan, tapi kita menunggu teman-teman kita. @00861"
 10,3,862,0x105C7,72,71,60,muat-slot,ya,koreksi-manual,Let's go! We'll take the enemy base if it's the last thing we do!@00862,"Ayo! Markas musuh kita rebut, walau itu yang terakhir!@00862"
 10,3,863,0x1060F,82,81,59,muat-slot,ya,koreksi-manual,"Prepare to march! Everybody, show the enemy the strength of the Sun family!@00863","Bersiap maju! Semua, tunjukkan kekuatan keluarga Sun!@00863"
@@ -1014,14 +1014,14 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,953,0x11DA4,57,56,48,muat-slot,ya,koreksi-manual,"It's our turn, boys! Form up and mount an assault!@00953",Giliran kita! Rapatkan barisan dan serang!@00953
 10,3,954,0x11DDD,50,49,43,muat-slot,ya,terjemahan-ulang-model,Hey! Are you starting already? Wait for me!@00954,Hei! Apa kau sudah mulai? Tunggu aku!@00954
 10,3,955,0x11E0F,66,65,58,muat-slot,ya,terjemahan-ulang-model,The enemy will come through here soon. Set up the defenses!@00955,Musuh akan segera datang kemari. Siapkan pertahanan!@00955
-10,3,956,0x11E51,68,67,29,muat-slot,ya,terjemahan-ulang-model,It's too hot here. We need to go back to the base to regroup.@00956,Terlalu panas di sini. @00956
+10,3,956,0x11E51,68,67,63,muat-slot,ya,koreksi-manual,It's too hot here. We need to go back to the base to regroup.@00956,Di sini terlalu panas. Kembali ke markas untuk berkumpul.@00956
 10,3,957,0x11E95,69,68,67,muat-slot,ya,terjemahan-ulang-model,Don't run away little one! Why do you deny an old man his fun?@00957,"Jangan lari, nak! Kenapa kau menyangkal kesenangan orang tua?@00957"
 10,3,958,0x11EDA,46,45,44,muat-slot,ya,terjemahan-ulang-model,"Let's give them a fright, boys! Attack!@00958","Mari kita beri mereka ketakutan, anak @00958"
 10,3,959,0x11F08,72,71,57,muat-slot,ya,koreksi-manual,"Don't go running off ahead, youngin! Get in step with your peers!@00959","Jangan lari ke depan, Bocah! Ikuti langkah kawanmu!@00959"
 10,3,960,0x11F50,35,34,27,muat-slot,ya,terjemahan-ulang-model,Enemy officer... defeated...@00960,"""Musuh Dikalahkan...""@00960"
 10,3,961,0x11F73,25,24,17,muat-slot,ya,terjemahan-ulang-model,Capture... base...@00961,Tangkap... @00961
 10,3,962,0x11F8C,46,45,42,muat-slot,ya,terjemahan-ulang-model,Difficult... battle... Fight... back...@00962,Sulit... tempur... Lawan... Lawan...@00962
-10,3,963,0x11FBA,40,39,31,muat-slot,ya,terjemahan-ulang-model,Enemy... strong... Me... crush...@00963,Musuh yang kuat... Me... @00963
+10,3,963,0x11FBA,40,39,36,muat-slot,ya,koreksi-manual,Enemy... strong... Me... crush...@00963,Musuh kuat... Aku hancurkan...@00963
 10,3,964,0x11FE2,45,44,43,muat-slot,ya,terjemahan-ulang-model,Noooo! Enemy... Strong... Me... Win...@00964,Tidak! Musuh... Kuat... Aku... Win...@00964
 10,3,965,0x1200F,23,22,16,muat-slot,ya,terjemahan-ulang-model,Game... Over...?@00965,Permainan @00965
 10,3,966,0x12026,52,51,47,muat-slot,ya,terjemahan-ulang-model,Me... True... Warrior... Three... Kingdoms...@00966,Aku...... Prajurit... Tiga... Kerajaan...@00966
@@ -1035,7 +1035,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,974,0x12120,25,24,20,muat-slot,ya,terjemahan-ulang-model,Defend! No... die!@00974,tahan! tak... @00974
 10,3,975,0x12139,22,21,14,muat-slot,ya,terjemahan-ulang-model,Grrr... Trap...@00975,Grrr... @00975
 10,3,976,0x1214F,38,45,45,muat-slot,ya,terjemahan-ulang-model,No... surprise... <ESC>A0Wei Yan<ESC>R!@00976,tak... Kejutan... <ESC>A0Wei Yan<ESC>R!@00976
-10,3,977,0x12175,49,48,37,muat-slot,ya,terjemahan-ulang-model,You... surprise me... Me... defeat... you!@00977,Kau... Mengejutkanku... Aku... @00977
+10,3,977,0x12175,49,48,44,muat-slot,ya,koreksi-manual,You... surprise me... Me... defeat... you!@00977,Kau... Mengejutkan... Aku... Kalahkan!@00977
 10,3,978,0x121A6,44,43,32,muat-slot,ya,terjemahan-ulang-model,Many... enemy... Me... defeat... all!@00978,Banyak... Musuh... Aku... @00978
 10,3,979,0x121D2,29,28,22,muat-slot,ya,terjemahan-ulang-model,Me... go... too far...@00979,Aku... Pergi... @00979
 10,3,980,0x121EF,21,20,13,muat-slot,ya,terjemahan-ulang-model,You... fool...@00980,Kau... @00980

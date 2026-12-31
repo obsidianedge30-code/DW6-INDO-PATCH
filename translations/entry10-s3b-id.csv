@@ -196,7 +196,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,659,0xD507,56,"Do not be foolish! Stay alive, and wait for help!@00659","Jangan bodoh! Tetap hidup, dan tunggu bantuan!@00659",YES,Entry10 s3 batch B idx465-779
 10,3,660,0xD53F,53,Not even fit to share the battlefield with me.@00660,Bahkan tak cocok buat berbagi medan perang @00660,YES,Entry10 s3 batch B idx465-779
 10,3,661,0xD574,26,This belongs to me.@00661,Ini milikku.@00661,YES,Entry10 s3 batch B idx465-779
-10,3,662,0xD58E,43,Impressive. Time to turn the tables.@00662,Mengesankan. @00662,YES,Entry10 s3 batch B idx465-779
+10,3,662,0xD58E,43,Impressive. Time to turn the tables.@00662,Mengesankan. Balik keadaan.@00662,YES,Entry10 s3 batch B idx465-779
 10,3,663,0xD5B9,52,At least this battle should keep my interest.@00663,Setidaknya tempur harus menjaga minat saya. @00663,YES,Entry10 s3 batch B idx465-779
 10,3,664,0xD5ED,52,"Others may break, but I will stand steadfast.@00664","Orang lain patah semangat, tetapi aku tetap @00664",YES,Entry10 s3 batch B idx465-779
 10,3,665,0xD621,21,Unthinkable...@00665,Tak @00665,YES,Entry10 s3 batch B idx465-779
@@ -215,7 +215,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,678,0xD918,53,"Hmm, their timing is remarkably inconvenient. @00678",Waktu mereka sangat tidak tepat.@00678,YES,Entry10 s3 batch B idx465-779
 10,3,679,0xD94D,75,Curses! I have overstepped my mark. I must find a way out of this...@00679,Kutukan! Aku melampaui tkau saya. Aku harus mencari jalan keluar @00679,YES,Entry10 s3 batch B idx465-779
 10,3,680,0xD998,89,"Gone a little too far, have we? I am only glad a fool like you is not in my ranks.@00680","Sudah terlalu jauh, ya? Syukurlah orang bodoh sepertimu bukan pasukanku.@00680",YES,Entry10 s3 batch B idx465-779
-10,3,681,0xD9F1,34,Stop. We will wait for aid.@00681,stop. @00681,YES,Entry10 s3 batch B idx465-779
+10,3,681,0xD9F1,34,Stop. We will wait for aid.@00681,Berhenti. Tunggu bantuan.@00681,YES,Entry10 s3 batch B idx465-779
 10,3,682,0xDA13,55,That enemy base shall be ours. Claim it at once.@00682,Markas musuh itu milik kita. Rebut sekarang.@00682,YES,Entry10 s3 batch B idx465-779
 10,3,683,0xDA4A,45,"Move swiftly, before our prey escapes.@00683","Bergerak cepat, mangsa kita kabur. @00683",YES,Entry10 s3 batch B idx465-779
 10,3,684,0xDA77,90,They will be insufferable if they get all the credit. I must claim some for myself.@00684,Mereka akan menyebalkan bila dapat semua pujian. Aku harus ambil bagian.@00684,YES,Entry10 s3 batch B idx465-779
@@ -271,7 +271,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,734,0xE684,83,Momentum means nothing - we will hold out until the tide turns in our favor!@00734,Momentum berarti apa-apa - kita bakal bertahan sampai pasang berbalik @00734,YES,Entry10 s3 batch B idx465-779
 10,3,735,0xE6D7,78,The enemy were lying in wait?! I am clearly not at my sharpest today...@00735,Musuh sedang menunggu?! Aku jelas tidak setajam hari ini...@00735,YES,Entry10 s3 batch B idx465-779
 10,3,736,0xE725,77,I saw this coming long ago. Your hotheadedness has dug your own grave.@00736,Aku sudah lama melihatnya. Kekeraskepalaanmu telah menggali kuburanmu @00736,YES,Entry10 s3 batch B idx465-779
-10,3,737,0xE772,59,"An ambush?! Stay calm, everyone. Turn and face them!@00737","Penyergapan?! Tetap tenang, semuanya. @00737",YES,Entry10 s3 batch B idx465-779
+10,3,737,0xE772,59,"An ambush?! Stay calm, everyone. Turn and face them!@00737",Penyergapan?! Tenang semua. Hadapi mereka!@00737,YES,Entry10 s3 batch B idx465-779
 10,3,738,0xE7AD,68,"There are still more of them?! No matter, they will all fall!@00738","Ada banyak dari mereka?! Tak peduli, mereka bakal jatuh!@00738",YES,Entry10 s3 batch B idx465-779
 10,3,739,0xE7F1,51,What am I doing?! I've let them draw me out!@00739,Apa yang kulakukan?! Aku terpancing mereka!@00739,YES,Entry10 s3 batch B idx465-779
 10,3,740,0xE824,79,Only a barbarian fights like you do - you should learn to use your head.@00740,barbar perkelahian kau lakukan - kau belajar buat menggunakan kepala @00740,YES,Entry10 s3 batch B idx465-779
