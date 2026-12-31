@@ -5339,7 +5339,7 @@ Letnan Kolonel",YES,koreksi-manual
 81,0,13,0x9642,9,00DUMMY!,00DUMMY!,YES,
 81,0,14,0x964B,14,00Head to the ,00Menuju ke,YES,koreksi-manual
 81,0,15,0x965A,8,C4Altar,C4Altar,YES,
-81,0,16,0x9662,38,R and protect it against all threats!,R dan melindunginya dari ancaman!,YES,
+81,0,16,0x9662,38,R and protect it against all threats!,R dan lindungi dari segala ancaman!,YES,koreksi-manual
 81,0,17,0x9688,15,00Hurry to the ,00Cepat ke,YES,koreksi-manual
 81,0,18,0x9698,8,C4altar,C4altar,YES,
 81,0,19,0x96A0,21,R and start praying!,R dan mulai berdoa!,YES,
@@ -5376,7 +5376,7 @@ Letnan Kolonel",YES,koreksi-manual
 81,0,50,0x98F2,39,R and wait for the southeastern winds!,R dan menunggu angin tenggara!,YES,
 81,0,51,0x9919,45,23It is too late for the southeastern winds!,23Sudah terlambat: angin tenggara!,YES,koreksi-manual
 81,0,52,0x9946,25,23The prayer has failed!,23Doa gagal!,YES,
-81,0,53,0x995F,63,11The prayer succeeded! Strong southeastern winds are blowing!,11Doa berhasil! Angin timur kencang!,YES,koreksi-manual
+81,0,53,0x995F,63,11The prayer succeeded! Strong southeastern winds are blowing!,11Doa berhasil! Angin tenggara kencang bertiup!,YES,koreksi-manual
 81,0,54,0x999E,14,00Head to the ,00Menuju ke,YES,koreksi-manual
 81,0,55,0x99AD,8,C4docks,C4docks,YES,
 81,0,56,0x99B5,17,R and launch the ,R dan luncurkan,YES,koreksi-manual
@@ -5395,7 +5395,7 @@ Letnan Kolonel",YES,koreksi-manual
 81,0,69,0x9AA0,13,C4fire ships,C4kapal api,YES,koreksi-manual
 81,0,70,0x9AB0,12,00Reach the ,00Capai,YES,koreksi-manual
 81,0,71,0x9ABD,8,C4docks,C4docks,YES,
-81,0,72,0x9AC5,46,R before the messenger reports your position!,R sebelum utusan melaporkan posisi kau!,YES,koreksi-manual
+81,0,72,0x9AC5,46,R before the messenger reports your position!,R sebelum utusan melaporkan posisimu!,YES,koreksi-manual
 81,0,73,0x9AF3,7,00Lead ,00Ajak,YES,koreksi-manual
 81,0,74,0x9AFB,12,C1Huang Gai,C1Huang Gai,YES,
 81,0,75,0x9B07,9,R to the ,R ke,YES,
@@ -5406,13 +5406,13 @@ Letnan Kolonel",YES,koreksi-manual
 81,0,80,0x9B7D,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,tag-nama-ganda
 81,0,81,0x9B90,17,R know about the ,R tahu tentang,YES,
 81,0,82,0x9BA2,13,C4fire ships,C4kapal api,YES,koreksi-manual
-81,0,83,0x9BB2,6,23The ,23Itu,YES,koreksi-manual
+81,0,83,0x9BB2,6,23The ,23,YES,koreksi-manual
 81,0,84,0x9BB9,16,C1Allied Forces,C1Sekutu,YES,koreksi-manual
 81,0,85,0x9BC9,34,R have abandoned the fire attack!,R meninggalkan serangan api!,YES,
 81,0,86,0x9BEE,12,C1Huang Gai,C1Huang Gai,YES,
 81,0,87,0x9BFA,21,R has arrived at the ,R tiba di,YES,koreksi-manual
 81,0,88,0x9C10,8,C4docks,C4docks,YES,
-81,0,89,0x9C18,7,R! The ,R! Itu,YES,koreksi-manual
+81,0,89,0x9C18,7,R! The ,R!,YES,koreksi-manual
 81,0,90,0x9C20,13,C4Fire Ships,C4Kapal Api,YES,tag-nama-ganda
 81,0,91,0x9C2D,22,R have been launched!,R diluncurkan!,YES,
 81,0,92,0x9C46,10,C2Cao Cao,C2Cao Cao,YES,
@@ -5420,7 +5420,7 @@ Letnan Kolonel",YES,koreksi-manual
 81,0,94,0x9C65,59,"11The fire is spreading, fanned by the southeastern winds!","11Api menyebar, ditiup angin tenggara!",YES,koreksi-manual
 81,0,95,0x9CA3,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,tag-nama-ganda
 81,0,96,0x9CB6,43,R have suffered heavy losses in the blaze!,R alami kerugian besar dalam kobaran api!,YES,
-81,0,97,0x9CE1,6,11The ,11Itu,YES,koreksi-manual
+81,0,97,0x9CE1,6,11The ,11,YES,koreksi-manual
 81,0,98,0x9CE8,16,C1Allied Forces,C1Sekutu,YES,koreksi-manual
 81,0,99,0x9CF8,35,R have launched an all-out attack!,R lancar serangan besar!,YES,koreksi-manual
 81,0,100,0x9D1E,11,C2Zhang He,C2Zhang He,YES,
@@ -5461,7 +5461,7 @@ Letnan Kolonel",YES,koreksi-manual
 81,0,135,0xA023,35,R have reached the opposite shore!,R mencapai pantai berlawanan!,YES,
 81,0,136,0xA049,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,tag-nama-ganda
 81,0,137,0xA05C,38,R have launched a full-scale assault!,R meluncurkan serangan skala penuh!,YES,
-81,0,138,0xA140,31,We must drive off Wei's boats! ,Usir kapal Wei!,YES,koreksi-manual
+81,0,138,0xA140,31,We must drive off Wei's boats! ,Kita harus usir kapal Wei!,YES,koreksi-manual
 81,0,139,0xA160,10,C1Zhou Yu,C1Zhou Yu,YES,
 81,0,140,0xA16A,45,R! I leave command of the army to you!@03279,R! Komando pasukan kuserahkan padamu!@03279,YES,koreksi-manual
 81,0,141,0xA197,11,We'll make ,Kami akan,YES,koreksi-manual
@@ -5488,7 +5488,7 @@ Letnan Kolonel",YES,koreksi-manual
 81,0,162,0xA5DB,12,C1Huang Gai,C1Huang Gai,YES,
 81,0,163,0xA5E7,86,R! Wait there for a time! You must move when the wind blows from the southeast!@03293,R! Tunggu di sana! Bergeraklah saat angin bertiup dari tenggara!@03293,YES,koreksi-manual
 81,0,164,0xA63D,59,The wait is over. May this wind carry us to victory!@03294,Penantian usai. Semoga angin ini membawa kemenangan!@03294,YES,koreksi-manual
-81,0,165,0xA678,73,"He really has called forth the wind. No, I mustn't think about that now! ","Dia memanggil angin. Tak, aku tak harus berpikir tentang sekarang!",YES,
+81,0,165,0xA678,73,"He really has called forth the wind. No, I mustn't think about that now! ","Dia memanggil angin. Tidak, aku tak boleh memikirkannya sekarang!",YES,koreksi-manual
 81,0,166,0xA6C2,12,C1Huang Gai,C1Huang Gai,YES,
 81,0,167,0xA6CE,9,R!@03295,R!@03295,YES,koreksi-manual
 81,0,168,0xA6D7,64,I'm going now! This will be the greatest feat of my life!@03296,Aku pergi! Ini akan jadi prestasi terbesar hidupku!@03296,YES,koreksi-manual
@@ -5500,7 +5500,7 @@ Letnan Kolonel",YES,koreksi-manual
 81,0,174,0xA86B,76,R's forces have pulled back! Raise the call for victory! We have won!@03301,Pasukan R sudah mundur! Serukan kemenangan! Kita menang!@03301,YES,koreksi-manual
 81,0,175,0xA8B8,10,C2Cao Cao,C2Cao Cao,YES,
 81,0,176,0xA8C2,66,R is dead! We have won the battle! The land is almost ours!@03302,R tewas! Kita menang tempur ini! Negeri hampir milik kita!@03302,YES,koreksi-manual
-81,0,177,0xA904,68,"You didn't think we'd let you go that easy, did you? Now die!@03210","Kau tak menyangka kami membiarkanmu pergi semudah itu, kan? @03210",YES,koreksi-manual
+81,0,177,0xA904,68,"You didn't think we'd let you go that easy, did you? Now die!@03210","Kau tak sangka kami melepasmu semudah itu, kan? Matilah!@03210",YES,koreksi-manual
 81,0,178,0xA948,94,My lord! A strange boat has been sighted on the Sun side of the river. It reeks of oil.@03317,Tuanku! Perahu aneh terlihat di sisi sungai yang menghadap matahari. Bau minyak.@03317,YES,koreksi-manual
 81,0,179,0xA9A6,11,Up against ,Melawan,YES,
 81,0,180,0xA9B2,10,C2Cao Cao,C2Cao Cao,YES,
@@ -5539,10 +5539,10 @@ Letnan Kolonel",YES,koreksi-manual
 81,0,213,0xAFF7,6,R and ,R dan,YES,
 81,0,214,0xAFFE,5,C4%s,C4%s,YES,
 81,0,215,0xB003,13,R in 10 min.,R 10 menit.,YES,
-81,0,216,0xB010,29,None of your units withdraw.,Tak ada unit kau mundur.,YES,
+81,0,216,0xB010,29,None of your units withdraw.,Tak boleh ada unitmu mundur.,YES,koreksi-manual
 81,0,217,0xB32C,130,Victory directly hinges on the success of the fire ships. This attack must succeed at all costs. Enemy troops will advance on the ,Kemenangan bergantung langsung pada keberhasilan kapal api. Serangan ini harus berhasil segala cara. Pasukan musuh akan serang.,YES,
 81,0,218,0xB3AF,8,C4altar,C4altar,YES,
-81,0,219,0xB3B7,224,"R, so you must drive them back and complete the ritual. Furthermore, allied assistance is essential to getting your fire ships to the enemy fleet. The enemy will do everything in its power to win. Never let your guard down.","R, jadi kau harus mendorong mereka kembali dan menyelesaikan ritual. Selain itu, bantuan sekutu penting untuk membawa kapal apimu ke armada musuh. Musuh akan buat apapun untuk menang. Jangan pernah lengah.",YES,
+81,0,219,0xB3B7,224,"R, so you must drive them back and complete the ritual. Furthermore, allied assistance is essential to getting your fire ships to the enemy fleet. The enemy will do everything in its power to win. Never let your guard down.","R, jadi kau harus usir mereka kembali dan selesaikan ritual. Selain itu, bantuan sekutu penting membawa kapal apimu ke armada musuh. Musuh akan lakukan apa pun untuk menang. Jangan pernah lengang",YES,koreksi-manual
 81,0,220,0xB514,6,Altar,Altar,YES,
 1450,0,1,0x98E,16,Fall of the Han,Jatuhnya Han,YES,
 1450,0,2,0x99E,317,"By the end of the 2nd Century, the once infallible Han Dynasty suffered from internal strife and corruption, and had become a shadow of its former self. The land fell into chaos, and the people, no longer able to rely on the authority of the Han, turned to a religious sect known as ""The Way of Peace"" for salvation.","Akhir abad ke-2, Dinasti Han tak tergoyahkan dulunya menderita perselisihan internal dan korupsi, jadi bayangan kejayaan dahulu. Negeri jatuh kacau, rakyat tak lagi andalkan kuasa Han, beralih sekte agama ""Jalan Perdamaian"" cari keselamatan.",YES,

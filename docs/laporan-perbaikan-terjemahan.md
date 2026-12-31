@@ -511,3 +511,26 @@ Label dua baris: `36#5|5` aslinya `Cao Cao's\nLieutenant Colonel` (benar-benar
 memakai newline). Pipeline sebelumnya memadatkan semua spasi sehingga jadi satu
 baris. Kini `normalize()` melindungi newline bila aslinya juga memakai newline,
 dan `tools/overrides.tsv` menerima penulisan `\n`. Hasil: `Cao Cao\nLetnan Kolonel`.
+
+## Lapis kelima belas: pesan objektif event `p81` (Chibi)
+
+Entri `81` (221 baris: pesan objektif misi Chibi + nama titik peta) diperiksa
+satu per satu. 11 baris diperbaiki:
+
+| Baris | Sebelum | Sesudah |
+|---|---|---|
+| `81#177` | `Kau tak menyangka kami membiarkanmu pergi semudah itu, kan?` (**klausa "Now die!" hilang**) | `Kau tak sangka kami melepasmu semudah itu, kan? Matilah!` |
+| `81#165` | `Dia memanggil angin. Tak, aku tak harus berpikir tentang sekarang!` | `Dia memanggil angin. Tidak, aku tak boleh memikirkannya sekarang!` |
+| `81#53` | `Doa berhasil! Angin timur kencang!` (arah salah) | `Doa berhasil! Angin tenggara kencang bertiup!` |
+| `81#72` | `sebelum utusan melaporkan posisi kau!` | `sebelum utusan melaporkan posisimu!` |
+| `81#83`, `81#97` | `23Itu`, `11Itu` (kata "Itu" nyasar dari "The") | kode saja (`23`, `11`) — kalimat lanjutannya `C1Sekutu` |
+| `81#89` | `R! Itu` + `C4Kapal Api` | `R!` + `C4Kapal Api` |
+| `81#138` | `Usir kapal Wei!` | `Kita harus usir kapal Wei!` |
+| `81#16` | `R dan melindunginya dari ancaman!` | `R dan lindungi dari segala ancaman!` |
+| `81#149` | `Tak pernah aku malu begini!` | `Tak pernah aku malu sebegini!` |
+| `81#216` | `Tak ada unit kau mundur.` | `Tak boleh ada unitmu mundur.` |
+| `81#219` | `mendorong mereka kembali`, `buat apapun` | `usir mereka kembali`, `lakukan apa pun` |
+
+Yang dibiarkan dengan alasan teknis: nama titik peta `North Fort`/`East Fort`/
+`South Fort` (`81#0/2/4`) tetap singkat (`Benteng U`/`Benteng T`/`Benteng S`)
+karena `SlotLen` hanya 10-11 byte, sedangkan `Benteng Utara` butuh 13 byte.
