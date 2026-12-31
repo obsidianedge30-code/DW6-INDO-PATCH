@@ -741,3 +741,17 @@ Catatan teknis: dua perbaikan pada `tools/perbaiki-terjemahan.py`
   terverifikasi kembali identik dengan versi sebelumnya.
 
 Sisa: **62 entry** (`66`–`127`), dikerjakan bertahap per entry.
+
+### Batch kedua: entry 66 (84 string) & entry 67 (152 string) — selesai
+
+Dua entry stage Gerbang Hu Lao (sisi Sekutu dan sisi Lu Bu).
+Berkas: `translations/entry66-pesan-id.csv`, `translations/entry67-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `Alliance Main Camp` | `Kemah Sekutu Raya` |
+| `phantom soldiers` + `have reappeared!` | `Prajurit maya` + `muncul kembali!` |
+| `You have trampled the precepts of Confucius, and extinguished the light of truth. Such acts cannot be forgiven!` | `Kau telah menginjak ajaran Konghucu dan mematikan cahaya kebenaran. Perbuatan itu tak terampuni!` |
+
+Pola berulang kini seragam di semua entry: `R telah mundur!`, `Pasukan R sudah tiba!`,
+`R kembali bertempur!`, `R murka!`, `Pos Jaga TL`, `Benteng Tg`, `G.Selatan Hu Lao`.
