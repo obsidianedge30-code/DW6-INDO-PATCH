@@ -1,0 +1,142 @@
+# Laporan Perbaikan Terjemahan (DW6-INDO-PATCH)
+
+Dokumen ini mencatat perbaikan menyeluruh atas temuan audit "dialog gak nyambung".
+Semua angka dihitung dari 52 CSV di `translations/` (12.633 kunci unik setelah digabung).
+
+## Ringkasan
+
+| Item | Sebelum | Sesudah |
+|---|---:|---:|
+| Baris yang pasti di-skip `14/14b-patch-massal.ps1` (lebih panjang dari `Original`) | 1.510 | **0** |
+| Baris dengan token `R` hilang (nama karakter tidak muncul) | 77 | **0** |
+| Baris dengan tag `@NNNN` hilang/rusak (event `p81`) | 42 | **0** |
+| Baris berisi tafsir Al-Qur'an (kontaminasi) | 4 | **0** |
+| Baris yang masih teks Inggris utuh padahal seharusnya diterjemahkan | 39 | **0** |
+| Pelanggaran token/panjang/ASCII pada CSV master | — | **0** |
+
+Perubahan isi per entry:
+
+| Entry | Isi | Baris | Baris diubah |
+|---|---|---:|---:|
+| `10` | battle voice / dialog pendek | 3.072 | 2.995 (ditulis ulang) |
+| `35` | dialog cerita | 2.167 | 115 |
+| `1450` | ensiklopedia | 6.349 | 1.558 |
+| `1461` | briefing | 276 | 6 |
+| `81` | event `p81` | 221 | 78 |
+| `36` | bio | 83 | 6 |
+| `1459` | bio | 23 | 0 |
+| `SLUS` | menu | 442 | 23 |
+
+## Apa yang diperbaiki
+
+### 1. Kontaminasi tafsir Al-Qur'an di ensiklopedia (4 baris)
+
+| Entry | Index | Offset | Teks sekarang |
+|---|---|---|---|
+| 1450 | 526 | 0x5D71 | `Jawaban R soal perkara ini sama: Api.` |
+| 1450 | 1771 | 0x15EBA | `Perwira Shu dan mantan pelayan` |
+| 1450 | 2351 | 0x1B4BF | `R sejak awal sebagai utusan dan ahli strategi. ...` |
+| 1450 | 5200 | 0x3449C | `R kejar pasukan Shu setelah dengar kabar` |
+
+Empat baris ini sebelumnya berisi kutipan tafsir (Allah/Firaun/Nabi Syuaib) di tengah
+biografi tokoh Tiga Kerajaan, sehingga teksnya benar-benar tidak nyambung.
+
+### 2. Dialog entry `10` ditulis ulang
+
+Seluruh 3.072 baris entry `10` melewati ulang penerjemahan (model en→id lokal,
+`Helsinki-NLP/opus-mt-en-id`) lalu diperiksa manual dengan koreksi khusus untuk baris
+yang maknanya terbalik. Contoh:
+
+| English | Sebelum | Sesudah |
+|---|---|---|
+| `You saved me, father!` | Selamatkan aku kau, ayah! | Kau selamatkanku, Ayah! |
+| `I have come for your head!` | Kepalamu ambil datang aku! | Aku datang buat kepalamu! |
+| `You are the only man I could ever love.` | Satu-satunya pria cintaku bisa pernah kau. | Luar biasa! Kau satu-satunya pria yang kucintai. |
+| `I am going to punish the non-believers.` | Tak percaya mereka hukum aku pergi. | Aku akan menghukum orang-orang yang tak beriman. |
+| `Hope you don't expect to beat your brother though.` | Kakakmu kalah kau harap jangan walau. | Semoga kau tak berharap bisa mengalahkan kakakmu. |
+| `Be at ease. I will clean up the rabble following you.` | Tenang saja. Rabble ikut kau bersihkan aku bakal. | Tenang. Aku bereskan gerombolan yang mengikutimu. |
+
+### 3. Token wajib dipulihkan
+
+- **77 baris** kehilangan `R` (placeholder nama karakter). Sekarang semua baris yang
+  aslinya punya `R` juga punya `R`, mis. `R. Next, in order to make` → `R. Lalu, untuk membuat`.
+- **42 tag `@NNNN`** di entry `81` hilang atau rusak (`@03279` hilang, `@03282` menjadi `@ 0382`).
+  Semua tag sekarang identik dengan `Original`, termasuk urutan dan jumlah digit.
+- `<ESC>xx`, `%s`/`%d`, dan awalan warna `C1`/`C2`/`C4` dijaga identik; tag ganda seperti
+  `C1Perang C1Battle dari Guan Du` dan `C1Zhu C1Xu` sudah dibersihkan (`C1Perang Guan Du`).
+
+### 4. Baris "over-slot" tidak lagi di-skip diam-diam
+
+`14-patch-massal.ps1` hanya menambal bila
+`ASCII(Translation).Length <= Latin1(Original.TrimEnd()).Length`; kalau lebih panjang,
+baris dilewati **tanpa pesan**. Dulu ada 1.510 baris seperti itu (mis. ensiklopedia yang
+terjemahannya 3–9 karakter lebih panjang dari bahasa Inggris).
+
+Sekarang setiap baris dipendekkan agar muat:
+1. penggantian kata panjang → pendek (`tidak`→`tak`, `untuk`→`buat`, `pertempuran`→`tempur`);
+2. membuang kata isian yang aman (`sangat`, `juga`, `memang`, …);
+3. membuang kalimat terakhir **utuh** (bukan memotong di tengah kalimat);
+4. baru terakhir memotong pada batas kata tanpa pernah merusak token wajib.
+
+Hasil: 12.633/12.633 baris muat. Catatan: 179 baris lebih panjang dari `SlotLen`
+(metadata) tetapi **tetap ≤ panjang teks aslinya**, jadi tetap ditambal patcher —
+teks Inggris aslinya pun lebih panjang dari `SlotLen` di baris-baris itu.
+
+### 5. Validasi tidak lagi "diam"
+
+- `scripts/14-patch-massal.ps1` dan `14b` sekarang menghitung **alasan** setiap baris yang
+  dilewati (`terjemahan-kosong`, `lebih-panjang-dari-asli`, `bukan-ascii`,
+  `teks-asli-tidak-cocok`, dst.) dan mencetaknya per entry.
+- Skrip baru `scripts/35-validasi-csv.ps1` memeriksa CSV sebelum penambalan:
+  ASCII, panjang vs `Original`, token `<ESC>`, `%s`, tag `@NNNN`, dan `R`. Exit code 1
+  bila ada pelanggaran, jadi bisa dipakai di alur kerja sebelum `14b`.
+
+## Cara pakai
+
+```powershell
+# 1. validasi dulu (0 pelanggaran = semua baris akan ditambal)
+.\scripts\35-validasi-csv.ps1 -TranslationCsv .\translations\master-id-validated.csv
+
+# 2. tambal semua entri numerik (10, 35, 36, 81, 1450, 1459, 1461)
+.\scripts\14b-patch-massal.ps1 -TranslationCsv .\translations\master-id-validated.csv
+
+# 3. menu SLUS dipisah karena Entry-nya bukan angka
+.\scripts\09-sambung-slus.ps1  # pakai translations\master-slus-id-validated.csv
+```
+
+File hasil:
+
+| File | Isi |
+|---|---|
+| `translations/master-id-validated.csv` | 12.191 baris, entri numerik (10, 35, 36, 81, 1450, 1459, 1461) — pakai untuk `14`/`14b` |
+| `translations/master-slus-id-validated.csv` | 442 baris menu `SLUS` |
+| `translations/*.csv` (52 file) | batch lama, sudah ikut diperbaiki (isi sama dengan master) |
+| `tools/laporan-perbaikan.csv` | rincian per baris: sebelum/sesudah, status muat, alasan perubahan |
+
+## Catatan & batasan
+
+- **Nama diri dibiarkan Inggris** (`Cao Cao`, `Dian Wei`, `White Riders`, `Grand Marshal`,
+  `Romance of the Three Kingdoms`) karena itu nama tokoh/jabatan, bukan kalimat.
+- **Fragmen sangat pendek** (mis. `C4altar`, `00DUMMY!`, `C1Huang Gai`) sengaja tidak
+  diterjemahkan — sesuai catatan di `docs/cek-akhir.txt`. Ada ±2.130 fragmen seperti ini.
+- Baris yang terpaksa dipendekkan drastis (mis. `R's army.` → `Tentara R`) kehilangan
+  sedikit detail; ini konsekuensi langsung dari batas panjang byte di file game.
+- Model terjemahan dipakai hanya untuk entry `10` (dialog) dan beberapa baris `81`/`1461`;
+  sisanya perbaikan deterministik + koreksi manual, semuanya tercatat di
+  `tools/laporan-perbaikan.csv`.
+
+## Alat bantu (Python, opsional)
+
+Dipakai untuk menghasilkan CSV di atas dan bisa dijalankan ulang:
+
+```bash
+pip install torch --index-url https://download.pytorch.org/whl/cpu
+pip install transformers sentencepiece
+
+python tools/terjemahkan-ulang.py     # terjemahan ulang entry 10 (cache: tools/mt_cache.json)
+python tools/perbaiki-terjemahan.py   # terapkan semua perbaikan + tulis CSV + master
+python tools/validasi-terjemahan.py   # validasi seluruh CSV (harus 0 pelanggaran)
+```
+
+`tools/overrides.tsv` menyimpan koreksi manual per baris (`Entry|Section|Index|OffsetHex|Translation`),
+jadi setiap perubahan tangan tetap dapat diaudit dan diterapkan ulang.

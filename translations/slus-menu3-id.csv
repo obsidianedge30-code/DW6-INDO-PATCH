@@ -1,103 +1,103 @@
-"Entry","Section","Index","OffsetHex","SlotLen","Original","Translation","FitSlot","Notes"
-"SLUS",0,0,"0x2B19F0",28,"The Yellow Turban Rebellion","Pemberontakan Yellow Turban","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,1,"0x2B1A10",22,"Battle of Hu Lao Gate","Perang Hu Lao Gate","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,2,"0x2B1A30",17,"Battle of Xia Pi","Perang Xia Pi","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,3,"0x2B1A48",15,"Conquest of Wu","Penaklukan Wu","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,4,"0x2B1A60",26,"Campaign against Yuan Shu","Kampanye lawan Yuan Shu","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,5,"0x2B1A80",18,"Battle of Guan Du","Perang Guan Du","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,6,"0x2B1AA0",21,"Invasion of Xu Chang","Invasi Xu Chang","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,7,"0x2B1AC0",20,"Battle of Chang Ban","Perang Chang Ban","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,8,"0x2B1AE0",17,"Battle of Chi Bi","Perang Chi Bi","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,9,"0x2B1B00",26,"Pacification of Cheng Du ","Penaklukan Cheng Du","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,10,"0x2B1B20",24,"Battle of Jing Province","Perang Provinsi Jing","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,11,"0x2B1B40",17,"Battle of He Fei","Perang He Fei","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,12,"0x2B1B60",23,"Battle of Mt. Ding Jun","Perang Mt. Ding Jun","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,13,"0x2B1B80",21,"Battle of Fan Castle","Perang Kastil Fan","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,14,"0x2B1BA0",18,"Battle of Yi Ling","Perang Yi Ling","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,15,"0x2B1BC0",20,"Battle of Han Zhong","Perang Han Zhong","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,16,"0x2B1BE0",19,"Battle of Shi Ting","Perang Shi Ting","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,17,"0x2B1C00",24,"Battle of He Fei Castle","Perang Kastil He Fei","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,18,"0x2B1C20",26,"Battle of Wu Zhang Plains","Perang Dataran Wu Zhang","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,19,"0x2B1C80",21,"Battle of Jiang Dong","Perang Jiang Dong","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,20,"0x2B1CA0",19,"Struggle at He Bei","Pertarungan He Bei","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,21,"0x2B1CC0",20,"Battle of Tong Gate","Perang Tong Gate","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,22,"0x2B1CE0",20,"Battle of Ru Xu Kou","Perang Ru Xu Kou","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,23,"0x2B1D00",19,"Battle of Jie Ting","Perang Jie Ting","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,24,"0x2B3AB8",13,"Attack: Weak","Serang Lemah","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,25,"0x2B3AC8",15,"Attack: Normal","Serang Normal","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,26,"0x2B3AE0",17,"Attack: Strong 1","Serang Kuat 1","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,27,"0x2B3B00",17,"Attack: Strong 2","Serang Kuat 2","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,28,"0x2B3B50",13,"Musou Attack","Serang Musou","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,29,"0x2B3B98",11,"Duel Start","Duel Mulai","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,30,"0x2B3BA8",13,"Duel Victory","Menang Duel","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,31,"0x2B3BB8",9,"Deadlock","Buntu","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,32,"0x2B3BD0",17,"Officer Defeated","Perwira Kalah","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,33,"0x2B3BE8",14,"Base Captured","Basis Direbut","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,34,"0x2B3C00",21,"Tides of Battle Turn","Arus Perang Berbalik","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,35,"0x2B3C18",13,"Disadvantage","Dirugikan","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,36,"0x2B3C28",14,"Uphill Battle","Perang Berat","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,37,"0x2B3C38",7,"Crisis","Krisis","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,38,"0x2B3C40",12,"1,000 K.O.s","1.000 K.O.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,39,"0x2B3C50",6,"Slain","Tewas","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,40,"0x2B3C58",7,"Charge","Serbu","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,41,"0x2B3C60",7,"Defend","Jaga","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,42,"0x2B3C70",20,"Pursuing an Officer","Mengejar Perwira","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,43,"0x2B3C88",13,"Base Defense","Jaga Basis","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,44,"0x2B3CB8",8,"Trapped","Kejebak","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,45,"0x2B3CC0",25,"Surprise Attack Detected","Serangan Dadakan!","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,46,"0x2B3CE0",18,"Taken by Surprise","Diserang Dadakan","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,47,"0x2B3CF8",9,"Isolated","Sendiri","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,48,"0x2B3D10",18,"Waiting in Ambush","Menunggu Sergap","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,49,"0x2B3D28",9,"Stand By","Siaga","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,50,"0x2B3D38",9,"Attack 1","Serang 1","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,51,"0x2B3D48",9,"Attack 2","Serang 2","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,52,"0x2B3D58",10,"Pull Back","Mundur","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,53,"0x2B3D68",8,"Pursuit","Kejar","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,54,"0x2B3D70",11,"Deterrence","Pencegahan","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,55,"0x2B3D80",7,"Defeat","Kalah","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,56,"0x2B3D90",27,"Encouraged - (subordinate)","Disemangati - (bawahan)","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,57,"0x2B3DB0",25,"Thankful - (subordinate)","Bersyukur - (bawahan)","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,58,"0x2B3DD0",26,"Assisting - (subordinate)","Membantu - (bawahan)","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,59,"0x2B3DF0",23,"Aiding - (subordinate)","Membantu - (bawahan)","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,60,"0x2B3E10",28,"Cooperation - (subordinate)","Kerja Sama - (bawahan)","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,61,"0x2B3E30",23,"Praise - (subordinate)","Pujian - (bawahan)","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,62,"0x2B6350",27,"Max Health increased by 5.","Health +5","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,63,"0x2B6370",26,"Max Musou increased by 5.","Musou +5","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,64,"0x2B6390",23,"Attack increased by 5.","Attack +5","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,65,"0x2B63B0",24,"Defense increased by 5.","Defense +5","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,66,"0x2B63D0",54,"Max Health, Musou, Attack and Defense increased by 5.","Health/Musou/Atk/Def +5","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,67,"0x2B6410",28,"Max Health increased by 20.","Health +20","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,68,"0x2B6430",27,"Max Musou increased by 20.","Musou +20","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,69,"0x2B6450",24,"Attack increased by 20.","Attack +20","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,70,"0x2B6470",25,"Defense increased by 20.","Defense +20","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,71,"0x2B6490",58,"Attack doubled when near death and knocked down (30 sec).","Attack 2x saat sekarat & roboh (30 dtk).","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,72,"0x2B64D0",24,"Musou increases faster.","Musou naik lebih cepat.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,73,"0x2B64F0",59,"Defense doubled when near death and knocked down (30 sec).","Defense 2x saat sekarat & roboh (30 dtk).","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,74,"0x2B6530",34,"Nullifies fire elemental attacks.","Kebal serangan api.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,75,"0x2B6560",33,"Nullifies ice elemental attacks.","Kebal serangan es.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,76,"0x2B6590",29,"Nullifies lightning attacks.","Kebal serangan petir.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,77,"0x2B65B0",36,"Arrow damage taken reduced by half.","Damage panah separuh.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,78,"0x2B65E0",26,"Swimming speed increased.","Kecepatan renang naik.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,79,"0x2B6600",52,"Movement speed temporarily increased while running.","Kecepatan lari naik sementara.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,80,"0x2B6640",68,"Movement speed increases when near death and knocked down (30 sec).","Kecepatan naik saat sekarat & roboh (30 dtk).","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,81,"0x2B6690",35,"Improves effect of recovery items.","Efek item pulih lebih baik.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,82,"0x2B66C0",43,"Lengthens the duration of temporary items.","Item sementara lebih lama.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,83,"0x2B66F0",95,"Increases the chance of success for raids and lengthens the duration of the enemy's confusion.","Peluang raid naik & bingung musuh lebih lama.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,84,"0x2B6750",75,"Makes it easier to encourage your allies and increases its effect on them.","Semangat sekutu lebih mudah & efeknya naik.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,85,"0x2B67A0",54,"Allows you to temporarily befriend tigers and wolves.","Bisa jinakkan harimau & serigala sementara.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,86,"0x2B67E0",26,"Movement speed increased.","Kecepatan gerak naik.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,87,"0x2B6800",48,"Raises your horses' abilities to their fullest.","Kemampuan kuda jadi maksimal.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,88,"0x2B6830",57,"Improves your chance to acquire good weapons and horses.","Peluang senjata & kuda bagus naik.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,89,"0x2B6870",46,"Allows you to begin each stage with one Tome.","Mulai stage bawa 1 Tome.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,90,"0x2B68A0",37,"Receive one Tome for every 300 K.O.s","Dapat 1 Tome tiap 300 K.O.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,91,"0x2B68D0",72,"Allows you to carry up to 2 Tomes and they will appear more frequently.","Bawa sampai 2 Tome, lebih sering muncul.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,92,"0x2B6920",73,"Allows you to carry up to 3 Tomes and they will appear quite frequently.","Bawa sampai 3 Tome, sangat sering muncul.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,93,"0x2B6970",22,"Unlocks Renbu Rank 3.","Buka Renbu Rank 3.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,94,"0x2B6990",32,"Unlocks the highest Renbu rank.","Buka Rank Renbu tertinggi.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,95,"0x2B69B0",79,"Inflicts heavy damage on weak enemies by touching them while using True Speed.","Sentuh musuh lemah dengan True Speed = damage besar.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,96,"0x2B6A00",62,"Defeats weak enemies by touching them while using True Speed.","Kalahkan musuh lemah dengan sentuhan True Speed.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,97,"0x2B6A40",109,"Using True Speed gives your allies the ability to dash and the resulting K.O.s are added to your K.O. count.","True Speed beri sekutu dash, K.O. masuk hitunganmu.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,98,"0x2B6AB0",83,"Your body will split while using True Speed, allowing you to inflict heavy damage.","Tubuh membelah saat True Speed, damage besar.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,99,"0x2B6B10",108,"Your body will split into multiple bodies while using True Speed, resulting in massive damage to the enemy.","Tubuh membelah banyak saat True Speed, damage masif.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,100,"0x2B6B80",82,"Increases damage from Swift Attack and makes it harder to interrupt your attacks.","Damage Swift Attack naik, serangan sulit diputus.","YES","Menu SLUS batch3 stage/kontrol/efek"
-"SLUS",0,101,"0x2B6BE0",90,"Greatly increases damage from Swift Attack and makes it harder to interrupt your attacks.","Damage Swift Attack naik besar, sulit diputus.","YES","Menu SLUS batch3 stage/kontrol/efek"
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+SLUS,0,0,0x2B19F0,28,The Yellow Turban Rebellion,Pemberontakan Yellow Turban,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,1,0x2B1A10,22,Battle of Hu Lao Gate,Perang Hu Lao Gate,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,2,0x2B1A30,17,Battle of Xia Pi,Perang Xia Pi,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,3,0x2B1A48,15,Conquest of Wu,Penaklukan Wu,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,4,0x2B1A60,26,Campaign against Yuan Shu,Kampanye lawan Yuan Shu,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,5,0x2B1A80,18,Battle of Guan Du,Perang Guan Du,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,6,0x2B1AA0,21,Invasion of Xu Chang,Invasi Xu Chang,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,7,0x2B1AC0,20,Battle of Chang Ban,Perang Chang Ban,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,8,0x2B1AE0,17,Battle of Chi Bi,Perang Chi Bi,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,9,0x2B1B00,26,Pacification of Cheng Du ,Penaklukan Cheng Du,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,10,0x2B1B20,24,Battle of Jing Province,Perang Provinsi Jing,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,11,0x2B1B40,17,Battle of He Fei,Perang He Fei,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,12,0x2B1B60,23,Battle of Mt. Ding Jun,Perang Mt. Ding Jun,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,13,0x2B1B80,21,Battle of Fan Castle,Perang Kastil Fan,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,14,0x2B1BA0,18,Battle of Yi Ling,Perang Yi Ling,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,15,0x2B1BC0,20,Battle of Han Zhong,Perang Han Zhong,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,16,0x2B1BE0,19,Battle of Shi Ting,Perang Shi Ting,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,17,0x2B1C00,24,Battle of He Fei Castle,Perang Kastil He Fei,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,18,0x2B1C20,26,Battle of Wu Zhang Plains,Perang Dataran Wu Zhang,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,19,0x2B1C80,21,Battle of Jiang Dong,Perang Jiang Dong,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,20,0x2B1CA0,19,Struggle at He Bei,Pertarungan He Bei,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,21,0x2B1CC0,20,Battle of Tong Gate,Perang Tong Gate,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,22,0x2B1CE0,20,Battle of Ru Xu Kou,Perang Ru Xu Kou,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,23,0x2B1D00,19,Battle of Jie Ting,Perang Jie Ting,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,24,0x2B3AB8,13,Attack: Weak,Serang Lemah,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,25,0x2B3AC8,15,Attack: Normal,Serang Normal,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,26,0x2B3AE0,17,Attack: Strong 1,Serang Kuat 1,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,27,0x2B3B00,17,Attack: Strong 2,Serang Kuat 2,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,28,0x2B3B50,13,Musou Attack,Serang Musou,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,29,0x2B3B98,11,Duel Start,Duel Mulai,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,30,0x2B3BA8,13,Duel Victory,Menang Duel,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,31,0x2B3BB8,9,Deadlock,Buntu,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,32,0x2B3BD0,17,Officer Defeated,Perwira Kalah,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,33,0x2B3BE8,14,Base Captured,Basis Direbut,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,34,0x2B3C00,21,Tides of Battle Turn,Arus Perang Berbalik,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,35,0x2B3C18,13,Disadvantage,Dirugikan,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,36,0x2B3C28,14,Uphill Battle,Perang Berat,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,37,0x2B3C38,7,Crisis,Krisis,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,38,0x2B3C40,12,"1,000 K.O.s",1.000 K.O.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,39,0x2B3C50,6,Slain,Tewas,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,40,0x2B3C58,7,Charge,Serbu,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,41,0x2B3C60,7,Defend,Jaga,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,42,0x2B3C70,20,Pursuing an Officer,Mengejar Perwira,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,43,0x2B3C88,13,Base Defense,Jaga Basis,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,44,0x2B3CB8,8,Trapped,Kejebak,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,45,0x2B3CC0,25,Surprise Attack Detected,Serangan Dadakan!,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,46,0x2B3CE0,18,Taken by Surprise,Diserang Dadakan,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,47,0x2B3CF8,9,Isolated,Sendiri,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,48,0x2B3D10,18,Waiting in Ambush,Menunggu Sergap,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,49,0x2B3D28,9,Stand By,Siaga,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,50,0x2B3D38,9,Attack 1,Serang 1,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,51,0x2B3D48,9,Attack 2,Serang 2,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,52,0x2B3D58,10,Pull Back,Mundur,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,53,0x2B3D68,8,Pursuit,Kejar,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,54,0x2B3D70,11,Deterrence,Pencegahan,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,55,0x2B3D80,7,Defeat,Kalah,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,56,0x2B3D90,27,Encouraged - (subordinate),Disemangati - (bawahan),YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,57,0x2B3DB0,25,Thankful - (subordinate),Bersyukur - (bawahan),YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,58,0x2B3DD0,26,Assisting - (subordinate),Membantu - (bawahan),YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,59,0x2B3DF0,23,Aiding - (subordinate),Membantu - (bawahan),YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,60,0x2B3E10,28,Cooperation - (subordinate),Kerja Sama - (bawahan),YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,61,0x2B3E30,23,Praise - (subordinate),Pujian - (bawahan),YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,62,0x2B6350,27,Max Health increased by 5.,Health +5,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,63,0x2B6370,26,Max Musou increased by 5.,Musou +5,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,64,0x2B6390,23,Attack increased by 5.,Attack +5,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,65,0x2B63B0,24,Defense increased by 5.,Defense +5,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,66,0x2B63D0,54,"Max Health, Musou, Attack and Defense increased by 5.",Health/Musou/Atk/Def +5,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,67,0x2B6410,28,Max Health increased by 20.,Health +20,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,68,0x2B6430,27,Max Musou increased by 20.,Musou +20,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,69,0x2B6450,24,Attack increased by 20.,Attack +20,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,70,0x2B6470,25,Defense increased by 20.,Defense +20,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,71,0x2B6490,58,Attack doubled when near death and knocked down (30 sec).,Attack 2x saat sekarat & roboh (30 dtk).,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,72,0x2B64D0,24,Musou increases faster.,Musou naik lebih cepat.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,73,0x2B64F0,59,Defense doubled when near death and knocked down (30 sec).,Defense 2x saat sekarat & roboh (30 dtk).,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,74,0x2B6530,34,Nullifies fire elemental attacks.,Kebal serangan api.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,75,0x2B6560,33,Nullifies ice elemental attacks.,Kebal serangan es.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,76,0x2B6590,29,Nullifies lightning attacks.,Kebal serangan petir.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,77,0x2B65B0,36,Arrow damage taken reduced by half.,Damage panah separuh.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,78,0x2B65E0,26,Swimming speed increased.,Kecepatan renang naik.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,79,0x2B6600,52,Movement speed temporarily increased while running.,Kecepatan lari naik sementara.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,80,0x2B6640,68,Movement speed increases when near death and knocked down (30 sec).,Kecepatan naik saat sekarat & roboh (30 dtk).,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,81,0x2B6690,35,Improves effect of recovery items.,Efek item pulih lebih baik.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,82,0x2B66C0,43,Lengthens the duration of temporary items.,Item sementara lebih lama.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,83,0x2B66F0,95,Increases the chance of success for raids and lengthens the duration of the enemy's confusion.,Peluang raid naik & bingung musuh lebih lama.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,84,0x2B6750,75,Makes it easier to encourage your allies and increases its effect on them.,Semangat sekutu lebih mudah & efeknya naik.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,85,0x2B67A0,54,Allows you to temporarily befriend tigers and wolves.,Bisa jinakkan harimau & serigala sementara.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,86,0x2B67E0,26,Movement speed increased.,Kecepatan gerak naik.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,87,0x2B6800,48,Raises your horses' abilities to their fullest.,Kemampuan kuda jadi maksimal.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,88,0x2B6830,57,Improves your chance to acquire good weapons and horses.,Peluang senjata & kuda bagus naik.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,89,0x2B6870,46,Allows you to begin each stage with one Tome.,Mulai stage bawa 1 Tome.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,90,0x2B68A0,37,Receive one Tome for every 300 K.O.s,Dapat 1 Tome tiap 300 K.O.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,91,0x2B68D0,72,Allows you to carry up to 2 Tomes and they will appear more frequently.,"Bawa sampai 2 Tome, lebih sering muncul.",YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,92,0x2B6920,73,Allows you to carry up to 3 Tomes and they will appear quite frequently.,"Bawa sampai 3 Tome, sangat sering muncul.",YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,93,0x2B6970,22,Unlocks Renbu Rank 3.,Buka Renbu Rank 3.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,94,0x2B6990,32,Unlocks the highest Renbu rank.,Buka Rank Renbu tertinggi.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,95,0x2B69B0,79,Inflicts heavy damage on weak enemies by touching them while using True Speed.,Sentuh musuh lemah dengan True Speed = damage besar.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,96,0x2B6A00,62,Defeats weak enemies by touching them while using True Speed.,Kalahkan musuh lemah dengan sentuhan True Speed.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,97,0x2B6A40,109,Using True Speed gives your allies the ability to dash and the resulting K.O.s are added to your K.O. count.,"True Speed beri sekutu dash, K.O. Masuk hitunganmu.",YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,98,0x2B6AB0,83,"Your body will split while using True Speed, allowing you to inflict heavy damage.","Tubuh membelah saat True Speed, damage besar.",YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,99,0x2B6B10,108,"Your body will split into multiple bodies while using True Speed, resulting in massive damage to the enemy.","Tubuh membelah banyak saat True Speed, damage masif.",YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,100,0x2B6B80,82,Increases damage from Swift Attack and makes it harder to interrupt your attacks.,"Damage Swift Attack naik, serangan sulit diputus.",YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,101,0x2B6BE0,90,Greatly increases damage from Swift Attack and makes it harder to interrupt your attacks.,"Damage Swift Attack naik besar, sulit diputus.",YES,Menu SLUS batch3 stage/kontrol/efek

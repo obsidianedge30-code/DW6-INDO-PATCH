@@ -3,7 +3,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,151,0x7080,41,"Dian Wei, why have you followed me here?","Dian Wei, kenapa kau ikut ke sini?",YES,Batch2 pool idx 150-299
 35,4,152,0x70A9,76,I heard from Lord Xiahou. He told me that you were going off on a journey. ,"Kudengar dari Tuan Xiahou, kau akan pergi jauh.",YES,Batch2 pool idx 150-299
 35,4,153,0x70F5,69,And what of the job that I ordered you to do for me? Did you forget?,Lalu bagaimana tugas yang kuperintahkan padamu? Kau lupa?,YES,Batch2 pool idx 150-299
-35,4,154,0x713A,79,"Ohh... uhh... Well, there are other people who can take care of that for you. ","Ohh... eeh... Yah, ada orang lain yang bisa mengurusnya untukmu.",YES,Batch2 pool idx 150-299
+35,4,154,0x713A,79,"Ohh... uhh... Well, there are other people who can take care of that for you. ","Ohh... Eeh... Yah, ada orang lain yang bisa mengurusnya untukmu.",YES,Batch2 pool idx 150-299
 35,4,155,0x7189,63,But me? I'm doing something no one in the world can do better!,Tapi aku? Tak ada yang bisa melakukan ini lebih baik dariku!,YES,Batch2 pool idx 150-299
 35,4,156,0x71C8,33,You should do whatever you wish.,Lakukan apa maumu saja.,YES,Batch2 pool idx 150-299
 35,4,157,0x71E9,83,I am the shield that nothing will get by! I will be at your side wherever you go! ,Aku perisai yang takkan ditembus apa pun! Aku di sisimu ke mana pun kau pergi!,YES,Batch2 pool idx 150-299
@@ -22,7 +22,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,170,0x760A,94,"Too well? Indeed. Yes, I can only conclude that whoever planned this has exceptional talent. ",Terlalu hebat? Memang. Hanya bisa kusimpulkan siapa pun perencananya berbakat luar biasa.,YES,Batch2 pool idx 150-299
 35,4,171,0x7668,70,"So, tell me. Do you still find this chaotic world of ours to be dull?","Jadi katakan, apa dunia kacau ini masih membosankan bagimu?",YES,Batch2 pool idx 150-299
 35,4,172,0x76AE,88,The one behind Liu Bei.. The great Zhuge Liang. What other tricks do you have in store?,Orang di balik Liu Bei.. Zhuge Liang yang agung. Trik apa lagi yang kau siapkan?,YES,Batch2 pool idx 150-299
-35,4,173,0x7706,88,Foolishness! You're saying that... the land can survive without the Han or the Emperor?,Omong kosong! Kau bilang... negeri ini bisa bertahan tanpa Han atau Kaisar?,YES,Batch2 pool idx 150-299
+35,4,173,0x7706,88,Foolishness! You're saying that... the land can survive without the Han or the Emperor?,Omong kosong! Kau bilang... Negeri ini bisa bertahan tanpa Han atau Kaisar?,YES,Batch2 pool idx 150-299
 35,4,174,0x775E,100,What good does your knowledge do you? Have you never questioned the antique structures of the past?,Apa gunanya pengetahuanmu? Tak pernahkah kau pertanyakan struktur kuno masa lalu?,YES,Batch2 pool idx 150-299
 35,4,175,0x77C2,117,Take a look back through our history. There are only a few instances when all the land was united under an Emperor. ,Lihat kembali sejarah kita. Hanya sedikit masa ketika seluruh negeri bersatu di bawah Kaisar.,YES,Batch2 pool idx 150-299
 35,4,176,0x7837,103,"So it is your contention that, the need for an Emperor comes from the imaginations of the common man. ","Jadi menurutmu, kebutuhan akan Kaisar berasal dari imajinasi rakyat biasa.",YES,Batch2 pool idx 150-299
@@ -106,7 +106,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,254,0x8DF0,76,"And yet, to us does it really matter at all? This is the path we must take!",Tapi pentingkah itu bagi kita? Inilah jalan yang harus ditempuh!,YES,Batch2 pool idx 150-299
 35,4,255,0x8E3C,83,"Ah, Zhang Liao. Come take a seat. I have been watching you. Your skills are great.","Ah, Zhang Liao. Sini duduklah. Aku memperhatikanmu. Kemampuanmu hebat.",YES,Batch2 pool idx 150-299
 35,4,256,0x8E8F,88,"Forgive me for my presumption. May I inquire, what do they mean to you, your conquests?","Maafkan kelancanganku. Bolehkah kutanya, apa arti bagimu semua penaklukanmu itu?",YES,Batch2 pool idx 150-299
-35,4,257,0x8EE7,83,"As with Dong Zhuo and Lu Bu, they are a means to... extend my influence and power.","Seperti Dong Zhuo dan Lu Bu, itu sarana... memperluas pengaruh dan kekuasaanku.",YES,Batch2 pool idx 150-299
+35,4,257,0x8EE7,83,"As with Dong Zhuo and Lu Bu, they are a means to... extend my influence and power.","Seperti Dong Zhuo dan Lu Bu, itu sarana... Memperluas pengaruh dan kekuasaanku.",YES,Batch2 pool idx 150-299
 35,4,258,0x8F3A,82,"The difference is that they only sought personal gain, their own selfish desires.","Bedanya mereka cuma mencari untung pribadi, keinginan egois sendiri.",YES,Batch2 pool idx 150-299
 35,4,259,0x8F8C,125,I seek a principle that can govern the land. I will bring an end to chaos.                                                  ,Aku mencari prinsip yang bisa memerintah negeri. Akan kuakhiri kekacauan.,YES,Batch2 pool idx 150-299
 35,4,260,0x9009,56,Your philosophy is fascinating. Beyond personal gain...,Filosofimu memukau. Melampaui keuntungan pribadi...,YES,Batch2 pool idx 150-299
@@ -135,7 +135,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,283,0x96D5,87,"You have become a masterful warrior. Yes, even I who fight with you feel a bit scared.","Kau jadi kesatria ulung. Ya, bahkan aku yang bertarung bersamamu merasa agak takut.",YES,Batch2 pool idx 150-299
 35,4,284,0x972C,105,"In the time since I joined this army, I have crossed paths with many fine warriors, including yourself. ","Sejak bergabung dengan pasukan ini, aku bertemu banyak kesatria hebat, termasuk kau.",YES,Batch2 pool idx 150-299
 35,4,285,0x9795,90,I am a better warrior. I'm free of all doubt. I can give all I have to achieve our goals.,"Aku kesatria lebih baik, bebas keraguan. Kuberikan semua demi tujuan kita.",YES,Batch2 pool idx 150-299
-35,4,286,0x97EF,43,"Hmph. You've done well, perhaps too well. ","Hmph. Bagus sekali, mungkin terlalu bagus.",YES,Batch2 pool idx 150-299
+35,4,286,0x97EF,43,"Hmph. You've done well, perhaps too well. ","Hmph. Bagus sekali, mungkin terlalu bagus",YES,Batch2 pool idx 150-299
 35,4,287,0x981A,81,"It may soon be you, Zhang Liao, standing at the forefront of the armies of Wei. ","Mungkin segera kau, Zhang Liao, yang berdiri di garda depan pasukan Wei.",YES,Batch2 pool idx 150-299
 35,4,288,0x986B,70,"Ohh... So, it will change all the land? This principle that you seek?",Ohh... Prinsip yang kau cari mengubah seluruh negeri?,YES,Batch2 pool idx 150-299
 35,4,289,0x98B1,89,"Tell me, what will happen with the common people? Is this principal just for the strong?","Katakan, apa yang terjadi pada rakyat biasa? Apa prinsip ini cuma untuk yang kuat?",YES,Batch2 pool idx 150-299

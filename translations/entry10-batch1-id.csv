@@ -1,60 +1,60 @@
-"Entry","Section","Index","OffsetHex","SlotLen","Original","Translation","FitSlot","Notes"
-"10","0","0","0x10C","40","41<ESC>C4%s<ESC>R has been captured by <ESC>A0%s<ESC>R!","41<ESC>C4%s<ESC>R telah ditangkap oleh <ESC>A0%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","1","0x134","33","33<ESC>C4%s<ESC>R has fallen to <ESC>A0%s<ESC>R!","33<ESC>C4%s<ESC>R jatuh ke <ESC>A0%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","2","0x155","35","75<ESC>A0%s<ESC>R has defeated %s enemies!","75<ESC>A0%s<ESC>R telah kalahkan %s musuh!","YES","Entry10 batch1 s0-token+s2"
-"10","0","3","0x178","32","00<ESC>C4%s<ESC>R is operational again!","00<ESC>C4%s<ESC>R berfungsi lagi!","YES","Entry10 batch1 s0-token+s2"
-"10","0","4","0x198","32","65<ESC>A0%s<ESC>R has defeated <ESC>A0%s<ESC>R!","65<ESC>A0%s<ESC>R kalahkan <ESC>A0%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","5","0x1B8","39","65<ESC>A0%s<ESC>R's unit has defeated <ESC>A0%s<ESC>R!","65Pasukan <ESC>A0%s<ESC>R kalahkan <ESC>A0%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","6","0x1DF","20","96<ESC>A0%s<ESC>R has fled!","96<ESC>A0%s<ESC>R kabur!","YES","Entry10 batch1 s0-token+s2"
-"10","0","7","0x1F3","37","96<ESC>A0%s<ESC>R's unit has been wiped out!","96Pasukan <ESC>A0%s<ESC>R musnah!","YES","Entry10 batch1 s0-token+s2"
-"10","0","8","0x218","39","86<ESC>A0%s<ESC>R have raised their vigilance!","86<ESC>A0%s<ESC>R naikkan kewaspadaan!","YES","Entry10 batch1 s0-token+s2"
-"10","0","9","0x23F","38","75<ESC>A0%s<ESC>R have eased their vigilance!","75<ESC>A0%s<ESC>R longgarkan kewaspadaan!","YES","Entry10 batch1 s0-token+s2"
-"10","0","10","0x265","33","65<ESC>A0%s<ESC>R have breached <ESC>C4%s<ESC>R!","65<ESC>A0%s<ESC>R tembus <ESC>C4%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","11","0x286","31","75<ESC>A0%s<ESC>R is breaking through!","75<ESC>A0%s<ESC>R sedang menerobos!","YES","Entry10 batch1 s0-token+s2"
-"10","0","12","0x2A5","52","75<ESC>A0%s<ESC>R has strengthened the defenses of <ESC>C4%s<ESC>R!","75<ESC>A0%s<ESC>R perkuat pertahanan <ESC>C4%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","13","0x2D9","31","75<ESC>A0%s<ESC>R is pursuing <ESC>A0%s<ESC>R!","75<ESC>A0%s<ESC>R mengejar <ESC>A0%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","14","0x2F8","57","75<ESC>A0%s<ESC>R's surprise attack has confused <ESC>A0%s<ESC>R's unit!","75Serangan dadakan <ESC>A0%s<ESC>R kacau pasukan <ESC>A0%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","15","0x331","61","75<ESC>A0%s<ESC>R's surprise attack has confused <ESC>C4%s<ESC>R's garrison!","75Serangan dadakan <ESC>A0%s<ESC>R kacau penjaga <ESC>C4%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","16","0x36E","51","86<ESC>A0%s<ESC>R's surprise attack on <ESC>C4%s<ESC>R has failed!","86Serangan dadakan <ESC>A0%s<ESC>R ke <ESC>C4%s<ESC>R gagal!","YES","Entry10 batch1 s0-token+s2"
-"10","0","17","0x3A1","48","41Target achieved! Weapons and %s Exp obtained!","41Target tercapai! Senjata & %s Exp didapat!","YES","Entry10 batch1 s0-token+s2"
-"10","0","18","0x3D1","46","75<ESC>A0%s<ESC>R's unit has begun defending <ESC>C4%s<ESC>R!","75Pasukan <ESC>A0%s<ESC>R mulai bertahan di <ESC>C4%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","19","0x3FF","40","00<ESC>A0%s<ESC>R's unit has abandoned <ESC>C4%s<ESC>R!","00Pasukan <ESC>A0%s<ESC>R tinggalkan <ESC>C4%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","20","0x427","46","75The spirit of <ESC>A0%s<ESC>R's garrison is rising!","75Semangat penjaga <ESC>A0%s<ESC>R naik!","YES","Entry10 batch1 s0-token+s2"
-"10","0","21","0x455","42","75The spirit of <ESC>A0%s<ESC>R's unit is rising!","75Semangat pasukan <ESC>A0%s<ESC>R naik!","YES","Entry10 batch1 s0-token+s2"
-"10","0","22","0x47F","47","86<ESC>A0%s<ESC>R's surprise attack on <ESC>A0%s<ESC>R failed!","86Serangan dadakan <ESC>A0%s<ESC>R ke <ESC>A0%s<ESC>R gagal!","YES","Entry10 batch1 s0-token+s2"
-"10","0","23","0x4AE","34","00<ESC>A0%s<ESC>R has set <ESC>C4%s<ESC>R ablaze!","00<ESC>A0%s<ESC>R bakar <ESC>C4%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","24","0x4D0","43","86The spirit of <ESC>A0%s<ESC>R's unit is falling!","86Semangat pasukan <ESC>A0%s<ESC>R turun!","YES","Entry10 batch1 s0-token+s2"
-"10","0","25","0x4FB","29","75<ESC>A0%s<ESC>R' morale is rising!","75Moral <ESC>A0%s<ESC>R naik!","YES","Entry10 batch1 s0-token+s2"
-"10","0","26","0x518","30","86<ESC>A0%s<ESC>R' morale is falling!","86Moral <ESC>A0%s<ESC>R turun!","YES","Entry10 batch1 s0-token+s2"
-"10","0","27","0x536","45","96<ESC>A0%s<ESC>R has been routed by <ESC>A0%s<ESC>R's unit!","96<ESC>A0%s<ESC>R dipukul mundur pasukan <ESC>A0%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","28","0x563","30","86<ESC>A0%s<ESC>R's unit is confused!","86Pasukan <ESC>A0%s<ESC>R kacau!","YES","Entry10 batch1 s0-token+s2"
-"10","0","29","0x581","48","22<ESC>A0%s<ESC>R's unit is in trouble! Assist at once!","22Pasukan <ESC>A0%s<ESC>R kesulitan! Bantu segera!","YES","Entry10 batch1 s0-token+s2"
-"10","0","30","0x5B1","32","86<ESC>A0%s<ESC>R's unit is in trouble!","86Pasukan <ESC>A0%s<ESC>R kesulitan!","YES","Entry10 batch1 s0-token+s2"
-"10","0","31","0x5D1","29","11<ESC>C1%s<ESC>R has tamed <ESC>C2%s<ESC>R!","11<ESC>C1%s<ESC>R jinakkan <ESC>C2%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","32","0x5EE","38","96<ESC>A0%s<ESC>R has been routed by <ESC>A0%s<ESC>R!","96<ESC>A0%s<ESC>R mundur oleh <ESC>A0%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","33","0x614","48","75<ESC>A0%s<ESC>R have strengthened <ESC>C4%s<ESC>R's defenses!","75<ESC>A0%s<ESC>R perkuat pertahanan <ESC>C4%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","34","0x644","42","75<ESC>A0%s<ESC>R are attacking <ESC>A0%s<ESC>R en masse!","75<ESC>A0%s<ESC>R serang <ESC>A0%s<ESC>R massal!","YES","Entry10 batch1 s0-token+s2"
-"10","0","35","0x66E","58","75<ESC>A0%s<ESC>R have mounted a concentrated defense of <ESC>A0%s<ESC>R!","75<ESC>A0%s<ESC>R pertahanan terpusat di <ESC>A0%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","36","0x6A8","45","00<ESC>A0%s<ESC>R has separated from <ESC>A0%s<ESC>R's unit!","00<ESC>A0%s<ESC>R pisah dari pasukan <ESC>A0%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","37","0x6D5","34","00The <ESC>C4Horse Gate<ESC>R has closed!","00<ESC>C4Gerbang Kuda<ESC>R tertutup!","YES","Entry10 batch1 s0-token+s2"
-"10","0","38","0x6F7","34","00The <ESC>C4Horse Gate<ESC>R has opened!","00<ESC>C4Gerbang Kuda<ESC>R terbuka!","YES","Entry10 batch1 s0-token+s2"
-"10","0","39","0x719","32","75<ESC>A0%s<ESC>R have reached <ESC>C4%s<ESC>R!","75<ESC>A0%s<ESC>R sampai di <ESC>C4%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","40","0x739","47","00<ESC>A0%s<ESC>R' engineers have set out for <ESC>C4%s<ESC>R!","00Insinyur <ESC>A0%s<ESC>R berangkat ke <ESC>C4%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","41","0x768","44","75<ESC>A0%s<ESC>R' engineers are attacking <ESC>C4%s<ESC>R!","75Insinyur <ESC>A0%s<ESC>R serang <ESC>C4%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","42","0x794","47","65<ESC>A0%s<ESC>R have repulsed the attack on <ESC>C4%s<ESC>R!","65<ESC>A0%s<ESC>R pukul mundur serangan ke <ESC>C4%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","43","0x7C3","33","22Lead the engineers to <ESC>C4%s<ESC>R!","22Antar insinyur ke <ESC>C4%s<ESC>R!","YES","Entry10 batch1 s0-token+s2"
-"10","0","44","0x7E4","34","11Site secured for building rams!","11Lokasi aman bangun ram!","YES","Entry10 batch1 s0-token+s2"
-"10","0","45","0x806","39","11Site secured for building catapults!","11Lokasi aman bangun katapel!","YES","Entry10 batch1 s0-token+s2"
-"10","0","46","0x82D","50","23<ESC>A0%s<ESC>R have captured a site for building rams!","23<ESC>A0%s<ESC>R rebut lokasi bangun ram!","YES","Entry10 batch1 s0-token+s2"
-"10","0","47","0x85F","55","23<ESC>A0%s<ESC>R have captured a site for building catapults!","23<ESC>A0%s<ESC>R rebut lokasi bangun katapel!","YES","Entry10 batch1 s0-token+s2"
-"10","0","48","0x896","48","86Ballista on <ESC>C4%s<ESC>R destroyed! %s more to go!","86Balista di <ESC>C4%s<ESC>R hancur! %s lagi!","YES","Entry10 batch1 s0-token+s2"
-"10","0","49","0x8C6","38","96All ballistas on <ESC>C4%s<ESC>R destroyed!","96Semua balista di <ESC>C4%s<ESC>R hancur!","YES","Entry10 batch1 s0-token+s2"
-"10","0","50","0x8EC","57","02Destroy the ballistas on the wall and assist the rams!","02Hancurkan balista di tembok, bantu ram!","YES","Entry10 batch1 s0-token+s2"
-"10","0","51","0x925","29","22Destroy the siege weapons!","22Hancurkan senjata kepung!","YES","Entry10 batch1 s0-token+s2"
-"10","0","52","0x942","51","86The durability of <ESC>C4%s<ESC>R has fallen below 50%%!","86Ketahanan <ESC>C4%s<ESC>R di bawah 50%%!","YES","Entry10 batch1 s0-token+s2"
-"10","2","53","0xA68","46","We must rouse ourselves for this fight!@03013","Kita harus bangkit untuk perang ini!@03013","YES","Entry10 batch1 s0-token+s2"
-"10","2","54","0xA96","43","We will make you regret coming here!@03014","Kau akan sesal datang ke sini!@03014","YES","Entry10 batch1 s0-token+s2"
-"10","2","55","0xAC1","36","Ugh! Not at a time like this!@03015","Ugh! Jangan saat begini!@03015","YES","Entry10 batch1 s0-token+s2"
-"10","2","56","0xAE5","44","Ugh... Where are the reinforcements?!@03016","Ugh... Mana bantuan datang?!@03016","YES","Entry10 batch1 s0-token+s2"
-"10","2","57","0xB11","81","We have reached our position. Begin the construction of the siege weapons!@03017","Sudah di posisi. Mulai bangun senjata pengepungan!@03017","YES","Entry10 batch1 s0-token+s2"
-"10","2","58","0xB62","56","We cannot hold! They're almost through the gate. @03018","Tak bisa tahan! Gerbang hampir tembus. @03018","YES","Entry10 batch1 s0-token+s2"
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+10,0,0,0x10C,40,41<ESC>C4%s<ESC>R has been captured by <ESC>A0%s<ESC>R!,41<ESC>C4%s<ESC>R telah ditangkap oleh <ESC>A0%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,1,0x134,33,33<ESC>C4%s<ESC>R has fallen to <ESC>A0%s<ESC>R!,33<ESC>C4%s<ESC>R jatuh ke <ESC>A0%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,2,0x155,35,75<ESC>A0%s<ESC>R has defeated %s enemies!,75<ESC>A0%s<ESC>R telah kalahkan %s musuh!,YES,Entry10 batch1 s0-token+s2
+10,0,3,0x178,32,00<ESC>C4%s<ESC>R is operational again!,00<ESC>C4%s<ESC>R berfungsi lagi!,YES,Entry10 batch1 s0-token+s2
+10,0,4,0x198,32,65<ESC>A0%s<ESC>R has defeated <ESC>A0%s<ESC>R!,65<ESC>A0%s<ESC>R kalahkan <ESC>A0%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,5,0x1B8,39,65<ESC>A0%s<ESC>R's unit has defeated <ESC>A0%s<ESC>R!,65Pasukan <ESC>A0%s<ESC>R kalahkan <ESC>A0%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,6,0x1DF,20,96<ESC>A0%s<ESC>R has fled!,96<ESC>A0%s<ESC>R kabur!,YES,Entry10 batch1 s0-token+s2
+10,0,7,0x1F3,37,96<ESC>A0%s<ESC>R's unit has been wiped out!,96Pasukan <ESC>A0%s<ESC>R musnah!,YES,Entry10 batch1 s0-token+s2
+10,0,8,0x218,39,86<ESC>A0%s<ESC>R have raised their vigilance!,86<ESC>A0%s<ESC>R naikkan kewaspadaan!,YES,Entry10 batch1 s0-token+s2
+10,0,9,0x23F,38,75<ESC>A0%s<ESC>R have eased their vigilance!,75<ESC>A0%s<ESC>R longgarkan kewaspadaan!,YES,Entry10 batch1 s0-token+s2
+10,0,10,0x265,33,65<ESC>A0%s<ESC>R have breached <ESC>C4%s<ESC>R!,65<ESC>A0%s<ESC>R tembus <ESC>C4%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,11,0x286,31,75<ESC>A0%s<ESC>R is breaking through!,75<ESC>A0%s<ESC>R sedang menerobos!,YES,Entry10 batch1 s0-token+s2
+10,0,12,0x2A5,52,75<ESC>A0%s<ESC>R has strengthened the defenses of <ESC>C4%s<ESC>R!,75<ESC>A0%s<ESC>R perkuat pertahanan <ESC>C4%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,13,0x2D9,31,75<ESC>A0%s<ESC>R is pursuing <ESC>A0%s<ESC>R!,75<ESC>A0%s<ESC>R mengejar <ESC>A0%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,14,0x2F8,57,75<ESC>A0%s<ESC>R's surprise attack has confused <ESC>A0%s<ESC>R's unit!,75Serangan dadakan <ESC>A0%s<ESC>R kacau pasukan <ESC>A0%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,15,0x331,61,75<ESC>A0%s<ESC>R's surprise attack has confused <ESC>C4%s<ESC>R's garrison!,75Serangan dadakan <ESC>A0%s<ESC>R kacau penjaga <ESC>C4%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,16,0x36E,51,86<ESC>A0%s<ESC>R's surprise attack on <ESC>C4%s<ESC>R has failed!,86Serangan dadakan <ESC>A0%s<ESC>R ke <ESC>C4%s<ESC>R gagal!,YES,Entry10 batch1 s0-token+s2
+10,0,17,0x3A1,48,41Target achieved! Weapons and %s Exp obtained!,41Target tercapai! Senjata & %s Exp didapat!,YES,Entry10 batch1 s0-token+s2
+10,0,18,0x3D1,46,75<ESC>A0%s<ESC>R's unit has begun defending <ESC>C4%s<ESC>R!,75Pasukan <ESC>A0%s<ESC>R mulai bertahan di <ESC>C4%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,19,0x3FF,40,00<ESC>A0%s<ESC>R's unit has abandoned <ESC>C4%s<ESC>R!,00Pasukan <ESC>A0%s<ESC>R tinggalkan <ESC>C4%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,20,0x427,46,75The spirit of <ESC>A0%s<ESC>R's garrison is rising!,75Semangat penjaga <ESC>A0%s<ESC>R naik!,YES,Entry10 batch1 s0-token+s2
+10,0,21,0x455,42,75The spirit of <ESC>A0%s<ESC>R's unit is rising!,75Semangat pasukan <ESC>A0%s<ESC>R naik!,YES,Entry10 batch1 s0-token+s2
+10,0,22,0x47F,47,86<ESC>A0%s<ESC>R's surprise attack on <ESC>A0%s<ESC>R failed!,86Serangan dadakan <ESC>A0%s<ESC>R ke <ESC>A0%s<ESC>R gagal!,YES,Entry10 batch1 s0-token+s2
+10,0,23,0x4AE,34,00<ESC>A0%s<ESC>R has set <ESC>C4%s<ESC>R ablaze!,00<ESC>A0%s<ESC>R bakar <ESC>C4%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,24,0x4D0,43,86The spirit of <ESC>A0%s<ESC>R's unit is falling!,86Semangat pasukan <ESC>A0%s<ESC>R turun!,YES,Entry10 batch1 s0-token+s2
+10,0,25,0x4FB,29,75<ESC>A0%s<ESC>R' morale is rising!,75Moral <ESC>A0%s<ESC>R naik!,YES,Entry10 batch1 s0-token+s2
+10,0,26,0x518,30,86<ESC>A0%s<ESC>R' morale is falling!,86Moral <ESC>A0%s<ESC>R turun!,YES,Entry10 batch1 s0-token+s2
+10,0,27,0x536,45,96<ESC>A0%s<ESC>R has been routed by <ESC>A0%s<ESC>R's unit!,96<ESC>A0%s<ESC>R dipukul mundur pasukan <ESC>A0%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,28,0x563,30,86<ESC>A0%s<ESC>R's unit is confused!,86Pasukan <ESC>A0%s<ESC>R kacau!,YES,Entry10 batch1 s0-token+s2
+10,0,29,0x581,48,22<ESC>A0%s<ESC>R's unit is in trouble! Assist at once!,22Pasukan <ESC>A0%s<ESC>R kesulitan! Bantu segera!,YES,Entry10 batch1 s0-token+s2
+10,0,30,0x5B1,32,86<ESC>A0%s<ESC>R's unit is in trouble!,86Pasukan <ESC>A0%s<ESC>R kesulitan!,YES,Entry10 batch1 s0-token+s2
+10,0,31,0x5D1,29,11<ESC>C1%s<ESC>R has tamed <ESC>C2%s<ESC>R!,11<ESC>C1%s<ESC>R jinakkan <ESC>C2%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,32,0x5EE,38,96<ESC>A0%s<ESC>R has been routed by <ESC>A0%s<ESC>R!,96<ESC>A0%s<ESC>R mundur oleh <ESC>A0%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,33,0x614,48,75<ESC>A0%s<ESC>R have strengthened <ESC>C4%s<ESC>R's defenses!,75<ESC>A0%s<ESC>R perkuat pertahanan <ESC>C4%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,34,0x644,42,75<ESC>A0%s<ESC>R are attacking <ESC>A0%s<ESC>R en masse!,75<ESC>A0%s<ESC>R serang <ESC>A0%s<ESC>R massal!,YES,Entry10 batch1 s0-token+s2
+10,0,35,0x66E,58,75<ESC>A0%s<ESC>R have mounted a concentrated defense of <ESC>A0%s<ESC>R!,75<ESC>A0%s<ESC>R pertahanan terpusat di <ESC>A0%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,36,0x6A8,45,00<ESC>A0%s<ESC>R has separated from <ESC>A0%s<ESC>R's unit!,00<ESC>A0%s<ESC>R pisah dari pasukan <ESC>A0%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,37,0x6D5,34,00The <ESC>C4Horse Gate<ESC>R has closed!,00<ESC>C4Gerbang Kuda<ESC>R tertutup!,YES,Entry10 batch1 s0-token+s2
+10,0,38,0x6F7,34,00The <ESC>C4Horse Gate<ESC>R has opened!,00<ESC>C4Gerbang Kuda<ESC>R terbuka!,YES,Entry10 batch1 s0-token+s2
+10,0,39,0x719,32,75<ESC>A0%s<ESC>R have reached <ESC>C4%s<ESC>R!,75<ESC>A0%s<ESC>R sampai di <ESC>C4%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,40,0x739,47,00<ESC>A0%s<ESC>R' engineers have set out for <ESC>C4%s<ESC>R!,00Insinyur <ESC>A0%s<ESC>R berangkat ke <ESC>C4%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,41,0x768,44,75<ESC>A0%s<ESC>R' engineers are attacking <ESC>C4%s<ESC>R!,75Insinyur <ESC>A0%s<ESC>R serang <ESC>C4%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,42,0x794,47,65<ESC>A0%s<ESC>R have repulsed the attack on <ESC>C4%s<ESC>R!,65<ESC>A0%s<ESC>R pukul mundur serangan ke <ESC>C4%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,43,0x7C3,33,22Lead the engineers to <ESC>C4%s<ESC>R!,22Antar insinyur ke <ESC>C4%s<ESC>R!,YES,Entry10 batch1 s0-token+s2
+10,0,44,0x7E4,34,11Site secured for building rams!,11Lokasi aman bangun ram!,YES,Entry10 batch1 s0-token+s2
+10,0,45,0x806,39,11Site secured for building catapults!,11Lokasi aman bangun katapel!,YES,Entry10 batch1 s0-token+s2
+10,0,46,0x82D,50,23<ESC>A0%s<ESC>R have captured a site for building rams!,23<ESC>A0%s<ESC>R rebut lokasi bangun ram!,YES,Entry10 batch1 s0-token+s2
+10,0,47,0x85F,55,23<ESC>A0%s<ESC>R have captured a site for building catapults!,23<ESC>A0%s<ESC>R rebut lokasi bangun katapel!,YES,Entry10 batch1 s0-token+s2
+10,0,48,0x896,48,86Ballista on <ESC>C4%s<ESC>R destroyed! %s more to go!,86Balista di <ESC>C4%s<ESC>R hancur! %s lagi!,YES,Entry10 batch1 s0-token+s2
+10,0,49,0x8C6,38,96All ballistas on <ESC>C4%s<ESC>R destroyed!,96Semua balista di <ESC>C4%s<ESC>R hancur!,YES,Entry10 batch1 s0-token+s2
+10,0,50,0x8EC,57,02Destroy the ballistas on the wall and assist the rams!,"02Hancurkan balista di tembok, bantu ram!",YES,Entry10 batch1 s0-token+s2
+10,0,51,0x925,29,22Destroy the siege weapons!,22Hancurkan senjata kepung!,YES,Entry10 batch1 s0-token+s2
+10,0,52,0x942,51,86The durability of <ESC>C4%s<ESC>R has fallen below 50%%!,86Ketahanan <ESC>C4%s<ESC>R di bawah 50%%!,YES,Entry10 batch1 s0-token+s2
+10,2,53,0xA68,46,We must rouse ourselves for this fight!@03013,Kita harus bangkit untuk perang ini!@03013,YES,Entry10 batch1 s0-token+s2
+10,2,54,0xA96,43,We will make you regret coming here!@03014,Kau akan sesal datang ke sini!@03014,YES,Entry10 batch1 s0-token+s2
+10,2,55,0xAC1,36,Ugh! Not at a time like this!@03015,Ugh! Jangan saat begini!@03015,YES,Entry10 batch1 s0-token+s2
+10,2,56,0xAE5,44,Ugh... Where are the reinforcements?!@03016,Ugh... Mana bantuan datang?!@03016,YES,Entry10 batch1 s0-token+s2
+10,2,57,0xB11,81,We have reached our position. Begin the construction of the siege weapons!@03017,Sudah di posisi. Mulai bangun senjata pengepungan!@03017,YES,Entry10 batch1 s0-token+s2
+10,2,58,0xB62,56,We cannot hold! They're almost through the gate. @03018,Tak bisa tahan! Gerbang hampir tembus.@03018,YES,Entry10 batch1 s0-token+s2

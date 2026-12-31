@@ -35,7 +35,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,333,0xA59E,117,It is my destiny to travel far beyond the broken remains of a dying empire that has already been spurned by heaven. ,"Takdirku melampaui jauh sisa-sisa kekaisaran yang sekarat, yang sudah ditolak Langit.",YES,Batch3 pool idx 300-449
 35,4,334,0xA613,65,And so I stand against those relics who cling to the dying past.,Maka kulawan mereka yang berpegang pada masa lalu sekarat itu.,YES,Batch3 pool idx 300-449
 35,4,335,0xA654,50,It is almost time. We approach the final battle. ,Waktunya hampir tiba. Perang terakhir mendekat.,YES,Batch3 pool idx 300-449
-35,4,336,0xA686,120,"Concerning Wu and Liu Bei... their armies are much too small to concern me. We must be wary, however, of their cunning.",Soal Wu dan Liu Bei... pasukan mereka terlalu kecil mengkhawatirkanku. Tapi waspadailah kelicikan mereka.,YES,Batch3 pool idx 300-449
+35,4,336,0xA686,120,"Concerning Wu and Liu Bei... their armies are much too small to concern me. We must be wary, however, of their cunning.",Soal Wu dan Liu Bei... Pasukan mereka terlalu kecil mengkhawatirkanku. Tapi waspadailah kelicikan mereka.,YES,Batch3 pool idx 300-449
 35,4,337,0xA6FE,102,Oh my. Could those be the words of the man who controls this majestic fleet? Or are you someone else?,"Oh, ya? Apa itu kata-kata pengendali armada megah ini? Atau kau orang lain?",YES,Batch3 pool idx 300-449
 35,4,338,0xA764,133,"Pride can lead one astray, Zhang He. The ships don't go to battle. It is the ones who are in command. It all depends on their skill.","Kesombongan bisa menyesatkan, Zhang He. Kapal tak pergi berperang. Yang memimpinlah. Semua tergantung kemampuan mereka.",YES,Batch3 pool idx 300-449
 35,4,339,0xA7E9,121,"Even the beauty that you seek requires men to color the scene as if they were background in your painting, does it not? ","Bahkan keindahan yang kau cari butuh orang jadi latar lukisanmu, bukan?",YES,Batch3 pool idx 300-449
@@ -66,7 +66,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,364,0xAFA9,98,Yes. He seeks to gain control over Han Zhong. Then he'll gain the hopes and hearts of the people.,Ya. Ia ingin menguasai Han Zhong. Lalu ia dapat harapan dan hati rakyat.,YES,Batch3 pool idx 300-449
 35,4,365,0xB00B,82,"That is something we must prevent from happening at all costs. Good luck, my son.","Itu harus kita cegah dengan segala cara. Semoga berhasil, anakku.",YES,Batch3 pool idx 300-449
 35,4,366,0xB05D,105,"I beg your forgiveness, Lord Cao Cao. We could not fulfill your trust and take Wu as you ordered us to. ","Mohon maaf, Tuan Cao Cao. Kami tak bisa penuhi kepercayaanmu dan merebut Wu seperti perintahmu.",YES,Batch3 pool idx 300-449
-35,4,367,0xB0C6,80,And now you... you have been forced to come out here to cover for our mistake. ,Dan sekarang kau... kau terpaksa datang ke sini menutupi kesalahan kami.,YES,Batch3 pool idx 300-449
+35,4,367,0xB0C6,80,And now you... you have been forced to come out here to cover for our mistake. ,Dan sekarang kau... Kau terpaksa datang ke sini menutupi kesalahan kami.,YES,Batch3 pool idx 300-449
 35,4,368,0xB116,89,There is no need for such talk. I never expected Wu to allow itself to be taken easily. ,Tak perlu bicara begitu. Aku tak pernah berharap Wu mudah direbut.,YES,Batch3 pool idx 300-449
 35,4,369,0xB16F,72,"Ren, it has been some time since you began to call me lord, has it not?","Ren, sudah lama sejak kau mulai memanggilku tuan, bukan?",YES,Batch3 pool idx 300-449
 35,4,370,0xB1B7,96,"It is true we are of the same blood, but we must maintain the proper bounds of lord and vassal.","Memang kita sedarah, tapi kita harus jaga batas tuan dan bawahan yang patut.",YES,Batch3 pool idx 300-449
@@ -125,7 +125,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,423,0xC109,69,Who cares what he thinks about or what he knows? I just want to win!,Peduli apa pikirnya? Aku cuma ingin menang!,YES,Batch3 pool idx 300-449
 35,4,424,0xC14E,92,"Hmph... To move forward, even in the face of uncertainty. That is where your strength lies.","Hmph... Maju terus, bahkan menghadapi ketidakpastian. Di situlah kekuatanmu.",YES,Batch3 pool idx 300-449
 35,4,425,0xC1AA,80,Sun Ce! We must leave here! Cao Cao triumphed at Guan Du and will arrive soon! ,Sun Ce! Kita harus pergi dari sini! Cao Cao menang di Guan Du dan akan tiba!,YES,Batch3 pool idx 300-449
-35,4,426,0xC1FA,126,"He just finished fighting, but he has too many men! We must pull back now!                                                   ","Ia baru selesai bertarung, tapi pasukannya terlalu banyak! Kita harus mundur sekarang!",YES,Batch3 pool idx 300-449
+35,4,426,0xC1FA,126,"He just finished fighting, but he has too many men! We must pull back now!                                                   ","Ia selesai bertarung, tapi pasukannya terlalu banyak! Kita harus mundur",YES,Batch3 pool idx 300-449
 35,4,427,0xC278,50,What are you saying?! This battle is all but won!,Apa katamu?! Perang ini hampir kita menangkan!,YES,Batch3 pool idx 300-449
 35,4,428,0xC2AA,50,Why should we run away? We should stay and fight!,Kenapa lari? Bertahan dan bertarung saja!,YES,Batch3 pool idx 300-449
 35,4,429,0xC2DC,86,Your blood's running too high! There's a difference between bravery and recklessness!,Darahmu terlalu panas! Beda antara berani dan nekat!,YES,Batch3 pool idx 300-449
@@ -148,4 +148,4 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,446,0xC76E,105,I understand what you mean. I suppose you deserve some credit for this plan. I will let you go in peace.,Aku paham maksudmu. Kurasa kau pantas dipuji atas rencana ini. Kulepas kau dengan damai.,YES,Batch3 pool idx 300-449
 35,4,447,0xC7D7,64,"Of course, with Cao Cao gone, there isn't really anyone else...","Tentu, Cao Cao pergi, sebenarnya tak ada lagi...",YES,Batch3 pool idx 300-449
 35,4,448,0xC817,93,"Yes, there is no one left to fight except each other. Until we meet again. Goodbye, Zhou Yu.","Ya, hanya kita tersisa untuk dilawan. Sampai jumpa. Selamat tinggal, Zhou Yu.",YES,Batch3 pool idx 300-449
-35,4,449,0xC874,79,"Yes, there is only one that I must fight. You, Master Zhuge Liang... Just you.","Ya, hanya satu yang harus kulawan. Kau, Tuan Zhuge Liang... hanya kau.",YES,Batch3 pool idx 300-449
+35,4,449,0xC874,79,"Yes, there is only one that I must fight. You, Master Zhuge Liang... Just you.","Ya, hanya satu yang harus kulawan. Kau, Tuan Zhuge Liang... Hanya kau.",YES,Batch3 pool idx 300-449

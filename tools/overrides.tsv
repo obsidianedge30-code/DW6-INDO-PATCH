@@ -1,0 +1,281 @@
+# Perbaikan manual baris rusak: Entry|Section|Index|OffsetHex|Translation
+# Semua teks harus ASCII, mempertahankan token R / <ESC>xx / %s / C1 / @NNNN, dan muat di slot asli.
+
+# --- Entry 1450: 4 baris kontaminasi tafsir Al-Qur'an ---
+1450|0|526|0x5D71|Jawaban R soal perkara ini sama: Api.
+1450|0|1771|0x15EBA|Perwira Shu dan mantan pelayan
+1450|0|2351|0x1B4BF|R sejak awal sebagai utusan dan ahli strategi. Ia diangkat berpangkat tinggi setelah wilayah Shu dikuasai. Ia dikenal berpikiran terbuka.
+1450|0|5200|0x3449C|R mengejar pasukan Shu setelah mendengar kabar
+
+# --- Entry 1450: C1Battle of Guan Du (prefix ganda + sisa Inggris) ---
+1450|0|1468|0x12FBD|C1Perang Guan Du
+1450|0|1543|0x13B29|C1Perang Guan Du
+1450|0|1569|0x13F22|C1Perang Guan Du
+1450|0|1879|0x16EE6|C1Perang Guan Du
+1450|0|2051|0x18BB7|C1Perang Guan Du
+1450|0|2706|0x1E86E|C1Perang Guan Du
+1450|0|3795|0x281E6|C1Perang Guan Du
+1450|0|3905|0x292DD|C1Perang Guan Du
+1450|0|4157|0x2B53B|C1Perang Guan Du
+1450|0|4290|0x2C9CD|C1Perang Guan Du
+1450|0|6043|0x3EBAD|C1Perang Guan Du
+
+# --- Entry 1450: token R hilang / terjemahan rusak ---
+1450|0|76|0x1A3B|R dari Xi Liang memanfaatkan kekacauan di Ibu Kota dan menguasai Istana Kekaisaran lewat kekuatan militer besarnya. Di sini tirani dimulai.
+1450|0|178|0x29BA|R. Lalu,
+1450|0|532|0x5E58|R. Lalu, untuk membuat
+1450|0|897|0xA43A|R mudah menemukan kelemahan armor itu dan mengalahkan pasukan dengan serangan api. Meng Huo kini tertangkap untuk ketujuh kalinya.
+1450|0|947|0xADC3|Kesombongan R membuatnya mengabaikan perintah langsung dan berkemah di tempat yang lemah secara strategis. Akibatnya, Jie Ting jatuh ke tangan pasukan Wei.
+1450|0|1025|0xBDC9|R. Kaisar Shu Liu Chan menangis sedih dan memenuhi wasiat ahli strategi besar itu untuk dimakamkan di Gunung Ding Jun. Setelah itu Shu fokus pada urusan dalam negeri guna memulihkan kerugian perang.
+1450|0|1052|0xC60A|R melancarkan serangan terhadap Shu. Jiang Wei berulang kali meminta agar pasukan dibangun kembali, tapi permohonannya tak lagi sampai ke Liu Chan. Saat Jiang Wei terus kalah, Han Zhong direbut jenderal Wei
+1450|0|1143|0xDE87|R. Pertama, anak tertua
+1450|0|1292|0x117EA|R. Namun, saat ia tahu soal
+1450|0|1449|0x12CF7|Kenaikan R ke tahta kekaisaran. Dipromosikan menjadi menteri dalam negeri pada masa Kaisar Ming (Cao Rui).
+1450|0|1582|0x14111|Naik tahta R, lalu dipukuli sampai mati di penjara.
+1450|0|1775|0x15F22|Kampanye Shu R. Unggul dalam strategi, ia menjadi penasihat serangan ke Han Zhong. Konon seandainya Fa Zheng masih hidup, Yi Ling takkan jatuh.
+1450|0|1866|0x16D95|R setelah kalah di Guan Du. Ia lalu membangkitkan pasukan melawan
+1450|0|2054|0x18C32|R. Setelah kembali ke kemah, ia diturunkan pangkatnya oleh
+1450|0|2134|0x19596|R. Dalam sejarah resmi, ia memberontak terhadap
+1450|0|2173|0x19BF5|R dalam pengepungan Chang An. Namun, berikutnya
+1450|0|2282|0x1AB97|R saat membela Jiang Xia. Ia menyalahkan kekalahan itu pada
+1450|0|2337|0x1B253|Pembelotan palsu R.
+1450|0|2516|0x1CCBE|R. Li Su berhasil membuat
+1450|0|2534|0x1CECA|R. Namun, ia gagal mengirim pasokan saat kampanye utara dan melarikan diri.
+1450|0|2550|0x1D0FF|R dalam pengepungan Chang An. Namun, berikutnya
+1450|0|2612|0x1D7EC|R. Namun, ia terkesan oleh
+1450|0|2627|0x1D985|Dan Yu milik R dan
+1450|0|2629|0x1D9A0|R. Ayah Liu Yuan, penghancur Xi Jin. Dalam drama, ia
+1450|0|2631|0x1D9F3|Raja Kiri milik R. Ia berikutnya setelah Dan Yu dan mendukung
+1450|0|2660|0x1DFC4|R memerintahkan eksekusinya di Cheng Du.
+1450|0|2666|0x1E080|Invasi R ke Cheng Du. Ia mempertahankan kastil terhadap
+1450|0|2684|0x1E454|Kampanye Utara ke-5 R. Bertindak di bawah
+1450|0|2751|0x1EEC5|R Di antara kuda, Red Hare..." Red Hare mampu berlari 1000 liga dalam sehari dan Lu Bu mengkilapkan tombak legendarisnya. Setia hanya pada dirinya, ia membunuh ayah angkatnya sendiri, Ding Yuan, dan bergabung
+1450|0|2852|0x1FC2D|Serangan mendadak R.
+1450|0|2885|0x20046|Masuknya R ke Shu. Ia menjabat Letnan Jenderal Belakang saat kampanye utara. Dalam drama, Lu Yi berasal dari Nan Yang dan perwira yang ternama.
+1450|0|2933|0x2081E|Keraguan R. Meski ia berjasa sebagai penasihat pada kampanye selatan, ia tampil buruk dalam kampanye utara hingga menderita kekalahan memalukan. Dengan enggan,
+1450|0|2955|0x20B97|R. Saat pasukan Shu mundur, ia diserang dalam tidur oleh
+1450|0|2996|0x20FD8|R dan bergabung dengan Wu. Ia kemudian kembali ke Shu, tapi dieksekusi karena pengkhianatannya.
+1450|0|3086|0x21CDA|Pembelotan palsu R. Ia juga mengalahkan Bi Qiao dari Wei.
+1450|0|3100|0x21F13|R. Lalu,
+1450|0|3184|0x22C2B|R." Mulai dari teman lamanya
+1450|0|3253|0x23827|Kematian mendadak R. Dari adiknya,
+1450|0|3267|0x23A10|R. Sejak kecil ia tomboi dan tertarik pada seni bela diri. Saat kemudian ia menjadi
+1450|0|3269|0x23A76|Istri R, konon dayang-dayangnya selalu berada di luar kamarnya dengan baju besi lengkap.
+1450|0|3299|0x23F50|R jadi seri.
+1450|0|3335|0x24423|Pada kampanye Utara ke-5 R, ia mempertahankan Xiang Yang dari serangan pasukan Wu. Dalam sejarah resmi, ia bertugas
+1450|0|3379|0x24983|R. Menurut sejarah: Wang Kai adalah kapten di bawah
+1450|0|3571|0x26405|Tangan kanan R.
+1450|0|3574|0x2648A|Rekan dekat R. Ia memegang dua dari
+1450|0|3589|0x2671F|R. Sejak muda Xiahou Hui terampil menulis. Ia menjabat sebagai Grand Marshal bersama adiknya
+1450|0|3626|0x26C92|Pasukan baru bentukan R. Terkenal karena serangan kilatnya, ia memiliki banyak prestasi, termasuk kekalahan atas
+1450|0|3635|0x26E00|R. Di
+1450|0|3664|0x2717B|R dari Wu. Bersama kakaknya, Da Qiao, keduanya disebut "Dua Qiao". Saat mendengar kabar yang disebarkan oleh
+1450|0|3738|0x27ABB|R dan mengepung kastil Fan.
+1450|0|4010|0x2A105|R dalam pengepungan Chang An. Namun, berikutnya
+1450|0|4227|0x2BEA2|R. Ia bertanggung jawab atas urusan komunikasi militer pada kampanye melawan Xu. Saat
+1450|0|4267|0x2C68D|Pada kampanye Utara ke-5 R, ia dan
+1450|0|4375|0x2D8F9|Kampanye Utara ke-5 R. Ia melancarkan serangan malam mendadak terhadap
+1450|0|4436|0x2E11C|R. Jenazahnya ditemukan bermandikan panah. Dalam sejarah resmi, ia menaklukkan suku asing dan meraih kepercayaan mereka, membantu menstabilkan kerajaan.
+1450|0|4663|0x3067D|Milik R sejak awal.
+1450|0|5026|0x32FDA|R memimpin dan menunggu penyergapan terhadapnya di Ru Xu Kou.
+1450|0|5159|0x33F00|R untuk menjaganya tetap aman. Terlalu yakin pada kemampuan strateginya sendiri,
+1450|0|5225|0x34CF1|Anak sah dan kaisar kedua Shu milik R. Dou adalah aksara China untuk sendok, sedangkan A hanyalah awalan nama sayang. Ibunya, Nyonya Gan, memilih nama itu karena bermimpi melihat Biduk Besar saat mengandung. Ada kisah terkenal tentang bagaimana
+1450|0|5279|0x35A78|R. Anggotanya adalah pemanah kavaleri yang terampil.
+1450|0|5289|0x35C7A|R. Lima bersaudara dari keluarga Ma, yang juga mencakup
+1450|0|5461|0x37FAA|R adalah pahlawan, seperti Xiang Yu. Kehancuran akan menyusul bila ia dibiarkan berkuasa bebas di provinsi."
+1450|0|5661|0x3A98C|R memerintahkan dengan air mata
+1450|0|5896|0x3DB21|R : Tiga saudara angkat yang dipimpin oleh
+1450|0|5936|0x3E007|Ayah R, Cao Song, dibunuh oleh seorang perwira
+1450|0|6132|0x3F4BB|R menikahi
+1450|0|6141|0x3F5BF|R bersumpah membalas dendam atas ayahnya, tapi dikalahkan oleh
+1450|0|6193|0x3FBF7|R merebut Xiang Yang dan mengepung
+1450|0|6315|0x40C32|R membantunya.
+1450|0|6328|0x40E08|R menyingkirkan Cao Fang dan menaikkan Cao Mao ke tahta.
+1450|0|6331|0x40ECD|R membunuh Cao Mao dan menaikkan Cao Huan ke tahta.
+
+# --- Entry 10: dialog pertempuran dengan makna terbalik / rusak ---
+10|4|1600|0x1DC93|Kau datang menyelamatkan aku? Bagaimana aku bisa berterima kasih?@01600
+10|4|2020|0x251E0|Master <ESC>C1Sun Ce<ESC>R, kau telah menyelamatkan aku. Nyawaku milikmu!@02020
+10|4|2173|0x2787A|Ohh! Kerja bagus, Shang Xiang! Semoga kau tak berharap bisa mengalahkan kakakmu.@02173
+10|4|2230|0x28987|Kau datang menyelamatkan aku? Pertanda yang tak baik.@02230
+10|4|2272|0x2918F|Kau menyelamatku, Ayah! Tak ada alasan untuk bertindak begitu bodoh.@02272
+10|4|2333|0x2A39E|Aku akan menghukum orang-orang yang tak beriman. Kau ikut aku.@02333
+10|4|2340|0x2A58B|Aku akan menghukum rakyat bodoh ini. Ikut bersamaku!@02340
+10|4|2356|0x2AA09|Tak percaya kau melihat aku begini... Tapi kau telah menyelamatkan aku, suamiku.@02356
+10|4|2359|0x2AB06|Luar biasa! Kau satu-satunya pria yang bisa kucintai.@02359
+10|4|2440|0x2C007|Bencana apa! Tak ada alasan menyusahkanmu dengan gerombolan ini.@02440
+10|4|2456|0x2C408|Tenang saja. Aku akan membereskan gerombolan yang mengikuti kau.@02456
+10|5|2560|0x2FCF2|Rupanya aku meremehkanmu. Tapi kali ini, <ESC>C1Liu Bei<ESC>R, aku tak akan mengampunimu!@02560
+10|5|2602|0x3078E|Cukup sampai di situ! Mungkin sudah saatnya seseorang mengajarkanmu pentingnya kesabaran!@02602
+10|5|2779|0x33277|Kau tahu siapa aku dan tetap mau menghadapi aku? Maka aku tak akan memberi ampun!@02779
+10|5|2978|0x360A3|Aku datang untuk mengambil kepalamu!@02978
+10|4|2309|0x29CB8|Haruskah aku menghancurkan mereka? Serahkan padaku.@02309
+10|4|2159|0x274DA|Ohh! Bagus! Rupanya aku harus berusaha mengejar kau.@02159
+10|4|2069|0x25F8C|Ohh! Tuanku, aku berhutang budi atas perhatianmu padaku.@02069
+10|4|2264|0x28FC4|Bagus! Aku harus terus berusaha!@02264
+10|4|2179|0x27A5B|Ayo, Shang Xiang. Generasi kita harus menciptakan kesempatan sendiri.@02179
+10|4|1669|0x1EE2D|Bagus, Ce! Coba lihat apakah ayahmu bisa mengimbangimu!@01669
+
+# --- Entry 81: tag @NNNN rusak + kalimat terjemahan mesin ---
+81|0|140|0xA16A|R! Aku serahkan komando pasukan kepadamu!@03279
+81|0|145|0xA1D3|R! Katakan apa rencananya!@03280
+81|0|148|0xA206|R melakukan yang terbaik! Aku pun harus begitu!@03281
+81|0|149|0xA231|Aku gagal tanpa melaksanakan rencanaku. Tak pernah aku merasa malu begini!@03282
+81|0|150|0xA27D|Rencananya gagal bila aku kabur sekarang. Nasib pertempuran ini ada di tanganmu.@03283
+81|0|151|0xA2D3|Ughh! Aku gagal! Maafkan aku, kami tak bisa lagi mengirim perahu!@03284
+81|0|152|0xA326|Perahu akan bergerak saat mendengar gong ini. Lalu jalan kita ke musuh akan terbuka!@03285
+81|0|153|0xA387|Namun musuh juga bisa menyerang kita. Kau harus berhati-hati saat memindahkan perahu.@03286
+81|0|154|0xA3ED|Waktunya hampir tiba. Aku akan mulai persiapan di altar.@03287
+81|0|155|0xA42F|Aku tak bisa berkonsentrasi pada doa ini dengan musuh di sekitarku.@03288
+81|0|156|0xA47A|Tak ada jalan lain. Siapa pun yang bebas, pergi ke altar dan tolak pasukan di sana!@03289
+81|0|157|0xA4D8|Waktunya tiba dan tempatnya sudah disiapkan! Kini aku akan mulai doa pemanggil angin!@03290
+81|0|160|0xA570|R! Menuju perahu!@03291
+81|0|161|0xA58D|Kita sudah membiarkan waktu yang tepat lewat. Aku tak bisa memanggil angin!@03292
+81|0|163|0xA5E7|R! Tunggu di sana sebentar! Kau harus bergerak saat angin bertiup dari tenggara!@03293
+81|0|164|0xA63D|Penantian usai. Semoga angin ini membawa kita pada kemenangan!@03294
+81|0|167|0xA6CE|R!@03295
+81|0|168|0xA6D7|Aku berangkat sekarang! Ini akan jadi prestasi terbesar dalam hidupku!@03296
+81|0|169|0xA717|Hanya ini yang bisa kulakukan. Sisanya kuserahkan ke tanganmu yang andal!@03297
+81|0|170|0xA765|Terlalu berbahaya tinggal lebih lama! Tinggalkan kemah utama! Mundur dan berkumpul lagi!@03298
+81|0|171|0xA7C6|Panglima dalam bahaya! Aku segera ke sana! Bertahanlah!@03299
+81|0|172|0xA807|Api tak bisa menguasai aku! Biarkan ia membakar lebih tinggi, lebih panas! Biarkan membakar musuh!@03300
+81|0|174|0xA86B|Pasukan R sudah mundur! Serukan kemenangan! Kita menang!@03301
+81|0|176|0xA8C2|R sudah tewas! Kita menang pertempuran ini! Negeri ini hampir milik kita!@03302
+81|0|177|0xA904|Kau tak menyangka kami membiarkanmu pergi semudah itu, kan? Sekarang matilah!@03210
+81|0|178|0xA948|Tuanku! Perahu aneh terlihat di sisi sungai yang menghadap matahari. Bau minyak menyengat.@03317
+81|0|181|0xA9BC|R, ya? Ini pasti pertarungan seru! Coba ikuti aku, ya, Ling Tong?@03775
+81|0|182|0xAA0E|Dia mulai lagi... Kenapa aku selalu harus terjebak dengan orang ini?@03776
+81|0|185|0xAA95|R, bolehkah aku menyerahkan pertahanannya kepadamu?@03777
+81|0|186|0xAABE|Aku sudah mencapai batas kemampuanku sendiri. Nyonya, maukah kau bertarung bersamaku?@03778
+81|0|189|0xAB44|R, aku tersentuh oleh kata-katamu. Ya, aku dengan senang hati bertarung bersamamu hingga menang!@03779
+81|0|192|0xABDB|Keberhasilan R.
+81|0|194|0xABF5|R! Pastikan ia tiba dengan selamat di sasaran!@03780
+81|0|195|0xAC25|Dengan kemenangan ini, dunia yang kacau ini akan menyambut perdamaian baru. Jalan tuanku dimandikan cahaya... @03782
+81|0|196|0xAC9B|Memang... Pertempuran ini pun tampaknya memberkati jalan hidupku dengan cahaya.@03781
+81|0|197|0xACFA|Aku akan melawanmu!@04134
+81|0|198|0xAD10|Menyedihkan... @04135
+81|0|199|0xAD21|Jadi Wu menggunakan sihir, ya? Pasti ada seseorang yang merapal mantra di sana. Temukan dia!@03307
+81|0|200|0xAD8F|Waktunya sekarang! Ini kesempatan kita menghabisi musuh untuk selamanya!@00178
+81|0|201|0xADDB|Bersiaplah berbaris! Semua, tunjukkan kekuatan keluarga Sun kepada musuh!@00863
+81|0|202|0xAE2D|Saatnya mengakhiri pertempuran ini! Semua orang, serbu kemah utama musuh!@00883
+81|0|203|0xAE83|Siapkan senjata kalian, prajurit! Aku ingin kemah utama musuh sebelum matahari terbenam!@00133
+81|0|204|0xAEC8|Kita tak punya waktu istirahat! Masih banyak musuh yang harus kita kalahkan!@00773
+
+# --- Entry 10: 4 baris halusinasi ayat dari terjemahan ulang mesin ---
+10|3|448|0x9B0F|Kita serang cepat dengan penuh tekad! Ayo! Semua, ikut aku!@00448
+10|3|88|0x37E1|Mwahaha! Barisan musuh penuh celah! Manfaatkan untuk menghancurkan mereka!@00088
+10|5|2555|0x2FB85|Melawanku, <ESC>C1Guan Yu<ESC>R? Aku sendiri yang hadapi kau!@02555
+10|5|2694|0x31D8B|Kau takkan kabur! Kekacauan takkan usai selama kau masih bernapas!@02694
+
+# --- Judul/nama yang lebih baik tetap Bahasa Indonesia ---
+81|0|84|0x9BB9|C1Sekutu
+81|0|98|0x9CE8|C1Sekutu
+1450|0|6036|0x3EAB1|C1Invasi Xu Chang
+
+# --- judul & istilah yang sebelumnya tertinggal Inggris ---
+1450|0|320|0x3CA6|Perang Bai Ma
+1450|0|367|0x41FE|Perang Guan Du
+1450|0|135|0x22CA|Perang Hu Lao Gate
+1450|0|736|0x8376|Perang Ru Xu Kou
+1450|0|111|0x1F92|Perang Si Shui Gate
+1450|0|338|0x3E62|Perang Yan Jin
+1450|0|4280|0x2C7F6|C1Perang Chang Ban
+1450|0|1246|0x1110C|C1Perang Chi Bi
+1450|0|6190|0x3FBD1|C1Perang Fan Castle
+1450|0|1468|0x12FBD|C1Perang Guan Du
+1450|0|3097|0x21ECD|C1Perang Han Zhong
+1450|0|6173|0x3F9F5|C1Perang He Fei
+1450|0|6299|0x40A31|C1Perang He Fei Castle
+1450|0|5895|0x3DB09|C1Perang Hu Lao Gate
+1450|0|4296|0x2CA72|C1Perang Jie Ting
+1450|0|6162|0x3F875|C1Perang Jing Prov.
+1450|0|2272|0x1AA56|C1Perang Mt. Ding Jun
+1450|0|6278|0x40779|C1Perang Shi Ting
+1450|0|1078|0xCD8A|C1Perang Wu Zhang Plains
+1450|0|5985|0x3E5ED|C1Perang Xia Pi
+1450|0|1945|0x178B5|C1Perang Yi Ling
+1450|0|4775|0x31559|SPerang Jiang Dong
+1450|0|5154|0x33E79|SPerang Jie Ting
+1450|0|5017|0x32F11|SPerang Ru Xu Kou
+1450|0|4926|0x32519|SPerang Tong Gate
+1450|0|4674|0x30B41|TPerang Hu Lao Gate
+1450|0|4692|0x30D99|UPerang Xia Pi
+1450|0|4799|0x3181D|XPerang Guan Du
+1450|0|4886|0x32065|ZPerang Chang Ban
+1450|0|692|0x7C12|Pengepungan Kastil He Fei
+1450|0|626|0x72AA|Kejatuhan Phoenix
+1450|0|520|0x5C82|Strategi Besar
+1450|0|1156|0xE132|Sun Jun Bangkit
+1450|0|1304|0x119A1|R kabur dari
+1450|0|5524|0x38D5D|C1Penangkapan Meng Huo
+1450|0|5622|0x3A148|C1Lima Gantang Beras
+1450|0|3181|0x22B82|C1Segel Kaisar
+1450|0|5967|0x3E3E1|C1Penaklukan Wu
+1450|0|5929|0x3DF3C|C1Pasukan Qing
+1450|0|5911|0x3DD4F|R di Pan He.
+1450|0|6036|0x3EAB1|C1Invasi Xu Chang
+81|0|84|0x9BB9|C1Sekutu
+10|4|1509|0x1C81E|Halo, <ESC>C1Xiahou Dun<ESC>R!@01509
+10|4|1513|0x1C900|Bagus, <ESC>C1Xiahou Dun<ESC>R!@01513
+
+# --- pemendekan judul/istilah yang tak muat ---
+1450|0|338|0x3E62|Perang Yan Jin
+1450|0|367|0x41FE|Perang Guan Du
+1450|0|736|0x8376|Perang Ru Xu Kou
+1450|0|111|0x1F92|Perang Si Shui Gate
+1450|0|135|0x22CA|Perang Hu Lao Gate
+1450|0|320|0x3CA6|Perang Bai Ma
+1450|0|4907|0x32301|[Perang Chi Bi
+1450|0|4972|0x32A2D|]Perang Jing Province
+1450|0|4994|0x32CB5|^Perang He Fei
+1450|0|5064|0x33421|`Perang Fan Castle
+1450|0|6276|0x4072E|R tangis bunuh
+1450|0|5892|0x3DAB3|R bunuh
+1450|0|6212|0x3FE35|C1turun
+1450|0|5266|0x35879|C1Kunjungan 3
+1450|0|5990|0x3E623|R di Xia Pi dan tampung
+1450|0|5680|0x3AD5A|C1Strategi Long
+
+# --- penyetelan ulang manual agar pas anggaran panjang ---
+81|0|140|0xA16A|R! Komando pasukan kuserahkan padamu@03279
+81|0|148|0xA206|R beri yang terbaik! Aku pun harus!@03281
+81|0|149|0xA231|Aku gagal melaksanakan rencanaku. Tak pernah aku malu begini!@03282
+81|0|161|0xA58D|Kita biarkan waktu yang tepat lewat. Aku tak bisa panggil angin!@03292
+81|0|163|0xA5E7|R! Tunggu di sana! Bergeraklah saat angin bertiup dari tenggara!@03293
+81|0|164|0xA63D|Penantian usai. Semoga angin ini membawa kemenangan!@03294
+81|0|168|0xA6D7|Aku pergi! Ini akan jadi prestasi terbesar hidupku!@03296
+81|0|169|0xA717|Ini yang bisa kulakukan. Sisanya kuserahkan padamu!@03297
+81|0|176|0xA8C2|R tewas! Kita menang tempur ini! Negeri hampir milik kita!@03302
+81|0|182|0xAA0E|Dia mulai lagi... Kenapa aku selalu terjebak dengannya?@03776
+81|0|185|0xAA95|R, pertahanannya serahkan padamu?@03777
+81|0|189|0xAB44|R, aku tersentuh kata-katamu. Ya, aku ikut bertarung sampai menang!@03779
+81|0|192|0xABDB|Sukses R.
+81|0|194|0xABF5|R! Pastikan ia tiba selamat di sasaran!@03780
+81|0|197|0xACFA|Aku lawan kau!@04134
+81|0|200|0xAD8F|Waktunya! Ini kesempatan habisi musuh selamanya!@00178
+81|0|203|0xAE83|Siapkan senjata! Aku ingin kemah utama musuh sebelum petang!@00133
+81|0|204|0xAEC8|Tak ada waktu istirahat! Masih banyak musuh harus dikalahkan!@00773
+10|4|1600|0x1DC93|Kau datang selamatkanku? Terima kasih!@01600
+10|4|2230|0x28987|Kau datang selamatkanku? Pertanda buruk.@02230
+10|4|2272|0x2918F|Kau selamatkanku, Ayah! Tak ada alasan bertindak bodoh.@02272
+10|4|2359|0x2AB06|Luar biasa! Kau satu-satunya pria yang kucintai.@02359
+10|4|2456|0x2C408|Tenang. Aku bereskan gerombolan yang mengikutimu.@02456
+10|5|2602|0x3078E|Cukup sampai di situ! Saatnya seseorang mengajarkanmu pentingnya kesabaran!@02602
+10|5|2978|0x360A3|Aku datang buat kepalamu!@02978
+10|4|2159|0x274DA|Ohh! Bagus! Aku harus berusaha mengejarmu.@02159
+1450|0|947|0xADC3|Kesombongan R membuatnya abaikan perintah dan berkemah di tempat lemah. Akibatnya Jie Ting jatuh ke pasukan Wei.
+1450|0|1866|0x16D95|R setelah kalah di Guan Du. Ia lalu angkat pasukan melawan
+1450|0|2173|0x19BF5|R dalam pengepungan Chang An. Namun, lalu
+1450|0|2550|0x1D0FF|R dalam pengepungan Chang An. Namun, lalu
+1450|0|2660|0x1DFC4|R hukum mati dia di Cheng Du.
+1450|0|2751|0x1EEC5|R Di antara kuda, Red Hare..." Red Hare mampu berlari 1000 liga sehari dan Lu Bu mengkilapkan tombaknya. Setia pada dirinya, ia bunuh ayah angkatnya, Ding Yuan, dan bergabung
+1450|0|2996|0x20FD8|R dan gabung Wu. Ia kembali ke Shu, tapi dihukum mati karena khianat.
+1450|0|3086|0x21CDA|Pembelotan palsu R. Ia juga kalahkan Bi Qiao Wei.
+1450|0|3335|0x24423|Pada kampanye Utara ke-5 R, ia pertahankan Xiang Yang dari pasukan Wu. Dalam sejarah resmi, ia bertugas
+1450|0|4010|0x2A105|R dalam pengepungan Chang An. Namun, lalu
+1450|0|4436|0x2E11C|R. Jenazahnya ditemukan penuh panah. Dalam sejarah resmi, ia taklukkan suku asing dan raih kepercayaan mereka, membantu menstabilkan kerajaan.
+1450|0|5159|0x33F00|R untuk menjaganya aman. Terlalu yakin pada strateginya,
+1450|0|5279|0x35A78|R. Anggotanya pemanah kavaleri terampil.
+1450|0|5461|0x37FAA|R pahlawan seperti Xiang Yu. Kehancuran menyusul bila ia dibiarkan bebas di provinsi."
+1450|0|5661|0x3A98C|R tangis perintah
+1450|0|6132|0x3F4BB|R weds

@@ -13,13 +13,13 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 36,4,11,0x4E4,28,Nothing but child's play...,Cuma mainan anak kecil...,YES,
 36,4,12,0x500,71,As if mere water could stop me! Do you think I'm that easy to destroy!,Masa cuma air bisa menghentikanku! Aku tak mudah dihancurkan!,YES,
 36,4,13,0x547,46,Master Sun Ce! We have come here to help you!,Tuan Sun Ce! Kami datang untuk membantumu!,YES,
-36,4,14,0x575,37,"You traitor, Yuan Shu! You will pay!",Yuan Shu! Pengkhianat! Bayar ini!,YES,
+36,4,14,0x575,37,"You traitor, Yuan Shu! You will pay!",Yuan Shu! Pembelot! Bayar ini!,YES,
 36,4,15,0x59A,78,"I, Liu Bei, descendant of Liu Sheng, King of Zhongshan, will end your infamy!","Aku, Liu Bei, keturunan Raja Zhongshan Liu Sheng, akan akhiri kejahatanmu!",YES,
 36,4,16,0x5E8,88,"What was that?! You say that every bit of our supplies are gone, all put to the torch?!","Apa?! Kau bilang semua perbekalan kita habis, dibakar semua?!",YES,
 36,4,17,0x640,70,Haha... Hmph! I praise Cao Cao's strategy. It was very clever of him.,Haha... Hmph! Aku akui strategi Cao Cao hebat. Cerdik sekali dia.,YES,
 36,4,18,0x686,63,"However, Cao Cao has underestimated the Yuan family fortitude!",Tapi Cao Cao meremehkan kegigihan keluarga Yuan!,YES,
 36,4,19,0x6C5,14,Look there...,Lihat sana...,YES,
-36,4,20,0x6D3,54,"So... This is what you foresaw? Well done, my cousin!","Jadi... ini ramalanmu? Hebat, sepupuku!",YES,
+36,4,20,0x6D3,54,"So... This is what you foresaw? Well done, my cousin!","Jadi... Ini ramalanmu? Hebat, sepupuku!",YES,
 36,4,21,0x709,76,"Well, with you and I fighting together, this will be an easy battle to win!","Kalau kita bertarung bersama, perang ini mudah dimenangkan!",YES,
 36,4,22,0x755,37,"Well, forgive me then, my fair city!","Maafkan aku, kotaku yang indah!",YES,
 36,4,23,0x77A,106,"This must be done to vanquish the chaos! For that greater purpose, let these flames raze your fair walls.","Ini harus kulakukan untuk mengakhiri kekacauan! Demi tujuan besar, api akan melalap tembok indahmu.",YES,
@@ -29,7 +29,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 36,4,27,0x87A,60,I battle for Justice! The spear of Zhao Yun shows no mercy!,Demi Keadilan aku bertarung! Tombak Zhao Yun takkan ampun!,YES,
 36,4,28,0x8B6,75,You think that just having a lot of boats is going to save you! Take this!,Kau kira banyak kapal saja bisa menyelamatkanmu? Rasakan ini!,YES,
 36,4,29,0x901,71,You don't stand a chance fighting against Wu! Especially on the water!,Kau takkan menang melawan Wu! Apalagi di atas air!,YES,
-36,4,30,0x948,47,"Well, well, well... Look at what we have here.",Nah... lihat siapa yang ada di sini.,YES,
+36,4,30,0x948,47,"Well, well, well... Look at what we have here.",Nah... Lihat siapa yang ada di sini.,YES,
 36,4,31,0x977,95,Are you lost? You didn't really think that you could pass so easily through a road like this? ,Kau tersesat? Kau kira bisa lewat jalan ini semudah itu?,YES,
 36,4,32,0x9D6,82,I work for a greater purpose. It is a purpose that even I will risk my life for. ,Aku berjuang demi tujuan besar. Tujuan yang rela kutukar nyawaku.,YES,
 36,4,33,0xA28,28,Face the wrath of my blade!,Rasakan amukan pedangku!,YES,
@@ -62,14 +62,13 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 36,5,3,0xEAA,12,King of Wei,Raja Wei,YES,
 36,5,4,0xEB6,28,Cao Cao's Lt. Lance General,Jenderal Tombak Cao Cao,YES,
 36,5,5,0xED2,29,"Cao Cao's
-Lieutenant Colonel","Cao Cao
-Letnan Kolonel",YES,Baris kedua judul; newline dipertahankan
+Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,Baris kedua judul; newline dipertahankan
 36,5,6,0xEEF,12,King of Wei,Raja Wei,YES,
 36,5,7,0xEFB,20,Liu Zhang's Officer,Perwira Liu Zhang,YES,
 36,5,8,0xF0F,21,Wu Lt. Tiger General,Jenderal Harimau Wu,YES,
-36,5,9,0xF24,17,Wei East General,Jenderal Timur Wei,NO,
+36,5,9,0xF24,17,Wei East General,jend Timur Wei,YES,
 36,5,10,0xF35,24,Shu 3rd Assault General,Jenderal Serbu ke-3 Shu,YES,
-36,5,11,0xF4D,18,Wei Field General,Jenderal Medan Wei,NO,
+36,5,11,0xF4D,18,Wei Field General,jend Medan Wei,YES,
 36,5,12,0xF5F,12,Wei Emperor,Kaisar Wei,YES,
 36,6,0,0xFA4,11,Zhang Jiao,Zhang Jiao,YES,Nama tetap Inggris
 36,6,1,0xFAF,9,Sun Quan,Sun Quan,YES,Nama tetap Inggris

@@ -1,222 +1,222 @@
-"Entry","Section","Index","OffsetHex","SlotLen","Original","Translation","FitSlot","Notes"
-81,0,0,"0x132C",11,"North Fort","Benteng Utara","NO","65-127"
-81,0,1,"0x1337",11,"North Post","Pos Utara","YES","65-127"
-81,0,2,"0x1342",10,"East Fort","East Fort","YES","65-127"
-81,0,3,"0x134C",19,"Alliance Main Camp","Perkemahan Utama Aliansi","NO","65-127"
-81,0,4,"0x135F",11,"South Fort","South Fort","YES","65-127"
-81,0,5,"0x136A",15,"West Watchpost","Barat Watchpost","NO","65-127"
-81,0,6,"0x1379",20,"Cao Cao's Main Camp","Perkemahan Utama Cao Cao","NO","65-127"
-81,0,7,"0x138D",11,"West Barge","Barge Barat","NO","65-127"
-81,0,8,"0x1398",14,"Central Barge","Barge Tengah","YES","65-127"
-81,0,9,"0x13A6",12,"South Barge","Barge Selatan","NO","65-127"
-81,0,10,"0x9618",12,"00Go to the ","00Go ke","YES","65-127"
-81,0,11,"0x9625",8,"C4altar","C4altar","YES","65-127"
-81,0,12,"0x962D",21,"R and start praying!","R dan mulai berdoa!","YES","65-127"
-81,0,13,"0x9642",9,"00DUMMY!","00DUMMY!","YES","65-127"
-81,0,14,"0x964B",14,"00Head to the ","00Head to the","YES","65-127"
-81,0,15,"0x965A",8,"C4Altar","C4Altar","YES","65-127"
-81,0,16,"0x9662",38,"R and protect it against all threats!","R dan melindunginya dari ancaman!","YES","65-127"
-81,0,17,"0x9688",15,"00Hurry to the ","00Cepat ke","YES","65-127"
-81,0,18,"0x9698",8,"C4altar","C4altar","YES","65-127"
-81,0,19,"0x96A0",21,"R and start praying!","R dan mulai berdoa!","YES","65-127"
-81,0,20,"0x96B8",12,"C1Huang Gai","C1Huang Gai","YES","65-127"
-81,0,21,"0x96C4",18,"R is on the move!","R sedang bergerak!","NO","65-127"
-81,0,22,"0x96D9",12,"C1Huang Gai","C1Huang Gai","YES","65-127"
-81,0,23,"0x96E5",19,"R has been halted!","R dihentikan!","YES","65-127"
-81,0,24,"0x96F8",14,"00Stop at the ","00Berhenti di","YES","65-127"
-81,0,25,"0x9707",8,"C4altar","C4altar","YES","65-127"
-81,0,26,"0x970F",39,"R and wait for the southeastern winds!","R dan menunggu angin tenggara!","YES","65-127"
-81,0,27,"0x9739",14,"C1Zhuge Liang","C1Zhuge Liang","YES","65-127"
-81,0,28,"0x9747",23,"R has started praying!","R mulai berdoa!","YES","65-127"
-81,0,29,"0x975E",10,"23More of ","23More of","YES","65-127"
-81,0,30,"0x9769",10,"C2Cao Cao","C2Cao Cao","YES","65-127"
-81,0,31,"0x9773",38,"R's soldiers have come out of hiding!","Prajurit R keluar dari persembunyian!","YES","65-127"
-81,0,32,"0x979C",10,"C2Cao Cao","C2Cao Cao","YES","65-127"
-81,0,33,"0x97A6",43,"R's forces have started moving towards the ","Pasukan R mulai bergerak menuju","YES","65-127"
-81,0,34,"0x97D2",8,"C4altar","C4altar","YES","65-127"
-81,0,35,"0x97E0",14,"C1Zhuge Liang","C1Zhuge Liang","YES","65-127"
-81,0,36,"0x97EE",23,"R has stopped praying!","R berhenti berdoa!","YES","65-127"
-81,0,37,"0x9808",19,"C2Cao Cao's Forces","C2Pasukan C2Cao Cao","NO","65-127"
-81,0,38,"0x981B",23,"R have infiltrated the ","R menyusup","YES","65-127"
-81,0,39,"0x9833",8,"C4altar","C4altar","YES","65-127"
-81,0,40,"0x983B",34,"R! The prayer has been abandoned!","R! Doa ditinggalkan!","YES","65-127"
-81,0,41,"0x985D",12,"00Eliminate ","00Ribu","YES","65-127"
-81,0,42,"0x986A",19,"C2Cao Cao's Forces","C2Pasukan C2Cao Cao","NO","65-127"
-81,0,43,"0x987D",11,"R from the ","R dari","YES","65-127"
-81,0,44,"0x9889",8,"C4altar","C4altar","YES","65-127"
-81,0,45,"0x9897",14,"C1Zhuge Liang","C1Zhuge Liang","YES","65-127"
-81,0,46,"0x98A5",26,"R has resumed his prayer!","R melanjutkan doanya!","YES","65-127"
-81,0,47,"0x98BF",26,"00The prayer has resumed!","00Ribu Doa kembali!","YES","65-127"
-81,0,48,"0x98D9",16,"00Return to the ","00Kembali ke","YES","65-127"
-81,0,49,"0x98EA",8,"C4altar","C4altar","YES","65-127"
-81,0,50,"0x98F2",39,"R and wait for the southeastern winds!","R dan menunggu angin tenggara!","YES","65-127"
-81,0,51,"0x9919",45,"23It is too late for the southeastern winds!","23lt sudah terlambat untuk angin tenggara!","YES","65-127"
-81,0,52,"0x9946",25,"23The prayer has failed!","23Doa gagal!","YES","65-127"
-81,0,53,"0x995F",63,"11The prayer succeeded! Strong southeastern winds are blowing!","11 Doa berhasil! Angin kencang bertiup!","YES","65-127"
-81,0,54,"0x999E",14,"00Head to the ","00Head to the","YES","65-127"
-81,0,55,"0x99AD",8,"C4docks","C4docks","YES","65-127"
-81,0,56,"0x99B5",17,"R and launch the ","R dan luncurkan","YES","65-127"
-81,0,57,"0x99C7",13,"C4fire ships","Kapal C4Fire","YES","65-127"
-81,0,58,"0x99DA",12,"C1Huang Gai","C1Huang Gai","YES","65-127"
-81,0,59,"0x99E6",32,"R has resumed moving toward the ","R melanjutkan bergerak menuju","YES","65-127"
-81,0,60,"0x9A07",13,"C4fire ships","Kapal C4Fire","YES","65-127"
-81,0,61,"0x9A17",9,"00Assist ","00Assist","YES","65-127"
-81,0,62,"0x9A21",12,"C1Huang Gai","C1Huang Gai","YES","65-127"
-81,0,63,"0x9A2D",22,"R and lead him to the ","R dan membawanya ke","YES","65-127"
-81,0,64,"0x9A44",13,"C4fire ships","Kapal C4Fire","YES","65-127"
-81,0,65,"0x9A57",14,"C1Zhuge Liang","C1Zhuge Liang","YES","65-127"
-81,0,66,"0x9A65",17,"R has withdrawn!","R mundur!","YES","65-127"
-81,0,67,"0x9A79",19,"C2Cao Cao's Forces","C2Pasukan C2Cao Cao","NO","65-127"
-81,0,68,"0x9A8C",19,"R have spotted the ","R melihat","YES","65-127"
-81,0,69,"0x9AA0",13,"C4fire ships","Kapal C4Fire","YES","65-127"
-81,0,70,"0x9AB0",12,"00Reach the ","00Mencapai","YES","65-127"
-81,0,71,"0x9ABD",8,"C4docks","C4docks","YES","65-127"
-81,0,72,"0x9AC5",46,"R before the messenger reports your position!","R sebelum utusan melaporkan posisi Anda!","YES","65-127"
-81,0,73,"0x9AF3",7,"00Lead ","00Lead","YES","65-127"
-81,0,74,"0x9AFB",12,"C1Huang Gai","C1Huang Gai","YES","65-127"
-81,0,75,"0x9B07",9,"R to the ","R ke","YES","65-127"
-81,0,76,"0x9B11",13,"C4fire ships","Kapal C4Fire","YES","65-127"
-81,0,77,"0x9B1E",35,"R before the message gets through!","R sebelum pesan lewat!","YES","65-127"
-81,0,78,"0x9B44",19,"C2Cao Cao's Forces","C2Pasukan C2Cao Cao","NO","65-127"
-81,0,79,"0x9B57",35,"R have learned of the fire attack!","R belajar dari serangan api!","YES","65-127"
-81,0,80,"0x9B7D",19,"C2Cao Cao's Forces","C2Pasukan C2Cao Cao","NO","65-127"
-81,0,81,"0x9B90",17,"R know about the ","R tahu tentang","YES","65-127"
-81,0,82,"0x9BA2",13,"C4fire ships","Kapal C4Fire","YES","65-127"
-81,0,83,"0x9BB2",6,"23The ","23The","YES","65-127"
-81,0,84,"0x9BB9",16,"C1Allied Forces","C1Pasukan Sekutu","NO","65-127"
-81,0,85,"0x9BC9",34,"R have abandoned the fire attack!","R meninggalkan serangan api!","YES","65-127"
-81,0,86,"0x9BEE",12,"C1Huang Gai","C1Huang Gai","YES","65-127"
-81,0,87,"0x9BFA",21,"R has arrived at the ","R tiba di","YES","65-127"
-81,0,88,"0x9C10",8,"C4docks","C4docks","YES","65-127"
-81,0,89,"0x9C18",7,"R! The ","R! The","YES","65-127"
-81,0,90,"0x9C20",13,"C4Fire Ships","C4Kapal C4Fire","NO","65-127"
-81,0,91,"0x9C2D",22,"R have been launched!","R diluncurkan!","YES","65-127"
-81,0,92,"0x9C46",10,"C2Cao Cao","C2Cao Cao","YES","65-127"
-81,0,93,"0x9C50",21,"R's fleet is ablaze!","Armada R terbakar!","YES","65-127"
-81,0,94,"0x9C65",59,"11The fire is spreading, fanned by the southeastern winds!","11 Api menyebar, mengipasi oleh angin tenggara!","YES","65-127"
-81,0,95,"0x9CA3",19,"C2Cao Cao's Forces","C2Pasukan C2Cao Cao","NO","65-127"
-81,0,96,"0x9CB6",43,"R have suffered heavy losses in the blaze!","R alami kerugian besar dalam kobaran api!","YES","65-127"
-81,0,97,"0x9CE1",6,"11The ","11The","YES","65-127"
-81,0,98,"0x9CE8",16,"C1Allied Forces","C1Pasukan Sekutu","NO","65-127"
-81,0,99,"0x9CF8",35,"R have launched an all-out attack!","R melancarkan serangan habis-habisan!","NO","65-127"
-81,0,100,"0x9D1E",11,"C2Zhang He","C2Zhang He","YES","65-127"
-81,0,101,"0x9D29",15,"R is inspired!","R terinspirasi!","NO","65-127"
-81,0,102,"0x9D3B",12,"C1Huang Gai","C1Huang Gai","YES","65-127"
-81,0,103,"0x9D47",14,"R has landed!","R mendarat!","YES","65-127"
-81,0,104,"0x9D58",19,"C2Cao Cao's Forces","C2Pasukan C2Cao Cao","NO","65-127"
-81,0,105,"0x9D6B",40,"R have put out the fire in their fleet!","R memadamkan api di armada mereka!","YES","65-127"
-81,0,106,"0x9D93",42,"00The fire attack has proven ineffective!","00Serangan kebakaran terbukti tak efektif!","NO","65-127"
-81,0,107,"0x9DC0",19,"C2Cao Cao's Forces","C2Pasukan C2Cao Cao","NO","65-127"
-81,0,108,"0x9DD3",52,"R have abandoned the main camp and are on the move!","R meninggalkan kamp utama dan bergerak!","YES","65-127"
-81,0,109,"0x9E07",49,"00It appears they are planning to flee via ship!","00lt tampaknya mereka berencana melarikan diri melalui kapal!","NO","65-127"
-81,0,110,"0x9E3B",10,"C2Cao Cao","C2Cao Cao","YES","65-127"
-81,0,111,"0x9E45",24,"R has boarded the ship!","R naik kapal!","YES","65-127"
-81,0,112,"0x9E60",9,"C2Xu Zhu","C2Zhu C2Xu","NO","65-127"
-81,0,113,"0x9E69",24,"R has boarded the ship!","R naik kapal!","YES","65-127"
-81,0,114,"0x9E84",9,"C2Xu Shu","C2Xu Shu","YES","65-127"
-81,0,115,"0x9E8D",24,"R has boarded the ship!","R naik kapal!","YES","65-127"
-81,0,116,"0x9EA8",10,"C2Lu Qian","C2Lu Qian","YES","65-127"
-81,0,117,"0x9EB2",24,"R has boarded the ship!","R naik kapal!","YES","65-127"
-81,0,118,"0x9ECD",9,"C2Jia Xu","C2Jia Xu","YES","65-127"
-81,0,119,"0x9ED6",24,"R has boarded the ship!","R naik kapal!","YES","65-127"
-81,0,120,"0x9EF1",9,"C2Xun Yu","C2Xun Yu","YES","65-127"
-81,0,121,"0x9EFA",24,"R has boarded the ship!","R naik kapal!","YES","65-127"
-81,0,122,"0x9F15",10,"C2Jia Kui","C2Jia Kui","YES","65-127"
-81,0,123,"0x9F1F",24,"R has boarded the ship!","R naik kapal!","YES","65-127"
-81,0,124,"0x9F3A",10,"C2Xun You","C2Kau.","YES","65-127"
-81,0,125,"0x9F44",24,"R has boarded the ship!","R naik kapal!","YES","65-127"
-81,0,126,"0x9F5F",11,"C2Yang Xiu","C2Xiu","YES","65-127"
-81,0,127,"0x9F6A",24,"R has boarded the ship!","R naik kapal!","YES","65-127"
-81,0,128,"0x9F85",12,"C2Man Chong","C2Man Chong","YES","65-127"
-81,0,129,"0x9F91",24,"R has boarded the ship!","R naik kapal!","YES","65-127"
-81,0,130,"0x9FAC",11,"C2Chen Qun","C2Chen Qun","YES","65-127"
-81,0,131,"0x9FB7",24,"R has boarded the ship!","R naik kapal!","YES","65-127"
-81,0,132,"0x9FD2",19,"C2Cao Cao's Forces","C2Pasukan C2Cao Cao","NO","65-127"
-81,0,133,"0x9FE5",40,"R have set sail for the opposite shore!","R berlayar menuju pantai berlawanan!","YES","65-127"
-81,0,134,"0xA010",19,"C2Cao Cao's Forces","C2Pasukan C2Cao Cao","NO","65-127"
-81,0,135,"0xA023",35,"R have reached the opposite shore!","R mencapai pantai berlawanan!","YES","65-127"
-81,0,136,"0xA049",19,"C2Cao Cao's Forces","C2Pasukan C2Cao Cao","NO","65-127"
-81,0,137,"0xA05C",38,"R have launched a full-scale assault!","R meluncurkan serangan skala penuh!","YES","65-127"
-81,0,138,"0xA140",31,"We must drive off Wei's boats! ","Kita harus pergi dari kapal Wei!","NO","65-127"
-81,0,139,"0xA160",10,"C1Zhou Yu","C1Zhou Yu","YES","65-127"
-81,0,140,"0xA16A",45,"R! I leave command of the army to you!@03279","Aku serahkan komando tentara padamu!","YES","65-127"
-81,0,141,"0xA197",11,"We'll make ","Kami membuat","NO","65-127"
-81,0,142,"0xA1A3",10,"C2Cao Cao","C2Cao Cao","YES","65-127"
-81,0,143,"0xA1AD",27,"R regret ever coming here! ","R menyesal pernah datang ke sini!","NO","65-127"
-81,0,144,"0xA1C9",10,"C1Zhou Yu","C1Zhou Yu","YES","65-127"
-81,0,145,"0xA1D3",35,"R! Tell us what the plan is!@03280","R! Beritahu kami apa rencananya!","YES","65-127"
-81,0,146,"0xA1F6",5,"Lord ","Tuhan","NO","65-127"
-81,0,147,"0xA1FC",10,"C1Zhou Yu","C1Zhou Yu","YES","65-127"
-81,0,148,"0xA206",43,"R is doing his best! I have to, too!@03281","R buat terbaik! Aku harus juga!","YES","65-127"
-81,0,149,"0xA231",76,"I failed without carrying out my plan. Never have I known such shame!@03282","Aku gagal tanpa melaksanakan rencanaku. Tak pernah aku tahu malu seperti itu! @ 0382","NO","65-127"
-81,0,150,"0xA27D",86,"The plan will fail if I flee now. The fate of this battle is now in your hands.@03283","Rencananya gagal jika aku melarikan diri sekarang. Nasib tempur ini sekarang di tangan Anda. @ 03283","NO","65-127"
-81,0,151,"0xA2D3",83,"Ughh! I have failed! Forgive me, but we are no longer able to send the boat!@03284","Ughh! Aku gagal! Maafkan aku, tapi kami tak lagi dapat kirim perahu! @ 03284","YES","65-127"
-81,0,152,"0xA326",97,"The boats will move when they hear this gong. And then our path to the enemy will be open!@03285","Perahu bergerak ketika mereka mendengar gong ini. Dan lalu jalan kita ke musuh terbuka! @ 03285","YES","65-127"
-81,0,153,"0xA387",102,"However, the enemy will also be able to attack us. You must be careful when you move the boats.@03286","Namun, musuh akan dapat serang kita. Anda harus berhati-hati ketika Anda memindahkan perahu. @ 03286","YES","65-127"
-81,0,154,"0xA3ED",66,"It is almost time. I shall begin preparations at the altar.@03287","Sudah hampir waktunya. Aku akan mulai persiapan di altar. @ 03287","YES","65-127"
-81,0,155,"0xA42F",75,"I cannot concentrate on this prayer with these enemies here with me.@03288","Saya tak bisa berkonsentrasi pada doa ini musuh-musuh ini di sini saya. @ 03288","NO","65-127"
-81,0,156,"0xA47A",94,"It can't be helped. Anyone who is free, go to the altar and push back the forces there!@03289","Hal ini tak dapat membantu. Siapapun bebas, pergi ke altar dan dorong pasukan ke sana! @ 03289","NO","65-127"
-81,0,157,"0xA4D8",107,"The time has come and the land has been prepared! And now I will start the prayer to call the winds!@03290","Waktunya tiba dan tanah disiapkan! Dan sekarang aku akan mulai doa untuk memanggil angin! @ 03290","YES","65-127"
-81,0,158,"0xA543",32,"Then we shall prepare the fire! ","Kemudian kita mempersiapkan api!","NO","65-127"
-81,0,159,"0xA564",12,"C1Huang Gai","C1Huang Gai","YES","65-127"
-81,0,160,"0xA570",29,"R! Head for the boats!@03291","R!","YES","65-127"
-81,0,161,"0xA58D",77,"We have allowed the proper time to pass. I cannot call forth the wind!@03292","Kami izin waktu tepat untuk lulus. Aku tak bisa memanggil angin! @ 03292","YES","65-127"
-81,0,162,"0xA5DB",12,"C1Huang Gai","C1Huang Gai","YES","65-127"
-81,0,163,"0xA5E7",86,"R! Wait there for a time! You must move when the wind blows from the southeast!@03293","Tunggu sebentar! Anda harus bergerak ketika angin bertiup dari tenggara! @ 03293","YES","65-127"
-81,0,164,"0xA63D",59,"The wait is over. May this wind carry us to victory!@03294","Menunggu sudah berakhir. Semoga angin ini membawa kita ke kemenangan! @ 03294","NO","65-127"
-81,0,165,"0xA678",73,"He really has called forth the wind. No, I mustn't think about that now! ","Dia benar-benar memanggil angin. Tidak, aku tak harus berpikir tentang sekarang!","NO","65-127"
-81,0,166,"0xA6C2",12,"C1Huang Gai","C1Huang Gai","YES","65-127"
-81,0,167,"0xA6CE",9,"R!@03295","R! @ 03295","NO","65-127"
-81,0,168,"0xA6D7",64,"I'm going now! This will be the greatest feat of my life!@03296","Aku pergi sekarang! Ini jadi prestasi terbesar hidupku! @ 03296","YES","65-127"
-81,0,169,"0xA717",78,"This is all that I can do. The rest I will leave in your capable hands!@03297","Hanya ini bisa kulakukan. Sisanya saya meninggalkan di tangan Anda mampu! @ 03297","NO","65-127"
-81,0,170,"0xA765",97,"It is too dangerous to stay here any longer! Abandon the main camp! Pull back and regroup!@03298","Terlalu berbahaya tinggal di sini lebih lama lagi! Tinggalkan kamp utama! Mundur dan berkumpul kembali!","NO","65-127"
-81,0,171,"0xA7C6",65,"The Commander is in trouble! I'll be right there! Hold on!@03299","Komandan dalam masalah! Aku segera ke sana! Tunggu! @ 03299","YES","65-127"
-81,0,172,"0xA807",89,"Flames have no hold on me! Let them burn, higher, hotter! Let them burn the enemy!@03300","Flames tak memiliki pegangan pada saya! Biarkan mereka terbakar, lebih tinggi, lebih panas! Biarkan mereka membakar musuh!","NO","65-127"
-81,0,173,"0xA861",10,"C2Cao Cao","C2Cao Cao","YES","65-127"
-81,0,174,"0xA86B",76,"R's forces have pulled back! Raise the call for victory! We have won!@03301","Pasukan R mundur! Angkat panggilan untuk kemenangan! Kita menang!","YES","65-127"
-81,0,175,"0xA8B8",10,"C2Cao Cao","C2Cao Cao","YES","65-127"
-81,0,176,"0xA8C2",66,"R is dead! We have won the battle! The land is almost ours!@03302","R sudah mati! Kami memenangkan tempur! Tanah ini hampir jadi milik kita!","NO","65-127"
-81,0,177,"0xA904",68,"You didn't think we'd let you go that easy, did you? Now die!@03210","Kau tak berpikir kami membiarkanmu pergi semudah itu, kan? Sekarang mati! @ 03210","NO","65-127"
-81,0,178,"0xA948",94,"My lord! A strange boat has been sighted on the Sun side of the river. It reeks of oil.@03317","Tuanku! Sebuah perahu aneh terlihat di sisi matahari sungai. Ini berbau minyak. @ 03317","YES","65-127"
-81,0,179,"0xA9A6",11,"Up against ","Melawan","YES","65-127"
-81,0,180,"0xA9B2",10,"C2Cao Cao","C2Cao Cao","YES","65-127"
-81,0,181,"0xA9BC",82,"R, huh? This should be a quite a fight! Try to keep up, will ya, Ling Tong?@03775","R, huh? Ini harus jadi pertarungan cukup! Cobalah mengikuti, ya, Ling Tong? @ 03775","NO","65-127"
-81,0,182,"0xAA0E",70,"There he goes again... Why do I always get stuck with this guy?@03776","Itu dia lagi... Mengapa saya selalu terjebak orang ini? @ 03776","YES","65-127"
-81,0,183,"0xAA54",53,"The enemy will surely move to attack the altar. Lady ","Musuh pasti akan bergerak untuk serang altar. Lady","YES","65-127"
-81,0,184,"0xAA8A",11,"C1Yue Ying","C1Yue Ying","YES","65-127"
-81,0,185,"0xAA95",41,"R, may I leave its defense to you?@03777","R, bolehkah aku beri pembelaannya padamu? @ 03777","NO","65-127"
-81,0,186,"0xAABE",114,"I have reached the limits of what I can accomplish on my own. My lady, will you not fight together with me?@03778","Aku mencapai batas dari apa bisa kucapai sendiri. My lady, akan Anda tak berjuang bersama-sama dengan saya?","YES","65-127"
-81,0,187,"0xAB30",5,"Lord ","Tuhan","NO","65-127"
-81,0,188,"0xAB36",14,"C1Zhuge Liang","C1Zhuge Liang","YES","65-127"
-81,0,189,"0xAB44",96,"R, I am moved by your words. Yes, I would be delighted to fight alongside you to victory!@03779","R, aku tersentuh oleh kata-katamu. Ya, saya senang berjuang bersama Anda kemenangan! @ 03779","YES","65-127"
-81,0,190,"0xABA4",42,"The success of this plan hinges on Master ","Keberhasilan rencana ini bergantung pada Guru","NO","65-127"
-81,0,191,"0xABCF",12,"C1Huang Gai","C1Huang Gai","YES","65-127"
-81,0,192,"0xABDB",13,"R's success. ","Sukses.","YES","65-127"
-81,0,193,"0xABE9",12,"C1Ling Tong","C1Ling Tong","YES","65-127"
-81,0,194,"0xABF5",48,"R! Ensure his safe arrival at the target!@03780","Pastikan dia tiba di target!","YES","65-127"
-81,0,195,"0xAC25",118,"With this victory, this chaotic world is set to welcome a new peace. My lord's path has been bathed in light...@03782","Dengan kemenangan ini, dunia kacau ini diatur menyambut perdamaian baru. Jalan tuanku dimandikan cahaya... @ 03782","YES","65-127"
-81,0,196,"0xAC9B",95,"Indeed... It also seems that this battle has blessed my path in life with light as well.@03781","Memang... Tampaknya tempur ini memberkati jalanku dalam hidup dengan cahaya juga.","YES","65-127"
-81,0,197,"0xACFA",22,"I'll fight you!@04134","Aku akan melawanmu!","YES","65-127"
-81,0,198,"0xAD10",17,"Pitiful...@04135","Menyedihkan... @ 04135","NO","65-127"
-81,0,199,"0xAD21",110,"So Wu have resorted to using magic, have they? There must be someone there casting the spell. Find him!@03307","Jadi Wu pakai sihir, bukan? Harus ada seseorang di sana casting mantra. Cari dia!","YES","65-127"
-81,0,200,"0xAD8F",76,"The time is now! This is our chance to finish off the enemy for good!@00178","Waktunya sekarang! Ini kesempatan kita untuk menghabisi musuh selamanya!","YES","65-127"
-81,0,201,"0xADDB",82,"Prepare to march! Everybody, show the enemy the strength of the Sun family!@00863","Bersiaplah berbaris! Semua orang, tunjuk musuh kekuatan keluarga Sun! @ 00863","YES","65-127"
-81,0,202,"0xAE2D",86,"It is time to put an end to this battle! Everybody, charge the enemy main camp!@00883","Saatnya akhiri tempur ini! Semua orang, biaya kamp utama musuh!","YES","65-127"
-81,0,203,"0xAE83",69,"Ready your blades, men! I want the enemy main camp by sundown!@00133","Siapkan pisau kalian! Aku ingin kamp utama musuh saat matahari terbenam!","NO","65-127"
-81,0,204,"0xAEC8",72,"We don't have time to rest! We have more enemies we need to beat!@00773","Kita tak punya waktu beristirahat! Kita punya lebih banyak musuh harus kita kalahkan!","NO","65-127"
-81,0,205,"0xAF9C",7,"Defeat ","Kalah","YES","65-127"
-81,0,206,"0xAFA4",5,"C2%s","C2%s","YES","65-127"
-81,0,207,"0xAFAD",5,"C1%s","C1%s","YES","65-127"
-81,0,208,"0xAFB2",13,"R withdraws.","R mundur.","YES","65-127"
-81,0,209,"0xAFC0",5,"C1%s","C1%s","YES","65-127"
-81,0,210,"0xAFC5",39,"R succeeds in burning Cao Cao's ships.","R berhasil membakar kapal Cao Cao.","YES","65-127"
-81,0,211,"0xAFEC",5,"Take ","Ambil","NO","65-127"
-81,0,212,"0xAFF2",5,"C4%s","C4%s","YES","65-127"
-81,0,213,"0xAFF7",6,"R and ","R dan","YES","65-127"
-81,0,214,"0xAFFE",5,"C4%s","C4%s","YES","65-127"
-81,0,215,"0xB003",13,"R in 10 min.","R 10 menit.","YES","65-127"
-81,0,216,"0xB010",29,"None of your units withdraw.","Tak ada unit Anda mundur.","YES","65-127"
-81,0,217,"0xB32C",130,"Victory directly hinges on the success of the fire ships. This attack must succeed at all costs. Enemy troops will advance on the ","Kemenangan bergantung langsung pada keberhasilan kapal api. Serangan ini harus berhasil segala cara. Pasukan musuh akan serang.","YES","65-127"
-81,0,218,"0xB3AF",8,"C4altar","C4altar","YES","65-127"
-81,0,219,"0xB3B7",224,"R, so you must drive them back and complete the ritual. Furthermore, allied assistance is essential to getting your fire ships to the enemy fleet. The enemy will do everything in its power to win. Never let your guard down.","R, jadi Anda harus mendorong mereka kembali dan menyelesaikan ritual. Selain itu, bantuan sekutu penting untuk membawa kapal apimu ke armada musuh. Musuh akan buat apapun untuk menang. Jangan pernah lengah.","YES","65-127"
-81,0,220,"0xB514",6,"Altar","Altar","YES","65-127"
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+81,0,0,0x132C,11,North Fort,Benteng,YES,65-127
+81,0,1,0x1337,11,North Post,Pos Utara,YES,65-127
+81,0,2,0x1342,10,East Fort,East Fort,YES,65-127
+81,0,3,0x134C,19,Alliance Main Camp,Perkemahan Utama,YES,65-127
+81,0,4,0x135F,11,South Fort,South Fort,YES,65-127
+81,0,5,0x136A,15,West Watchpost,Barat,YES,65-127
+81,0,6,0x1379,20,Cao Cao's Main Camp,Perkemahan Utama,YES,65-127
+81,0,7,0x138D,11,West Barge,Barge,YES,65-127
+81,0,8,0x1398,14,Central Barge,Barge Tengah,YES,65-127
+81,0,9,0x13A6,12,South Barge,Barge,YES,65-127
+81,0,10,0x9618,12,00Go to the ,00Go ke,YES,65-127
+81,0,11,0x9625,8,C4altar,C4altar,YES,65-127
+81,0,12,0x962D,21,R and start praying!,R dan mulai berdoa!,YES,65-127
+81,0,13,0x9642,9,00DUMMY!,00DUMMY!,YES,65-127
+81,0,14,0x964B,14,00Head to the ,00Head to the,YES,65-127
+81,0,15,0x965A,8,C4Altar,C4Altar,YES,65-127
+81,0,16,0x9662,38,R and protect it against all threats!,R dan melindunginya dari ancaman!,YES,65-127
+81,0,17,0x9688,15,00Hurry to the ,00Cepat ke,YES,65-127
+81,0,18,0x9698,8,C4altar,C4altar,YES,65-127
+81,0,19,0x96A0,21,R and start praying!,R dan mulai berdoa!,YES,65-127
+81,0,20,0x96B8,12,C1Huang Gai,C1Huang Gai,YES,65-127
+81,0,21,0x96C4,18,R is on the move!,R sedang,YES,65-127
+81,0,22,0x96D9,12,C1Huang Gai,C1Huang Gai,YES,65-127
+81,0,23,0x96E5,19,R has been halted!,R dihentikan!,YES,65-127
+81,0,24,0x96F8,14,00Stop at the ,00Berhenti di,YES,65-127
+81,0,25,0x9707,8,C4altar,C4altar,YES,65-127
+81,0,26,0x970F,39,R and wait for the southeastern winds!,R dan menunggu angin tenggara!,YES,65-127
+81,0,27,0x9739,14,C1Zhuge Liang,C1Zhuge Liang,YES,65-127
+81,0,28,0x9747,23,R has started praying!,R mulai berdoa!,YES,65-127
+81,0,29,0x975E,10,23More of ,23More of,YES,65-127
+81,0,30,0x9769,10,C2Cao Cao,C2Cao Cao,YES,65-127
+81,0,31,0x9773,38,R's soldiers have come out of hiding!,Prajurit R keluar dari persembunyian!,YES,65-127
+81,0,32,0x979C,10,C2Cao Cao,C2Cao Cao,YES,65-127
+81,0,33,0x97A6,43,R's forces have started moving towards the ,Pasukan R mulai bergerak menuju,YES,65-127
+81,0,34,0x97D2,8,C4altar,C4altar,YES,65-127
+81,0,35,0x97E0,14,C1Zhuge Liang,C1Zhuge Liang,YES,65-127
+81,0,36,0x97EE,23,R has stopped praying!,R berhenti berdoa!,YES,65-127
+81,0,37,0x9808,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,65-127
+81,0,38,0x981B,23,R have infiltrated the ,R menyusup,YES,65-127
+81,0,39,0x9833,8,C4altar,C4altar,YES,65-127
+81,0,40,0x983B,34,R! The prayer has been abandoned!,R! Doa ditinggalkan!,YES,65-127
+81,0,41,0x985D,12,00Eliminate ,00Ribu,YES,65-127
+81,0,42,0x986A,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,65-127
+81,0,43,0x987D,11,R from the ,R dari,YES,65-127
+81,0,44,0x9889,8,C4altar,C4altar,YES,65-127
+81,0,45,0x9897,14,C1Zhuge Liang,C1Zhuge Liang,YES,65-127
+81,0,46,0x98A5,26,R has resumed his prayer!,R melanjutkan doanya!,YES,65-127
+81,0,47,0x98BF,26,00The prayer has resumed!,00Ribu Doa kembali!,YES,65-127
+81,0,48,0x98D9,16,00Return to the ,00Kembali ke,YES,65-127
+81,0,49,0x98EA,8,C4altar,C4altar,YES,65-127
+81,0,50,0x98F2,39,R and wait for the southeastern winds!,R dan menunggu angin tenggara!,YES,65-127
+81,0,51,0x9919,45,23It is too late for the southeastern winds!,23lt sudah terlambat untuk angin tenggara!,YES,65-127
+81,0,52,0x9946,25,23The prayer has failed!,23Doa gagal!,YES,65-127
+81,0,53,0x995F,63,11The prayer succeeded! Strong southeastern winds are blowing!,11 Doa berhasil! Angin kencang bertiup!,YES,65-127
+81,0,54,0x999E,14,00Head to the ,00Head to the,YES,65-127
+81,0,55,0x99AD,8,C4docks,C4docks,YES,65-127
+81,0,56,0x99B5,17,R and launch the ,R dan luncurkan,YES,65-127
+81,0,57,0x99C7,13,C4fire ships,Kapal C4Fire,YES,65-127
+81,0,58,0x99DA,12,C1Huang Gai,C1Huang Gai,YES,65-127
+81,0,59,0x99E6,32,R has resumed moving toward the ,R melanjutkan bergerak menuju,YES,65-127
+81,0,60,0x9A07,13,C4fire ships,Kapal C4Fire,YES,65-127
+81,0,61,0x9A17,9,00Assist ,00Assist,YES,65-127
+81,0,62,0x9A21,12,C1Huang Gai,C1Huang Gai,YES,65-127
+81,0,63,0x9A2D,22,R and lead him to the ,R dan membawanya ke,YES,65-127
+81,0,64,0x9A44,13,C4fire ships,Kapal C4Fire,YES,65-127
+81,0,65,0x9A57,14,C1Zhuge Liang,C1Zhuge Liang,YES,65-127
+81,0,66,0x9A65,17,R has withdrawn!,R mundur!,YES,65-127
+81,0,67,0x9A79,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,65-127
+81,0,68,0x9A8C,19,R have spotted the ,R melihat,YES,65-127
+81,0,69,0x9AA0,13,C4fire ships,Kapal C4Fire,YES,65-127
+81,0,70,0x9AB0,12,00Reach the ,00Mencapai,YES,65-127
+81,0,71,0x9ABD,8,C4docks,C4docks,YES,65-127
+81,0,72,0x9AC5,46,R before the messenger reports your position!,R sebelum utusan melaporkan posisi Anda!,YES,65-127
+81,0,73,0x9AF3,7,00Lead ,00Lead,YES,65-127
+81,0,74,0x9AFB,12,C1Huang Gai,C1Huang Gai,YES,65-127
+81,0,75,0x9B07,9,R to the ,R ke,YES,65-127
+81,0,76,0x9B11,13,C4fire ships,Kapal C4Fire,YES,65-127
+81,0,77,0x9B1E,35,R before the message gets through!,R sebelum pesan lewat!,YES,65-127
+81,0,78,0x9B44,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,65-127
+81,0,79,0x9B57,35,R have learned of the fire attack!,R belajar dari serangan api!,YES,65-127
+81,0,80,0x9B7D,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,65-127
+81,0,81,0x9B90,17,R know about the ,R tahu tentang,YES,65-127
+81,0,82,0x9BA2,13,C4fire ships,Kapal C4Fire,YES,65-127
+81,0,83,0x9BB2,6,23The ,23The,YES,65-127
+81,0,84,0x9BB9,16,C1Allied Forces,C1Sekutu,YES,65-127
+81,0,85,0x9BC9,34,R have abandoned the fire attack!,R meninggalkan serangan api!,YES,65-127
+81,0,86,0x9BEE,12,C1Huang Gai,C1Huang Gai,YES,65-127
+81,0,87,0x9BFA,21,R has arrived at the ,R tiba di,YES,65-127
+81,0,88,0x9C10,8,C4docks,C4docks,YES,65-127
+81,0,89,0x9C18,7,R! The ,R! The,YES,65-127
+81,0,90,0x9C20,13,C4Fire Ships,C4Kapal Api,YES,65-127
+81,0,91,0x9C2D,22,R have been launched!,R diluncurkan!,YES,65-127
+81,0,92,0x9C46,10,C2Cao Cao,C2Cao Cao,YES,65-127
+81,0,93,0x9C50,21,R's fleet is ablaze!,Armada R terbakar!,YES,65-127
+81,0,94,0x9C65,59,"11The fire is spreading, fanned by the southeastern winds!","11 Api menyebar, mengipasi oleh angin tenggara!",YES,65-127
+81,0,95,0x9CA3,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,65-127
+81,0,96,0x9CB6,43,R have suffered heavy losses in the blaze!,R alami kerugian besar dalam kobaran api!,YES,65-127
+81,0,97,0x9CE1,6,11The ,11The,YES,65-127
+81,0,98,0x9CE8,16,C1Allied Forces,C1Sekutu,YES,65-127
+81,0,99,0x9CF8,35,R have launched an all-out attack!,R melancarkan serangan,YES,65-127
+81,0,100,0x9D1E,11,C2Zhang He,C2Zhang He,YES,65-127
+81,0,101,0x9D29,15,R is inspired!,R,YES,65-127
+81,0,102,0x9D3B,12,C1Huang Gai,C1Huang Gai,YES,65-127
+81,0,103,0x9D47,14,R has landed!,R mendarat!,YES,65-127
+81,0,104,0x9D58,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,65-127
+81,0,105,0x9D6B,40,R have put out the fire in their fleet!,R memadamkan api di armada mereka!,YES,65-127
+81,0,106,0x9D93,42,00The fire attack has proven ineffective!,00Serangan kebakaran terbukti tak,YES,65-127
+81,0,107,0x9DC0,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,65-127
+81,0,108,0x9DD3,52,R have abandoned the main camp and are on the move!,R meninggalkan kamp utama dan bergerak!,YES,65-127
+81,0,109,0x9E07,49,00It appears they are planning to flee via ship!,00lt mereka berencana kabur melalui kapal!,YES,65-127
+81,0,110,0x9E3B,10,C2Cao Cao,C2Cao Cao,YES,65-127
+81,0,111,0x9E45,24,R has boarded the ship!,R naik kapal!,YES,65-127
+81,0,112,0x9E60,9,C2Xu Zhu,C2Xu Zhu,YES,65-127
+81,0,113,0x9E69,24,R has boarded the ship!,R naik kapal!,YES,65-127
+81,0,114,0x9E84,9,C2Xu Shu,C2Xu Shu,YES,65-127
+81,0,115,0x9E8D,24,R has boarded the ship!,R naik kapal!,YES,65-127
+81,0,116,0x9EA8,10,C2Lu Qian,C2Lu Qian,YES,65-127
+81,0,117,0x9EB2,24,R has boarded the ship!,R naik kapal!,YES,65-127
+81,0,118,0x9ECD,9,C2Jia Xu,C2Jia Xu,YES,65-127
+81,0,119,0x9ED6,24,R has boarded the ship!,R naik kapal!,YES,65-127
+81,0,120,0x9EF1,9,C2Xun Yu,C2Xun Yu,YES,65-127
+81,0,121,0x9EFA,24,R has boarded the ship!,R naik kapal!,YES,65-127
+81,0,122,0x9F15,10,C2Jia Kui,C2Jia Kui,YES,65-127
+81,0,123,0x9F1F,24,R has boarded the ship!,R naik kapal!,YES,65-127
+81,0,124,0x9F3A,10,C2Xun You,C2Kau.,YES,65-127
+81,0,125,0x9F44,24,R has boarded the ship!,R naik kapal!,YES,65-127
+81,0,126,0x9F5F,11,C2Yang Xiu,C2Xiu,YES,65-127
+81,0,127,0x9F6A,24,R has boarded the ship!,R naik kapal!,YES,65-127
+81,0,128,0x9F85,12,C2Man Chong,C2Man Chong,YES,65-127
+81,0,129,0x9F91,24,R has boarded the ship!,R naik kapal!,YES,65-127
+81,0,130,0x9FAC,11,C2Chen Qun,C2Chen Qun,YES,65-127
+81,0,131,0x9FB7,24,R has boarded the ship!,R naik kapal!,YES,65-127
+81,0,132,0x9FD2,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,65-127
+81,0,133,0x9FE5,40,R have set sail for the opposite shore!,R berlayar menuju pantai berlawanan!,YES,65-127
+81,0,134,0xA010,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,65-127
+81,0,135,0xA023,35,R have reached the opposite shore!,R mencapai pantai berlawanan!,YES,65-127
+81,0,136,0xA049,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,65-127
+81,0,137,0xA05C,38,R have launched a full-scale assault!,R meluncurkan serangan skala penuh!,YES,65-127
+81,0,138,0xA140,31,We must drive off Wei's boats! ,Kita harus pergi kapal Wei!,YES,65-127
+81,0,139,0xA160,10,C1Zhou Yu,C1Zhou Yu,YES,65-127
+81,0,140,0xA16A,45,R! I leave command of the army to you!@03279,R! Komando pasukan kuserahkan padamu@03279,YES,65-127
+81,0,141,0xA197,11,We'll make ,Kami,YES,65-127
+81,0,142,0xA1A3,10,C2Cao Cao,C2Cao Cao,YES,65-127
+81,0,143,0xA1AD,27,R regret ever coming here! ,R menyesal pernah datang,YES,65-127
+81,0,144,0xA1C9,10,C1Zhou Yu,C1Zhou Yu,YES,65-127
+81,0,145,0xA1D3,35,R! Tell us what the plan is!@03280,R! Katakan apa rencananya!@03280,YES,65-127
+81,0,146,0xA1F6,5,Lord ,Tuha,YES,65-127
+81,0,147,0xA1FC,10,C1Zhou Yu,C1Zhou Yu,YES,65-127
+81,0,148,0xA206,43,"R is doing his best! I have to, too!@03281",R beri yang terbaik! Aku pun harus!@03281,YES,65-127
+81,0,149,0xA231,76,I failed without carrying out my plan. Never have I known such shame!@03282,Aku gagal melaksanakan rencanaku. Tak pernah aku malu begini!@03282,YES,65-127
+81,0,150,0xA27D,86,The plan will fail if I flee now. The fate of this battle is now in your hands.@03283,Rencananya gagal bila aku kabur sekarang. Nasib tempur ini ada di tanganmu.@03283,YES,65-127
+81,0,151,0xA2D3,83,"Ughh! I have failed! Forgive me, but we are no longer able to send the boat!@03284","Ughh! Aku gagal! Maafkan aku, kami tak bisa lagi mengirim perahu!@03284",YES,65-127
+81,0,152,0xA326,97,The boats will move when they hear this gong. And then our path to the enemy will be open!@03285,Perahu akan bergerak saat mendengar gong ini. Lalu jalan kita ke musuh akan terbuka!@03285,YES,65-127
+81,0,153,0xA387,102,"However, the enemy will also be able to attack us. You must be careful when you move the boats.@03286",Namun musuh juga bisa menyerang kita. Kau harus berhati-hati saat memindahkan perahu.@03286,YES,65-127
+81,0,154,0xA3ED,66,It is almost time. I shall begin preparations at the altar.@03287,Waktunya hampir tiba. Aku akan mulai persiapan di altar.@03287,YES,65-127
+81,0,155,0xA42F,75,I cannot concentrate on this prayer with these enemies here with me.@03288,Aku tak bisa berkonsentrasi pada doa ini dengan musuh di sekitarku.@03288,YES,65-127
+81,0,156,0xA47A,94,"It can't be helped. Anyone who is free, go to the altar and push back the forces there!@03289","Tak ada jalan lain. Siapa pun yang bebas, pergi ke altar dan tolak pasukan di sana!@03289",YES,65-127
+81,0,157,0xA4D8,107,The time has come and the land has been prepared! And now I will start the prayer to call the winds!@03290,Waktunya tiba dan tempatnya sudah disiapkan! Kini aku akan mulai doa pemanggil angin!@03290,YES,65-127
+81,0,158,0xA543,32,Then we shall prepare the fire! ,Kemudian kita mempersiapkan,YES,65-127
+81,0,159,0xA564,12,C1Huang Gai,C1Huang Gai,YES,65-127
+81,0,160,0xA570,29,R! Head for the boats!@03291,R! Menuju perahu!@03291,YES,65-127
+81,0,161,0xA58D,77,We have allowed the proper time to pass. I cannot call forth the wind!@03292,Kita biarkan waktu yang tepat lewat. Aku tak bisa panggil angin!@03292,YES,65-127
+81,0,162,0xA5DB,12,C1Huang Gai,C1Huang Gai,YES,65-127
+81,0,163,0xA5E7,86,R! Wait there for a time! You must move when the wind blows from the southeast!@03293,R! Tunggu di sana! Bergeraklah saat angin bertiup dari tenggara!@03293,YES,65-127
+81,0,164,0xA63D,59,The wait is over. May this wind carry us to victory!@03294,Penantian usai. Semoga angin ini membawa kemenangan!@03294,YES,65-127
+81,0,165,0xA678,73,"He really has called forth the wind. No, I mustn't think about that now! ","Dia memanggil angin. tak, aku tak harus berpikir tentang sekarang!",YES,65-127
+81,0,166,0xA6C2,12,C1Huang Gai,C1Huang Gai,YES,65-127
+81,0,167,0xA6CE,9,R!@03295,R!@03295,YES,65-127
+81,0,168,0xA6D7,64,I'm going now! This will be the greatest feat of my life!@03296,Aku pergi! Ini akan jadi prestasi terbesar hidupku!@03296,YES,65-127
+81,0,169,0xA717,78,This is all that I can do. The rest I will leave in your capable hands!@03297,Ini yang bisa kulakukan. Sisanya kuserahkan padamu!@03297,YES,65-127
+81,0,170,0xA765,97,It is too dangerous to stay here any longer! Abandon the main camp! Pull back and regroup!@03298,Terlalu berbahaya tinggal lebih lama! Tinggalkan kemah utama! Mundur dan berkumpul lagi!@03298,YES,65-127
+81,0,171,0xA7C6,65,The Commander is in trouble! I'll be right there! Hold on!@03299,Panglima dalam bahaya! Aku segera ke sana! Bertahanlah!@03299,YES,65-127
+81,0,172,0xA807,89,"Flames have no hold on me! Let them burn, higher, hotter! Let them burn the enemy!@03300","Api tak bisa menguasai aku! Biarkan ia membakar tinggi, panas! @03300",YES,65-127
+81,0,173,0xA861,10,C2Cao Cao,C2Cao Cao,YES,65-127
+81,0,174,0xA86B,76,R's forces have pulled back! Raise the call for victory! We have won!@03301,Pasukan R sudah mundur! Serukan kemenangan! Kita menang!@03301,YES,65-127
+81,0,175,0xA8B8,10,C2Cao Cao,C2Cao Cao,YES,65-127
+81,0,176,0xA8C2,66,R is dead! We have won the battle! The land is almost ours!@03302,R tewas! Kita menang tempur ini! Negeri hampir milik kita!@03302,YES,65-127
+81,0,177,0xA904,68,"You didn't think we'd let you go that easy, did you? Now die!@03210","Kau tak menyangka kami membiarkanmu pergi semudah itu, kan? @03210",YES,65-127
+81,0,178,0xA948,94,My lord! A strange boat has been sighted on the Sun side of the river. It reeks of oil.@03317,Tuanku! Perahu aneh terlihat di sisi sungai yang menghadap matahari. @03317,YES,65-127
+81,0,179,0xA9A6,11,Up against ,Melawan,YES,65-127
+81,0,180,0xA9B2,10,C2Cao Cao,C2Cao Cao,YES,65-127
+81,0,181,0xA9BC,82,"R, huh? This should be a quite a fight! Try to keep up, will ya, Ling Tong?@03775","R, ya? Ini pasti pertarungan seru! Coba ikuti aku, ya, Ling Tong?@03775",YES,65-127
+81,0,182,0xAA0E,70,There he goes again... Why do I always get stuck with this guy?@03776,Dia mulai lagi... Kenapa aku selalu terjebak dengannya?@03776,YES,65-127
+81,0,183,0xAA54,53,The enemy will surely move to attack the altar. Lady ,Musuh pasti akan bergerak untuk serang altar. Lady,YES,65-127
+81,0,184,0xAA8A,11,C1Yue Ying,C1Yue Ying,YES,65-127
+81,0,185,0xAA95,41,"R, may I leave its defense to you?@03777","R, pertahanannya serahkan padamu?@03777",YES,65-127
+81,0,186,0xAABE,114,"I have reached the limits of what I can accomplish on my own. My lady, will you not fight together with me?@03778","Aku sudah mencapai batas kemampuanku sendiri. Nyonya, maukah kau bertarung bersamaku?@03778",YES,65-127
+81,0,187,0xAB30,5,Lord ,Tuha,YES,65-127
+81,0,188,0xAB36,14,C1Zhuge Liang,C1Zhuge Liang,YES,65-127
+81,0,189,0xAB44,96,"R, I am moved by your words. Yes, I would be delighted to fight alongside you to victory!@03779","R, aku tersentuh kata-katamu. Ya, aku ikut bertarung sampai menang!@03779",YES,65-127
+81,0,190,0xABA4,42,The success of this plan hinges on Master ,Keberhasilan rencana bergantung di Guru,YES,65-127
+81,0,191,0xABCF,12,C1Huang Gai,C1Huang Gai,YES,65-127
+81,0,192,0xABDB,13,R's success. ,Sukses R.,YES,65-127
+81,0,193,0xABE9,12,C1Ling Tong,C1Ling Tong,YES,65-127
+81,0,194,0xABF5,48,R! Ensure his safe arrival at the target!@03780,R! Pastikan ia tiba selamat di sasaran!@03780,YES,65-127
+81,0,195,0xAC25,118,"With this victory, this chaotic world is set to welcome a new peace. My lord's path has been bathed in light...@03782","Dengan kemenangan ini, dunia yang kacau ini akan menyambut perdamaian baru. Jalan tuanku dimandikan cahaya...@03782",YES,65-127
+81,0,196,0xAC9B,95,Indeed... It also seems that this battle has blessed my path in life with light as well.@03781,Memang... Pertempuran ini pun tampaknya memberkati jalan hidupku dengan cahaya.@03781,YES,65-127
+81,0,197,0xACFA,22,I'll fight you!@04134,Aku lawan kau!@04134,YES,65-127
+81,0,198,0xAD10,17,Pitiful...@04135,Menyedihk @04135,YES,65-127
+81,0,199,0xAD21,110,"So Wu have resorted to using magic, have they? There must be someone there casting the spell. Find him!@03307","Jadi Wu menggunakan sihir, ya? Pasti ada seseorang yang merapal mantra di sana. Temukan dia!@03307",YES,65-127
+81,0,200,0xAD8F,76,The time is now! This is our chance to finish off the enemy for good!@00178,Waktunya! Ini kesempatan habisi musuh selamanya!@00178,YES,65-127
+81,0,201,0xADDB,82,"Prepare to march! Everybody, show the enemy the strength of the Sun family!@00863","Bersiaplah berbaris! Semua, tunjukkan kekuatan keluarga Sun kepada musuh!@00863",YES,65-127
+81,0,202,0xAE2D,86,"It is time to put an end to this battle! Everybody, charge the enemy main camp!@00883","Saatnya mengakhiri pertempuran ini! Semua orang, serbu kemah utama musuh!@00883",YES,65-127
+81,0,203,0xAE83,69,"Ready your blades, men! I want the enemy main camp by sundown!@00133",Siapkan senjata! Aku ingin kemah utama musuh sebelum petang!@00133,YES,65-127
+81,0,204,0xAEC8,72,We don't have time to rest! We have more enemies we need to beat!@00773,Tak ada waktu istirahat! Masih banyak musuh harus dikalahkan!@00773,YES,65-127
+81,0,205,0xAF9C,7,Defeat ,Kalah,YES,65-127
+81,0,206,0xAFA4,5,C2%s,C2%s,YES,65-127
+81,0,207,0xAFAD,5,C1%s,C1%s,YES,65-127
+81,0,208,0xAFB2,13,R withdraws.,R mundur.,YES,65-127
+81,0,209,0xAFC0,5,C1%s,C1%s,YES,65-127
+81,0,210,0xAFC5,39,R succeeds in burning Cao Cao's ships.,R berhasil membakar kapal Cao Cao.,YES,65-127
+81,0,211,0xAFEC,5,Take ,Ambi,YES,65-127
+81,0,212,0xAFF2,5,C4%s,C4%s,YES,65-127
+81,0,213,0xAFF7,6,R and ,R dan,YES,65-127
+81,0,214,0xAFFE,5,C4%s,C4%s,YES,65-127
+81,0,215,0xB003,13,R in 10 min.,R 10 menit.,YES,65-127
+81,0,216,0xB010,29,None of your units withdraw.,Tak ada unit Anda mundur.,YES,65-127
+81,0,217,0xB32C,130,Victory directly hinges on the success of the fire ships. This attack must succeed at all costs. Enemy troops will advance on the ,Kemenangan bergantung langsung pada keberhasilan kapal api. Serangan ini harus berhasil segala cara. Pasukan musuh akan serang.,YES,65-127
+81,0,218,0xB3AF,8,C4altar,C4altar,YES,65-127
+81,0,219,0xB3B7,224,"R, so you must drive them back and complete the ritual. Furthermore, allied assistance is essential to getting your fire ships to the enemy fleet. The enemy will do everything in its power to win. Never let your guard down.","R, jadi Anda harus mendorong mereka kembali dan menyelesaikan ritual. Selain itu, bantuan sekutu penting untuk membawa kapal apimu ke armada musuh. Musuh akan buat apapun untuk menang. Jangan pernah lengah.",YES,65-127
+81,0,220,0xB514,6,Altar,Altar,YES,65-127

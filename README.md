@@ -20,8 +20,24 @@ Masih terbatas:
 - Label persiapan seperti `PREPARATION` belum teridentifikasi.
 - Menu `OPTIONS`, `ENCYCLOPEDIA`, `CAMP`, `SELECT STORY`, `SELECT SCENARIO`,
   dan `SELECT CHALLENGE` masih memerlukan penyelesaian.
-- Sekitar 2.130 fragmen pendek belum diterjemahkan karena slotnya terlalu kecil.
+- Sekitar 2.130 fragmen pendek belum diterjemahkan karena slotnya terlalu kecil
+  (nama tokoh/jabatan dan fragmen UI sengaja dibiarkan apa adanya).
 - Beberapa layout dan teks perlu dicek visual di PCSX2.
+
+## Status terjemahan
+
+Seluruh 12.633 baris terjemahan sudah divalidasi: **0 baris** yang akan dilewati
+`14/14b-patch-massal.ps1`, tidak ada lagi token `R`, `<ESC>xx`, `%s`, atau tag `@NNNN`
+yang hilang, dan 4 baris kontaminasi tafsir di ensiklopedia sudah diganti.
+Dialog entry `10` (3.072 baris) ditulis ulang karena urutan kalimatnya terbalik.
+Rinciannya ada di [`docs/laporan-perbaikan-terjemahan.md`](docs/laporan-perbaikan-terjemahan.md).
+
+Pakai CSV gabungan yang sudah tervalidasi:
+
+```powershell
+.\scripts\35-validasi-csv.ps1 -TranslationCsv .\translations\master-id-validated.csv
+.\scripts\14b-patch-massal.ps1  -TranslationCsv .\translations\master-id-validated.csv
+```
 
 ## Persiapan
 
@@ -70,7 +86,8 @@ skrip tersebut.
 | `scripts/02-ambil-file-kecil.ps1` | Ekstraksi file kecil dari ISO |
 | `scripts/03-pindai-linkdata.ps1` | Analisis indeks dan entri LINKDATA |
 | `scripts/04-ambil-teks-entri.ps1` | Pemecahan entry menjadi file terpisah |
-| `scripts/14-patch-massal.ps1`, `scripts/14b-patch-massal.ps1` | Patch massal data teks |
+| `scripts/35-validasi-csv.ps1` | Validasi CSV (token, ASCII, panjang) sebelum patch massal |
+| `scripts/14-patch-massal.ps1`, `scripts/14b-patch-massal.ps1` | Patch massal data teks (sekarang melaporkan alasan baris yang dilewati) |
 | `scripts/19-decompress-lzp2.ps1` | Dekompresi entry LZP2 |
 | `20-*` sampai `29-*` | Splice dan render entry grafis tertentu |
 | `scripts/31-decompress-sisa.ps1`, `scripts/33-decompress-1454.ps1` | Dekompresi entry tambahan |
@@ -86,6 +103,8 @@ skrip tersebut.
 - `peta-iso.csv` — pemetaan file hasil ekstraksi ISO.
 - `docs/catatan-analisis-awal.md` — catatan format LINKDATA, SLUS, dan hasil analisis.
 - `docs/cek-akhir.txt` — daftar pemeriksaan visual di PCSX2.
+- `docs/laporan-perbaikan-terjemahan.md` — laporan perbaikan terjemahan (sebelum/sesudah).
+- `tools/` — skrip bantu Python (terjemahan ulang, perapian token, validasi) + `overrides.tsv`.
 - `CONTRIBUTING.md` — aturan kontribusi, data, dan pemeriksaan sebelum commit.
 - `.gitignore` — mengabaikan ISO, biner, arsip, hasil kerja, dan file sampah.
 

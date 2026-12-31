@@ -59,18 +59,19 @@ try {
     $bytes = [System.IO.File]::ReadAllBytes($binPath)
     if ($bytes.Length -ne $efield) { throw "Ukuran $ename ($($bytes.Length)) != FieldC ($efield) - ABORT" }
     $patched = 0; $skipped = 0
+    $alasanSkip = @{}
     foreach ($row in $g.Group) {
       $offset = [Convert]::ToInt32($row.OffsetHex, 16)
-      if ($offset -lt 0 -or $offset -ge $bytes.Length) { $skipped++; continue }
-      if ([string]::IsNullOrWhiteSpace($row.Translation)) { $skipped++; continue }
+      if ($offset -lt 0 -or $offset -ge $bytes.Length) { $skipped++; $alasanSkip['offset-di-luar-bin'] = 1 + $alasanSkip['offset-di-luar-bin']; continue }
+      if ([string]::IsNullOrWhiteSpace($row.Translation)) { $skipped++; $alasanSkip['terjemahan-kosong'] = 1 + $alasanSkip['terjemahan-kosong']; continue }
       $origTrim = $row.Original.TrimEnd()
       $origBytes = $latin1.GetBytes($origTrim)
-      if ($offset + $origBytes.Length -gt $bytes.Length) { $skipped++; continue }
+      if ($offset + $origBytes.Length -gt $bytes.Length) { $skipped++; $alasanSkip['lewati-akhir-bin'] = 1 + $alasanSkip['lewati-akhir-bin']; continue }
       $actual = $latin1.GetString($bytes, $offset, $origBytes.Length)
-      if ($actual -cne $origTrim) { $skipped++; continue }
-      if ($row.Translation -match '[^\x00-\x7F]') { $skipped++; continue }
+      if ($actual -cne $origTrim) { $skipped++; $alasanSkip['teks-asli-tidak-cocok'] = 1 + $alasanSkip['teks-asli-tidak-cocok']; continue }
+      if ($row.Translation -match '[^\x00-\x7F]') { $skipped++; $alasanSkip['bukan-ascii'] = 1 + $alasanSkip['bukan-ascii']; continue }
       $idBytes = [System.Text.Encoding]::ASCII.GetBytes($row.Translation)
-      if ($idBytes.Length -gt $origBytes.Length) { $skipped++; continue }
+      if ($idBytes.Length -gt $origBytes.Length) { $skipped++; $alasanSkip['lebih-panjang-dari-asli'] = 1 + $alasanSkip['lebih-panjang-dari-asli']; continue }
       for ($i = 0; $i -lt $idBytes.Length; $i++) { $bytes[$offset + $i] = $idBytes[$i] }
       for ($i = $offset + $idBytes.Length; $i -lt $offset + $origBytes.Length; $i++) { $bytes[$i] = 32 }
       $patched++
@@ -80,7 +81,9 @@ try {
     $absOff = [int64]$linkLba * 2048 + [int64]$estart
     $fsOut.Seek($absOff,[System.IO.SeekOrigin]::Begin) | Out-Null
     $fsOut.Write($bytes,0,$bytes.Length)
+    $rincian = if ($alasanSkip.Count -gt 0) { ($alasanSkip.GetEnumerator() | Sort-Object Name | ForEach-Object { "$($_.Key)=$($_.Value)" }) -join ', ' } else { '-' }
     Write-Host "Entry$num ($ename): Ditambal $patched, dilewati $skipped  -> $outBin (sudah masuk ISO)"
+    if ($skipped -gt 0) { Write-Host "  alasan lewati: $rincian" -ForegroundColor Yellow }
   }
   $fsOut.Flush()
 } finally { $fsOut.Close() }

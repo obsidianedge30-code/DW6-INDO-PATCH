@@ -1,0 +1,1730 @@
+[
+ {
+  "key": [
+   "10",
+   "4",
+   "1600",
+   "0x1DC93"
+  ],
+  "orig": "You've come to save me? How can I thank you?@01600",
+  "trans": "Selamatkan aku kau? Terima kasih!@01600",
+  "slot": 51,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "10",
+   "4",
+   "2020",
+   "0x251E0"
+  ],
+  "orig": "Master <ESC>C1Sun Ce<ESC>R, you have saved me. My life is yours!@02020",
+  "trans": "Master <ESC>C1Sun Ce<ESC>R, selamatkan aku kau. Nyawaku milikmu!@02020",
+  "slot": 63,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "10",
+   "4",
+   "2173",
+   "0x2787A"
+  ],
+  "orig": "Ohh! Well done, Shang Xiang! Hope you don't expect to beat your brother though.@02173",
+  "trans": "Ohh! Kerja bagus, Shang Xiang! Kakakmu kalah kau harap jangan walau.@02173",
+  "slot": 86,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "10",
+   "4",
+   "2230",
+   "0x28987"
+  ],
+  "orig": "You've come to save me? This doesn't bode well.@02230",
+  "trans": "Datang selamatkan aku kau? Tak baik tanda ini.@02230",
+  "slot": 54,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "10",
+   "4",
+   "2272",
+   "0x2918F"
+  ],
+  "orig": "You saved me, father! There is no excuse for acting so foolishly.@02272",
+  "trans": "Selamatkan aku kau, ayah! Bodoh bertindak begitu alasan tak ada.@02272",
+  "slot": 72,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "10",
+   "4",
+   "2333",
+   "0x2A39E"
+  ],
+  "orig": "I am going to punish the non-believers. You shall follow me.@02333",
+  "trans": "Tak percaya mereka hukum aku pergi. Ikuti aku kau.@02333",
+  "slot": 67,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "10",
+   "4",
+   "2340",
+   "0x2A58B"
+  ],
+  "orig": "I am going to punish these foolish commoners. Come with me!@02340",
+  "trans": "Bodoh orang biasa ini hukum aku pergi. Ikut bersamaku!@02340",
+  "slot": 66,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "10",
+   "4",
+   "2356",
+   "0x2AA09"
+  ],
+  "orig": "I can't believe you saw me like this... But, you have saved me, my husband.@02356",
+  "trans": "Begini lihat aku percaya tak bisa... Tapi selamatkan aku kau, suamiku.@02356",
+  "slot": 82,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "10",
+   "4",
+   "2359",
+   "0x2AB06"
+  ],
+  "orig": "Marvelous! You are the only man I could ever love.@02359",
+  "trans": "Hebat! Satu-satunya pria cintaku bisa pernah kau.@02359",
+  "slot": 57,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "10",
+   "4",
+   "2440",
+   "0x2C007"
+  ],
+  "orig": "What a disaster! I have no excuse for troubling you with this rabble.@02440",
+  "trans": "Bencana apa! Alasan tak ada rabble ini repotkan kau buat aku.@02440",
+  "slot": 76,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "10",
+   "4",
+   "2456",
+   "0x2C408"
+  ],
+  "orig": "Be at ease. I will clean up the rabble following you.@02456",
+  "trans": "Tenang saja. Rabble ikut kau bersihkan aku bakal.@02456",
+  "slot": 60,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "10",
+   "5",
+   "2560",
+   "0x2FCF2"
+  ],
+  "orig": "It appears I underestimated you. But this time, <ESC>C1Liu Bei<ESC>R, I shall give you no quarter!@02560",
+  "trans": "Rupanya remehkan kau aku. Tapi kali ini, <ESC>C1Liu Bei<ESC>R, ampun tak kuberi padamu aku bakal!@02560",
+  "slot": 97,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "10",
+   "5",
+   "2602",
+   "0x3078E"
+  ],
+  "orig": "That's far enough! Maybe it's time some one taught you the importance of patience!@02602",
+  "trans": "Cukup jauh itu! Sabar pentingnya seseorang ajarkan waktu kau buat mungkin sudah!@02602",
+  "slot": 89,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "10",
+   "5",
+   "2779",
+   "0x33277"
+  ],
+  "orig": "You know who I am and you still would face me? Then I shall grant you no mercy!@02779",
+  "trans": "Tahu siapa aku kau dan tetap hadapi aku mau kau? Lalu ampun tak kuberi padamu!@02779",
+  "slot": 86,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "10",
+   "5",
+   "2978",
+   "0x360A3"
+  ],
+  "orig": "I have come for your head!@02978",
+  "trans": "Kepalamu ambil datang aku!@02978",
+  "slot": 33,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "76",
+   "0x1A3B"
+  ],
+  "orig": "R of Xi Liang would take advantage of the confusion in the Capital and take control over the Imperial Court through his immense military might. Here, a rule of tyranny would begin.",
+  "trans": "Raja Xi Liang manfaatkan kacau Ibu Kota, ambil alih Istana Kekaisaran lewat kekuatan militer raksasa. Di sini tirani dimulai.",
+  "slot": 181,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "178",
+   "0x29BA"
+  ],
+  "orig": "R. Later, ",
+  "trans": "Lalu,",
+  "slot": 11,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "526",
+   "0x5D71"
+  ],
+  "orig": "R came to regarding this matter was the same: Fire.",
+  "trans": "Maka Allah berfirman, (\"Tiadalah ucapan selamat datang ke mereka) yakni azab ini (karena sesungguhnya mereka orang-orang beriman.)",
+  "slot": 52,
+  "reason": "bad,R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "532",
+   "0x5E58"
+  ],
+  "orig": "R. Next, in order to make ",
+  "trans": "Selanjutnya, untuk membuat",
+  "slot": 27,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "897",
+   "0xA43A"
+  ],
+  "orig": "R easily discovered the armor's weakness and routed the army with a fire attack. Meng Huo was now captured for the seventh time.",
+  "trans": "Dengan mudah menemukan kelemahan armor dan diarahkan tentara dengan serangan api. Meng Huo sekarang ditangkap ketujuh kalinya.",
+  "slot": 129,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "947",
+   "0xADC3"
+  ],
+  "orig": "R's overconfidence led him to defy direct orders and camp in a strategically weak area. As a result, Jie Ting fell to the Wei Army.",
+  "trans": "Terlalu percaya diri membuatnya menentang perintah langsung dan kamp di daerah lemah secara strategis. Akibatnya, Jie Ting jatuh ke Angkatan Darat Wei.",
+  "slot": 132,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "1025",
+   "0xBDC9"
+  ],
+  "orig": "R. Shu Emperor Liu Chan wept with sorrow, and fulfilled the great strategist's wishes to be buried at Mt. Ding Jun. Thereafter, Shu concentrated its efforts on domestic matters, to recover from the losses suffered in battle.",
+  "trans": "Raja Shu Liu Chan menangis kesedihan, dan memenuhi keinginan strategi besar dimakamkan di Gunung Ding Jun. Setelah itu, Shu berkonsentrasi upaya pada masalah dalam negeri, memulihkan dari kerugian menderita dalam tempur.",
+  "slot": 225,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "1052",
+   "0xC60A"
+  ],
+  "orig": "R began an offensive against Shu. Jiang Wei repeatedly made requests to rebuild the army, but his pleas ceased to reach Liu Chan. As Jiang Wei continued to fight losing battles, Han Zhong was taken by Wei general ",
+  "trans": "Jiang Wei berulang kali membuat permintaan untuk membangun kembali tentara, tapi permohonannya berhenti mencapai Liu Chan. Ketika Jiang Wei terus berjuang kalah, Han Zhong diambil oleh Jenderal Wei",
+  "slot": 214,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "1143",
+   "0xDE87"
+  ],
+  "orig": "R. First, the eldest son ",
+  "trans": "Pertama, anak tertua",
+  "slot": 26,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "1292",
+   "0x117EA"
+  ],
+  "orig": "R. However, when he learned of ",
+  "trans": "Namun, ketika ia belajar dari",
+  "slot": 32,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "1449",
+   "0x12CF7"
+  ],
+  "orig": "R's ascension to the imperial throne. Was promoted to interior minister during the reign of Emperor Ming (Cao Rui).",
+  "trans": "Naik ke tahta kekaisaran. Telah dipromosikan jadi menteri dalam negeri selama pemerintahan Kaisar Ming (Cao Rui).",
+  "slot": 116,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "1468",
+   "0x12FBD"
+  ],
+  "orig": "C1Battle of Guan Du",
+  "trans": "C1Perang C1Battle dari Guan Du",
+  "slot": 20,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "1543",
+   "0x13B29"
+  ],
+  "orig": "C1Battle of Guan Du",
+  "trans": "C1Perang C1Battle dari Guan Du",
+  "slot": 20,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "1569",
+   "0x13F22"
+  ],
+  "orig": "C1Battle of Guan Du",
+  "trans": "C1Perang C1Battle dari Guan Du",
+  "slot": 20,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "1582",
+   "0x14111"
+  ],
+  "orig": "R's enthronement, and was beaten to death in jail.",
+  "trans": "Dan dipukuli sampai mati di penjara.",
+  "slot": 51,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "1771",
+   "0x15EBA"
+  ],
+  "orig": "An officer of Shu and former servant of ",
+  "trans": "(Yaitu hamba) dimaksud Nabi Syuaib (dari Syuaib dan dia termasuk orang-orang terdahulu.)",
+  "slot": 41,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "1775",
+   "0x15F22"
+  ],
+  "orig": "R's Shu campaign. Excelling in strategy, he served as an advisor in the attack on Han Zhong. It is said that if Fa Zheng had been alive, Yi Ling never would have fallen.",
+  "trans": "Ini kampanye Shu. Dalam strategi istimewa, dia menjabat sebagai penasihat serangan terhadap Han Zhong. Dikatakan bahwa jika Fa Zheng masih hidup, Yi Ling tak pernah jatuh.",
+  "slot": 170,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "1866",
+   "0x16D95"
+  ],
+  "orig": "R after his loss at Guan Du. He later raised an army against ",
+  "trans": "Setelah kehilangan dia di Guan Du, dia lalu angkat pasukan melawan.",
+  "slot": 62,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "1879",
+   "0x16EE6"
+  ],
+  "orig": "C1Battle of Guan Du",
+  "trans": "C1Perang C1Battle dari Guan Du",
+  "slot": 20,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2051",
+   "0x18BB7"
+  ],
+  "orig": "C1Battle of Guan Du",
+  "trans": "C1Perang C1Battle dari Guan Du",
+  "slot": 20,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2054",
+   "0x18C32"
+  ],
+  "orig": "R. Upon returning to his camp, he was demoted by the enraged ",
+  "trans": "Setelah kembali ke kamp, ia diturunkan oleh marah",
+  "slot": 62,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2134",
+   "0x19596"
+  ],
+  "orig": "R. In official history, he rebelled against ",
+  "trans": "Dalam sejarah resmi, ia memberontak terhadap",
+  "slot": 45,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2173",
+   "0x19BF5"
+  ],
+  "orig": "R in his siege of Chang An. However, following ",
+  "trans": "Dalam pengepungan Chang An nya Namun, berikut",
+  "slot": 48,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2282",
+   "0x1AB97"
+  ],
+  "orig": "R while defending Jiang Xia. He blamed the defeat on ",
+  "trans": "Saat membela Jiang Xia. Dia menyalahkan kekalahan pada",
+  "slot": 54,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2337",
+   "0x1B253"
+  ],
+  "orig": "R's fake defection.",
+  "trans": "Pembelotan palsu.",
+  "slot": 20,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2351",
+   "0x1B4BF"
+  ],
+  "orig": "R from the beginning as an envoy and strategist. He was given a high rank after the lands of Shu were obtained. He was known as an open-minded character.",
+  "trans": "R dari awal sebagai utusan dan ahli strategi. (Dan dia) Nabi Syuaib ini (seorang mempunyai kedudukan tinggi) lafal Khalaqakum bentuk jamak dari lafal Khayyirun, artinya tinggi. Dia dikenal sebagai orang berpikiran terbuka.",
+  "slot": 154,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2516",
+   "0x1CCBE"
+  ],
+  "orig": "R. Li Su succeeded in getting ",
+  "trans": "Li Su berhasil mendapatkan",
+  "slot": 31,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2534",
+   "0x1CECA"
+  ],
+  "orig": "R. However, he failed to provide supplies during the northern campaign and fled.",
+  "trans": "Namun, ia gagal menyediakan persediaan selama kampanye utara dan melarikan diri.",
+  "slot": 81,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2550",
+   "0x1D0FF"
+  ],
+  "orig": "R in his siege of Chang An. However, following ",
+  "trans": "Dalam pengepungan Chang An nya Namun, berikut",
+  "slot": 48,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2612",
+   "0x1D7EC"
+  ],
+  "orig": "R. However, he was impressed by ",
+  "trans": "Namun, ia terkesan oleh",
+  "slot": 33,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2627",
+   "0x1D985"
+  ],
+  "orig": "R's Dan Yu and ",
+  "trans": "Dan Yu dan",
+  "slot": 16,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2629",
+   "0x1D9A0"
+  ],
+  "orig": "R. The father of Liu Yuan, the destroyer of Xi Jin. In the play, he was ",
+  "trans": "Bapak Liu Yuan, penghancur Xi Jin. Dalam drama, dia",
+  "slot": 73,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2631",
+   "0x1D9F3"
+  ],
+  "orig": "R's Left King. He was next in line to Dan Yu and he supported ",
+  "trans": "Raja Kiri. Dia berada di baris berikutnya Dan Yu dan dia mendukung",
+  "slot": 63,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2660",
+   "0x1DFC4"
+  ],
+  "orig": "R had him executed at Cheng Du.",
+  "trans": "Dia dieksekusi di Cheng Du.",
+  "slot": 32,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2666",
+   "0x1E080"
+  ],
+  "orig": "R's invasion of Cheng Du. He held the castle against ",
+  "trans": "Penyerangan dari Cheng Du. Dia menahan kastil melawan",
+  "slot": 54,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2684",
+   "0x1E454"
+  ],
+  "orig": "R's Fifth Northern Campaign. Acting under ",
+  "trans": "Kampanye ke-5 Utara. Bertindak di bawah",
+  "slot": 43,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2706",
+   "0x1E86E"
+  ],
+  "orig": "C1Battle of Guan Du",
+  "trans": "C1Perang C1Battle dari Guan Du",
+  "slot": 20,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2751",
+   "0x1EEC5"
+  ],
+  "orig": "R Among horses, Red Hare...\" Red Hare could gallop 1000 leagues in a single day and Lu Bu burnished his fabled spear. Loyal only to himself, he cut down his own adopted father, Ding Yuan, and joined ",
+  "trans": "Di antara kuda, Red Hare \"... Red Hare bisa berlari 1000 liga satu hari dan Lu Bu membakar tombak dongeng nya. Setia hanya dirinya sendiri, ia memotong bawah ayah angkatnya sendiri, Ding Yuan, dan bergabung",
+  "slot": 200,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2852",
+   "0x1FC2D"
+  ],
+  "orig": "R's surprise attack.",
+  "trans": "Serangan mendadak.",
+  "slot": 21,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2885",
+   "0x20046"
+  ],
+  "orig": "R's entry into Shu. Was a Rear Lt. General during the northern campaigns. In the play, Lu Yi was from Nan Yang and an officer of high reputation.",
+  "trans": "Masuk ke dalam Shu. Adalah seorang Jenderal Rear Lt. selama kampanye utara. Dalam drama, Lu Yi dari Nan dan seorang perwira reputasi tinggi.",
+  "slot": 146,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2933",
+   "0x2081E"
+  ],
+  "orig": "R's doubts. Although he served well as an advisor during the southern campaign, he performed miserably during the northern campaign, resulting in a humiliating defeat. Reluctantly, ",
+  "trans": "Aku ragu. Meskipun ia melayani dengan baik sebagai penasihat selama kampanye selatan, ia buat total selama kampanye utara, menghasilkan kekalahan memalukan. Dengan enggan,",
+  "slot": 182,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2955",
+   "0x20B97"
+  ],
+  "orig": "R. During the Shu retreat, he was attacked in his sleep by ",
+  "trans": "Selama retret Shu, ia diserang dalam tidurnya oleh",
+  "slot": 60,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "2996",
+   "0x20FD8"
+  ],
+  "orig": "R and join Wu. He later returned to Shu, but was executed for his betrayal.",
+  "trans": "Dia lalu kembali ke Shu, tapi dieksekusi karena pengkhianatannya.",
+  "slot": 76,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3086",
+   "0x21CDA"
+  ],
+  "orig": "R's false defection. He also defeated Wei's Bi Qiao.",
+  "trans": "Pembelotan palsu. Dia kalahkan Pai Qiao Wei.",
+  "slot": 53,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3100",
+   "0x21F13"
+  ],
+  "orig": "R. Later, ",
+  "trans": "Lalu,",
+  "slot": 11,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3184",
+   "0x22C2B"
+  ],
+  "orig": "R.\" Starting with his old friend ",
+  "trans": "\". Dimulai dengan teman lamanya",
+  "slot": 34,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3253",
+   "0x23827"
+  ],
+  "orig": "R's sudden death. Of his younger brother, ",
+  "trans": "Kematian mendadak. Dari adiknya,",
+  "slot": 43,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3267",
+   "0x23A10"
+  ],
+  "orig": "R. A tomboy, she took interest in the martial arts from a young age. When she later became ",
+  "trans": "A tomboy A, ia ambil minat dalam seni bela diri dari usia muda. Ketika dia lalu jadi",
+  "slot": 92,
+  "reason": "bad,R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3269",
+   "0x23A76"
+  ],
+  "orig": "R's wife, it is said that her ladies-in-waiting were constantly outside her room, dressed in full armor.",
+  "trans": "Katanya istrinya sedang menunggu di luar kamarnya, mengenakan baju besi lengkap.",
+  "slot": 105,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3299",
+   "0x23F50"
+  ],
+  "orig": "R to a draw. ",
+  "trans": "Tarik.",
+  "slot": 14,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3335",
+   "0x24423"
+  ],
+  "orig": "R's 5th northern campaign, defended Xiang Yang from the invading Wu forces.  In the official history, he served ",
+  "trans": "5 kali kampanye utara, melindungi Xiang dari serangan pasukan Wu. Dalam sejarah resmi, ia melayani",
+  "slot": 113,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3379",
+   "0x24983"
+  ],
+  "orig": "R. According to history: Wang Kai was a captain under ",
+  "trans": "Menurut sejarah Wang Kai seorang kapten di bawah",
+  "slot": 55,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3571",
+   "0x26405"
+  ],
+  "orig": "R's right-hand man.",
+  "trans": "Tangan kanan.",
+  "slot": 20,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3574",
+   "0x2648A"
+  ],
+  "orig": "R's close associate. He held two of ",
+  "trans": "RR rekan dekat. Dia memegang dua",
+  "slot": 37,
+  "reason": "bad,R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3589",
+   "0x2671F"
+  ],
+  "orig": "R. From his youth, Xiahou Hui was skilled at writing. He served as Grand Marshal with his younger brother ",
+  "trans": "Dari masa mudanya, Xiahou Hui terampil menulis. Dia menjabat sebagai Grand Marshal dengan adiknya",
+  "slot": 107,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3626",
+   "0x26C92"
+  ],
+  "orig": "R's newly formed army. Famous for his lighting quick attacks, he had a long list of accomplishments, including the defeat of ",
+  "trans": "Pasukan baru. Terkenal untuk pencahayaan serangan cepat, ia memiliki daftar panjang prestasi, termasuk kekalahan",
+  "slot": 126,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3635",
+   "0x26E00"
+  ],
+  "orig": "R. In ",
+  "trans": "Dalam",
+  "slot": 7,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3664",
+   "0x2717B"
+  ],
+  "orig": "R of Wu. Together with her older sister, Da Qiao, they were referred to as the \"Two Qiaos.\" Upon hearing a rumor spread by ",
+  "trans": "Bersama dengan kakaknya, Da Qiao, mereka disebut sebagai \"Dua Qiaos\". Setelah mendengar rumor tersebar",
+  "slot": 124,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3738",
+   "0x27ABB"
+  ],
+  "orig": "R and surrounded Fan castle.",
+  "trans": "Dan mengepung istana Fan.",
+  "slot": 29,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3795",
+   "0x281E6"
+  ],
+  "orig": "C1Battle of Guan Du",
+  "trans": "C1Perang C1Battle dari Guan Du",
+  "slot": 20,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "3905",
+   "0x292DD"
+  ],
+  "orig": "C1Battle of Guan Du",
+  "trans": "C1Perang C1Battle dari Guan Du",
+  "slot": 20,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "4010",
+   "0x2A105"
+  ],
+  "orig": "R in his siege of Chang An. However, following ",
+  "trans": "Dalam pengepungan Chang An nya Namun, berikut",
+  "slot": 48,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "4157",
+   "0x2B53B"
+  ],
+  "orig": "C1Battle of Guan Du",
+  "trans": "C1Perang C1Battle dari Guan Du",
+  "slot": 20,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "4227",
+   "0x2BEA2"
+  ],
+  "orig": "R. He was in charge of military communications during the campaign against Xu. When ",
+  "trans": "Dia bertanggung jawab atas komunikasi militer selama kampanye melawan Xu.",
+  "slot": 85,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "4267",
+   "0x2C68D"
+  ],
+  "orig": "R's 5th northern campaign, he and ",
+  "trans": "5 kali kampanye utara, dia dan",
+  "slot": 35,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "4290",
+   "0x2C9CD"
+  ],
+  "orig": "C1Battle of Guan Du",
+  "trans": "C1Perang C1Battle dari Guan Du",
+  "slot": 20,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "4375",
+   "0x2D8F9"
+  ],
+  "orig": "R's Fifth Northern Campaign. He launched a surprise night attack on ",
+  "trans": "Kampanye ke-5 Utara. Dia meluncurkan kejutan serangan malam pada",
+  "slot": 69,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "4436",
+   "0x2E11C"
+  ],
+  "orig": "R. His body was found bathed in arrows. In official history, he subdued a foreign tribe and gained their trust, helping to stabilize the kingdom.",
+  "trans": "Tubuhnya ditemukan bermandikan panah. Dalam sejarah resmi, ia menaklukkan suku asing dan memperoleh kepercayaan mereka, membantu menstabilkan kerajaan.",
+  "slot": 146,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "4663",
+   "0x3067D"
+  ],
+  "orig": "R's from the beginning.",
+  "trans": "Dari awal.",
+  "slot": 24,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "5026",
+   "0x32FDA"
+  ],
+  "orig": "R leading the way, lay in wait for him at Ru Xu Kou. ",
+  "trans": "Ru Xu Kou.",
+  "slot": 54,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "5159",
+   "0x33F00"
+  ],
+  "orig": "R to keep it safe. Overconfident in his own strategic ability, ",
+  "trans": "Untuk menjaganya tetap aman. Terlalu percaya diri kemampuan strategis sendiri,",
+  "slot": 64,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "5200",
+   "0x3449C"
+  ],
+  "orig": "R pursued the Shu forces upon hearing of ",
+  "trans": "(Dan sesungguhnya datang ke kaum Syuaib itu) ke Firaun dan kaumnya (ancaman-ancaman) ancaman-Ku melalui lisan Nabi Musa dan Nabi Harun, tapi mereka masih tetap tak mau beriman.",
+  "slot": 42,
+  "reason": "bad,R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "5225",
+   "0x34CF1"
+  ],
+  "orig": "R's legitimate child and second emperor of Shu. Dou is the Chinese character for dipper, while A is merely an endearing name prefix. His mother, Lady Gan, chose the name because she dreamt of the Big Dipper while pregnant. There is a famous story about how ",
+  "trans": "Anak sah dan kaisar kedua Shu. Dou karakter Cina untuk dipper, sementara A hanyalah awalan nama menawan. Ibunya, Lady Gan, memilih namanya karena dia memimpikan Big Dipper saat hamil. Ada cerita terkenal tentang bagaimana",
+  "slot": 258,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "5279",
+   "0x35A78"
+  ],
+  "orig": "R. Its members were skilled cavalry archers. ",
+  "trans": "anggotanya pemanah kavaleri terampil.",
+  "slot": 46,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "5289",
+   "0x35C7A"
+  ],
+  "orig": "R. The five brothers of the Ma family, which also included ",
+  "trans": "5 saudara dari keluarga Ma, termasuk",
+  "slot": 60,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "5461",
+   "0x37FAA"
+  ],
+  "orig": "R is a hero, much like Xiang Yu. Ruin will follow if he is allowed a free hand in the provinces.\"",
+  "trans": "Dia pahlawan, seperti Xiang Yu.",
+  "slot": 98,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "5661",
+   "0x3A98C"
+  ],
+  "orig": "R tearfully ordered ",
+  "trans": "Dipesan suara keras",
+  "slot": 21,
+  "reason": "bad,R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "5896",
+   "0x3DB21"
+  ],
+  "orig": "R : The three sworn brothers led by ",
+  "trans": "Tiga saudara disumpah dipimpin oleh",
+  "slot": 37,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "5936",
+   "0x3E007"
+  ],
+  "orig": "R's father Cao Song murdered by an officer of ",
+  "trans": "Ayahnya Cao Song dibunuh oleh seorang perwira",
+  "slot": 47,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "6043",
+   "0x3EBAD"
+  ],
+  "orig": "C1Battle of Guan Du",
+  "trans": "C1Perang C1Battle dari Guan Du",
+  "slot": 20,
+  "reason": "bad"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "6132",
+   "0x3F4BB"
+  ],
+  "orig": "R weds ",
+  "trans": "T pengantin",
+  "slot": 8,
+  "reason": "bad,R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "6141",
+   "0x3F5BF"
+  ],
+  "orig": "R vows to avenge his father, but is defeated by ",
+  "trans": "Sumpah membalaskan dendam ayahnya, tapi dikalahkan oleh",
+  "slot": 49,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "6193",
+   "0x3FBF7"
+  ],
+  "orig": "R takes Xiang Yang and lays siege to ",
+  "trans": "{\\ cHffffff} Xiang sudah dikepung.",
+  "slot": 38,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "6315",
+   "0x40C32"
+  ],
+  "orig": "R assist him.",
+  "trans": "Bantu dia.",
+  "slot": 14,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "6328",
+   "0x40E08"
+  ],
+  "orig": "R disposes Cao Fang and enthrones Cao Mao.",
+  "trans": "Ganti posisi Cao Fang dan singgasana Cao Mao.",
+  "slot": 43,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "1450",
+   "0",
+   "6331",
+   "0x40ECD"
+  ],
+  "orig": "R murders Cao Mao and enthrones Cao Huan.",
+  "trans": "Membunuh Cao Mao dan menduduki Cao Huan.",
+  "slot": 42,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "140",
+   "0xA16A"
+  ],
+  "orig": "R! I leave command of the army to you!@03279",
+  "trans": "Aku serahkan komando tentara padamu!",
+  "slot": 45,
+  "reason": "R,tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "145",
+   "0xA1D3"
+  ],
+  "orig": "R! Tell us what the plan is!@03280",
+  "trans": "R! Beritahu kami apa rencananya!",
+  "slot": 35,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "148",
+   "0xA206"
+  ],
+  "orig": "R is doing his best! I have to, too!@03281",
+  "trans": "R buat terbaik! Aku harus juga!",
+  "slot": 43,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "149",
+   "0xA231"
+  ],
+  "orig": "I failed without carrying out my plan. Never have I known such shame!@03282",
+  "trans": "Aku gagal tanpa melaksanakan rencanaku. Tak pernah aku tahu malu seperti itu! @ 0382",
+  "slot": 76,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "150",
+   "0xA27D"
+  ],
+  "orig": "The plan will fail if I flee now. The fate of this battle is now in your hands.@03283",
+  "trans": "Rencananya gagal jika aku melarikan diri sekarang. Nasib tempur ini sekarang di tangan Anda. @ 03283",
+  "slot": 86,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "151",
+   "0xA2D3"
+  ],
+  "orig": "Ughh! I have failed! Forgive me, but we are no longer able to send the boat!@03284",
+  "trans": "Ughh! Aku gagal! Maafkan aku, tapi kami tak lagi dapat kirim perahu! @ 03284",
+  "slot": 83,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "152",
+   "0xA326"
+  ],
+  "orig": "The boats will move when they hear this gong. And then our path to the enemy will be open!@03285",
+  "trans": "Perahu bergerak ketika mereka mendengar gong ini. Dan lalu jalan kita ke musuh terbuka! @ 03285",
+  "slot": 97,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "153",
+   "0xA387"
+  ],
+  "orig": "However, the enemy will also be able to attack us. You must be careful when you move the boats.@03286",
+  "trans": "Namun, musuh akan dapat serang kita. Anda harus berhati-hati ketika Anda memindahkan perahu. @ 03286",
+  "slot": 102,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "154",
+   "0xA3ED"
+  ],
+  "orig": "It is almost time. I shall begin preparations at the altar.@03287",
+  "trans": "Sudah hampir waktunya. Aku akan mulai persiapan di altar. @ 03287",
+  "slot": 66,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "155",
+   "0xA42F"
+  ],
+  "orig": "I cannot concentrate on this prayer with these enemies here with me.@03288",
+  "trans": "Saya tak bisa berkonsentrasi pada doa ini musuh-musuh ini di sini saya. @ 03288",
+  "slot": 75,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "156",
+   "0xA47A"
+  ],
+  "orig": "It can't be helped. Anyone who is free, go to the altar and push back the forces there!@03289",
+  "trans": "Hal ini tak dapat membantu. Siapapun bebas, pergi ke altar dan dorong pasukan ke sana! @ 03289",
+  "slot": 94,
+  "reason": "bad,tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "157",
+   "0xA4D8"
+  ],
+  "orig": "The time has come and the land has been prepared! And now I will start the prayer to call the winds!@03290",
+  "trans": "Waktunya tiba dan tanah disiapkan! Dan sekarang aku akan mulai doa untuk memanggil angin! @ 03290",
+  "slot": 107,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "160",
+   "0xA570"
+  ],
+  "orig": "R! Head for the boats!@03291",
+  "trans": "R!",
+  "slot": 29,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "161",
+   "0xA58D"
+  ],
+  "orig": "We have allowed the proper time to pass. I cannot call forth the wind!@03292",
+  "trans": "Kami izin waktu tepat untuk lulus. Aku tak bisa memanggil angin! @ 03292",
+  "slot": 77,
+  "reason": "bad,tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "163",
+   "0xA5E7"
+  ],
+  "orig": "R! Wait there for a time! You must move when the wind blows from the southeast!@03293",
+  "trans": "Tunggu sebentar! Anda harus bergerak ketika angin bertiup dari tenggara! @ 03293",
+  "slot": 86,
+  "reason": "R,tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "164",
+   "0xA63D"
+  ],
+  "orig": "The wait is over. May this wind carry us to victory!@03294",
+  "trans": "Menunggu sudah berakhir. Semoga angin ini membawa kita ke kemenangan! @ 03294",
+  "slot": 59,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "167",
+   "0xA6CE"
+  ],
+  "orig": "R!@03295",
+  "trans": "R! @ 03295",
+  "slot": 9,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "168",
+   "0xA6D7"
+  ],
+  "orig": "I'm going now! This will be the greatest feat of my life!@03296",
+  "trans": "Aku pergi sekarang! Ini jadi prestasi terbesar hidupku! @ 03296",
+  "slot": 64,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "169",
+   "0xA717"
+  ],
+  "orig": "This is all that I can do. The rest I will leave in your capable hands!@03297",
+  "trans": "Hanya ini bisa kulakukan. Sisanya saya meninggalkan di tangan Anda mampu! @ 03297",
+  "slot": 78,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "170",
+   "0xA765"
+  ],
+  "orig": "It is too dangerous to stay here any longer! Abandon the main camp! Pull back and regroup!@03298",
+  "trans": "Terlalu berbahaya tinggal di sini lebih lama lagi! Tinggalkan kamp utama! Mundur dan berkumpul kembali!",
+  "slot": 97,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "171",
+   "0xA7C6"
+  ],
+  "orig": "The Commander is in trouble! I'll be right there! Hold on!@03299",
+  "trans": "Komandan dalam masalah! Aku segera ke sana! Tunggu! @ 03299",
+  "slot": 65,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "172",
+   "0xA807"
+  ],
+  "orig": "Flames have no hold on me! Let them burn, higher, hotter! Let them burn the enemy!@03300",
+  "trans": "Flames tak memiliki pegangan pada saya! Biarkan mereka terbakar, lebih tinggi, lebih panas! Biarkan mereka membakar musuh!",
+  "slot": 89,
+  "reason": "bad,tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "174",
+   "0xA86B"
+  ],
+  "orig": "R's forces have pulled back! Raise the call for victory! We have won!@03301",
+  "trans": "Pasukan R mundur! Angkat panggilan untuk kemenangan! Kita menang!",
+  "slot": 76,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "176",
+   "0xA8C2"
+  ],
+  "orig": "R is dead! We have won the battle! The land is almost ours!@03302",
+  "trans": "R sudah mati! Kami memenangkan tempur! Tanah ini hampir jadi milik kita!",
+  "slot": 66,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "177",
+   "0xA904"
+  ],
+  "orig": "You didn't think we'd let you go that easy, did you? Now die!@03210",
+  "trans": "Kau tak berpikir kami membiarkanmu pergi semudah itu, kan? Sekarang mati! @ 03210",
+  "slot": 68,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "178",
+   "0xA948"
+  ],
+  "orig": "My lord! A strange boat has been sighted on the Sun side of the river. It reeks of oil.@03317",
+  "trans": "Tuanku! Sebuah perahu aneh terlihat di sisi matahari sungai. Ini berbau minyak. @ 03317",
+  "slot": 94,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "181",
+   "0xA9BC"
+  ],
+  "orig": "R, huh? This should be a quite a fight! Try to keep up, will ya, Ling Tong?@03775",
+  "trans": "R, huh? Ini harus jadi pertarungan cukup! Cobalah mengikuti, ya, Ling Tong? @ 03775",
+  "slot": 82,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "182",
+   "0xAA0E"
+  ],
+  "orig": "There he goes again... Why do I always get stuck with this guy?@03776",
+  "trans": "Itu dia lagi... Mengapa saya selalu terjebak orang ini? @ 03776",
+  "slot": 70,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "185",
+   "0xAA95"
+  ],
+  "orig": "R, may I leave its defense to you?@03777",
+  "trans": "R, bolehkah aku beri pembelaannya padamu? @ 03777",
+  "slot": 41,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "186",
+   "0xAABE"
+  ],
+  "orig": "I have reached the limits of what I can accomplish on my own. My lady, will you not fight together with me?@03778",
+  "trans": "Aku mencapai batas dari apa bisa kucapai sendiri. My lady, akan Anda tak berjuang bersama-sama dengan saya?",
+  "slot": 114,
+  "reason": "bad,tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "189",
+   "0xAB44"
+  ],
+  "orig": "R, I am moved by your words. Yes, I would be delighted to fight alongside you to victory!@03779",
+  "trans": "R, aku tersentuh oleh kata-katamu. Ya, saya senang berjuang bersama Anda kemenangan! @ 03779",
+  "slot": 96,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "192",
+   "0xABDB"
+  ],
+  "orig": "R's success. ",
+  "trans": "Sukses.",
+  "slot": 13,
+  "reason": "R"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "194",
+   "0xABF5"
+  ],
+  "orig": "R! Ensure his safe arrival at the target!@03780",
+  "trans": "Pastikan dia tiba di target!",
+  "slot": 48,
+  "reason": "R,tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "195",
+   "0xAC25"
+  ],
+  "orig": "With this victory, this chaotic world is set to welcome a new peace. My lord's path has been bathed in light...@03782",
+  "trans": "Dengan kemenangan ini, dunia kacau ini diatur menyambut perdamaian baru. Jalan tuanku dimandikan cahaya... @ 03782",
+  "slot": 118,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "196",
+   "0xAC9B"
+  ],
+  "orig": "Indeed... It also seems that this battle has blessed my path in life with light as well.@03781",
+  "trans": "Memang... Tampaknya tempur ini memberkati jalanku dalam hidup dengan cahaya juga.",
+  "slot": 95,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "197",
+   "0xACFA"
+  ],
+  "orig": "I'll fight you!@04134",
+  "trans": "Aku akan melawanmu!",
+  "slot": 22,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "198",
+   "0xAD10"
+  ],
+  "orig": "Pitiful...@04135",
+  "trans": "Menyedihkan... @ 04135",
+  "slot": 17,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "199",
+   "0xAD21"
+  ],
+  "orig": "So Wu have resorted to using magic, have they? There must be someone there casting the spell. Find him!@03307",
+  "trans": "Jadi Wu pakai sihir, bukan? Harus ada seseorang di sana casting mantra. Cari dia!",
+  "slot": 110,
+  "reason": "bad,tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "200",
+   "0xAD8F"
+  ],
+  "orig": "The time is now! This is our chance to finish off the enemy for good!@00178",
+  "trans": "Waktunya sekarang! Ini kesempatan kita untuk menghabisi musuh selamanya!",
+  "slot": 76,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "201",
+   "0xADDB"
+  ],
+  "orig": "Prepare to march! Everybody, show the enemy the strength of the Sun family!@00863",
+  "trans": "Bersiaplah berbaris! Semua orang, tunjuk musuh kekuatan keluarga Sun! @ 00863",
+  "slot": 82,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "202",
+   "0xAE2D"
+  ],
+  "orig": "It is time to put an end to this battle! Everybody, charge the enemy main camp!@00883",
+  "trans": "Saatnya akhiri tempur ini! Semua orang, biaya kamp utama musuh!",
+  "slot": 86,
+  "reason": "bad,tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "203",
+   "0xAE83"
+  ],
+  "orig": "Ready your blades, men! I want the enemy main camp by sundown!@00133",
+  "trans": "Siapkan pisau kalian! Aku ingin kamp utama musuh saat matahari terbenam!",
+  "slot": 69,
+  "reason": "tag"
+ },
+ {
+  "key": [
+   "81",
+   "0",
+   "204",
+   "0xAEC8"
+  ],
+  "orig": "We don't have time to rest! We have more enemies we need to beat!@00773",
+  "trans": "Kita tak punya waktu beristirahat! Kita punya lebih banyak musuh harus kita kalahkan!",
+  "slot": 72,
+  "reason": "tag"
+ }
+]

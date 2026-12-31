@@ -72,7 +72,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,70,0x5AE1,33,"I see, so he has left already...",Jadi dia sudah pergi...,YES,Batch1 pool idx 0-149
 35,4,71,0x5B02,4,Hm?,Hm?,YES,Batch1 pool idx 0-149
 35,4,72,0x5B06,75,"Yuan, Cao is no longer here. By now, he is somewhere under the starry sky.","Yuan, Cao Cao sudah tak ada. Ia entah di mana di bawah langit.",YES,Batch1 pool idx 0-149
-35,4,73,0x5B51,66,"Hah? Are you kidding? Oh, well... That's our lord, unpredictable.","Hah? Kau bercanda? Yah... memang begitu tuan kita, tak terduga.",YES,Batch1 pool idx 0-149
+35,4,73,0x5B51,66,"Hah? Are you kidding? Oh, well... That's our lord, unpredictable.","Hah? Kau bercanda? Yah... Memang begitu tuan kita, tak terduga.",YES,Batch1 pool idx 0-149
 35,4,74,0x5B93,85,"In this brand new land, we must carry on without an Emperor or a Cao Cao to lead us.","Di negeri baru ini, kita harus berjalan tanpa Kaisar atau Cao Cao yang memimpin.",YES,Batch1 pool idx 0-149
 35,4,75,0x5BE8,52,And we must give it the chance to grow as it will. ,Kita beri negeri ini kesempatan tumbuh.,YES,Batch1 pool idx 0-149
 35,4,76,0x5C1C,59,We conquered this world of chaos alongside Lord Cao Cao...,Kita menaklukkan dunia kacau ini bersama Tuan Cao Cao...,YES,Batch1 pool idx 0-149
@@ -89,7 +89,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,87,0x5EFF,85,"No, it's who our lord has to fight, that's all. Apparently he's a childhood friend. ","Tidak, lawannya tuan kita itu masalahnya. Teman masa kecilnya.",YES,Batch1 pool idx 0-149
 35,4,88,0x5F54,77,"The fact they have to battle each other is a shame, I think. It concerns me.",Sungguh sayang mereka harus bertarung. Aku khawatir.,YES,Batch1 pool idx 0-149
 35,4,89,0x5FA1,80,"But Xiahou Dun said that unless our lord defeats his friend on the battlefield,","Tapi kata Xiahou Dun, tuan kita harus kalahkan temannya di medan perang,",YES,Batch1 pool idx 0-149
-35,4,90,0x5FF1,72,"he can't move forward, so he has no choice except to fight him and win.","dia tak bisa maju, jadi terpaksa harus melawannya dan menang.",YES,Batch1 pool idx 0-149
+35,4,90,0x5FF1,72,"he can't move forward, so he has no choice except to fight him and win.","Dia tak bisa maju, jadi terpaksa harus melawannya dan menang.",YES,Batch1 pool idx 0-149
 35,4,91,0x6039,23,That's exactly right. ,Tepat sekali.,YES,Batch1 pool idx 0-149
 35,4,92,0x6050,9,My lord.,Tuanku.,YES,Batch1 pool idx 0-149
 35,4,93,0x6059,73,Cao Cao chose this path himself. It's not ours to question his decision.,Cao Cao sendiri yang memilih jalan ini. Bukan urusan kita.,YES,Batch1 pool idx 0-149
@@ -112,7 +112,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,110,0x6563,101,"Right as always. People who are running away are not likely to pit themselves against you, are they?","Selalu benar. Orang yang melarikan diri takkan melawanmu, bukan?",YES,Batch1 pool idx 0-149
 35,4,111,0x65C8,64,We shouldn't take chances if this guy is worth you chasing him.,Kita jangan ambil risiko kalau orang ini layak kau kejar.,YES,Batch1 pool idx 0-149
 35,4,112,0x6608,72,"Aah, there are always surprises in battle. Lord, we need to be careful.","Aah, di perang selalu ada kejutan. Tuan, kita harus hati-hati.",YES,Batch1 pool idx 0-149
-35,4,113,0x6650,57,My... my lord. That's too much responsibility! Isn't it?,Tuanku... tanggung jawabnya terlalu besar! Bukan begitu?,YES,Batch1 pool idx 0-149
+35,4,113,0x6650,57,My... my lord. That's too much responsibility! Isn't it?,Tuanku... Tanggung jawabnya terlalu besar! Bukan begitu?,YES,Batch1 pool idx 0-149
 35,4,114,0x6689,100,Oh? So you thought that being my personal bodyguard was going to be nothing more than an easy job? ,Oh? Jadi kau kira jadi pengawal pribadiku cuma pekerjaan mudah?,YES,Batch1 pool idx 0-149
 35,4,115,0x66ED,45,"Oh, no! That isn't the case at all, my lord.","Oh, tidak! Bukan begitu, Tuanku.",YES,Batch1 pool idx 0-149
 35,4,116,0x671A,81,I know that you have always placed my safety first whenever you go into battle. ,Aku tahu kau selalu mendahulukan keselamatanku setiap kali masuk perang.,YES,Batch1 pool idx 0-149
@@ -133,7 +133,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,131,0x6B92,31,It is never quite that simple.,Tidak pernah sesederhana itu.,YES,Batch1 pool idx 0-149
 35,4,132,0x6BB1,58,"Hah! So well put. Well, maybe I'm making too much of it. ",Hah! Bagus sekali. Mungkin aku terlalu memikirkannya.,YES,Batch1 pool idx 0-149
 35,4,133,0x6BEB,71,Nothing has changed! I will cut down anyone who tries to hurt my lord!,Tak ada yang berubah! Siapa pun yang menyakiti tuanku akan kuhabisi!,YES,Batch1 pool idx 0-149
-35,4,134,0x6C32,86,"Oh, very well done! Master Dian Wei of Wei... Your strength and bravery are renowned.","Oh, luar biasa! Tuan Dian Wei dari Wei... kekuatan dan keberanianmu termasyhur.",YES,Batch1 pool idx 0-149
+35,4,134,0x6C32,86,"Oh, very well done! Master Dian Wei of Wei... Your strength and bravery are renowned.","Oh, luar biasa! Tuan Dian Wei dari Wei... Kekuatan dan keberanianmu termasyhur.",YES,Batch1 pool idx 0-149
 35,4,135,0x6C88,89,"Your skill in battle, your might and brilliance, you're the reason we defeated Guan Yu. ","Keahlian perangmu, kekuatanmu, kaulah alasan kita mengalahkan Guan Yu.",YES,Batch1 pool idx 0-149
 35,4,136,0x6CE1,82,That'll be enough of that. Someday I'll be facing you on the battlefield as well.,Cukup dengan itu. Suatu hari aku juga akan menghadapimu di medan perang.,YES,Batch1 pool idx 0-149
 35,4,137,0x6D33,45,Making friends with you will make it harder.,Berkawan denganmu akan mempersulit itu.,YES,Batch1 pool idx 0-149
