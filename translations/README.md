@@ -13,6 +13,7 @@ Baca dulu sebelum mengedit.
 | `entry1450-b*.csv`, `b3*-1450.csv`, `entry1450-part1.csv` | Ensiklopedi entry 1450, dipecah per batch. |
 | `entry1461-b1..b12-id.csv` | Briefing entry 1461. |
 | `entry1459-bio-id.csv` | Bio perwira entry 1459. |
+| `entry1460-misi-id.csv` | **58 deskripsi misi/stage entry 1460** (layar pilih stage). |
 | `p81-01.csv` | Pesan objektif event `p81` (Chibi). |
 | `entry36-id.csv`, `slus-menu*-id.csv` | Bio singkat entry 36 dan menu SLUS. |
 
@@ -42,6 +43,7 @@ lalu `22-*`/`32-*`/`34-*` (render) dan script splice terkait.
 
 ## 4. Yang belum ada di sini
 
-Entry **`1460`** (deskripsi misi/stage) dan **`1462`** belum punya CSV sama sekali.
-Jalankan `scripts/04-ambil-teks-entri.ps1` pada ISO asli, lalu kirim
-`hasil-04/teks-entri.txt` untuk diterjemahkan.
+Entry **`1462`** (3.857 byte) tidak menghasilkan satu string pun saat diekstrak,
+jadi tidak ada yang bisa diterjemahkan di sana. Kalau layar tertentu masih
+menampilkan teks Inggris, kemungkinan teksnya ada di entry grafis (TIM2/LZP2)
+dan harus ditangani lewat script render, bukan CSV.

@@ -1,7 +1,7 @@
 # Status terkini terjemahan (snapshot)
 
 Angka di bawah dihasilkan dari `translations/master-id-validated.csv`
-(12.633 baris unik, 8 entry):
+(12.691 baris unik, 9 entry):
 
 | Pemeriksaan | Hasil |
 |---|---|
@@ -12,10 +12,10 @@ Angka di bawah dihasilkan dari `translations/master-id-validated.csv`
 | Tanda kutip tidak berpasangan (selisih > 1) | **0** |
 | `warn_slotlen` (muat slot tapi mepet) | 440 |
 | Kalimat utuh yang dipadatkan < 55% panjang asli | 28 (sebagian wajar: teriakan perang, label UI) |
-| Entri tanpa CSV terjemahan | `1460`, `1462` |
+| Entri tanpa CSV terjemahan | `1462` (tidak memuat teks: 0 string) |
 
 Entry yang sudah diterjemahkan penuh: `10`, `35`, `36`, `81`, `1450`, `1459`,
-`1461`, dan `SLUS`.
+`1460`, `1461`, dan `SLUS`.
 
 ## Cara memverifikasi sendiri
 

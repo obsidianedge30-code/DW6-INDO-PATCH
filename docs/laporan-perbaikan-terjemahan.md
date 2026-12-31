@@ -678,3 +678,31 @@ Baris kalimat utuh yang dipadatkan <55% panjang asli turun **45 → 28**
 | `35#601` | `Kakakku pakai Segel Kaisar dapat pasukan rebut Wu.` | `Kakakku harus memakai Segel Kaisar untuk dapat pasukan merebut kembali Wu.` |
 
 Juga: `35#664/898/996/1026/1143/1214/1368/1581/1866`, `SLUS#24` (`Mau format?` → `Mau memformat?`).
+
+
+## Lapis kedua puluh tiga: entri 1460 (deskripsi misi/stage) selesai
+
+Sumber: `hasil-04/teks-entri.txt` dari ISO asli (ekstraksi pengguna).
+Entry 1460 (`fieldC=4983`, 58 string) adalah **deskripsi misi** yang tampil di
+layar pemilihan stage — sebelumnya satu-satunya teks Inggris yang masih tersisa
+di alur pra-permainan.
+
+- Ditulis `translations/entry1460-misi-id.csv`: 58 baris, **semua muat slot**
+  (budget = `len(Original.rstrip())`, sisa 1–2 byte di tiap slot).
+- Master naik 12.633 → **12.691 baris**; total 33.862 baris; **0 pelanggaran**.
+- `tools/perbaiki-terjemahan.py` diperbaiki: kini ikut membaca CSV baru yang
+  belum ada di salinan backup (dulu `KeyError` untuk entri yang tidak ada di
+  backup).
+- Istilah mengikuti glosarium repo: `Serban Kuning`, `Segel Kaisar`,
+  `Gerbang Hu Lao`, `Istana Xia Pi`, `Cheng Du`, `Han Zhong`, `Jiang Dong`.
+
+Contoh sebelum → sesudah:
+
+| Offset | Sebelum | Sesudah |
+|---|---|---|
+| `0x100` | `Quell the Yellow Turban Rebellion. Defeat Zhang Jiao and put an end to his sorcery!` | `Tumpas Serban Kuning. Kalahkan Zhang Jiao, akhiri sihirnya!` |
+| `0x74C` | `He Fei is undermanned. Repulse the enemy by wreaking havoc on the battlefield!` | `He Fei kurang pasukan. Halau musuh lewat kekacauan besar!` |
+| `0x128E` | `The final battle between Wei and Shu approaches. Defeat Liu Bei and draw down the curtain on this tumultuous age!` | `Pertempuran terakhir Wei dan Shu mendekat. Kalahkan Liu Bei dan tutup tirai zaman penuh gejolak ini!` |
+
+Entry **1462** (3.857 byte) tidak memuat string sama sekali → tidak ada yang bisa
+diterjemahkan; kalau ada layar yang masih Inggris, sumbernya entry grafis.

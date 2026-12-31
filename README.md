@@ -18,16 +18,16 @@ Sudah dikerjakan (per commit terakhir):
 
 Belum selesai:
 
-- **Entri `1460` (deskripsi misi/stage, 4.983 byte) dan `1462` (3.857 byte) belum
-  punya CSV terjemahan** — isinya belum pernah diekstrak ke repo. Jalankan
-  `scripts/04-ambil-teks-entri.ps1` lalu kirim `hasil-04/teks-entri.txt`.
+- **Entri `1462`** (3.857 byte) tidak memuat string yang bisa diterjemahkan
+  (hasil ekstraksi: 0 string) — kemungkinan data grafis/padding atau LZP2.
+  Perlu render `31`/`32` untuk memastikan tidak ada teks yang terlewat.
 - Sekitar 440 baris masih berstatus *peringatan slot-sempit* (`warn_slotlen`);
   semuanya sudah muat slot, hanya ruangnya mepet.
 - Beberapa layout perlu dicek visual di PCSX2 (`docs/cek-akhir.txt`).
 
 ## Status terjemahan
 
-Seluruh 12.633 baris terjemahan sudah divalidasi: **0 baris** yang akan dilewati
+Seluruh 12.691 baris terjemahan sudah divalidasi: **0 baris** yang akan dilewati
 `14/14b-patch-massal.ps1`, tidak ada lagi token `R`, `<ESC>xx`, `%s`, atau tag `@NNNN`
 yang hilang, dan 4 baris kontaminasi tafsir di ensiklopedia sudah diganti.
 Dialog entry `10` (3.072 baris) ditulis ulang karena urutan kalimatnya terbalik.

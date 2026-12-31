@@ -411,6 +411,16 @@ def main():
                 t = (r.get('Translation') or '').strip()
                 if k not in canon or len(t) > len(canon[k][0]):
                     canon[k] = (t, r['Original'], r.get('SlotLen',''))
+    # 1b. CSV baru yang belum ada di salinan backup (mis. entri 1460) ikut diproses
+    for f in sorted(glob.glob(BASE + '/*.csv')):
+        if os.path.basename(f).startswith('master'):
+            continue
+        with open(f, encoding='utf-8-sig', newline='') as fh:
+            for r in csv.DictReader(fh):
+                k = (r['Entry'], r['Section'], r['Index'], r['OffsetHex'])
+                if k in canon:
+                    continue
+                canon[k] = ((r.get('Translation') or '').strip(), r['Original'], r.get('SlotLen', ''))
     # 2. perbaiki sekali per kunci
     fixed, notes = {}, {}
     for k, (t, o, slot) in canon.items():
