@@ -99,7 +99,7 @@ skrip tersebut.
 ## Isi repositori
 
 - `scripts/*.ps1` — skrip PowerShell ekstraksi, analisis, patch, render, dan splice.
-- `translations/` — CSV dan data teks terjemahan per entry.
+- `translations/` — CSV terjemahan per entry + payload biner untuk splice (lihat `translations/README.md`).
 - `linkdata-idx-benar.csv` — referensi indeks LINKDATA.
 - `peta-iso.csv` — pemetaan file hasil ekstraksi ISO.
 - `docs/catatan-analisis-awal.md` — catatan format LINKDATA, SLUS, dan hasil analisis.
