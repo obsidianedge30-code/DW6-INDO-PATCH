@@ -3672,7 +3672,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,598,0xF033,65,64,39,muat-slot,tidak,,"You must show me that I have not been mistaken, my Lord Liu Bei!","Tunjukkan aku tak keliru, Tuan Liu Bei!"
 35,4,599,0xF074,92,91,82,muat-slot,ya,koreksi-manual,Lady Shang Xiang. I'm sparing Yi. I have blood ties with too many of them. I cannot attack.,Nyonya Shang Xiang. Kubiarkan Yi. Terlalu banyak darahku di sana. Tak bisa serang.
 35,4,600,0xF0D0,102,101,82,muat-slot,tidak,,"Even when you don't like doing things, you have to do them. How else will you build your land, silly?","Kadang harus lakukan yang tak suka. Kalau tidak, bagaimana bangun negerimu, bodoh?"
-35,4,601,0xF136,94,92,50,muat-slot,ya,koreksi-manual,My brother had to use the Imperial Seal to gain the troops needed to recover the land of Wu. ,Kakakku pakai Segel Kaisar dapat pasukan rebut Wu.
+35,4,601,0xF136,94,92,74,muat-slot,ya,koreksi-manual,My brother had to use the Imperial Seal to gain the troops needed to recover the land of Wu. ,Kakakku harus memakai Segel Kaisar untuk dapat pasukan merebut kembali Wu.
 35,4,602,0xF194,96,95,53,muat-slot,tidak,,"So, if you really want to build a dream, then you've gotta be a lot more flexible! Whatdya say?","Kalau mau bangun mimpi, harus lebih luwes! Bagaimana?"
 35,4,603,0xF1F4,22,21,18,muat-slot,tidak,,More flexible? Right.,Lebih luwes? Baik.
 35,4,604,0xF20A,100,99,58,muat-slot,tidak,,Ugh... When we go into battle I hope you don't plan on leading your men with such a sad expression.,Ugh... Di perang kuharap tak pimpin pasukan bermuka sedih.
@@ -3735,7 +3735,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,661,0x1013E,89,87,59,muat-slot,tidak,,But that does not mean that you can ignore everything that those around you are saying. ,Tapi bukan berarti kau abaikan semua kata orang sekeliling.
 35,4,662,0x10197,69,68,53,muat-slot,tidak,,"We fight together on the battlefield. So, we all learn to cooperate.",Kita bertarung bersama. Jadi belajarlah bekerja sama.
 35,4,663,0x101DC,70,69,46,muat-slot,tidak,,"Heh! Well, old man, I see that you're pretty good at stuff like that.","Heh! Orang tua, kau ternyata jago soal begitu."
-35,4,664,0x10222,103,102,54,muat-slot,tidak,,"That's right, I am. Because I'm responsible. While you on the other hand are nothing more than...Huh?!",Benar. Karena aku bertanggung jawab. Kau cuma... Hah?!
+35,4,664,0x10222,103,102,73,muat-slot,ya,koreksi-manual,"That's right, I am. Because I'm responsible. While you on the other hand are nothing more than...Huh?!","Benar, itu aku. Karena aku bertanggung jawab. Sedangkan kau cuma... Hah?!"
 35,4,665,0x10289,37,36,22,muat-slot,tidak,, Did you say old man? Brazen pirate!,Orang tua? Bajak laut!
 35,4,666,0x102AE,94,93,62,muat-slot,tidak,,"Going to face Zhang Liao, are we? Hahaha... We're done with the talking and now we can fight.","Hadapi Zhang Liao, ya? Hahaha... Cukup bicara, kini bertarung."
 35,4,667,0x1030C,88,87,57,muat-slot,tidak,,Gan Ning. I grant that your fighting's exceptional. It's something you were born to do.,Gan Ning. Akui pertarunganmu luar biasa. Lahir untuk itu.
@@ -3969,11 +3969,11 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,895,0x13FA5,68,67,57,muat-slot,tidak,,My spear is yours! Zhao Yun will risk his life to protect the land!,Tombakku milikmu! Zhao Yun taruhan nyawa lindungi negeri!
 35,4,896,0x13FE9,58,57,45,muat-slot,tidak,,Hm? You expect us to fight at the side of green recruits?,Hm? Harus bertarung di samping prajurit baru?
 35,4,897,0x14023,95,94,68,muat-slot,tidak,,"To be perfectly frank with you, we never expected this many volunteers to respond to our call.","Sejujurnya, tak sangka sukarelawan sebanyak ini merespons panggilan."
-35,4,898,0x14082,105,104,57,muat-slot,tidak,,"Because of that, we are honored, to have been chosen to meet the enemy on the front lines of the battle.",Karena itu terhormat dipilih hadapi musuh di garis depan.
+35,4,898,0x14082,105,104,74,muat-slot,ya,koreksi-manual,"Because of that, we are honored, to have been chosen to meet the enemy on the front lines of the battle.","Karena itu, kami merasa terhormat dipilih menghadapi musuh di garis depan."
 35,4,899,0x140EB,35,34,22,muat-slot,tidak,,"What do you mean ""we're honored?!""","Maksudmu ""terhormat?!"""
 35,4,900,0x1410E,88,87,48,muat-slot,tidak,,We might as well go and commit suicide. You can get killed fighting on the front lines!,Lebih baik bunuh diri. Bisa mati di garis depan!
 35,4,901,0x14166,102,101,81,muat-slot,tidak,,What does that matter? Our purpose remains the same. We will use all our skill to stop this uprising.,Tak masalah. Tujuan tetap sama. Pakai semua kemampuan hentikan pemberontakan ini.
-35,4,902,0x141CC,96,95,51,muat-slot,tidak,,We require a leader. One that would be an inspiration to the people. One worthy of our loyalty.,Butuh pemimpin. Inspirasi rakyat. Layak setia kami.
+35,4,902,0x141CC,96,95,77,muat-slot,ya,koreksi-manual,We require a leader. One that would be an inspiration to the people. One worthy of our loyalty.,Kami butuh pemimpin. Sosok yang menginspirasi rakyat. Yang layak kami setiai.
 35,4,903,0x1422C,71,70,57,muat-slot,tidak,,Commander Liu Bei! I have brought Master Guan Yu and Master Zhang Fei!,Panglima Liu Bei! Kubawa Tuan Guan Yu dan Tuan Zhang Fei!
 35,4,904,0x14273,89,88,67,muat-slot,tidak,,"Welcome to our force. I am Liu Bei, a direct descendant of Liu Sheng, King of Zhongshan.","Selamat. Aku Liu Bei, keturunan langsung Liu Sheng, Raja Zhongshan."
 35,4,905,0x142CC,95,94,64,muat-slot,tidak,,"The Imperial Han has asked us to fight against the rebels. Together, we will answer that call!",Han Kekaisaran minta lawan pemberontak. Bersama jawab panggilan!
@@ -4067,9 +4067,9 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,993,0x15D6A,8,7,7,muat-slot,tidak,,Yaaahh!,Yaaahh!
 35,4,994,0x15D72,29,28,22,muat-slot,tidak,,Ha! This is almost too easy!,Ha! Terlalu mudah ini!
 35,4,995,0x15D8F,52,51,44,muat-slot,tidak,,"Excellent! You and your spear, ensured our victory!",Hebat! Kau dan tombakmu pastikan kemenangan!
-35,4,996,0x15DC3,36,35,19,muat-slot,tidak,,Knock it off! You'll make me blush.,Berhenti! Aku malu.
+35,4,996,0x15DC3,36,35,29,muat-slot,ya,koreksi-manual,Knock it off! You'll make me blush.,Sudah! Kau bikin aku tersipu.
 35,4,997,0x15DE7,70,69,48,muat-slot,tidak,,So what about you guys? What are you going to do when we're all done?,Kalian bagaimana? Mau apa setelah semua selesai?
-35,4,998,0x15E2D,136,135,71,muat-slot,tidak,,I know where my future lies. I have decided that from this day forward I will tie my fate with Liu Bei to bring his vision to fruition.,Kutau masa depanku. Kuputus ikat nasib dengan Liu Bei wujudkan visinya.
+35,4,998,0x15E2D,136,135,104,muat-slot,ya,koreksi-manual,I know where my future lies. I have decided that from this day forward I will tie my fate with Liu Bei to bring his vision to fruition.,Aku tahu masa depanku. Kuputuskan mulai hari ini aku ikat nasibku dengan Liu Bei untuk wujudkan visinya.
 35,4,999,0x15EB5,80,79,61,muat-slot,tidak,,We would like to know if you would join us? You seem like the adventurous type.,Kami ingin tau kau mau gabung? Kau terlihat suka petualangan.
 35,4,1000,0x15F05,71,70,39,muat-slot,tidak,,"Hahaha! Well, it does sound interesting! Alright, you can count me in!","Hahaha! Menarik juga! Baik, hitung aku!"
 35,4,1001,0x15F4C,56,54,45,muat-slot,tidak,,My name is Zhang Fei. You can call me Fei if you want. ,Namaku Zhang Fei. Panggil Fei saja kalau mau.
@@ -4097,7 +4097,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1023,0x16572,51,49,29,muat-slot,tidak,,Brother! It looks like you've been outmaneuvered. ,Kakak! Kau diperdaya rupanya.
 35,4,1024,0x165A5,113,112,72,muat-slot,tidak,,All those speeches of Cao Cao's were nothin' but hot air. He said Yuan Shu was going to declare himself Emperor.,Pidato Cao Cao cuma omong kosong. Katanya Yuan Shu mau deklarasi Kaisar.
 35,4,1025,0x16616,66,65,64,muat-slot,tidak,,"But his real plan, was to draw you to Yuan Shu and kill you both.","Tapi rencana aslinya tarik kau ke Yuan Shu, bunuh kalian berdua."
-35,4,1026,0x16658,61,59,32,muat-slot,tidak,,Hmm... It seems that I have been made a fool of by Cao Cao. ,Hmm... Kurasa diperdaya Cao Cao.
+35,4,1026,0x16658,61,59,37,muat-slot,ya,koreksi-manual,Hmm... It seems that I have been made a fool of by Cao Cao. ,Hmm... Rupanya aku diperdaya Cao Cao.
 35,4,1027,0x16695,95,93,71,muat-slot,tidak,,I can't go back to Xu Chang. Fei. Let's bide our time in Jing until we figure out what to do. ,Tak bisa kembali Xu Chang. Fei. Kita tunggu di Jing sampai ada rencana.
 35,4,1028,0x166F4,95,94,69,muat-slot,tidak,,"Unbelievable! That Cao Cao tricks us, and you're too nice of a guy to fight back! Frustrating.","Tak percaya! Cao Cao perdaya kita, kau terlalu baik balas! Frustrasi."
 35,4,1029,0x16753,69,68,44,muat-slot,tidak,,Brother! How long are we going to have to run from those chasing us?,Kakak! Sampai kapan lari dari pengejar kita?
@@ -4214,7 +4214,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1140,0x1852C,43,42,31,muat-slot,tidak,,The land shall belong to our Lord Liu Bei.,Negeri milik Tuan Liu Bei kita.
 35,4,1141,0x18557,42,40,33,muat-slot,tidak,,And that is the strategy we will follow. ,Dan itu strategi yang kita ikuti.
 35,4,1142,0x18581,71,70,48,muat-slot,tidak,,"But, my lord, what will be of even greater importance than strategy...","Tapi Tuanku, yang lebih penting dari strategi..."
-35,4,1143,0x185C8,106,104,55,muat-slot,tidak,,"Will be my lord's spirit, as well as those of all the soldiers who will be fighting in the battle today. ","Semangat tuanku, dan semua prajurit bertarung hari ini."
+35,4,1143,0x185C8,106,104,71,muat-slot,ya,koreksi-manual,"Will be my lord's spirit, as well as those of all the soldiers who will be fighting in the battle today. ","Akan jadi semangat tuanku, juga semua prajurit yang bertarung hari ini."
 35,4,1144,0x18632,74,73,40,muat-slot,tidak,,Ahh... Today is the day when all the ambitions of Cao Cao come to an end!,Ahh... Hari ini ambisi Cao Cao berakhir!
 35,4,1145,0x1867C,72,70,42,muat-slot,ya,,And the day... when this long age of chaos will be brought to a close. ,Dan hari... Kekacauan panjang ini ditutup.
 35,4,1146,0x186C4,82,81,66,muat-slot,ya,koreksi-manual,"Not now! Not now! I can control the fate of this great army, but not my own body?","Jangan sekarang! Aku kendalikan nasib pasukan, tapi bukan tubuhku?"
@@ -4285,7 +4285,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1211,0x19B15,80,79,61,muat-slot,tidak,,I feel sorry about Master Liu Zhang. But it's good Cheng Du has finally fallen.,Maaf soal Tuan Liu Zhang. Tapi bagus Cheng Du akhirnya jatuh.
 35,4,1212,0x19B65,66,65,50,muat-slot,tidak,,I thank you. I know there would have been no victory without you.,"Terima kasih. Tanpa kau tak ada kemenangan, kutau."
 35,4,1213,0x19BA7,73,72,44,muat-slot,tidak,,"Were it not for your loyalty, I don't know how I would be able to go on.","Tanpa kesetiaanmu, tak tau bagaimana lanjut."
-35,4,1214,0x19BF0,59,58,30,muat-slot,tidak,,No one's here because they want to follow the name of Liu.,Tak ada di sini demi nama Liu.
+35,4,1214,0x19BF0,59,58,46,muat-slot,ya,koreksi-manual,No one's here because they want to follow the name of Liu.,Tak ada yang di sini karena mau ikut nama Liu.
 35,4,1215,0x19C2B,88,87,56,muat-slot,tidak,,I know we are here for only one reason and that is the vision that you've shown us all.,Kutau satu alasan: visi yang kautunjukkan ke kami semua.
 35,4,1216,0x19C83,92,91,58,muat-slot,tidak,,"You are our lord, regardless of what name you bear. It is your vision that holds us to you.","Kau tuanku, apa pun namamu. Visimu yang tahan kami padamu."
 35,4,1217,0x19CDF,81,80,60,muat-slot,tidak,,"I shall not lose my pride in my name. However, no more will I be prisoner to it!",Takkan hilangkan bangga nama. Tapi tak lagi jadi tawanannya!
@@ -4439,7 +4439,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1365,0x1BF1A,66,65,42,muat-slot,tidak,,This looks like an interesting fight! Anybody mind if I join in?!,Perang menarik ini! Boleh ikut bergabung?!
 35,4,1366,0x1BF5C,44,43,34,muat-slot,tidak,,"Liu Yong? Wang Lang? Who are they, exactly?",Liu Yong? Wang Lang? Siapa mereka?
 35,4,1367,0x1BF88,116,114,87,muat-slot,ya,koreksi-manual,They're no one of any real importance. Just some of the clans who until recently had lived in the Jiang Dong area. ,Mereka tak penting. Cuma sebagian klan yang sampai baru-baru ini tinggal di Jiang Dong.
-35,4,1368,0x1BFFC,94,93,51,muat-slot,tidak,,It's nothing you need to concern yourself about. I have no doubt they're merely an annoyance.,Tak perlu khawatir. Mereka cuma ganggu saja kurasa.
+35,4,1368,0x1BFFC,94,93,60,muat-slot,ya,koreksi-manual,It's nothing you need to concern yourself about. I have no doubt they're merely an annoyance.,Tak perlu kau khawatirkan. Aku yakin mereka cuma pengganggu.
 35,4,1369,0x1C05A,104,103,76,muat-slot,tidak,,"An annoyance! Chen Gong,  Zhang Liao, I'll be busy, make sure the forces are ready for the next battle.","Ganggu! Chen Gong, Zhang Liao, aku sibuk, siapkan pasukan perang berikutnya."
 35,4,1370,0x1C0C2,56,55,45,muat-slot,ya,koreksi-manual,You mean to...? You're going to fight them by yourself?,Maksudmu...? Kau akan lawan mereka sendirian?
 35,4,1371,0x1C0FA,55,54,35,muat-slot,tidak,,Do you think I'll need your help to squash some bugs?!,Kira butuh bantuan remas serangga?!
@@ -4652,7 +4652,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1578,0x1EC1D,38,37,33,muat-slot,tidak,,"I, Taishi Ci, will take up this task.","Aku, Taishi Ci, terima tugas ini."
 35,4,1579,0x1EC43,50,49,42,muat-slot,tidak,,I never thought I'd have to face him in battle...,Tak kusangka harus hadapi dia di perang...
 35,4,1580,0x1EC75,10,9,9,muat-slot,tidak,,Hooooo...,Hooooo...
-35,4,1581,0x1EC7F,62,61,33,muat-slot,tidak,,"Here I am back for more, and now your master has disappeared.","Kembali lagi, tuanmu kini hilang."
+35,4,1581,0x1EC7F,62,61,51,muat-slot,ya,koreksi-manual,"Here I am back for more, and now your master has disappeared.","Aku kembali lagi, dan sekarang tuanmu sudah hilang."
 35,4,1582,0x1ECBD,15,14,12,muat-slot,tidak,,Master Sun Ce!,Tuan Sun Ce!
 35,4,1583,0x1ECCC,36,35,20,muat-slot,tidak,,I've been looking all over for you.,Kucari ke mana-mana.
 35,4,1584,0x1ECF0,8,7,7,muat-slot,tidak,,Aaargh.,Aaargh.
@@ -4864,7 +4864,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1790,0x21100,62,61,47,muat-slot,tidak,,I have come here at my father's request to help Lord Liu Bei.,Datang atas permintaan ayah bantu Tuan Liu Bei.
 35,4,1791,0x2113E,50,49,39,muat-slot,tidak,,Oh! Thank you for coming. We could use some help.,Oh! Makasih datang. Kami butuh bantuan.
 35,4,1792,0x21170,59,58,40,muat-slot,tidak,,"No, for I will only be able to help for the coming battle.","Tidak, cuma bisa bantu perang mendatang."
-35,4,1793,0x211AB,61,60,32,muat-slot,tidak,,"Once it is complete, my obligation will have been fulfilled.",Selesai itu kewajiban terpenuhi.
+35,4,1793,0x211AB,61,60,38,muat-slot,ya,koreksi-manual,"Once it is complete, my obligation will have been fulfilled.","Begitu selesai, kewajibanku terpenuhi."
 35,4,1794,0x211E8,15,14,11,muat-slot,tidak,,We understand.,Kami paham.
 35,4,1795,0x211F7,72,71,49,muat-slot,tidak,,You will see and hear much. I am sure you will discover something more.,Banyak lihat dengar nanti. Pasti temukan sesuatu.
 35,4,1796,0x2123F,63,62,37,muat-slot,tidak,,"Please forgive my rudeness. Now, if you will please excuse me.",Maafkan kekasaranku. Kini permisi ya.
@@ -4906,7 +4906,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1832,0x218A4,44,43,33,muat-slot,tidak,,"The morale of the troops, seems quite high.",Semangat pasukan terlihat tinggi.
 35,4,1833,0x218D0,56,55,42,muat-slot,tidak,,"And now, if only these goods can be delivered safely...",Dan kini barang ini sampai selamat saja...
 35,4,1834,0x21908,63,62,46,muat-slot,tidak,,Shu is well defended... I'm sure there is no need for concern.,Shu terjaga baik... Tak perlu khawatir kurasa.
-35,4,1835,0x21947,83,82,43,muat-slot,tidak,,"In order to ease your concern, I developed a new invention. Do you wish to see it?",Tenangkanmu kubuat invensi baru. Mau lihat?
+35,4,1835,0x21947,83,82,53,muat-slot,ya,koreksi-manual,"In order to ease your concern, I developed a new invention. Do you wish to see it?","Untuk menenangkanmu, kubuat penemuan baru. Mau lihat?"
 35,4,1836,0x2199A,60,59,50,muat-slot,tidak,,"Yue Ying, I could not ask for a more fitting wife than you.","Yue Ying, tak bisa minta istri lebih cocok darimu."
 35,4,1837,0x219D6,37,36,26,muat-slot,tidak,,"At Yi Ling, you performed admirably.",Di Yi Ling kau luar biasa.
 35,4,1838,0x219FB,74,73,49,muat-slot,tidak,,"Hmm... However, Master Guan Yu had a special place in our lord's heart...",Hmm... Tapi Tuan Guan Yu istimewa di hati tuan...
@@ -4937,7 +4937,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1863,0x21E69,39,38,26,muat-slot,tidak,,My love! Please don't strain yourself.,Sayang! Jangan paksa diri.
 35,4,1864,0x21E90,70,69,54,muat-slot,ya,,I'm all right. Not full strength... but I think I'll be fine in time.,Baik aku. Belum penuh... Tapi akan baik seiring waktu.
 35,4,1865,0x21ED6,33,32,24,muat-slot,tidak,,"As I look at the peach blossoms,","Saat lihat bunga persik,"
-35,4,1866,0x21EF7,67,66,35,muat-slot,tidak,,I wish that I could but be able to allow one more flower to bloom.,Kuharap satu bunga lagi bisa mekar.
+35,4,1866,0x21EF7,67,66,47,muat-slot,ya,koreksi-manual,I wish that I could but be able to allow one more flower to bloom.,Kuharap aku bisa membuat satu bunga lagi mekar.
 35,4,1867,0x21F3A,62,61,51,muat-slot,tidak,,"My love, I'm sure that all you have done is more than enough.","Sayangku, yakin kau sudah lakukan lebih dari cukup."
 35,4,1868,0x21F78,67,66,46,muat-slot,tidak,,"For now, I insist that your strategies focus on getting some rest.","Kini, strategimu fokus istirahat saja kuminta."
 35,4,1869,0x21FBB,77,76,44,muat-slot,tidak,,"Yue Ying. I knew in the beginning, that you and I were fated for each other.",Yue Ying. Dari awal kutahu kita ditakdirkan.
@@ -12264,7 +12264,7 @@ SLUS,0,22,0x2BBED7,10,7,7,muat-slot,tidak,,PQEnter  ,PQEnter
 SLUS,0,23,0x2ACFEA,16,15,13,muat-slot,tidak,,Unable to save.,Gagal simpan.
 SLUS,0,23,0x2B1D00,19,18,15,muat-slot,tidak,,Battle of Jie Ting,Perang Jie Ting
 SLUS,0,23,0x2BBEE1,7,6,6,muat-slot,tidak,,PRBack,PRBack
-SLUS,0,24,0x2AD001,23,22,11,muat-slot,tidak,,Do you wish to format?,Mau format?
+SLUS,0,24,0x2AD001,23,22,14,muat-slot,ya,koreksi-manual,Do you wish to format?,Mau memformat?
 SLUS,0,24,0x2B3AB8,13,12,12,muat-slot,tidak,,Attack: Weak,Serang Lemah
 SLUS,0,24,0x2BBEF1,10,7,7,muat-slot,tidak,,PIForce  ,PIForce
 SLUS,0,25,0x2AD021,22,21,15,muat-slot,ya,koreksi-manual,Create new game data?,Buat data baru?
@@ -12459,16 +12459,16 @@ SLUS,0,87,0x2BC241,16,13,12,muat-slot,tidak,,PMExplanation  ,PMPenjelasan
 SLUS,0,88,0x2B6830,57,56,34,muat-slot,tidak,,Improves your chance to acquire good weapons and horses.,Peluang senjata & kuda bagus naik.
 SLUS,0,88,0x2B8148,15,14,12,muat-slot,tidak,,Downloading...,Mengunduh...
 SLUS,0,88,0x2BC251,7,6,6,muat-slot,tidak,,PQNext,PQNext
-SLUS,0,89,0x2B6870,46,45,24,muat-slot,ya,koreksi-manual,Allows you to begin each stage with one Tome.,Mulai tahap bawa 1 Tome.
+SLUS,0,89,0x2B6870,46,45,27,muat-slot,ya,koreksi-manual,Allows you to begin each stage with one Tome.,Mulai tahap dengan 1 Kitab.
 SLUS,0,89,0x2B8160,30,29,24,muat-slot,tidak,,You may only carry 8 weapons.,Maksimal bawa 8 senjata.
 SLUS,0,89,0x2BC261,16,13,12,muat-slot,tidak,,PMExplanation  ,PMPenjelasan
-SLUS,0,90,0x2B68A0,37,36,26,muat-slot,tidak,,Receive one Tome for every 300 K.O.s,Dapat 1 Tome tiap 300 K.O.
+SLUS,0,90,0x2B68A0,37,36,27,muat-slot,ya,koreksi-manual,Receive one Tome for every 300 K.O.s,Dapat 1 Kitab tiap 300 K.O.
 SLUS,0,90,0x2B817E,35,34,28,muat-slot,tidak,,Please choose a weapon to discard.,Pilih senjata untuk dibuang.
 SLUS,0,90,0x2BC271,10,9,7,muat-slot,tidak,,PQPick Up,PQAmbil
-SLUS,0,91,0x2B68D0,72,71,40,muat-slot,tidak,,Allows you to carry up to 2 Tomes and they will appear more frequently.,"Bawa sampai 2 Tome, lebih sering muncul."
+SLUS,0,91,0x2B68D0,72,71,46,muat-slot,ya,koreksi-manual,Allows you to carry up to 2 Tomes and they will appear more frequently.,"Bisa bawa sampai 2 Kitab, lebih sering muncul."
 SLUS,0,91,0x2B81B0,27,26,22,muat-slot,tidak,,You may only own 8 horses.,Maksimal punya 8 kuda.
 SLUS,0,91,0x2BC281,11,8,7,muat-slot,tidak,,PISelect  ,PIPilih
-SLUS,0,92,0x2B6920,73,72,41,muat-slot,tidak,,Allows you to carry up to 3 Tomes and they will appear quite frequently.,"Bawa sampai 3 Tome, sangat sering muncul."
+SLUS,0,92,0x2B6920,73,72,47,muat-slot,ya,koreksi-manual,Allows you to carry up to 3 Tomes and they will appear quite frequently.,"Bisa bawa sampai 3 Kitab, sangat sering muncul."
 SLUS,0,92,0x2B81CB,34,33,25,muat-slot,tidak,,Please choose a horse to release.,Pilih kuda untuk dilepas.
 SLUS,0,92,0x2BC28C,16,13,12,muat-slot,tidak,,PMExplanation  ,PMPenjelasan
 SLUS,0,93,0x2B6970,22,21,18,muat-slot,tidak,,Unlocks Renbu Rank 3.,Buka Renbu Rank 3.
@@ -12483,7 +12483,7 @@ SLUS,0,95,0x2BC2BC,16,13,12,muat-slot,tidak,,PMExplanation  ,PMPenjelasan
 SLUS,0,96,0x2B6A00,62,61,54,muat-slot,ya,koreksi-manual,Defeats weak enemies by touching them while using True Speed.,Kalahkan musuh lemah dengan sentuhan Kecepatan Sejati.
 SLUS,0,96,0x2B82A0,39,38,20,muat-slot,ya,koreksi-manual,Do you wish to abort the installation?,Batalkan pemasangan?
 SLUS,0,96,0x2BC2CC,9,6,6,muat-slot,ya,,PAUndo  ,PABata
-SLUS,0,97,0x2B6A40,109,108,57,muat-slot,ya,koreksi-manual,Using True Speed gives your allies the ability to dash and the resulting K.O.s are added to your K.O. count.,"Kecepatan Sejati beri sekutu dash, K.O. Masuk hitunganmu."
+SLUS,0,97,0x2B6A40,109,108,71,muat-slot,ya,koreksi-manual,Using True Speed gives your allies the ability to dash and the resulting K.O.s are added to your K.O. count.,"Kecepatan Sejati buat sekutumu bisa melesat, K.O.-nya masuk hitunganmu."
 SLUS,0,97,0x2B82D0,22,21,17,muat-slot,tidak,,Installation stopped.,Install berhenti.
 SLUS,0,97,0x2BC2D5,10,9,7,muat-slot,tidak,,PQDiscard,PQBuang
 SLUS,0,98,0x2B6AB0,83,82,54,muat-slot,ya,koreksi-manual,"Your body will split while using True Speed, allowing you to inflict heavy damage.","Tubuh membelah saat Kecepatan Sejati, kerusakan besar."

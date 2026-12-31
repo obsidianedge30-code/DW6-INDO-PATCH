@@ -23,7 +23,7 @@ SLUS,0,20,0x2ACF40,74,The saved data on the memory card (PS2) in MEMORY CARD slo
 SLUS,0,21,0x2ACF8A,16,Unable to load.,Gagal muat.,YES,Menu SLUS batch1
 SLUS,0,22,0x2ACFA0,74,The saved data on the memory card (PS2) in MEMORY CARD slot 1 is damaged.,Data tersimpan kartu memori (PS2) slot 1 rusak.,YES,Menu SLUS batch1
 SLUS,0,23,0x2ACFEA,16,Unable to save.,Gagal simpan.,YES,Menu SLUS batch1
-SLUS,0,24,0x2AD001,23,Do you wish to format?,Mau format?,YES,Menu SLUS batch1
+SLUS,0,24,0x2AD001,23,Do you wish to format?,Mau memformat?,YES,Menu SLUS batch1
 SLUS,0,25,0x2AD021,22,Create new game data?,Buat data baru?,YES,Menu SLUS batch1
 SLUS,0,26,0x2AD041,30,Overwrite previous game data?,Timpa data permainan lama?,YES,Menu SLUS batch1
 SLUS,0,27,0x2AD061,16,Load game data?,Muat permainan?,YES,Menu SLUS batch1

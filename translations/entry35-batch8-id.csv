@@ -27,9 +27,9 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,993,0x15D6A,8,Yaaahh!,Yaaahh!,YES,Batch8 pool idx 968-1117
 35,4,994,0x15D72,29,Ha! This is almost too easy!,Ha! Terlalu mudah ini!,YES,Batch8 pool idx 968-1117
 35,4,995,0x15D8F,52,"Excellent! You and your spear, ensured our victory!",Hebat! Kau dan tombakmu pastikan kemenangan!,YES,Batch8 pool idx 968-1117
-35,4,996,0x15DC3,36,Knock it off! You'll make me blush.,Berhenti! Aku malu.,YES,Batch8 pool idx 968-1117
+35,4,996,0x15DC3,36,Knock it off! You'll make me blush.,Sudah! Kau bikin aku tersipu.,YES,Batch8 pool idx 968-1117
 35,4,997,0x15DE7,70,So what about you guys? What are you going to do when we're all done?,Kalian bagaimana? Mau apa setelah semua selesai?,YES,Batch8 pool idx 968-1117
-35,4,998,0x15E2D,136,I know where my future lies. I have decided that from this day forward I will tie my fate with Liu Bei to bring his vision to fruition.,Kutau masa depanku. Kuputus ikat nasib dengan Liu Bei wujudkan visinya.,YES,Batch8 pool idx 968-1117
+35,4,998,0x15E2D,136,I know where my future lies. I have decided that from this day forward I will tie my fate with Liu Bei to bring his vision to fruition.,Aku tahu masa depanku. Kuputuskan mulai hari ini aku ikat nasibku dengan Liu Bei untuk wujudkan visinya.,YES,Batch8 pool idx 968-1117
 35,4,999,0x15EB5,80,We would like to know if you would join us? You seem like the adventurous type.,Kami ingin tau kau mau gabung? Kau terlihat suka petualangan.,YES,Batch8 pool idx 968-1117
 35,4,1000,0x15F05,71,"Hahaha! Well, it does sound interesting! Alright, you can count me in!","Hahaha! Menarik juga! Baik, hitung aku!",YES,Batch8 pool idx 968-1117
 35,4,1001,0x15F4C,56,My name is Zhang Fei. You can call me Fei if you want. ,Namaku Zhang Fei. Panggil Fei saja kalau mau.,YES,Batch8 pool idx 968-1117
@@ -57,7 +57,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1023,0x16572,51,Brother! It looks like you've been outmaneuvered. ,Kakak! Kau diperdaya rupanya.,YES,Batch8 pool idx 968-1117
 35,4,1024,0x165A5,113,All those speeches of Cao Cao's were nothin' but hot air. He said Yuan Shu was going to declare himself Emperor.,Pidato Cao Cao cuma omong kosong. Katanya Yuan Shu mau deklarasi Kaisar.,YES,Batch8 pool idx 968-1117
 35,4,1025,0x16616,66,"But his real plan, was to draw you to Yuan Shu and kill you both.","Tapi rencana aslinya tarik kau ke Yuan Shu, bunuh kalian berdua.",YES,Batch8 pool idx 968-1117
-35,4,1026,0x16658,61,Hmm... It seems that I have been made a fool of by Cao Cao. ,Hmm... Kurasa diperdaya Cao Cao.,YES,Batch8 pool idx 968-1117
+35,4,1026,0x16658,61,Hmm... It seems that I have been made a fool of by Cao Cao. ,Hmm... Rupanya aku diperdaya Cao Cao.,YES,Batch8 pool idx 968-1117
 35,4,1027,0x16695,95,I can't go back to Xu Chang. Fei. Let's bide our time in Jing until we figure out what to do. ,Tak bisa kembali Xu Chang. Fei. Kita tunggu di Jing sampai ada rencana.,YES,Batch8 pool idx 968-1117
 35,4,1028,0x166F4,95,"Unbelievable! That Cao Cao tricks us, and you're too nice of a guy to fight back! Frustrating.","Tak percaya! Cao Cao perdaya kita, kau terlalu baik balas! Frustrasi.",YES,Batch8 pool idx 968-1117
 35,4,1029,0x16753,69,Brother! How long are we going to have to run from those chasing us?,Kakak! Sampai kapan lari dari pengejar kita?,YES,Batch8 pool idx 968-1117
@@ -174,7 +174,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1140,0x1852C,43,The land shall belong to our Lord Liu Bei.,Negeri milik Tuan Liu Bei kita.,YES,Batch8 pool idx 1118-1267
 35,4,1141,0x18557,42,And that is the strategy we will follow. ,Dan itu strategi yang kita ikuti.,YES,Batch8 pool idx 1118-1267
 35,4,1142,0x18581,71,"But, my lord, what will be of even greater importance than strategy...","Tapi Tuanku, yang lebih penting dari strategi...",YES,Batch8 pool idx 1118-1267
-35,4,1143,0x185C8,106,"Will be my lord's spirit, as well as those of all the soldiers who will be fighting in the battle today. ","Semangat tuanku, dan semua prajurit bertarung hari ini.",YES,Batch8 pool idx 1118-1267
+35,4,1143,0x185C8,106,"Will be my lord's spirit, as well as those of all the soldiers who will be fighting in the battle today. ","Akan jadi semangat tuanku, juga semua prajurit yang bertarung hari ini.",YES,Batch8 pool idx 1118-1267
 35,4,1144,0x18632,74,Ahh... Today is the day when all the ambitions of Cao Cao come to an end!,Ahh... Hari ini ambisi Cao Cao berakhir!,YES,Batch8 pool idx 1118-1267
 35,4,1145,0x1867C,72,And the day... when this long age of chaos will be brought to a close. ,Dan hari... Kekacauan panjang ini ditutup.,YES,Batch8 pool idx 1118-1267
 35,4,1146,0x186C4,82,"Not now! Not now! I can control the fate of this great army, but not my own body?","Jangan sekarang! Aku kendalikan nasib pasukan, tapi bukan tubuhku?",YES,Batch8 pool idx 1118-1267
@@ -245,7 +245,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1211,0x19B15,80,I feel sorry about Master Liu Zhang. But it's good Cheng Du has finally fallen.,Maaf soal Tuan Liu Zhang. Tapi bagus Cheng Du akhirnya jatuh.,YES,Batch8 pool idx 1118-1267
 35,4,1212,0x19B65,66,I thank you. I know there would have been no victory without you.,"Terima kasih. Tanpa kau tak ada kemenangan, kutau.",YES,Batch8 pool idx 1118-1267
 35,4,1213,0x19BA7,73,"Were it not for your loyalty, I don't know how I would be able to go on.","Tanpa kesetiaanmu, tak tau bagaimana lanjut.",YES,Batch8 pool idx 1118-1267
-35,4,1214,0x19BF0,59,No one's here because they want to follow the name of Liu.,Tak ada di sini demi nama Liu.,YES,Batch8 pool idx 1118-1267
+35,4,1214,0x19BF0,59,No one's here because they want to follow the name of Liu.,Tak ada yang di sini karena mau ikut nama Liu.,YES,Batch8 pool idx 1118-1267
 35,4,1215,0x19C2B,88,I know we are here for only one reason and that is the vision that you've shown us all.,Kutau satu alasan: visi yang kautunjukkan ke kami semua.,YES,Batch8 pool idx 1118-1267
 35,4,1216,0x19C83,92,"You are our lord, regardless of what name you bear. It is your vision that holds us to you.","Kau tuanku, apa pun namamu. Visimu yang tahan kami padamu.",YES,Batch8 pool idx 1118-1267
 35,4,1217,0x19CDF,81,"I shall not lose my pride in my name. However, no more will I be prisoner to it!",Takkan hilangkan bangga nama. Tapi tak lagi jadi tawanannya!,YES,Batch8 pool idx 1118-1267
@@ -399,7 +399,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1365,0x1BF1A,66,This looks like an interesting fight! Anybody mind if I join in?!,Perang menarik ini! Boleh ikut bergabung?!,YES,Batch8 pool idx 1268-1417
 35,4,1366,0x1BF5C,44,"Liu Yong? Wang Lang? Who are they, exactly?",Liu Yong? Wang Lang? Siapa mereka?,YES,Batch8 pool idx 1268-1417
 35,4,1367,0x1BF88,116,They're no one of any real importance. Just some of the clans who until recently had lived in the Jiang Dong area. ,Mereka tak penting. Cuma sebagian klan yang sampai baru-baru ini tinggal di Jiang Dong.,YES,Batch8 pool idx 1268-1417
-35,4,1368,0x1BFFC,94,It's nothing you need to concern yourself about. I have no doubt they're merely an annoyance.,Tak perlu khawatir. Mereka cuma ganggu saja kurasa.,YES,Batch8 pool idx 1268-1417
+35,4,1368,0x1BFFC,94,It's nothing you need to concern yourself about. I have no doubt they're merely an annoyance.,Tak perlu kau khawatirkan. Aku yakin mereka cuma pengganggu.,YES,Batch8 pool idx 1268-1417
 35,4,1369,0x1C05A,104,"An annoyance! Chen Gong,  Zhang Liao, I'll be busy, make sure the forces are ready for the next battle.","Ganggu! Chen Gong, Zhang Liao, aku sibuk, siapkan pasukan perang berikutnya.",YES,Batch8 pool idx 1268-1417
 35,4,1370,0x1C0C2,56,You mean to...? You're going to fight them by yourself?,Maksudmu...? Kau akan lawan mereka sendirian?,YES,Batch8 pool idx 1268-1417
 35,4,1371,0x1C0FA,55,Do you think I'll need your help to squash some bugs?!,Kira butuh bantuan remas serangga?!,YES,Batch8 pool idx 1268-1417

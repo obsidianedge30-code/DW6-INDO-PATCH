@@ -660,3 +660,21 @@ Rangkuman sisa masalah per akhir lapis ini (12.633 baris unik):
 | `35#535` | `Tau paling berbahaya dirimu. Hati-hati, ya.` | `Kau sadar kaulah yang paling berbahaya. Tolong, hati-hati.` |
 | `1450#1333` | `Seorang jenderal pemberani kata membunuh binatang buas tangan kosong.` | `Jenderal pemberani yang disebut membunuh binatang buas dengan tangan kosong. Dia dijuluki "Jenggot Kuning". …` |
 | `1450#5247` | kutip tidak berpasangan | `R bilang dia "bukan lagi A-Meng di bawah Wu". Lu Meng menjawab, "…"` |
+
+## Lapis kedua puluh dua: pemadatan berlebihan & istilah Inggris sisa
+
+Baris kalimat utuh yang dipadatkan <55% panjang asli turun **45 → 28**
+(17 baris diperbaiki; sisanya memang teriakan perang atau label UI pendek).
+
+| Baris | Sebelum | Sesudah |
+|---|---|---|
+| `SLUS#89` | `Mulai tahap bawa 1 Tome.` | `Mulai tahap dengan 1 Kitab.` |
+| `SLUS#90/91/92` | `Dapat 1 Tome tiap 300 K.O.`, `Bawa sampai 2 Tome …` | `Dapat 1 Kitab tiap 300 K.O.`, `Bisa bawa sampai 2 Kitab …` |
+| `SLUS#97` | `Kecepatan Sejati beri sekutu dash, K.O. Masuk hitunganmu.` | `Kecepatan Sejati buat sekutumu bisa melesat, K.O.-nya masuk hitunganmu.` |
+| `35#1835` | `Tenangkanmu kubuat invensi baru. Mau lihat?` | `Untuk menenangkanmu, kubuat penemuan baru. Mau lihat?` |
+| `35#902` | `Butuh pemimpin. Inspirasi rakyat. Layak setia kami.` | `Kami butuh pemimpin. Sosok yang menginspirasi rakyat. Yang layak kami setiai.` |
+| `35#998` | `Kutau masa depanku. Kuputus ikat nasib dengan Liu Bei wujudkan visinya.` | `Aku tahu masa depanku. Kuputuskan mulai hari ini aku ikat nasibku dengan Liu Bei untuk wujudkan visinya.` |
+| `35#1793` | `Selesai itu kewajiban terpenuhi.` | `Begitu selesai, kewajibanku terpenuhi.` |
+| `35#601` | `Kakakku pakai Segel Kaisar dapat pasukan rebut Wu.` | `Kakakku harus memakai Segel Kaisar untuk dapat pasukan merebut kembali Wu.` |
+
+Juga: `35#664/898/996/1026/1143/1214/1368/1581/1866`, `SLUS#24` (`Mau format?` → `Mau memformat?`).

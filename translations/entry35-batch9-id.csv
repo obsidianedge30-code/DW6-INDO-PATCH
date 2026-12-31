@@ -146,7 +146,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1578,0x1EC1D,38,"I, Taishi Ci, will take up this task.","Aku, Taishi Ci, terima tugas ini.",YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1579,0x1EC43,50,I never thought I'd have to face him in battle...,Tak kusangka harus hadapi dia di perang...,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1580,0x1EC75,10,Hooooo...,Hooooo...,YES,Batch9 sec4 lanjutan idx 1434-1583
-35,4,1581,0x1EC7F,62,"Here I am back for more, and now your master has disappeared.","Kembali lagi, tuanmu kini hilang.",YES,Batch9 sec4 lanjutan idx 1434-1583
+35,4,1581,0x1EC7F,62,"Here I am back for more, and now your master has disappeared.","Aku kembali lagi, dan sekarang tuanmu sudah hilang.",YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1582,0x1ECBD,15,Master Sun Ce!,Tuan Sun Ce!,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1583,0x1ECCC,36,I've been looking all over for you.,Kucari ke mana-mana.,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1584,0x1ECF0,8,Aaargh.,Aaargh.,YES,Batch9 sec4 lanjutan idx 1584-1733
@@ -358,7 +358,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1790,0x21100,62,I have come here at my father's request to help Lord Liu Bei.,Datang atas permintaan ayah bantu Tuan Liu Bei.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1791,0x2113E,50,Oh! Thank you for coming. We could use some help.,Oh! Makasih datang. Kami butuh bantuan.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1792,0x21170,59,"No, for I will only be able to help for the coming battle.","Tidak, cuma bisa bantu perang mendatang.",YES,Batch9 sec4 lanjutan akhir idx 1734-1869
-35,4,1793,0x211AB,61,"Once it is complete, my obligation will have been fulfilled.",Selesai itu kewajiban terpenuhi.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
+35,4,1793,0x211AB,61,"Once it is complete, my obligation will have been fulfilled.","Begitu selesai, kewajibanku terpenuhi.",YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1794,0x211E8,15,We understand.,Kami paham.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1795,0x211F7,72,You will see and hear much. I am sure you will discover something more.,Banyak lihat dengar nanti. Pasti temukan sesuatu.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1796,0x2123F,63,"Please forgive my rudeness. Now, if you will please excuse me.",Maafkan kekasaranku. Kini permisi ya.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
@@ -400,7 +400,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1832,0x218A4,44,"The morale of the troops, seems quite high.",Semangat pasukan terlihat tinggi.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1833,0x218D0,56,"And now, if only these goods can be delivered safely...",Dan kini barang ini sampai selamat saja...,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1834,0x21908,63,Shu is well defended... I'm sure there is no need for concern.,Shu terjaga baik... Tak perlu khawatir kurasa.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
-35,4,1835,0x21947,83,"In order to ease your concern, I developed a new invention. Do you wish to see it?",Tenangkanmu kubuat invensi baru. Mau lihat?,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
+35,4,1835,0x21947,83,"In order to ease your concern, I developed a new invention. Do you wish to see it?","Untuk menenangkanmu, kubuat penemuan baru. Mau lihat?",YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1836,0x2199A,60,"Yue Ying, I could not ask for a more fitting wife than you.","Yue Ying, tak bisa minta istri lebih cocok darimu.",YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1837,0x219D6,37,"At Yi Ling, you performed admirably.",Di Yi Ling kau luar biasa.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1838,0x219FB,74,"Hmm... However, Master Guan Yu had a special place in our lord's heart...",Hmm... Tapi Tuan Guan Yu istimewa di hati tuan...,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
@@ -431,7 +431,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1863,0x21E69,39,My love! Please don't strain yourself.,Sayang! Jangan paksa diri.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1864,0x21E90,70,I'm all right. Not full strength... but I think I'll be fine in time.,Baik aku. Belum penuh... Tapi akan baik seiring waktu.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1865,0x21ED6,33,"As I look at the peach blossoms,","Saat lihat bunga persik,",YES,Batch9 sec4 lanjutan akhir idx 1734-1869
-35,4,1866,0x21EF7,67,I wish that I could but be able to allow one more flower to bloom.,Kuharap satu bunga lagi bisa mekar.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
+35,4,1866,0x21EF7,67,I wish that I could but be able to allow one more flower to bloom.,Kuharap aku bisa membuat satu bunga lagi mekar.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1867,0x21F3A,62,"My love, I'm sure that all you have done is more than enough.","Sayangku, yakin kau sudah lakukan lebih dari cukup.",YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1868,0x21F78,67,"For now, I insist that your strategies focus on getting some rest.","Kini, strategimu fokus istirahat saja kuminta.",YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1869,0x21FBB,77,"Yue Ying. I knew in the beginning, that you and I were fated for each other.",Yue Ying. Dari awal kutahu kita ditakdirkan.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869

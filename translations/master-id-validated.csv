@@ -3672,7 +3672,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,598,0xF033,65,"You must show me that I have not been mistaken, my Lord Liu Bei!","Tunjukkan aku tak keliru, Tuan Liu Bei!",YES,
 35,4,599,0xF074,92,Lady Shang Xiang. I'm sparing Yi. I have blood ties with too many of them. I cannot attack.,Nyonya Shang Xiang. Kubiarkan Yi. Terlalu banyak darahku di sana. Tak bisa serang.,YES,koreksi-manual
 35,4,600,0xF0D0,102,"Even when you don't like doing things, you have to do them. How else will you build your land, silly?","Kadang harus lakukan yang tak suka. Kalau tidak, bagaimana bangun negerimu, bodoh?",YES,
-35,4,601,0xF136,94,My brother had to use the Imperial Seal to gain the troops needed to recover the land of Wu. ,Kakakku pakai Segel Kaisar dapat pasukan rebut Wu.,YES,koreksi-manual
+35,4,601,0xF136,94,My brother had to use the Imperial Seal to gain the troops needed to recover the land of Wu. ,Kakakku harus memakai Segel Kaisar untuk dapat pasukan merebut kembali Wu.,YES,koreksi-manual
 35,4,602,0xF194,96,"So, if you really want to build a dream, then you've gotta be a lot more flexible! Whatdya say?","Kalau mau bangun mimpi, harus lebih luwes! Bagaimana?",YES,
 35,4,603,0xF1F4,22,More flexible? Right.,Lebih luwes? Baik.,YES,
 35,4,604,0xF20A,100,Ugh... When we go into battle I hope you don't plan on leading your men with such a sad expression.,Ugh... Di perang kuharap tak pimpin pasukan bermuka sedih.,YES,
@@ -3735,7 +3735,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,661,0x1013E,89,But that does not mean that you can ignore everything that those around you are saying. ,Tapi bukan berarti kau abaikan semua kata orang sekeliling.,YES,
 35,4,662,0x10197,69,"We fight together on the battlefield. So, we all learn to cooperate.",Kita bertarung bersama. Jadi belajarlah bekerja sama.,YES,
 35,4,663,0x101DC,70,"Heh! Well, old man, I see that you're pretty good at stuff like that.","Heh! Orang tua, kau ternyata jago soal begitu.",YES,
-35,4,664,0x10222,103,"That's right, I am. Because I'm responsible. While you on the other hand are nothing more than...Huh?!",Benar. Karena aku bertanggung jawab. Kau cuma... Hah?!,YES,
+35,4,664,0x10222,103,"That's right, I am. Because I'm responsible. While you on the other hand are nothing more than...Huh?!","Benar, itu aku. Karena aku bertanggung jawab. Sedangkan kau cuma... Hah?!",YES,koreksi-manual
 35,4,665,0x10289,37, Did you say old man? Brazen pirate!,Orang tua? Bajak laut!,YES,
 35,4,666,0x102AE,94,"Going to face Zhang Liao, are we? Hahaha... We're done with the talking and now we can fight.","Hadapi Zhang Liao, ya? Hahaha... Cukup bicara, kini bertarung.",YES,
 35,4,667,0x1030C,88,Gan Ning. I grant that your fighting's exceptional. It's something you were born to do.,Gan Ning. Akui pertarunganmu luar biasa. Lahir untuk itu.,YES,
@@ -3969,11 +3969,11 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,895,0x13FA5,68,My spear is yours! Zhao Yun will risk his life to protect the land!,Tombakku milikmu! Zhao Yun taruhan nyawa lindungi negeri!,YES,
 35,4,896,0x13FE9,58,Hm? You expect us to fight at the side of green recruits?,Hm? Harus bertarung di samping prajurit baru?,YES,
 35,4,897,0x14023,95,"To be perfectly frank with you, we never expected this many volunteers to respond to our call.","Sejujurnya, tak sangka sukarelawan sebanyak ini merespons panggilan.",YES,
-35,4,898,0x14082,105,"Because of that, we are honored, to have been chosen to meet the enemy on the front lines of the battle.",Karena itu terhormat dipilih hadapi musuh di garis depan.,YES,
+35,4,898,0x14082,105,"Because of that, we are honored, to have been chosen to meet the enemy on the front lines of the battle.","Karena itu, kami merasa terhormat dipilih menghadapi musuh di garis depan.",YES,koreksi-manual
 35,4,899,0x140EB,35,"What do you mean ""we're honored?!""","Maksudmu ""terhormat?!""",YES,
 35,4,900,0x1410E,88,We might as well go and commit suicide. You can get killed fighting on the front lines!,Lebih baik bunuh diri. Bisa mati di garis depan!,YES,
 35,4,901,0x14166,102,What does that matter? Our purpose remains the same. We will use all our skill to stop this uprising.,Tak masalah. Tujuan tetap sama. Pakai semua kemampuan hentikan pemberontakan ini.,YES,
-35,4,902,0x141CC,96,We require a leader. One that would be an inspiration to the people. One worthy of our loyalty.,Butuh pemimpin. Inspirasi rakyat. Layak setia kami.,YES,
+35,4,902,0x141CC,96,We require a leader. One that would be an inspiration to the people. One worthy of our loyalty.,Kami butuh pemimpin. Sosok yang menginspirasi rakyat. Yang layak kami setiai.,YES,koreksi-manual
 35,4,903,0x1422C,71,Commander Liu Bei! I have brought Master Guan Yu and Master Zhang Fei!,Panglima Liu Bei! Kubawa Tuan Guan Yu dan Tuan Zhang Fei!,YES,
 35,4,904,0x14273,89,"Welcome to our force. I am Liu Bei, a direct descendant of Liu Sheng, King of Zhongshan.","Selamat. Aku Liu Bei, keturunan langsung Liu Sheng, Raja Zhongshan.",YES,
 35,4,905,0x142CC,95,"The Imperial Han has asked us to fight against the rebels. Together, we will answer that call!",Han Kekaisaran minta lawan pemberontak. Bersama jawab panggilan!,YES,
@@ -4067,9 +4067,9 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,993,0x15D6A,8,Yaaahh!,Yaaahh!,YES,
 35,4,994,0x15D72,29,Ha! This is almost too easy!,Ha! Terlalu mudah ini!,YES,
 35,4,995,0x15D8F,52,"Excellent! You and your spear, ensured our victory!",Hebat! Kau dan tombakmu pastikan kemenangan!,YES,
-35,4,996,0x15DC3,36,Knock it off! You'll make me blush.,Berhenti! Aku malu.,YES,
+35,4,996,0x15DC3,36,Knock it off! You'll make me blush.,Sudah! Kau bikin aku tersipu.,YES,koreksi-manual
 35,4,997,0x15DE7,70,So what about you guys? What are you going to do when we're all done?,Kalian bagaimana? Mau apa setelah semua selesai?,YES,
-35,4,998,0x15E2D,136,I know where my future lies. I have decided that from this day forward I will tie my fate with Liu Bei to bring his vision to fruition.,Kutau masa depanku. Kuputus ikat nasib dengan Liu Bei wujudkan visinya.,YES,
+35,4,998,0x15E2D,136,I know where my future lies. I have decided that from this day forward I will tie my fate with Liu Bei to bring his vision to fruition.,Aku tahu masa depanku. Kuputuskan mulai hari ini aku ikat nasibku dengan Liu Bei untuk wujudkan visinya.,YES,koreksi-manual
 35,4,999,0x15EB5,80,We would like to know if you would join us? You seem like the adventurous type.,Kami ingin tau kau mau gabung? Kau terlihat suka petualangan.,YES,
 35,4,1000,0x15F05,71,"Hahaha! Well, it does sound interesting! Alright, you can count me in!","Hahaha! Menarik juga! Baik, hitung aku!",YES,
 35,4,1001,0x15F4C,56,My name is Zhang Fei. You can call me Fei if you want. ,Namaku Zhang Fei. Panggil Fei saja kalau mau.,YES,
@@ -4097,7 +4097,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1023,0x16572,51,Brother! It looks like you've been outmaneuvered. ,Kakak! Kau diperdaya rupanya.,YES,
 35,4,1024,0x165A5,113,All those speeches of Cao Cao's were nothin' but hot air. He said Yuan Shu was going to declare himself Emperor.,Pidato Cao Cao cuma omong kosong. Katanya Yuan Shu mau deklarasi Kaisar.,YES,
 35,4,1025,0x16616,66,"But his real plan, was to draw you to Yuan Shu and kill you both.","Tapi rencana aslinya tarik kau ke Yuan Shu, bunuh kalian berdua.",YES,
-35,4,1026,0x16658,61,Hmm... It seems that I have been made a fool of by Cao Cao. ,Hmm... Kurasa diperdaya Cao Cao.,YES,
+35,4,1026,0x16658,61,Hmm... It seems that I have been made a fool of by Cao Cao. ,Hmm... Rupanya aku diperdaya Cao Cao.,YES,koreksi-manual
 35,4,1027,0x16695,95,I can't go back to Xu Chang. Fei. Let's bide our time in Jing until we figure out what to do. ,Tak bisa kembali Xu Chang. Fei. Kita tunggu di Jing sampai ada rencana.,YES,
 35,4,1028,0x166F4,95,"Unbelievable! That Cao Cao tricks us, and you're too nice of a guy to fight back! Frustrating.","Tak percaya! Cao Cao perdaya kita, kau terlalu baik balas! Frustrasi.",YES,
 35,4,1029,0x16753,69,Brother! How long are we going to have to run from those chasing us?,Kakak! Sampai kapan lari dari pengejar kita?,YES,
@@ -4214,7 +4214,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1140,0x1852C,43,The land shall belong to our Lord Liu Bei.,Negeri milik Tuan Liu Bei kita.,YES,
 35,4,1141,0x18557,42,And that is the strategy we will follow. ,Dan itu strategi yang kita ikuti.,YES,
 35,4,1142,0x18581,71,"But, my lord, what will be of even greater importance than strategy...","Tapi Tuanku, yang lebih penting dari strategi...",YES,
-35,4,1143,0x185C8,106,"Will be my lord's spirit, as well as those of all the soldiers who will be fighting in the battle today. ","Semangat tuanku, dan semua prajurit bertarung hari ini.",YES,
+35,4,1143,0x185C8,106,"Will be my lord's spirit, as well as those of all the soldiers who will be fighting in the battle today. ","Akan jadi semangat tuanku, juga semua prajurit yang bertarung hari ini.",YES,koreksi-manual
 35,4,1144,0x18632,74,Ahh... Today is the day when all the ambitions of Cao Cao come to an end!,Ahh... Hari ini ambisi Cao Cao berakhir!,YES,
 35,4,1145,0x1867C,72,And the day... when this long age of chaos will be brought to a close. ,Dan hari... Kekacauan panjang ini ditutup.,YES,
 35,4,1146,0x186C4,82,"Not now! Not now! I can control the fate of this great army, but not my own body?","Jangan sekarang! Aku kendalikan nasib pasukan, tapi bukan tubuhku?",YES,koreksi-manual
@@ -4285,7 +4285,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1211,0x19B15,80,I feel sorry about Master Liu Zhang. But it's good Cheng Du has finally fallen.,Maaf soal Tuan Liu Zhang. Tapi bagus Cheng Du akhirnya jatuh.,YES,
 35,4,1212,0x19B65,66,I thank you. I know there would have been no victory without you.,"Terima kasih. Tanpa kau tak ada kemenangan, kutau.",YES,
 35,4,1213,0x19BA7,73,"Were it not for your loyalty, I don't know how I would be able to go on.","Tanpa kesetiaanmu, tak tau bagaimana lanjut.",YES,
-35,4,1214,0x19BF0,59,No one's here because they want to follow the name of Liu.,Tak ada di sini demi nama Liu.,YES,
+35,4,1214,0x19BF0,59,No one's here because they want to follow the name of Liu.,Tak ada yang di sini karena mau ikut nama Liu.,YES,koreksi-manual
 35,4,1215,0x19C2B,88,I know we are here for only one reason and that is the vision that you've shown us all.,Kutau satu alasan: visi yang kautunjukkan ke kami semua.,YES,
 35,4,1216,0x19C83,92,"You are our lord, regardless of what name you bear. It is your vision that holds us to you.","Kau tuanku, apa pun namamu. Visimu yang tahan kami padamu.",YES,
 35,4,1217,0x19CDF,81,"I shall not lose my pride in my name. However, no more will I be prisoner to it!",Takkan hilangkan bangga nama. Tapi tak lagi jadi tawanannya!,YES,
@@ -4439,7 +4439,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1365,0x1BF1A,66,This looks like an interesting fight! Anybody mind if I join in?!,Perang menarik ini! Boleh ikut bergabung?!,YES,
 35,4,1366,0x1BF5C,44,"Liu Yong? Wang Lang? Who are they, exactly?",Liu Yong? Wang Lang? Siapa mereka?,YES,
 35,4,1367,0x1BF88,116,They're no one of any real importance. Just some of the clans who until recently had lived in the Jiang Dong area. ,Mereka tak penting. Cuma sebagian klan yang sampai baru-baru ini tinggal di Jiang Dong.,YES,koreksi-manual
-35,4,1368,0x1BFFC,94,It's nothing you need to concern yourself about. I have no doubt they're merely an annoyance.,Tak perlu khawatir. Mereka cuma ganggu saja kurasa.,YES,
+35,4,1368,0x1BFFC,94,It's nothing you need to concern yourself about. I have no doubt they're merely an annoyance.,Tak perlu kau khawatirkan. Aku yakin mereka cuma pengganggu.,YES,koreksi-manual
 35,4,1369,0x1C05A,104,"An annoyance! Chen Gong,  Zhang Liao, I'll be busy, make sure the forces are ready for the next battle.","Ganggu! Chen Gong, Zhang Liao, aku sibuk, siapkan pasukan perang berikutnya.",YES,
 35,4,1370,0x1C0C2,56,You mean to...? You're going to fight them by yourself?,Maksudmu...? Kau akan lawan mereka sendirian?,YES,koreksi-manual
 35,4,1371,0x1C0FA,55,Do you think I'll need your help to squash some bugs?!,Kira butuh bantuan remas serangga?!,YES,
@@ -4652,7 +4652,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1578,0x1EC1D,38,"I, Taishi Ci, will take up this task.","Aku, Taishi Ci, terima tugas ini.",YES,
 35,4,1579,0x1EC43,50,I never thought I'd have to face him in battle...,Tak kusangka harus hadapi dia di perang...,YES,
 35,4,1580,0x1EC75,10,Hooooo...,Hooooo...,YES,
-35,4,1581,0x1EC7F,62,"Here I am back for more, and now your master has disappeared.","Kembali lagi, tuanmu kini hilang.",YES,
+35,4,1581,0x1EC7F,62,"Here I am back for more, and now your master has disappeared.","Aku kembali lagi, dan sekarang tuanmu sudah hilang.",YES,koreksi-manual
 35,4,1582,0x1ECBD,15,Master Sun Ce!,Tuan Sun Ce!,YES,
 35,4,1583,0x1ECCC,36,I've been looking all over for you.,Kucari ke mana-mana.,YES,
 35,4,1584,0x1ECF0,8,Aaargh.,Aaargh.,YES,
@@ -4864,7 +4864,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1790,0x21100,62,I have come here at my father's request to help Lord Liu Bei.,Datang atas permintaan ayah bantu Tuan Liu Bei.,YES,
 35,4,1791,0x2113E,50,Oh! Thank you for coming. We could use some help.,Oh! Makasih datang. Kami butuh bantuan.,YES,
 35,4,1792,0x21170,59,"No, for I will only be able to help for the coming battle.","Tidak, cuma bisa bantu perang mendatang.",YES,
-35,4,1793,0x211AB,61,"Once it is complete, my obligation will have been fulfilled.",Selesai itu kewajiban terpenuhi.,YES,
+35,4,1793,0x211AB,61,"Once it is complete, my obligation will have been fulfilled.","Begitu selesai, kewajibanku terpenuhi.",YES,koreksi-manual
 35,4,1794,0x211E8,15,We understand.,Kami paham.,YES,
 35,4,1795,0x211F7,72,You will see and hear much. I am sure you will discover something more.,Banyak lihat dengar nanti. Pasti temukan sesuatu.,YES,
 35,4,1796,0x2123F,63,"Please forgive my rudeness. Now, if you will please excuse me.",Maafkan kekasaranku. Kini permisi ya.,YES,
@@ -4906,7 +4906,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1832,0x218A4,44,"The morale of the troops, seems quite high.",Semangat pasukan terlihat tinggi.,YES,
 35,4,1833,0x218D0,56,"And now, if only these goods can be delivered safely...",Dan kini barang ini sampai selamat saja...,YES,
 35,4,1834,0x21908,63,Shu is well defended... I'm sure there is no need for concern.,Shu terjaga baik... Tak perlu khawatir kurasa.,YES,
-35,4,1835,0x21947,83,"In order to ease your concern, I developed a new invention. Do you wish to see it?",Tenangkanmu kubuat invensi baru. Mau lihat?,YES,
+35,4,1835,0x21947,83,"In order to ease your concern, I developed a new invention. Do you wish to see it?","Untuk menenangkanmu, kubuat penemuan baru. Mau lihat?",YES,koreksi-manual
 35,4,1836,0x2199A,60,"Yue Ying, I could not ask for a more fitting wife than you.","Yue Ying, tak bisa minta istri lebih cocok darimu.",YES,
 35,4,1837,0x219D6,37,"At Yi Ling, you performed admirably.",Di Yi Ling kau luar biasa.,YES,
 35,4,1838,0x219FB,74,"Hmm... However, Master Guan Yu had a special place in our lord's heart...",Hmm... Tapi Tuan Guan Yu istimewa di hati tuan...,YES,
@@ -4937,7 +4937,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1863,0x21E69,39,My love! Please don't strain yourself.,Sayang! Jangan paksa diri.,YES,
 35,4,1864,0x21E90,70,I'm all right. Not full strength... but I think I'll be fine in time.,Baik aku. Belum penuh... Tapi akan baik seiring waktu.,YES,
 35,4,1865,0x21ED6,33,"As I look at the peach blossoms,","Saat lihat bunga persik,",YES,
-35,4,1866,0x21EF7,67,I wish that I could but be able to allow one more flower to bloom.,Kuharap satu bunga lagi bisa mekar.,YES,
+35,4,1866,0x21EF7,67,I wish that I could but be able to allow one more flower to bloom.,Kuharap aku bisa membuat satu bunga lagi mekar.,YES,koreksi-manual
 35,4,1867,0x21F3A,62,"My love, I'm sure that all you have done is more than enough.","Sayangku, yakin kau sudah lakukan lebih dari cukup.",YES,
 35,4,1868,0x21F78,67,"For now, I insist that your strategies focus on getting some rest.","Kini, strategimu fokus istirahat saja kuminta.",YES,
 35,4,1869,0x21FBB,77,"Yue Ying. I knew in the beginning, that you and I were fated for each other.",Yue Ying. Dari awal kutahu kita ditakdirkan.,YES,

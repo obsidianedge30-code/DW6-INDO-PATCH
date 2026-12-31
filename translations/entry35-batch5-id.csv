@@ -82,7 +82,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,598,0xF033,65,"You must show me that I have not been mistaken, my Lord Liu Bei!","Tunjukkan aku tak keliru, Tuan Liu Bei!",YES,Batch5 pool idx 518-667 run2
 35,4,599,0xF074,92,Lady Shang Xiang. I'm sparing Yi. I have blood ties with too many of them. I cannot attack.,Nyonya Shang Xiang. Kubiarkan Yi. Terlalu banyak darahku di sana. Tak bisa serang.,YES,Batch5 pool idx 518-667 run2
 35,4,600,0xF0D0,102,"Even when you don't like doing things, you have to do them. How else will you build your land, silly?","Kadang harus lakukan yang tak suka. Kalau tidak, bagaimana bangun negerimu, bodoh?",YES,Batch5 pool idx 518-667 run2
-35,4,601,0xF136,94,My brother had to use the Imperial Seal to gain the troops needed to recover the land of Wu. ,Kakakku pakai Segel Kaisar dapat pasukan rebut Wu.,YES,Batch5 pool idx 518-667 run2
+35,4,601,0xF136,94,My brother had to use the Imperial Seal to gain the troops needed to recover the land of Wu. ,Kakakku harus memakai Segel Kaisar untuk dapat pasukan merebut kembali Wu.,YES,Batch5 pool idx 518-667 run2
 35,4,602,0xF194,96,"So, if you really want to build a dream, then you've gotta be a lot more flexible! Whatdya say?","Kalau mau bangun mimpi, harus lebih luwes! Bagaimana?",YES,Batch5 pool idx 518-667 run2
 35,4,603,0xF1F4,22,More flexible? Right.,Lebih luwes? Baik.,YES,Batch5 pool idx 518-667 run2
 35,4,604,0xF20A,100,Ugh... When we go into battle I hope you don't plan on leading your men with such a sad expression.,Ugh... Di perang kuharap tak pimpin pasukan bermuka sedih.,YES,Batch5 pool idx 518-667 run2
@@ -145,7 +145,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,661,0x1013E,89,But that does not mean that you can ignore everything that those around you are saying. ,Tapi bukan berarti kau abaikan semua kata orang sekeliling.,YES,Batch5 pool idx 518-667 run2
 35,4,662,0x10197,69,"We fight together on the battlefield. So, we all learn to cooperate.",Kita bertarung bersama. Jadi belajarlah bekerja sama.,YES,Batch5 pool idx 518-667 run2
 35,4,663,0x101DC,70,"Heh! Well, old man, I see that you're pretty good at stuff like that.","Heh! Orang tua, kau ternyata jago soal begitu.",YES,Batch5 pool idx 518-667 run2
-35,4,664,0x10222,103,"That's right, I am. Because I'm responsible. While you on the other hand are nothing more than...Huh?!",Benar. Karena aku bertanggung jawab. Kau cuma... Hah?!,YES,Batch5 pool idx 518-667 run2
+35,4,664,0x10222,103,"That's right, I am. Because I'm responsible. While you on the other hand are nothing more than...Huh?!","Benar, itu aku. Karena aku bertanggung jawab. Sedangkan kau cuma... Hah?!",YES,Batch5 pool idx 518-667 run2
 35,4,665,0x10289,37, Did you say old man? Brazen pirate!,Orang tua? Bajak laut!,YES,Batch5 pool idx 518-667 run2
 35,4,666,0x102AE,94,"Going to face Zhang Liao, are we? Hahaha... We're done with the talking and now we can fight.","Hadapi Zhang Liao, ya? Hahaha... Cukup bicara, kini bertarung.",YES,Batch5 pool idx 518-667 run2
 35,4,667,0x1030C,88,Gan Ning. I grant that your fighting's exceptional. It's something you were born to do.,Gan Ning. Akui pertarunganmu luar biasa. Lahir untuk itu.,YES,Batch5 pool idx 518-667 run2
