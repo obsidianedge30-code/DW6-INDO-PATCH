@@ -125,7 +125,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2444,0x1C1CB,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
 1450,0,2445,0x1C1D6,36,R and robbed him of his belongings.,R dan merampok barang-barangnya.,YES,Entry1450 ensik cepat
 1450,0,2446,0x1C254,9,Lei Tong,Lei Tong,YES,Entry1450 ensik cepat
-1450,0,2447,0x1C25E,156,"A Shu officer. He helped in the defense against Shu, but was surrounded and thereby surrendered. During the defense of He Xi, he fought well against Wei's ","Seorang perwira Shu. Dia menolong Syu 'aib, lalu dia dikepung oleh Fir' aun dan bala tentaranya. Selama pertahanan He Xi, ia berjuang baik melawan Wei",YES,Entry1450 ensik cepat
+1450,0,2447,0x1C25E,156,"A Shu officer. He helped in the defense against Shu, but was surrounded and thereby surrendered. During the defense of He Xi, he fought well against Wei's ","Seorang perwira Shu. Ia ikut bertahan dari Shu, tapi dikepung lalu menyerah. Saat mempertahankan He Xi, ia berjuang baik lawan Wei.",YES,Entry1450 ensik cepat
 1450,0,2448,0x1C2FA,11,C1Zhang He,C1Zhang He,YES,Entry1450 ensik cepat
 1450,0,2449,0x1C305,87,"R, but his escape route was cut off by Wei support troops and he was killed in battle.","R, tapi rute pelariannya terputus oleh pasukan pendukung Wei dan dia tewas tempur.",YES,Entry1450 ensik cepat
 1450,0,2450,0x1C3B4,9,Leng Bao,Leng Bao,YES,Entry1450 ensik cepat
@@ -812,7 +812,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3131,0x222CD,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
 1450,0,3132,0x222D7,53,"R. He fought in many battles, including one against ","R. Ia bertarung di banyak perang, termasuk melawan",YES,Entry1450 ensik cepat
 1450,0,3133,0x2230C,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
-1450,0,3134,0x2231A,240,"R. He and his father assassinated Cao Shung and placed Cao Fang on the throne, where they continued to fight against Wu and Shu. After his father's death, he deposed Cao Fang and took control. He bestowed the throne to his younger brother ","R. Dia dan ayahnya membunuh Cao Shuang dan menempatkan Cao Fang di takhta, di mana mereka terus me",YES,Entry1450 ensik cepat
+1450,0,3134,0x2231A,240,"R. He and his father assassinated Cao Shung and placed Cao Fang on the throne, where they continued to fight against Wu and Shu. After his father's death, he deposed Cao Fang and took control. He bestowed the throne to his younger brother ","R. Dia dan ayahnya membunuh Cao Shuang dan menaikkan Cao Fang ke takhta, lalu terus lawan Wu dan Shu. Setelah ayahnya wafat, ia singkirkan Cao Fang dan ambil kendali. Ia beri takhta pada adiknya",YES,Entry1450 ensik cepat
 1450,0,3135,0x2240A,12,C1Sima Zhao,C1Sima Zhao,YES,Entry1450 ensik cepat
 1450,0,3136,0x22416,18,R before he died.,R dia meninggal.,YES,Entry1450 ensik cepat
 1450,0,3137,0x22480,8,Sima Yi,Sima Yi,YES,Entry1450 ensik cepat

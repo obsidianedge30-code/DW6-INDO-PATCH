@@ -423,7 +423,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,362,0x827E,38,37,30,muat-slot,ya,terjemahan-ulang-model,"Hey, not bad! Now it's my turn!@00362","Hei, lumayan! Giliranku!@00362"
 10,3,363,0x82A4,63,62,59,muat-slot,ya,koreksi-manual,The enemy's tough... But that's never stopped me before!@00363,Musuh ini kuat... Tapi itu tak pernah menghentikanku!@00363
 10,3,364,0x82E3,48,47,46,muat-slot,ya,terjemahan-ulang-model,We're going to have try harder than this!@00364,Kita akan berusaha lebih keras dari ini!@00364
-10,3,365,0x8313,57,56,55,muat-slot,ya,terjemahan-ulang-model,"Me, lose? I didn't even think that was possible...@00365","Me, kalah? Aku bahkan tak berpikir itu mungkin...@00365"
+10,3,365,0x8313,57,56,51,muat-slot,ya,koreksi-manual,"Me, lose? I didn't even think that was possible...@00365",Kalah? Aku bahkan tak berpikir itu mungkin...@00365
 10,3,366,0x834C,49,48,44,muat-slot,ya,terjemahan-ulang-model,I am a True Warrior of the Three Kingdoms!@00366,Aku Pejuang sejati dari Tiga Kerajaan!@00366
 10,3,367,0x837D,62,61,49,muat-slot,ya,terjemahan-ulang-model,I might've had a little too much to drink last night...@00367,Aku mungkin terlalu banyak minum semalam...@00367
 10,3,368,0x83BB,48,47,46,muat-slot,ya,koreksi-manual,I can't let my brothers down like this...@00368,Aku tak bisa biarkan saudaraku terpuruk.@00368
@@ -2010,7 +2010,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,4,1949,0x23DDD,103,102,91,muat-slot,ya,koreksi-manual,"Ahh! Your efforts are dazzling!! You shall see me shine as well... Yes, even brighter than now. @01949","Ahh! Usahamu luar biasa! Kau akan melihatku bersinar juga... Ya, bahkan lebih terang!@01949"
 10,4,1950,0x23E44,71,70,70,muat-slot,ya,terjemahan-ulang-model,I am sorry for the inconvenience. Thank you for your assistance.@01950,Aku minta maaf atas ketidaknyamanan ini. Makasih atas bantuanmu.@01950
 10,4,1951,0x23E8B,84,83,69,muat-slot,ya,koreksi-manual,Such a fascinating fighting style. I was drawn to you before I even knew it. @01951,Gaya bertarung yang memikat. Aku tertarik sebelum menyadarinya.@01951
-10,4,1952,0x23EDF,92,99,96,muat-slot,ya,terjemahan-ulang-model,You appear troubled by these uncouth savages... Let <ESC>C1Zhang He<ESC>R put an end to them.@01952,Kau terlihat gelisah oleh orang liar kasar... Biarkan <ESC>C1Zhang He<ESC>R Bunuh mereka. @01952
+10,4,1952,0x23EDF,92,99,95,muat-slot,ya,koreksi-manual,You appear troubled by these uncouth savages... Let <ESC>C1Zhang He<ESC>R put an end to them.@01952,Kau terlihat gelisah oleh orang liar kasar... Biarkan <ESC>C1Zhang He<ESC>R bunuh mereka.@01952
 10,4,1953,0x23F3B,68,67,60,muat-slot,ya,koreksi-manual,That was wonderful... We worked together in complete harmony.@01953,Itu luar biasa... Kita bekerja dalam harmoni sempurna.@01953
 10,4,1954,0x23F7F,42,41,29,muat-slot,ya,terjemahan-ulang-model,Your skills are simply magnificent!@01954,Kemampuanmu luar biasa!@01954
 10,4,1955,0x23FA9,85,84,70,muat-slot,ya,koreksi-manual,Let us go shall we? I would like to show you the beauty of my skills up close.@01955,Ayo pergi? Aku ingin kau melihat langsung keindahan kemampuanku.@01955
@@ -5879,7 +5879,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,334,0x3DCF,12,11,11,muat-slot,tidak,,C1Yan Liang,C1Yan Liang
 1450,0,335,0x3DDB,11,9,8,muat-slot,ya,,"R, one of ","R, salah"
 1450,0,336,0x3DE6,12,11,11,muat-slot,tidak,,C1Yuan Shao,C1Yuan Shao
-1450,0,337,0x3DF2,23,22,19,muat-slot,ya,,R's fiercest generals.,Jend-jend paling R.
+1450,0,337,0x3DF2,23,22,19,muat-slot,ya,koreksi-manual,R's fiercest generals.,Jenderal terkuat R.
 1450,0,338,0x3E62,18,17,14,muat-slot,ya,koreksi-manual,Battle of Yan Jin,Perang Yan Jin
 1450,0,339,0x3E74,37,35,31,muat-slot,tidak,,"At the following Battle of Yan Jin, ","Pada Tempur Yan Jin berikutnya,"
 1450,0,340,0x3E99,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
@@ -7989,7 +7989,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,2444,0x1C1CB,11,10,10,muat-slot,tidak,,C1Yuan Shu,C1Yuan Shu
 1450,0,2445,0x1C1D6,36,35,32,muat-slot,tidak,,R and robbed him of his belongings.,R dan merampok barang-barangnya.
 1450,0,2446,0x1C254,9,8,8,muat-slot,tidak,,Lei Tong,Lei Tong
-1450,0,2447,0x1C25E,156,154,150,muat-slot,tidak,,"A Shu officer. He helped in the defense against Shu, but was surrounded and thereby surrendered. During the defense of He Xi, he fought well against Wei's ","Seorang perwira Shu. Dia menolong Syu 'aib, lalu dia dikepung oleh Fir' aun dan bala tentaranya. Selama pertahanan He Xi, ia berjuang baik melawan Wei"
+1450,0,2447,0x1C25E,156,154,131,muat-slot,ya,koreksi-manual,"A Shu officer. He helped in the defense against Shu, but was surrounded and thereby surrendered. During the defense of He Xi, he fought well against Wei's ","Seorang perwira Shu. Ia ikut bertahan dari Shu, tapi dikepung lalu menyerah. Saat mempertahankan He Xi, ia berjuang baik lawan Wei."
 1450,0,2448,0x1C2FA,11,10,10,muat-slot,tidak,,C1Zhang He,C1Zhang He
 1450,0,2449,0x1C305,87,86,82,muat-slot,tidak,,"R, but his escape route was cut off by Wei support troops and he was killed in battle.","R, tapi rute pelariannya terputus oleh pasukan pendukung Wei dan dia tewas tempur."
 1450,0,2450,0x1C3B4,9,8,8,muat-slot,tidak,,Leng Bao,Leng Bao
@@ -8676,7 +8676,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3131,0x222CD,10,9,9,muat-slot,tidak,,C1Sima Yi,C1Sima Yi
 1450,0,3132,0x222D7,53,51,50,muat-slot,ya,koreksi-manual,"R. He fought in many battles, including one against ","R. Ia bertarung di banyak perang, termasuk melawan"
 1450,0,3133,0x2230C,14,13,13,muat-slot,ya,,C1Zhuge Liang,C1Zhuge Liang
-1450,0,3134,0x2231A,240,238,98,muat-slot,ya,koreksi-manual,"R. He and his father assassinated Cao Shung and placed Cao Fang on the throne, where they continued to fight against Wu and Shu. After his father's death, he deposed Cao Fang and took control. He bestowed the throne to his younger brother ","R. Dia dan ayahnya membunuh Cao Shuang dan menempatkan Cao Fang di takhta, di mana mereka terus me"
+1450,0,3134,0x2231A,240,238,194,muat-slot,ya,koreksi-manual,"R. He and his father assassinated Cao Shung and placed Cao Fang on the throne, where they continued to fight against Wu and Shu. After his father's death, he deposed Cao Fang and took control. He bestowed the throne to his younger brother ","R. Dia dan ayahnya membunuh Cao Shuang dan menaikkan Cao Fang ke takhta, lalu terus lawan Wu dan Shu. Setelah ayahnya wafat, ia singkirkan Cao Fang dan ambil kendali. Ia beri takhta pada adiknya"
 1450,0,3135,0x2240A,12,11,11,muat-slot,tidak,,C1Sima Zhao,C1Sima Zhao
 1450,0,3136,0x22416,18,17,16,muat-slot,ya,,R before he died.,R dia meninggal.
 1450,0,3137,0x22480,8,7,7,muat-slot,tidak,,Sima Yi,Sima Yi
@@ -11396,7 +11396,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,5851,0x3D465,12,11,11,muat-slot,tidak,,C1Zhang Fei,C1Zhang Fei
 1450,0,5852,0x3D471,51,50,43,muat-slot,tidak,,R's give oaths of brotherhood at the Peach Garden.,R beri sumpah persaudaraan di Peach Garden.
 1450,0,5853,0x3D4D1,9,8,8,muat-slot,tidak,,C1He Jin,C1He Jin
-1450,0,5854,0x3D4DA,42,40,40,muat-slot,tidak,,R appointed General-in-Chief. Lu Zhi and ,R ditunjuk Jenderal-in-Chief. Lu Zhi dan
+1450,0,5854,0x3D4DA,42,40,37,muat-slot,ya,koreksi-manual,R appointed General-in-Chief. Lu Zhi and ,R ditunjuk Panglima Besar. Lu Zhi dan
 1450,0,5855,0x3D504,15,14,14,muat-slot,tidak,,C1Huangfu Song,C1Huangfu Song
 1450,0,5856,0x3D513,38,37,34,muat-slot,ya,koreksi-manual,R set out to put down Yellow Turbans.,R diatur meletakkan Serban Kuning.
 1450,0,5857,0x3D569,13,12,12,muat-slot,tidak,,C1Zhang Jiao,C1Zhang Jiao

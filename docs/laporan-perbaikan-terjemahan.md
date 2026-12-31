@@ -334,3 +334,27 @@ Sisa Inggris yang masih ditemukan pada lapis ini dan sudah dibereskan:
 
 `SLUS#93` (`Buka Renbu Rank 3.`) tidak diubah: slot aslinya 21 karakter,
 `Buka Renbu Peringkat 3.` butuh 23 karakter sehingga akan terpotong.
+
+## Lapis kedelapan: kata Inggris yang tersisa di dalam kalimat Indonesia
+
+Pemindaian baru: mencari kata fungsi Inggris (`the, you, me, he, and, of, to, in, at`,
+dll.) yang masih tertinggal **di tengah** kalimat Indonesia — bukan kalimat Inggris
+utuh. Hasil: 121 kemunculan, 113 di antaranya bagian nama diri/tempat yang memang
+dibiarkan asli (`He Fei`, `He Nan`, `Zhang He`, `Xu You`, `Provinsi You`).
+
+8 sisanya diperiksa, 6 diperbaiki:
+
+| Entry | Sebelum | Sesudah |
+|---|---|---|
+| `10#365` | `Me, kalah? Aku bahkan tak berpikir itu mungkin...` | `Kalah? Aku bahkan tak berpikir itu mungkin...` |
+| `10#1952` | `... Biarkan <ESC>C1Zhang He<ESC>R Bunuh mereka.` | `... Biarkan <ESC>C1Zhang He<ESC>R bunuh mereka.` |
+| `1450#2447` | `Dia menolong Syu 'aib, lalu dia dikepung oleh Fir' aun ...` (nama rusak) | `Ia ikut bertahan dari Shu, tapi dikepung lalu menyerah. Saat mempertahankan He Xi, ia berjuang baik lawan Wei.` |
+| `1450#3134` | `... di mana mereka terus me` (**terpotong di tengah kata**) | `... lalu terus lawan Wu dan Shu. Setelah ayahnya wafat, ia singkirkan Cao Fang dan ambil kendali. Ia beri takhta pada adiknya` |
+| `1450#337` | `Jend-jend paling R.` | `Jenderal terkuat R.` |
+| `1450#5854` | `R ditunjuk Jenderal-in-Chief. Lu Zhi dan` | `R ditunjuk Panglima Besar. Lu Zhi dan` |
+
+2 baris dibiarkan karena memang nama diri: `1450#33` (`Prefek You`),
+`1450#5911` (`R di Pan He.`).
+
+Pemindaian tanda hubung (177 baris) diperiksa: semuanya pengulangan sah
+(`menara-menara`, `anak-anak`, `sisa-sisa`, `pura-pura`), bukan artefak.

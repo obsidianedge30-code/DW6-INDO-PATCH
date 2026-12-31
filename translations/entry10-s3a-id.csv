@@ -214,7 +214,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,362,0x827E,38,"Hey, not bad! Now it's my turn!@00362","Hei, lumayan! Giliranku!@00362",YES,Entry10 s3 batch A idx150-464
 10,3,363,0x82A4,63,The enemy's tough... But that's never stopped me before!@00363,Musuh ini kuat... Tapi itu tak pernah menghentikanku!@00363,YES,Entry10 s3 batch A idx150-464
 10,3,364,0x82E3,48,We're going to have try harder than this!@00364,Kita akan berusaha lebih keras dari ini!@00364,YES,Entry10 s3 batch A idx150-464
-10,3,365,0x8313,57,"Me, lose? I didn't even think that was possible...@00365","Me, kalah? Aku bahkan tak berpikir itu mungkin...@00365",YES,Entry10 s3 batch A idx150-464
+10,3,365,0x8313,57,"Me, lose? I didn't even think that was possible...@00365",Kalah? Aku bahkan tak berpikir itu mungkin...@00365,YES,Entry10 s3 batch A idx150-464
 10,3,366,0x834C,49,I am a True Warrior of the Three Kingdoms!@00366,Aku Pejuang sejati dari Tiga Kerajaan!@00366,YES,Entry10 s3 batch A idx150-464
 10,3,367,0x837D,62,I might've had a little too much to drink last night...@00367,Aku mungkin terlalu banyak minum semalam...@00367,YES,Entry10 s3 batch A idx150-464
 10,3,368,0x83BB,48,I can't let my brothers down like this...@00368,Aku tak bisa biarkan saudaraku terpuruk.@00368,YES,Entry10 s3 batch A idx150-464
