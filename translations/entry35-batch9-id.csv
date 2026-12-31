@@ -180,7 +180,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1612,0x1F20E,46,Fall back to camp! We must begin the retreat!,Mundur ke kemah! Mulai mundur sekarang!,YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1613,0x1F23C,62,"Will you simply give up on Xu Chang, after we fought so hard?",Menyerah Xu Chang setelah berjuang keras begitu?,YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1614,0x1F27A,37,We can't afford to let Wu fall here.,Tak boleh biarkan Wu jatuh di sini.,YES,Batch9 sec4 lanjutan idx 1584-1733
-35,4,1615,0x1F29F,7,But...,Tapi..,YES,Batch9 sec4 lanjutan idx 1584-1733
+35,4,1615,0x1F29F,7,But...,Tapi.,YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1616,0x1F2AA,22,"Whoa, look at him go.","Wah, lihat geraknya.",YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1617,0x1F2C0,63,"Someone such as you, could never understand what he's feeling.",Orang sepertimu takkan paham perasaannya.,YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1618,0x1F2FF,10,Say what?,Bilang?,YES,Batch9 sec4 lanjutan idx 1584-1733
@@ -191,7 +191,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1623,0x1F3D8,62,Is he talking about the fearsome Zhang Liao? Give me a break.,Bicara Zhang Liao menakutkan? Jangan bercanda.,YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1624,0x1F416,47,"Now, we can make our move and attack Xu Chang.",Kini bisa bergerak serang Xu Chang.,YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1625,0x1F445,39,"No, we must bolster the defenses here.","Tidak, perkuat pertahanan di sini.",YES,Batch9 sec4 lanjutan idx 1584-1733
-35,4,1626,0x1F46C,7,But...,Tapi..,YES,Batch9 sec4 lanjutan idx 1584-1733
+35,4,1626,0x1F46C,7,But...,Tapi.,YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1627,0x1F473,56,Brother didn't know when to quit. Look what happened...,Kakak tak tau berhenti. Lihat jadinya...,YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1628,0x1F4AB,70,"Our first order of business, is to strengthen our hold on Jiang Dong.",Pertama perkuat pegangan kita di Jiang Dong.,YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1629,0x1F4F1,97,"With Cao Cao in the north and Liu Bei in the west, we need to strengthen Wu against all threats!","Cao Cao di utara Liu Bei di barat, kuatkan Wu lawan semua ancaman!",YES,Batch9 sec4 lanjutan idx 1584-1733

@@ -70,7 +70,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4389,0x2DAD1,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,4390,0x2DADB,68,"R, saying ""A man cannot serve two masters"" and chose death instead.","R, kata "" pria tak melayani dua tuan"" memilih kematian gantinya.",YES,Entry1450 ensik cepat
 1450,0,4391,0x2DB78,10,Zhang Xun,Zhang Xun,YES,Entry1450 ensik cepat
-1450,0,4392,0x2DB83,8,Served ,Disaji,YES,Entry1450 ensik cepat
+1450,0,4392,0x2DB83,8,Served ,Abdi,YES,Entry1450 ensik cepat
 1450,0,4393,0x2DB8B,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
 1450,0,4394,0x2DB96,22,R as a general. When ,R sebagai jend.,YES,Entry1450 ensik cepat
 1450,0,4395,0x2DBAC,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
@@ -81,7 +81,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4400,0x2DC46,35,R's strategy and the defection of ,Strategi R dan pembelotan,YES,Entry1450 ensik cepat
 1450,0,4401,0x2DC69,11,C1Han Xian,C1Han Xian,YES,Entry1450 ensik cepat
 1450,0,4402,0x2DC74,7,R and ,R dan,YES,Entry1450 ensik cepat
-1450,0,4403,0x2DC7B,12,C1Yang Feng,C1Feng,YES,Entry1450 ensik cepat
+1450,0,4403,0x2DC7B,12,C1Yang Feng,C1Yang Feng,YES,Entry1450 ensik cepat
 1450,0,4404,0x2DC87,77,"R, suffered a crushing defeat and fled home. Historically, deeply respected ","R, menderita kekalahan hancurkan dan kabur dari rumah. Historis, dihormati",YES,Entry1450 ensik cepat
 1450,0,4405,0x2DCD4,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
 1450,0,4406,0x2DCDD,13,R and after ,R dan,YES,Entry1450 ensik cepat
@@ -109,9 +109,9 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4428,0x2DFF8,24,Officer of Shu. During ,Perwira Shu.,YES,Entry1450 ensik cepat
 1450,0,4429,0x2E010,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,4430,0x2E01E,28,R's southern campaign into ,R 's selatan kampanye ke,YES,Entry1450 ensik cepat
-1450,0,4431,0x2E03A,9,C1Nanman,C1Neman,YES,Entry1450 ensik cepat
+1450,0,4431,0x2E03A,9,C1Nanman,C1Nanman,YES,Entry1450 ensik cepat
 1450,0,4432,0x2E043,36,"R, was on the receiving end of the ","R, berada di ujung penerima",YES,Entry1450 ensik cepat
-1450,0,4433,0x2E067,9,C1Nanman,C1Neman,YES,Entry1450 ensik cepat
+1450,0,4433,0x2E067,9,C1Nanman,C1Nanman,YES,Entry1450 ensik cepat
 1450,0,4434,0x2E070,162,"R Queen, Zhu Rong, and was captured. Was also active in the northern campaign and died in battle trying to rescue Jiang Wei, who had been trapped in a valley by ","Ratu R, Zhu Rong, dan ditangkap. Juga aktif dalam kampanye utara dan meninggal dalam tempur mencoba untuk menyelamatkan Jiang Wei, terjebak di lembah oleh",YES,Entry1450 ensik cepat
 1450,0,4435,0x2E112,10,C1Deng Ai,C1Deng Ai,YES,Entry1450 ensik cepat
 1450,0,4436,0x2E11C,146,"R. His body was found bathed in arrows. In official history, he subdued a foreign tribe and gained their trust, helping to stabilize the kingdom.","R. Jenazahnya ditemukan penuh panah. Dalam sejarah resmi, ia taklukkan suku asing dan raih kepercayaan mereka, membantu menstabilkan kerajaan.",YES,Entry1450 ensik cepat
@@ -875,7 +875,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5194,0x343BC,84,"R on the Wu Zhang Plains for a final showdown against Wei. Knowing death was near, ","R di Wu Zhang Plains pertarungan final melawan Wei. Tahu kematian sudah dekat,",YES,Entry1450 ensik cepat
 1450,0,5195,0x34410,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,5196,0x3441E,91,R left strategic matters in the hands of Jiang Wei. He then passed away after instructing ,R menyerahkan urusan strategi pada Jiang Wei. Ia lalu wafat setelah berpesan pada,YES,Entry1450 ensik cepat
-1450,0,5197,0x34479,10,C1Yang Yi,C1Yi,YES,Entry1450 ensik cepat
+1450,0,5197,0x34479,10,C1Yang Yi,C1Yang Yi,YES,Entry1450 ensik cepat
 1450,0,5198,0x34483,15,R to retreat. ,R mundur.,YES,Entry1450 ensik cepat
 1450,0,5199,0x34492,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
 1450,0,5200,0x3449C,42,R pursued the Shu forces upon hearing of ,R kejar pasukan Shu setelah dengar kabar,YES,Entry1450 ensik cepat
@@ -996,6 +996,6 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5315,0x36124,4,"R, ",R,YES,Entry1450 ensik cepat
 1450,0,5316,0x36128,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,5317,0x36132,93,"R is said to have muttered, ""chicken ribs."" Those around him did not understand, except for ","R dikatakan bergumam, ""tulang rusuk ayam"".",YES,Entry1450 ensik cepat
-1450,0,5318,0x3618F,11,C1Yang Xiu,C1Xiu,YES,Entry1450 ensik cepat
+1450,0,5318,0x3618F,11,C1Yang Xiu,C1Yang Xiu,YES,Entry1450 ensik cepat
 1450,0,5319,0x3619A,189,"R, who said, ""It is hard to throw away a chicken's ribs because they can make a broth, but it will not satisfy your hunger. Our lord must have decided that Han Zhong is chicken ribs."" But ","R, kata, ""Sulit membuang tulang rusuk ayam karena mereka dapat membuat kaldu, tapi tak akan memuaskan rasa lapar kau. Tuan kami pasti putuskan bahwa Han Zhong tulang rusuk ayam"". Tapi",YES,Entry1450 ensik cepat
 1450,0,5320,0x36257,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat

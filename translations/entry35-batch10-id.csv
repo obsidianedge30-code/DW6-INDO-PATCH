@@ -12,7 +12,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,5,10,0x22311,15,Wei Strategist,Ahli Strategi,YES,Batch10 judul sec5
 35,5,11,0x22320,14,Wu Strategist,Ahli Strategi,YES,Batch10 judul sec5
 35,5,12,0x2232E,18,Wei Front General,Jend Depan Wei,YES,Batch10 judul sec5
-35,5,13,0x22340,15,Prime Minister,Perdana,YES,Batch10 judul sec5
+35,5,13,0x22340,15,Prime Minister,Menteri Utama,YES,Batch10 judul sec5
 35,5,14,0x2234F,18,Wei South General,Jend Selatan Wei,YES,Batch10 judul sec5
 35,5,15,0x22361,17,Wei Crown Prince,Putra Mahkota,YES,Batch10 judul sec5
 35,5,16,0x22372,25,Wei West Chariot General,Jend Kereta Barat Wei,YES,Batch10 judul sec5
@@ -21,7 +21,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,5,19,0x223A4,19,Lieutenant Colonel,Letnan Kolonel,YES,Batch10 judul sec5
 35,5,20,0x223B7,10,Cao Cao's,Cao Cao,YES,Batch10 judul sec5
 35,5,21,0x223C1,15,Ambush General,Jend Sergap,YES,Batch10 judul sec5
-35,5,22,0x223D0,15,Prime Minister,Perdana,YES,Batch10 judul sec5
+35,5,22,0x223D0,15,Prime Minister,Menteri Utama,YES,Batch10 judul sec5
 35,5,23,0x223DF,25,Cao Cao's Plains General,Jenderal Dataran Cao Cao,YES,Batch10 judul sec5
 35,5,24,0x223F8,21,Wei Stallion General,Jenderal Jantan Wei,YES,Batch10 judul sec5
 35,5,25,0x2240D,18,Wei Front General,Jend Depan Wei,YES,Batch10 judul sec5
@@ -111,12 +111,12 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,5,109,0x22ACF,37,Lieutenant Governor of Yang Province,Letnan Gubernur Provinsi Yang,YES,Batch10 judul sec5
 35,5,110,0x22AF4,20,Adopted Daughter of,Putri Angkat,YES,Batch10 judul sec5
 35,5,111,0x22B08,9,Wang Yun,Wang Yun,YES,Batch10 judul sec5
-35,5,112,0x22B11,8,Traitor,Pembelo,YES,Batch10 judul sec5
+35,5,112,0x22B11,8,Traitor,Khianat,YES,Batch10 judul sec5
 35,5,113,0x22B19,21,Leader of the Yellow,Pemimpin Serban,YES,Batch10 judul sec5
-35,5,114,0x22B2E,17,Turban Rebellion,Serban,YES,Batch10 judul sec5
+35,5,114,0x22B2E,17,Turban Rebellion,Serban Kuning,YES,Batch10 judul sec5
 35,5,115,0x22B3F,14,Grand General,Jend Agung,YES,Batch10 judul sec5
 35,5,116,0x22B4D,16,Wife of Yuan Xi,Istri Yuan Xi,YES,Batch10 judul sec5
-35,5,117,0x22B5D,15,Prime Minister,Perdana,YES,Batch10 judul sec5
+35,5,117,0x22B5D,15,Prime Minister,Menteri Utama,YES,Batch10 judul sec5
 35,5,118,0x22B6C,13,West General,Jend Barat,YES,Batch10 judul sec5
 35,5,119,0x22B79,17,Wei Crown Prince,Putra Mahkota,YES,Batch10 judul sec5
 35,5,120,0x22B8A,15,Wei Strategist,Ahli Strategi,YES,Batch10 judul sec5
@@ -146,7 +146,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,5,144,0x22D34,16,Grand Commander,Panglima Agung,YES,Batch10 judul sec5
 35,5,145,0x22D44,14,Marquis of Wu,Markis Wu,YES,Batch10 judul sec5
 35,5,146,0x22D52,19,Wu Grand Commander,Panglima Agung Wu,YES,Batch10 judul sec5
-35,5,147,0x22D65,15,Prime Minister,Perdana,YES,Batch10 judul sec5
+35,5,147,0x22D65,15,Prime Minister,Menteri Utama,YES,Batch10 judul sec5
 35,5,148,0x22D74,20,Prefect of Han Ning,Prefek Han Ning,YES,Batch10 judul sec5
 35,5,149,0x22D88,20,General of the Left,Jenderal Sayap Kiri,YES,Batch10 judul sec5
 35,5,150,0x22D9C,15,Shu Strategist,Ahli Strategi,YES,Batch10 judul sec5

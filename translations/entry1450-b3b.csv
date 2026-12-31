@@ -29,7 +29,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1348,0x1207E,53,R for succession. Postured himself to be favored by ,R suksesi. Diposisikan dirinya disukai oleh,YES,Entry1450 ensik cepat
 1450,0,1349,0x120B3,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1350,0x120BD,30,"R, but was neglected because ","R, tapi diabaikan karena",YES,Entry1450 ensik cepat
-1450,0,1351,0x120DB,11,C1Yang Xiu,C1Xiu,YES,Entry1450 ensik cepat
+1450,0,1351,0x120DB,11,C1Yang Xiu,C1Yang Xiu,YES,Entry1450 ensik cepat
 1450,0,1352,0x120E6,43,R's suggestion and lost the throne. After ,Saran R dan kehilangan takhta. Setelah,YES,Entry1450 ensik cepat
 1450,0,1353,0x12111,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1354,0x1211B,36,"R's death, he was almost killed by ","R 's kematian, ia hampir dibunuh",YES,Entry1450 ensik cepat
@@ -180,7 +180,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1499,0x1344A,28,R's younger sister married ,Adik perempuan R menikah,YES,Entry1450 ensik cepat
 1450,0,1500,0x13466,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,1501,0x13470,142,"R, he failed in his attempt to capture the Shu leader as he fled from Wu. He later fought against Wei, but was killed in a duel with Pang De.","R, dia gagal tangkap pemimpin Shu saat melarikan diri dari Wu. Dia lalu melawan Wei, tapi tewas dalam duel dengan Pang De.",YES,Entry1450 ensik cepat
-1450,0,1502,0x13558,10,Chen Zhen,Chen,YES,Entry1450 ensik cepat
+1450,0,1502,0x13558,10,Chen Zhen,Chen Zhen,YES,Entry1450 ensik cepat
 1450,0,1503,0x13563,40,Minister of Shu. Formerly a servant of ,Menteri Shu. Dahulu pelayan dari,YES,Entry1450 ensik cepat
 1450,0,1504,0x1358B,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
 1450,0,1505,0x13597,9,R. When ,R,YES,Entry1450 ensik cepat
@@ -574,7 +574,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1893,0x17021,12,Officer of ,Petugas,YES,Entry1450 ensik cepat
 1450,0,1894,0x1702D,12,C1Liu Zhang,C1Liu Zhang,YES,Entry1450 ensik cepat
 1450,0,1895,0x17039,65,R. Gao Pei was entrusted with the defense of Bai Shui Gate with ,R. Gao Pei dipercayakan dengan pertahanan Bai Shui Gerb. Dengan,YES,Entry1450 ensik cepat
-1450,0,1896,0x1707A,12,C1Yang Huai,C1Huai,YES,Entry1450 ensik cepat
+1450,0,1896,0x1707A,12,C1Yang Huai,C1Yang Huai,YES,Entry1450 ensik cepat
 1450,0,1897,0x17086,37,"R. However, his plot to assassinate ","R. Namun, rencananya untuk membunuh",YES,Entry1450 ensik cepat
 1450,0,1898,0x170AB,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,1899,0x170B5,28,R was discovered by one of ,R ditemukan oleh salah,YES,Entry1450 ensik cepat
@@ -747,7 +747,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2066,0x18E2E,114,Former general of the White Wave Clan of He Dong Jun. Han Xian defended Emperor Xian on his way to Luo Yang with ,Mantan Jenderal Klan Gelombang Putih Dong Jun. Han Xian membela Kaisar Xian dalam perjalanan ke Luo dengan,YES,Entry1450 ensik cepat
 1450,0,2067,0x18EA0,13,C1Dong Cheng,C1Dong Cheng,YES,Entry1450 ensik cepat
 1450,0,2068,0x18EAD,7,R and ,R dan,YES,Entry1450 ensik cepat
-1450,0,2069,0x18EB4,12,C1Yang Feng,C1Feng,YES,Entry1450 ensik cepat
+1450,0,2069,0x18EB4,12,C1Yang Feng,C1Yang Feng,YES,Entry1450 ensik cepat
 1450,0,2070,0x18EC0,58,"R. However, he lost the Emperor after losing a battle to ","R. Namun, ia kehilangan Kaisar setelah kalah tempur buat",YES,Entry1450 ensik cepat
 1450,0,2071,0x18EFA,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,2072,0x18F04,28,R and joined the forces of ,R dan bergabung kekuatan,YES,Entry1450 ensik cepat
@@ -826,7 +826,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2145,0x19751,78,"R, but was forced to leave the field when he fell ill. He was later promoted.","R, tapi terpaksa meninggalkan medan saat ia sakit. Kelak ia dipromosikan.",YES,Entry1450 ensik cepat
 1450,0,2146,0x197F8,7,He Jin,He Jin,YES,Entry1450 ensik cepat
 1450,0,2147,0x19800,111,"After his sister became Empress, he promoted himself to Commander General. He schemed to do away with the Ten ","Setelah adiknya jadi Ratu, ia mempromosikan dirinya Komandan Jenderal. Dia berencana menyingkirkan Sepuluh",YES,Entry1450 ensik cepat
-1450,0,2148,0x1986F,10,C1Eunuchs,C1Eunechs,YES,Entry1450 ensik cepat
+1450,0,2148,0x1986F,10,C1Eunuchs,C1Kasim,YES,Entry1450 ensik cepat
 1450,0,2149,0x19879,56,"R, but was assassinated by them before he had a chance.","R, tapi dibunuh mereka sebelum dia punya kesempatan.",YES,Entry1450 ensik cepat
 1450,0,2150,0x1990C,6,He Yi,He Yi,YES,Entry1450 ensik cepat
 1450,0,2151,0x19913,142,"A Yellow Turban rebel. After the Yellow Turban Rebellion, he led a group of surviving followers and captured Ru Nan. After being captured by ","Pemberontak Serban Kuning. Setelah Pemberontakan Serban Kuning, dia memimpin kelompok pengikut selamat dan tangkap Ru Nan. Setelah ditangkap",YES,Entry1450 ensik cepat

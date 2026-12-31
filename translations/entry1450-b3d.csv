@@ -37,7 +37,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3356,0x246B9,10,C1Ma Chao,C1Ma Chao,YES,Entry1450 ensik cepat
 1450,0,3357,0x246C3,77,"R, who had come out to engage the bandits, but lost in the duel against him.","R, keluar untuk terlibat bandit, tapi kalah dalam duel melawan dia.",YES,Entry1450 ensik cepat
 1450,0,3358,0x24768,8,Wang Fu,Wang Fu,YES,Entry1450 ensik cepat
-1450,0,3359,0x24771,11,Vassal of ,Vassul,YES,Entry1450 ensik cepat
+1450,0,3359,0x24771,11,Vassal of ,Bawahan,YES,Entry1450 ensik cepat
 1450,0,3360,0x2477C,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
 1450,0,3361,0x24786,33,R. Grand Marshal of Peace. When ,R. Marsekal Damai. Kapan,YES,Entry1450 ensik cepat
 1450,0,3362,0x247A7,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
@@ -378,7 +378,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3697,0x2766D,23,"R, almost killing him.","R, hampir membunuhnya.",YES,Entry1450 ensik cepat
 1450,0,3698,0x276DC,9,Xu Huang,Xu Huang,YES,Entry1450 ensik cepat
 1450,0,3699,0x276E6,29,A Wei officer. A servant of ,Seorang perwira Wei.,YES,Entry1450 ensik cepat
-1450,0,3700,0x27703,12,C1Yang Feng,C1Feng,YES,Entry1450 ensik cepat
+1450,0,3700,0x27703,12,C1Yang Feng,C1Yang Feng,YES,Entry1450 ensik cepat
 1450,0,3701,0x2770F,14,"R, he joined ","R, dia",YES,Entry1450 ensik cepat
 1450,0,3702,0x2771D,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,3703,0x27727,28,R after being persuaded by ,R setelah dibujuk oleh,YES,Entry1450 ensik cepat
@@ -626,7 +626,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3945,0x29922,28,R of the Imperial Army and ,R dari Tentara Imperial,YES,Entry1450 ensik cepat
 1450,0,3946,0x2993E,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,3947,0x29948,144,"R, being forced to fight from the castle in Yang Cheng. Seeing that the fall of the castle was inevitable, he killed Zhang Bao and surrendered.","R, dipaksa untuk bertarung dari kastil di Cheng. Melihat kejatuhan kastil tak terelakkan, dia membunuh Zhang Bao dan menyerah.",YES,Entry1450 ensik cepat
-1450,0,3948,0x29A30,8,Yang Bo,Bo,YES,Entry1450 ensik cepat
+1450,0,3948,0x29A30,8,Yang Bo,Yang Bo,YES,Entry1450 ensik cepat
 1450,0,3949,0x29A39,15,An officer of ,Perwira,YES,Entry1450 ensik cepat
 1450,0,3950,0x29A48,11,C1Zhang Lu,C1Zhang Lu,YES,Entry1450 ensik cepat
 1450,0,3951,0x29A53,46,R and Yang Song's younger brother. Detesting ,R dan adiknya Song. Detesting,YES,Entry1450 ensik cepat
@@ -644,14 +644,14 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3963,0x29B3F,38,"R, who had made the decision to join ","R, membuat keputusan untuk bergabung",YES,Entry1450 ensik cepat
 1450,0,3964,0x29B65,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,3965,0x29B6F,38,"R, called out Yang Bo and killed him.","R, memanggil Bo dan membunuhnya.",YES,Entry1450 ensik cepat
-1450,0,3966,0x29BF0,10,Yang Feng,Feng,YES,Entry1450 ensik cepat
+1450,0,3966,0x29BF0,10,Yang Feng,Yang Feng,YES,Entry1450 ensik cepat
 1450,0,3967,0x29BFB,69,Captain of the Cavalry in the Later Han Dynasty. Once an officer of ,Kapten Kavaleri di Dinasti Han lalu. Sekali seorang perwira,YES,Entry1450 ensik cepat
 1450,0,3968,0x29C40,9,C1Li Jue,C1Li Jue,YES,Entry1450 ensik cepat
 1450,0,3969,0x29C49,145,"R, Yang Feng deserted and set out on his own. He was renowned for helping Emperor Xian escape from Chang An. After losing a power struggle with ","R, Feng ditinggalkan dan pergi sendiri. Dia terkenal karena membantu Kaisar Xian kabur dari Chang An. Setelah kehilangan kekuatan perjuangan",YES,Entry1450 ensik cepat
 1450,0,3970,0x29CDA,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,3971,0x29CE4,31,"R, he defected to the side of ","R, dia membelot ke sisi",YES,Entry1450 ensik cepat
 1450,0,3972,0x29D03,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
-1450,0,3973,0x29D6C,10,Yang Hong,Hong,YES,Entry1450 ensik cepat
+1450,0,3973,0x29D6C,10,Yang Hong,Yang Hong,YES,Entry1450 ensik cepat
 1450,0,3974,0x29D77,20,A staff officer of ,Seorang staf,YES,Entry1450 ensik cepat
 1450,0,3975,0x29D8B,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
 1450,0,3976,0x29D96,9,R. When ,R,YES,Entry1450 ensik cepat
@@ -672,7 +672,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3991,0x29EE3,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,3992,0x29EED,35,"R attacked, he fled together with ","R diserang, ia kabur bersama",YES,Entry1450 ensik cepat
 1450,0,3993,0x29F10,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
-1450,0,3994,0x29F78,10,Yang Huai,Huai,YES,Entry1450 ensik cepat
+1450,0,3994,0x29F78,10,Yang Huai,Yang Huai,YES,Entry1450 ensik cepat
 1450,0,3995,0x29F83,12,Officer of ,Petugas,YES,Entry1450 ensik cepat
 1450,0,3996,0x29F8F,12,C1Liu Zhang,C1Liu Zhang,YES,Entry1450 ensik cepat
 1450,0,3997,0x29F9B,18,R. Together with ,R Bersama dengan,YES,Entry1450 ensik cepat
@@ -683,7 +683,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4002,0x2A027,12,C1Pang Tong,C1Pang Tong,YES,Entry1450 ensik cepat
 1450,0,4003,0x2A033,40,"R, and he was captured and executed by ","R, dan ia ditangkap dan dieksekusi",YES,Entry1450 ensik cepat
 1450,0,4004,0x2A05B,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,4005,0x2A0C0,9,Yang Qiu,Qiu,YES,Entry1450 ensik cepat
+1450,0,4005,0x2A0C0,9,Yang Qiu,Yang Qiu,YES,Entry1450 ensik cepat
 1450,0,4006,0x2A0CA,8,One of ,Salah,YES,Entry1450 ensik cepat
 1450,0,4007,0x2A0D2,10,C1Han Sui,C1Han Sui,YES,Entry1450 ensik cepat
 1450,0,4008,0x2A0DC,31,R's Eight Riders. He assisted ,R 's Eight Riders.,YES,Entry1450 ensik cepat
@@ -706,14 +706,14 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4025,0x2A206,10,C1Ma Chao,C1Ma Chao,YES,Entry1450 ensik cepat
 1450,0,4026,0x2A210,45,"R fled, he was ennobled and granted land by ","R kabur, ia ennoxied dan diberikan tanah",YES,Entry1450 ensik cepat
 1450,0,4027,0x2A23D,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,4028,0x2A2A4,9,Yang Xiu,Xiu,YES,Entry1450 ensik cepat
+1450,0,4028,0x2A2A4,9,Yang Xiu,Yang Xiu,YES,Entry1450 ensik cepat
 1450,0,4029,0x2A2AE,105,"A Wei officer and the son of Captain Yang Biao of the Later Han. Although talented, he was neglected by ","Seorang perwira Wei dan anak Kapten Biao dari Han Kemudian. Meskipun berbakat, ia diabaikan oleh",YES,Entry1450 ensik cepat
 1450,0,4030,0x2A317,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,4031,0x2A321,57,R. It is said that this was due to the fact that he was ,R. Dikatakan bahwa ini karena fakta bahwa dia,YES,Entry1450 ensik cepat
 1450,0,4032,0x2A35A,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
 1450,0,4033,0x2A366,62,"R's nephew, or that perhaps because it had been suggested by ","Keponakan R, atau mungkin karena disarankan oleh",YES,Entry1450 ensik cepat
 1450,0,4034,0x2A3A4,10,C1Cao Zhi,C1Cao Zhi,YES,Entry1450 ensik cepat
-1450,0,4035,0x2A40C,8,Yang Yi,Yi,YES,Entry1450 ensik cepat
+1450,0,4035,0x2A40C,8,Yang Yi,Yang Yi,YES,Entry1450 ensik cepat
 1450,0,4036,0x2A415,93,A minister of Shu. He participated in the northern campaign. He did not get along well with ,Seorang menteri Shu. Dia berpartisipasi dalam kampanye utara. Dia tak akur dengan,YES,Entry1450 ensik cepat
 1450,0,4037,0x2A472,10,C1Wei Yan,C1Wei Yan,YES,Entry1450 ensik cepat
 1450,0,4038,0x2A47C,35,"R, and was one of the reasons for ","R, dan salah satu alasan untuk",YES,Entry1450 ensik cepat

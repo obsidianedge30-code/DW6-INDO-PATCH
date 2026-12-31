@@ -358,3 +358,22 @@ dibiarkan asli (`He Fei`, `He Nan`, `Zhang He`, `Xu You`, `Provinsi You`).
 
 Pemindaian tanda hubung (177 baris) diperiksa: semuanya pengulangan sah
 (`menara-menara`, `anak-anak`, `sisa-sisa`, `pura-pura`), bukan artefak.
+
+## Lapis kesembilan: kata terpotong, nama rusak, dan tag C1 salah
+
+Ditemukan lewat pemindaian baris pendek tanpa spasi yang isinya berbeda dari aslinya
+(343 baris). Banyak yang sah (kode tombol, singkatan), tetapi 64 di antaranya rusak:
+
+| Jenis | Contoh | Jumlah |
+|---|---|---:|
+| Kata dipotong di tengah (`While`→`Sambi`, `First,`→`Pertam`, `When`→`Kapa`, `With`→`Deng`, `Now,`→`Seka`, `Though`→`Meskip`) | diganti kata pendek yang muat: `Saat`, `Mula,`, `Dgn`, `Kini`, `Walau` | 8 |
+| Nama diri dipotong (`Yang Feng`→`Feng`, `Yang Xiu`→`Xiu`, `Chen Zhen`→`Chen`, `Mi Zhu`→`Zhu-ku`) | nama utuh dipulihkan | 9 |
+| Tag nama rusak (`C1Nanman`→`C1Neman`, `C1Eunuchs`→`C1Eunechs`) | `C1Nanman`, `C1Kasim` | 11 |
+| Salah arti / typo (`Consort clan`→`Menghibur`, `Vassal of`→`Vassul`, `Impressive.`→`Mengesanka`) | `Klan Selir`, `Bawahan`, `Keren!` | 6 |
+| Inggris tertinggal (`Meanwhile,`→`Meanwhile`) | `Sementara,` | 3 |
+| Label jabatan/objek terpotong (`Prime Minister`→`Perdana`, `Turban Rebellion`→`Serban`, `Imperial Seal`→`Segel`, `Base Captured`→`Markas`, `Longzhong Plan`→`Rencana`) | `Menteri Utama`, `Serban Kuning`, `Segel Kaisar`, `Markas Jatuh`, `Rencana Besar` | 9 |
+| Lain-lain (`Aftermath`→`AKIBAT` kapital semua, `Pitiful...`→`Menyedihk.`, `Traitor`→`Pembelo`, `But...`→`Tapi..`, pencarian kata hilang) | `Dampaknya`, `Kasihan...`, `Khianat`, `Tapi.` | 18 |
+
+Total 64 baris diperbaiki. Catatan keterbatasan: beberapa baris ensiklopedia
+(`1450`) memang hanya punya slot 2-6 karakter (`R,`, `R sent`, `R, but`) sehingga
+kata kerja tidak bisa dimuat; baris itu dibiarkan sependek slot, bukan bug baru.

@@ -99,7 +99,7 @@ SLUS,0,32,0x2AD370,15,2P PRESS START,2P TEKAN START,YES,
 SLUS,0,32,0x2B3BD0,17,Officer Defeated,Perwira Kalah,YES,
 SLUS,0,32,0x2BBF57,15,PFShow Model  ,PFLihat,YES,
 SLUS,0,33,0x2AD380,11,2P WAITING,2P TUNGGU,YES,
-SLUS,0,33,0x2B3BE8,14,Base Captured,Markas,YES,
+SLUS,0,33,0x2B3BE8,14,Base Captured,Markas Jatuh,YES,koreksi-manual
 SLUS,0,33,0x2BBF66,11,PQSelect  ,PQPilih,YES,
 SLUS,0,34,0x2B3C00,21,Tides of Battle Turn,Arus Perang Berbalik,YES,
 SLUS,0,34,0x2BBF71,7,PRBack,PRBack,YES,

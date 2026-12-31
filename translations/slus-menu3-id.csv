@@ -32,7 +32,7 @@ SLUS,0,29,0x2B3B98,11,Duel Start,Duel Mulai,YES,Menu SLUS batch3 stage/kontrol/e
 SLUS,0,30,0x2B3BA8,13,Duel Victory,Menang Duel,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,31,0x2B3BB8,9,Deadlock,Buntu,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,32,0x2B3BD0,17,Officer Defeated,Perwira Kalah,YES,Menu SLUS batch3 stage/kontrol/efek
-SLUS,0,33,0x2B3BE8,14,Base Captured,Markas,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,33,0x2B3BE8,14,Base Captured,Markas Jatuh,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,34,0x2B3C00,21,Tides of Battle Turn,Arus Perang Berbalik,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,35,0x2B3C18,13,Disadvantage,Dirugikan,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,36,0x2B3C28,14,Uphill Battle,Perang Berat,YES,Menu SLUS batch3 stage/kontrol/efek
