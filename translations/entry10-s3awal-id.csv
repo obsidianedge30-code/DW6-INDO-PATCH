@@ -46,7 +46,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,44,0x2BFF,66,"It's time to show our resolve! All units, hold your ground!@00044","Saatnya menunjukkan tekad kita! Unit, tetap di tempat!@00044",YES,Entry10 s3 awal idx0-149
 10,3,45,0x2C41,40,What's this?! Some kind of trap?!@00045,Apa ini?! Apa yang kau lakukan?@00045,YES,Entry10 s3 awal idx0-149
 10,3,46,0x2C69,74,"It'll take more than that to faze me! Now, begin the counterattack!@00046","Itu belum cukup membuatku goyah! Sekarang, serang balik!@00046",YES,Entry10 s3 awal idx0-149
-10,3,47,0x2CB3,37,Argh! Where were they hiding?!@00047,Argh! @00047,YES,Entry10 s3 awal idx0-149
+10,3,47,0x2CB3,37,Argh! Where were they hiding?!@00047,Argh! Dari mana mereka?!@00047,YES,Entry10 s3 awal idx0-149
 10,3,48,0x2CD8,69,What?! They're still there? Is there no end to this nuisance?!@00048,Apa?! Mereka di sana? Apakah tak ada akhir dari gangguan @00048,YES,Entry10 s3 awal idx0-149
 10,3,49,0x2D1D,81,I was so focused on pursuing the enemy that I lost track of where I was...@00049,Aku fokus kejar musuh sampai aku kehilangan jejak dimana aku berada...@00049,YES,Entry10 s3 awal idx0-149
 10,3,50,0x2D6E,76,"If you're looking for a beating, then you've come to the right place!@00050","Jika kau mencari pukulan, maka kau datang ke tempat yang tepat!@00050",YES,Entry10 s3 awal idx0-149

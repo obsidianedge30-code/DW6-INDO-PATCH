@@ -197,11 +197,11 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,975,0x12139,22,Grrr... Trap...@00975,Grrr... @00975,YES,Entry10 s3 batch C idx780-1094
 10,3,976,0x1214F,38,No... surprise... <ESC>A0Wei Yan<ESC>R!@00976,tak... Kejutan... <ESC>A0Wei Yan<ESC>R!@00976,YES,Entry10 s3 batch C idx780-1094
 10,3,977,0x12175,49,You... surprise me... Me... defeat... you!@00977,Kau... Mengejutkan... Aku... Kalahkan!@00977,YES,Entry10 s3 batch C idx780-1094
-10,3,978,0x121A6,44,Many... enemy... Me... defeat... all!@00978,Banyak... Musuh... Aku kalahkan!@00978,YES,Entry10 s3 batch C idx780-1094
+10,3,978,0x121A6,44,Many... enemy... Me... defeat... all!@00978,Banyak musuh... Aku kalahkan semua!@00978,YES,Entry10 s3 batch C idx780-1094
 10,3,979,0x121D2,29,Me... go... too far...@00979,Aku... Pergi... @00979,YES,Entry10 s3 batch C idx780-1094
 10,3,980,0x121EF,21,You... fool...@00980,Kau... @00980,YES,Entry10 s3 batch C idx780-1094
 10,3,981,0x12204,20,Me... stop...@00981,Aku... @00981,YES,Entry10 s3 batch C idx780-1094
-10,3,982,0x12218,47,Me... attack base... Me... capture base!@00982,Aku... Serang markas... Rebut!@00982,YES,Entry10 s3 batch C idx780-1094
+10,3,982,0x12218,47,Me... attack base... Me... capture base!@00982,Aku serang markas... Aku rebut markas!@00982,YES,Entry10 s3 batch C idx780-1094
 10,3,983,0x12247,28,Go... smash... enemy!@00983,Ayo... Hancurkan... @00983,YES,Entry10 s3 batch C idx780-1094
 10,3,984,0x12263,41,We... help... friends... Let's go!@00984,Kami... Membantu... Teman... Ayo!@00984,YES,Entry10 s3 batch C idx780-1094
 10,3,985,0x1228C,43,Stop... Here important... Protect...@00985,stop... Di sini penting... @00985,YES,Entry10 s3 batch C idx780-1094

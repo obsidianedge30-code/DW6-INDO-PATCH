@@ -63,7 +63,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,2111,0x267F4,102,"What is it, <ESC>C1Gan Ning<ESC>R? Have you come for a laugh? Anyway, think you could lend a hand here?@02111","Apa itu, <ESC>C1Gan Ning<ESC>R? Apakah kamu datang buat tertawa? Ngomong-ngomong, bisakah kau membantu?@02111",YES,Entry10 s4 batch C idx2050-2369
 10,4,2112,0x2685A,114,Why am I not surprised? You always go running off alone. Well at least you seem to be doing okay this time.@02112,Kenapa aku tak terkejut? Kau selalu pergi melarikan diri sendirian. Setidaknya kau baik-baik saja kali ini.@02112,YES,Entry10 s4 batch C idx2050-2369
 10,4,2113,0x268CC,113,Hmph! Did the enemy just follow the sound of your little bells? I guess I have to baby-sit you once again.@02113,Hmph! Apakah musuh hanya mengikuti suara lonceng kecil kau? Kurasa aku harus mengasuhmu sekali lagi.@02113,YES,Entry10 s4 batch C idx2050-2369
-10,4,2114,0x2693D,77,Unbelievable. You should thank me. I slowed down so you could keep up.@02114,"Tak masuk akal. Kau harus berterima kasih, aku melambat untukmu.@02114",YES,Entry10 s4 batch C idx2050-2369
+10,4,2114,0x2693D,77,Unbelievable. You should thank me. I slowed down so you could keep up.@02114,"Tak masuk akal. Berterima kasihlah, aku melambat untukmu.@02114",YES,Entry10 s4 batch C idx2050-2369
 10,4,2115,0x2698A,71,"Hey... You are actually trying today, aren't you, <ESC>C1Gan Ning<ESC>R?@02115","Hei... Kau benar-benar mencoba hari ini, bukan, <ESC>C1Gan Ning<ESC>R?@02115",YES,Entry10 s4 batch C idx2050-2369
 10,4,2116,0x269D1,61,"Let's go. You weren't planning to hang back, were you?@02116","Ayo pergi. Kau tidak berencana untuk mundur, kan?@02116",YES,Entry10 s4 batch C idx2050-2369
 10,4,2117,0x26A23,49,"Good work! Now, you've got me excited too!@02117",Kerja bagus! Aku pun bersemangat!@02117,YES,Entry10 s4 batch C idx2050-2369
@@ -174,7 +174,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,2222,0x2872D,66,Not bad for a greenhorn! You've got me feeling young again!@02222,Lumayan buat seekor greenhorn! Kau membuatku merasa muda @02222,YES,Entry10 s4 batch C idx2050-2369
 10,4,2223,0x2876F,86,Ohh... You've come to my aid? You're a lot sharper than these other youngsters.@02223,Ohh... Kau datang buat membantuku? Kau jauh tajam daripada anak-anak lain.@02223,YES,Entry10 s4 batch C idx2050-2369
 10,4,2224,0x287C5,103,I think you forgot that I'm the star of this show! Why do you keep an old man from his pleasure?@02224,Kurasa kau lupa kalau aku bintang acara ini! Mengapa kau menjaga orang tua dari kesenangannya?@02224,YES,Entry10 s4 batch C idx2050-2369
-10,4,2225,0x2882C,82,You brought the enemy back here? Come. Come. I'll deal with these amateurs.@02225,Kau bawa musuh kembali ke sini? Mari. Aku urus amatir ini.@02225,YES,Entry10 s4 batch C idx2050-2369
+10,4,2225,0x2882C,82,You brought the enemy back here? Come. Come. I'll deal with these amateurs.@02225,Kau bawa musuh ke sini? Mari. Aku urus amatir ini.@02225,YES,Entry10 s4 batch C idx2050-2369
 10,4,2226,0x2887E,69,There's something special about you. You even kept up with me!@02226,Ada yang istimewa darimu. Kau bahkan bisa mengimbangiku!@02226,YES,Entry10 s4 batch C idx2050-2369
 10,4,2227,0x288C3,52,Hoho! You're better than I thought! Good job!@02227,Hoho! Kau baik dari yang kukira! Kerja bagus!@02227,YES,Entry10 s4 batch C idx2050-2369
 10,4,2228,0x288F7,108,"We don't have time for you to be standing around, come along. You've got a lot to learn about battle!@02228","Kami tidak punya waktu untuk kalian untuk berdiri, ayo. Kau harus banyak belajar tentang pertempuran!@02228",YES,Entry10 s4 batch C idx2050-2369
@@ -251,7 +251,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,2299,0x29A1C,57,Keep it up! I shall escalate the violence as well!@02299,Teruskan! Aku akan meningkatkan kekerasan juga!@02299,YES,Entry10 s4 batch C idx2050-2369
 10,4,2300,0x29A55,75,What are you doing?! What would you do if something happened to me?!@02300,Apa yang kau lakukan?! Bagaimana bila terjadi sesuatu padaku?!@02300,YES,Entry10 s4 batch C idx2050-2369
 10,4,2301,0x29AA0,78,"Ah! You are fighting well. I have my eyes on you though, so fight hard!@02301","Ah! Kau bertarung baik. Tapi aku mengawasimu, jadi berjuanglah!@02301",YES,Entry10 s4 batch C idx2050-2369
-10,4,2302,0x29AEE,86,Why are these insects swarming here? Unbelievable! You are nothing but trouble.@02302,Kenapa serangga ini berkerumun di sini? Kau cuma merepotkan!@02302,YES,Entry10 s4 batch C idx2050-2369
+10,4,2302,0x29AEE,86,Why are these insects swarming here? Unbelievable! You are nothing but trouble.@02302,Kenapa serangga ini berkerumun? Kau cuma merepotkan!@02302,YES,Entry10 s4 batch C idx2050-2369
 10,4,2303,0x29B44,58,Hmph.. That went well because of me! Remember that.@02303,Hmph.. Itu berjalan dengan baik karena aku! Ingat @02303,YES,Entry10 s4 batch C idx2050-2369
 10,4,2304,0x29B7E,75,"An amazing display of skill! If there is anything you wish, name it.@02304","Kemampuan yang luar biasa! Bila ada permintaan, sebutkan.@02304",YES,Entry10 s4 batch C idx2050-2369
 10,4,2305,0x29BC9,48,I am going to advance. You! Come with me.@02305,Aku akan maju. Kau! Ikutlah denganku.@02305,YES,Entry10 s4 batch C idx2050-2369
