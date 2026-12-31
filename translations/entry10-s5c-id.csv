@@ -1,13 +1,13 @@
 Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
-10,5,2813,0x33AB6,44,"Wait, <ESC>C1Guan Yu<ESC>R! I shall stop you!@02813","Tunggu, <ESC>C1Guan Yu<ESC>R! @02813",YES,Entry10 s5 batch C idx2813-3012
+10,5,2813,0x33AB6,44,"Wait, <ESC>C1Guan Yu<ESC>R! I shall stop you!@02813","Tunggu, <ESC>C1Guan Yu<ESC>R! Kuhadang kau!@02813",YES,Entry10 s5 batch C idx2813-3012
 10,5,2814,0x33AE2,66,I have been entrusted with the future of Wu! I cannot fail!@02814,Aku dipercayakan buat masa depan Wu! Aku tak boleh gagal!@02814,YES,Entry10 s5 batch C idx2813-3012
-10,5,2815,0x33B24,52,I cannot yet match you. But next time I will!@02815,Aku belum bisa cocok denganmu. @02815,YES,Entry10 s5 batch C idx2813-3012
+10,5,2815,0x33B24,52,I cannot yet match you. But next time I will!@02815,Belum bisa menyaingimu. Tapi lain kali!@02815,YES,Entry10 s5 batch C idx2813-3012
 10,5,2816,0x33B58,73,"<ESC>C1Guan Yu<ESC>R, the land would have belonged to us if not for you...@02816","<ESC>C1Guan Yu<ESC>R, tanah bakal menjadi milik kita bukan buat kau... @02816",YES,Entry10 s5 batch C idx2813-3012
-10,5,2817,0x33BBD,51,You have come to fight me? Then bring it on!@02817,Kau datang buat melawanku? @02817,YES,Entry10 s5 batch C idx2813-3012
-10,5,2818,0x33BF0,49,Confidence or stupidity. Let us see which!@02818,Percaya diri atau kebodohan. @02818,YES,Entry10 s5 batch C idx2813-3012
+10,5,2817,0x33BBD,51,You have come to fight me? Then bring it on!@02817,Kau datang melawanku? Ayo mulai!@02817,YES,Entry10 s5 batch C idx2813-3012
+10,5,2818,0x33BF0,49,Confidence or stupidity. Let us see which!@02818,Yakin atau bodoh. Mari kita lihat!@02818,YES,Entry10 s5 batch C idx2813-3012
 10,5,2819,0x33C21,59,You have had your fun. Now it's time to get serious!@02819,Kau bersenang-senang. Sekarang saatnya buat serius!@02819,YES,Entry10 s5 batch C idx2813-3012
-10,5,2820,0x33C5C,43,Halt! Stand and face me if you dare!@02820,stop! @02820,YES,Entry10 s5 batch C idx2813-3012
-10,5,2821,0x33C87,68,I have been given command for a reason. You will not beat me!@02821,Aku diberi perintah karena suatu alasan. @02821,YES,Entry10 s5 batch C idx2813-3012
+10,5,2820,0x33C5C,43,Halt! Stand and face me if you dare!@02820,Berhenti! Hadapi aku kalau berani!@02820,YES,Entry10 s5 batch C idx2813-3012
+10,5,2821,0x33C87,68,I have been given command for a reason. You will not beat me!@02821,Aku diberi komando karena alasan. Kau takkan menang!@02821,YES,Entry10 s5 batch C idx2813-3012
 10,5,2822,0x33CCB,55,I am not yet ready to die. I will see you again!@02822,Aku belum siap buat mati. @02822,YES,Entry10 s5 batch C idx2813-3012
 10,5,2823,0x33D02,50,I had hoped to live out my life in peace...@02823,Aku berharap buat menjalani hidupku @02823,YES,Entry10 s5 batch C idx2813-3012
 10,5,2824,0x33D57,26,I shall fight you. @02824,Aku akan melawanmu.@02824,YES,Entry10 s5 batch C idx2813-3012
