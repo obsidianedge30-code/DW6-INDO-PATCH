@@ -7799,7 +7799,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,2254,0x1A6D7,12,11,11,muat-slot,tidak,,C1Liu Zhang,C1Liu Zhang
 1450,0,2255,0x1A6E3,25,23,23,muat-slot,tidak,,R but was ignored. When ,R tapi diabaikan. Kapan
 1450,0,2256,0x1A6FC,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
-1450,0,2257,0x1A706,185,184,151,muat-slot,ya,,"R took Yi, he was made a Right General. He led the Shu navy at Yi Ling, but was isolated when the army's main unit fell and forced to submit to Wei. Under Wei, he achieved a high rank.","R ambil Yi, ia dibuat jend Kanan. Dia memimpin Angkatan Laut Shu di Yi Ling, tapi terisolasi ketika pasukan utama jatuh dan dipaksa menyerahkan ke Wei."
+1450,0,2257,0x1A706,185,184,181,muat-slot,ya,koreksi-manual,"R took Yi, he was made a Right General. He led the Shu navy at Yi Ling, but was isolated when the army's main unit fell and forced to submit to Wei. Under Wei, he achieved a high rank.","R merebut Yi, ia dijadikan Jenderal Kanan. Ia memimpin armada Shu di Yi Ling, tapi terisolasi saat pasukan utama jatuh dan terpaksa tunduk pada Wei. Di Wei ia meraih pangkat tinggi."
 1450,0,2258,0x1A818,11,10,10,muat-slot,tidak,,Huang Shao,Huang Shao
 1450,0,2259,0x1A824,98,96,81,muat-slot,tidak,,"A former Yellow Turban. He had since become a bandit who pillaged the Ru Nan area. However, when ","Mantan Yellow Turban. Sejak dia jadi bandit menjarah daerah Ru Nan. Namun, ketika"
 1450,0,2260,0x1A886,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
@@ -7885,7 +7885,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,2340,0x1B2F3,9,8,8,muat-slot,tidak,,C1Li Jue,C1Li Jue
 1450,0,2341,0x1B2FC,159,157,153,muat-slot,tidak,,"R, but dissatisfied with the way he was treated, left for Zhang Xiu. There, he was a brilliant tactician whose strategies resulted in numerous victories over ","R, tapi tak puas dengan cara dia diperlakukan, ditinggalkan Zhang Xiu. Di sana, ia seorang taktik brilian strategi mengakibatkan berbagai kemenangan atas"
 1450,0,2342,0x1B39B,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
-1450,0,2343,0x1B3A5,20,18,2,muat-slot,ya,,R. He later joined ,R.
+1450,0,2343,0x1B3A5,20,18,16,muat-slot,ya,koreksi-manual,R. He later joined ,R. Kelak ia ikut
 1450,0,2344,0x1B3B9,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
 1450,0,2345,0x1B3C3,58,57,56,muat-slot,tidak,,R along with his lord Zhang Xiu and received a promotion.,R bersama dengan tuannya Zhang Xiu dan mendapat promosi.
 1450,0,2346,0x1B457,11,10,10,muat-slot,tidak,,fJian Yong,FJian Yong
@@ -8307,7 +8307,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,2762,0x1F1CC,11,10,10,muat-slot,tidak,,C1Yuan Shu,C1Yuan Shu
 1450,0,2763,0x1F1D7,28,26,25,muat-slot,ya,,R's but gave up and joined ,R tapi menyerah bergabung
 1450,0,2764,0x1F1F3,9,8,8,muat-slot,tidak,,C1Sun Ce,C1Sun Ce
-1450,0,2765,0x1F1FC,44,42,19,muat-slot,ya,,"R instead. After Chi Bi, acted as envoy to ",R sebagai gantinya.
+1450,0,2765,0x1F1FC,44,42,36,muat-slot,ya,koreksi-manual,"R instead. After Chi Bi, acted as envoy to ","R. Setelah Chi Bi, ia jadi utusan ke"
 1450,0,2766,0x1F228,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
 1450,0,2767,0x1F232,25,23,18,muat-slot,tidak,,R in the arrangement of ,R dalam pengaturan
 1450,0,2768,0x1F24B,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
@@ -8425,17 +8425,17 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,2880,0x1FFF8,6,5,5,muat-slot,tidak,,Lu Yi,Lu Yi
 1450,0,2881,0x1FFFF,27,25,24,muat-slot,tidak,,A Shu officer formerly of ,Seorang perwira Shu dulu
 1450,0,2882,0x2001A,12,11,11,muat-slot,tidak,,C1Liu Zhang,C1Liu Zhang
-1450,0,2883,0x20026,22,20,2,muat-slot,ya,,R. Was active during ,R.
+1450,0,2883,0x20026,22,20,19,muat-slot,ya,koreksi-manual,R. Was active during ,R. Ia aktif di masa
 1450,0,2884,0x2003C,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
 1450,0,2885,0x20046,146,145,143,muat-slot,ya,koreksi-manual,"R's entry into Shu. Was a Rear Lt. General during the northern campaigns. In the play, Lu Yi was from Nan Yang and an officer of high reputation.","Masuknya R ke Shu. Ia menjabat Letnan Jenderal Belakang saat kampanye utara. Dalam drama, Lu Yi berasal dari Nan Yang dan perwira yang ternama."
 1450,0,2886,0x2012F,9,8,4,muat-slot,ya,,~Ma Chao,- Ma
 1450,0,2887,0x20139,55,54,45,muat-slot,tidak,,"The eldest son of Ma Teng. He received the nickname, ""","Putra tertua Ma Teng. Dia menerima julukan, """
 1450,0,2888,0x20170,23,22,15,muat-slot,tidak,,C1Ma Chao the Splendid,C1Ma Chao hebat
-1450,0,2889,0x20187,127,125,39,muat-slot,ya,,"R"" due to his skills as a warrior. In an attempt to avenge his father, he commanded an army of troops from Xi Liang to attack ","R ""karena kemampuannya sebagai pejuang."
+1450,0,2889,0x20187,127,125,105,muat-slot,ya,koreksi-manual,"R"" due to his skills as a warrior. In an attempt to avenge his father, he commanded an army of troops from Xi Liang to attack ","R"" karena keahliannya sebagai pejuang. Demi membalas ayahnya, ia memimpin pasukan dari Xi Liang menyerang"
 1450,0,2890,0x20206,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
 1450,0,2891,0x20210,52,50,50,muat-slot,tidak,,"R at Chang An, but lost. He later went on to serve ","R di Chang An, tapi kalah. Dia lalu pergi melayani"
 1450,0,2892,0x20244,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
-1450,0,2893,0x2024E,103,101,74,muat-slot,ya,,"R where he proposed numerous strategies, such as the capture of Han Zhong. He was counted among Shu's ","R di mana ia mengusulkan berbagai strategi, seperti penangkapan Han Zhong."
+1450,0,2893,0x2024E,103,101,83,muat-slot,ya,koreksi-manual,"R where he proposed numerous strategies, such as the capture of Han Zhong. He was counted among Shu's ","R tempat ia mengusulkan banyak siasat, seperti merebut Han Zhong. Ia termasuk dalam"
 1450,0,2894,0x202B5,22,21,21,muat-slot,tidak,,C1Five Tiger Generals,C1Five Tiger Generals
 1450,0,2895,0x20327,8,7,4,muat-slot,ya,,~Ma Dai,- Ma
 1450,0,2896,0x20330,26,24,20,muat-slot,ya,,A Shu officer. He served ,Seorang perwira Shu.
@@ -8621,7 +8621,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3076,0x21B4F,13,12,12,muat-slot,tidak,,C1Xiahou Dun,C1Xiahou Dun
 1450,0,3077,0x21B5C,41,39,35,muat-slot,tidak,,"R. Historically, was made a Marshall by ","R. Historical, dibuat Marshall oleh"
 1450,0,3078,0x21B85,11,10,10,muat-slot,tidak,,C1Yuan Shu,C1Yuan Shu
-1450,0,3079,0x21B90,66,64,25,muat-slot,tidak,,"R and killed by Li Ma. Along with his comrades, deeply respected ",R dan dibunuh oleh Li Ma.
+1450,0,3079,0x21B90,66,64,59,muat-slot,ya,koreksi-manual,"R and killed by Li Ma. Along with his comrades, deeply respected ","R dan dibunuh Li Ma. Bersama kawan-kawannya, ia menghormati"
 1450,0,3080,0x21BD2,9,8,8,muat-slot,tidak,,C1Sun Ce,C1Sun Ce
 1450,0,3081,0x21C38,10,9,9,muat-slot,tidak,,Quan Zong,Quan Zong
 1450,0,3082,0x21C43,82,80,80,muat-slot,tidak,,"An officer of Wu, he was successful in a campaign against bandits. Later, he and ","Seorang perwira Wu, ia berhasil dalam kampanye melawan bandit. Kemudian, dia dan"
@@ -8674,13 +8674,13 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3129,0x222B0,9,8,8,muat-slot,tidak,,Sima Shi,Sima Shi
 1450,0,3130,0x222BA,19,17,16,muat-slot,tidak,,The eldest son of ,Anak tertua dari
 1450,0,3131,0x222CD,10,9,9,muat-slot,tidak,,C1Sima Yi,C1Sima Yi
-1450,0,3132,0x222D7,53,51,2,muat-slot,ya,,"R. He fought in many battles, including one against ",R.
+1450,0,3132,0x222D7,53,51,50,muat-slot,ya,koreksi-manual,"R. He fought in many battles, including one against ","R. Ia bertarung di banyak perang, termasuk melawan"
 1450,0,3133,0x2230C,14,13,13,muat-slot,ya,,C1Zhuge Liang,C1Zhuge Liang
 1450,0,3134,0x2231A,240,238,218,muat-slot,tidak,,"R. He and his father assassinated Cao Shung and placed Cao Fang on the throne, where they continued to fight against Wu and Shu. After his father's death, he deposed Cao Fang and took control. He bestowed the throne to his younger brother ","R. Dia dan ayahnya membunuh Cao Shung dan tempatkan Cao Fang di atas takhta, di mana mereka terus melawan Wu dan Shu. Setelah kematian ayahnya, dia menggulingkan Cao Fang dan ambil kendali. Dia beri tahta pada adiknya."
 1450,0,3135,0x2240A,12,11,11,muat-slot,tidak,,C1Sima Zhao,C1Sima Zhao
 1450,0,3136,0x22416,18,17,16,muat-slot,ya,,R before he died.,R dia meninggal.
 1450,0,3137,0x22480,8,7,7,muat-slot,tidak,,Sima Yi,Sima Yi
-1450,0,3138,0x22489,38,36,20,muat-slot,ya,,A Wei officer. He was promoted after ,Seorang perwira Wei.
+1450,0,3138,0x22489,38,36,36,muat-slot,ya,koreksi-manual,A Wei officer. He was promoted after ,Perwira Wei. Ia dipromosikan setelah
 1450,0,3139,0x224AF,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
 1450,0,3140,0x224B9,95,93,91,muat-slot,tidak,,"R recognized his talent and ability. In the battle against Shu, he refused to be lured out by ","R mengakui bakat dan kemampuannya. Dalam tempur melawan Shu, ia menolak untuk terpikat oleh"
 1450,0,3141,0x22518,14,13,13,muat-slot,ya,,C1Zhuge Liang,C1Zhuge Liang
@@ -8702,7 +8702,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3157,0x2287A,12,11,11,muat-slot,tidak,,C1Hou Cheng,C1Hou Cheng
 1450,0,3158,0x22886,7,5,5,muat-slot,tidak,,R and ,R dan
 1450,0,3159,0x2288D,9,8,8,muat-slot,tidak,,C1Wei Xu,C1Wei Xu
-1450,0,3160,0x22896,37,35,33,muat-slot,tidak,,"R. Later, during the battle against ","R Kemudian, selama tempur melawan"
+1450,0,3160,0x22896,37,35,30,muat-slot,ya,koreksi-manual,"R. Later, during the battle against ","R. Kelak, dalam perang melawan"
 1450,0,3161,0x228BB,12,11,11,muat-slot,tidak,,C1Yuan Shao,C1Yuan Shao
 1450,0,3162,0x228C7,33,31,29,muat-slot,tidak,,"R, he was killed by the general ","R, dia dibunuh oleh Jenderal."
 1450,0,3163,0x228E8,12,11,11,muat-slot,tidak,,C1Yan Liang,C1Yan Liang
@@ -8720,7 +8720,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3175,0x22AE8,7,6,6,muat-slot,tidak,,Sun Ce,Sun Ce
 1450,0,3176,0x22AF0,19,17,16,muat-slot,tidak,,The oldest son of ,Anak tertua dari
 1450,0,3177,0x22B03,11,10,10,muat-slot,tidak,,C1Sun Jian,C1Sun Jian
-1450,0,3178,0x22B0E,51,49,2,muat-slot,ya,,"R. After his father's death, Sun Ce went to serve ",R.
+1450,0,3178,0x22B0E,51,49,46,muat-slot,ya,koreksi-manual,"R. After his father's death, Sun Ce went to serve ","R. Setelah ayahnya wafat, Sun Ce mengabdi pada"
 1450,0,3179,0x22B41,11,10,10,muat-slot,tidak,,C1Yuan Shu,C1Yuan Shu
 1450,0,3180,0x22B4C,54,52,52,muat-slot,tidak,,"R. Later, borrowing 3,000 troops in exchange for the ","R. Kemudian, meminjam 3.000 pasukan pertukaran untuk"
 1450,0,3181,0x22B82,16,15,14,muat-slot,ya,koreksi-manual,C1Imperial Seal,C1Segel Kaisar
@@ -8734,9 +8734,9 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3189,0x22D29,11,10,10,muat-slot,tidak,,C1Sun Quan,C1Sun Quan
 1450,0,3190,0x22D34,259,258,253,muat-slot,ya,,"R. He became the Crown Prince when Sun Quan took the throne as emperor. Both wise and virtuous, he had all the makings of a great man, but died of illness at a young age. On his death bed, willed that his younger brother, Sun He, become the new Crown Prince.","R. Dia jadi Putra Mahkota ketika Sun Quan ambil tahta sebagai kaisar. Baik bijaksana dan berbudi luhur, ia punya bakat dari pria besar, tapi meninggal karena sakit di usia muda. Di tempat tidur kematiannya, berkemauan adiknya, Sun He, jadi Putra Mahkota"
 1450,0,3191,0x22E90,9,8,8,muat-slot,tidak,,Sun Huan,Sun Huan
-1450,0,3192,0x22E9A,47,45,40,muat-slot,ya,,Officer of Wu. Granted the Sun family name by ,"Perwira Wu, diberikan nama keluarga Sun."
+1450,0,3192,0x22E9A,47,45,33,muat-slot,ya,koreksi-manual,Officer of Wu. Granted the Sun family name by ,Perwira Wu. Diberi marga Sun oleh
 1450,0,3193,0x22EC9,9,8,8,muat-slot,tidak,,C1Sun Ce,C1Sun Ce
-1450,0,3194,0x22ED2,144,142,59,muat-slot,ya,,"R. Lost his officers Li Yi and Xie Jing at the battle of Yi Ling. Yi Ling Castle was then surrounded by the Shu Army, but he defended it until ",R. Kehilangan perwira Li Yi dan Xie Jing di tempur Yi Ling.
+1450,0,3194,0x22ED2,144,142,128,muat-slot,ya,koreksi-manual,"R. Lost his officers Li Yi and Xie Jing at the battle of Yi Ling. Yi Ling Castle was then surrounded by the Shu Army, but he defended it until ","R. Ia kehilangan perwira Li Yi dan Xie Jing di perang Yi Ling. Kastel Yi Ling lalu dikepung Pasukan Shu, tapi ia bertahan sampai"
 1450,0,3195,0x22F62,9,8,8,muat-slot,tidak,,C1Lu Xun,C1Lu Xun
 1450,0,3196,0x22F6B,74,73,65,muat-slot,ya,,R's reinforcements arrived and defeated the Shu forces with fire attacks.,Bala bantuan R tiba dan kalahkan pasukan Shu dengan serangan api.
 1450,0,3197,0x23010,9,8,8,muat-slot,tidak,,Sun Jian,Sun Jian
@@ -8780,7 +8780,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3235,0x23624,9,8,8,muat-slot,tidak,,Sun Qian,Sun Qian
 1450,0,3236,0x2362E,15,13,7,muat-slot,ya,,An officer of ,perwira
 1450,0,3237,0x2363D,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
-1450,0,3238,0x23647,62,60,2,muat-slot,ya,,"R. Immediately before his death, Yan Qian recommended him to ",R.
+1450,0,3238,0x23647,62,60,59,muat-slot,ya,koreksi-manual,"R. Immediately before his death, Yan Qian recommended him to ","R. Tepat sebelum wafat, Yan Qian merekomendasikannya kepada"
 1450,0,3239,0x23685,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
 1450,0,3240,0x2368F,27,25,2,muat-slot,ya,,R. He aided the wandering ,R.
 1450,0,3241,0x236AA,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
@@ -8817,7 +8817,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3272,0x23B55,11,10,10,muat-slot,tidak,,C1Sun Jian,C1Sun Jian
 1450,0,3273,0x23B60,32,30,27,muat-slot,tidak,,"R, making him the cousins with ","R, membuatnya sepupu dengan"
 1450,0,3274,0x23B80,11,10,10,muat-slot,tidak,,C1Sun Huan,C1Sun Huan
-1450,0,3275,0x23B8B,46,44,2,muat-slot,ya,,"R. During the attack against Wei, he opposed ",R.
+1450,0,3275,0x23B8B,46,44,37,muat-slot,ya,koreksi-manual,"R. During the attack against Wei, he opposed ","R. Saat serangan ke Wei, ia menentang"
 1450,0,3276,0x23BB9,11,10,10,muat-slot,tidak,,C1Xu Sheng,C1Xu Sheng
 1450,0,3277,0x23BC4,96,94,93,muat-slot,ya,,"R. Taking control of his troops, he created confusion amongst the Wei troops. With the help of ","R. ambil kendali pasukannya, ia menciptakan kebingungan di antara pasukan Wei. Dengan bantuan"
 1450,0,3278,0x23C24,12,11,11,muat-slot,tidak,,C1Ding Feng,C1Ding Feng
@@ -8827,7 +8827,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3282,0x23D05,12,11,11,muat-slot,tidak,,C1Han Zhong,C1Han Zhong
 1450,0,3283,0x23D11,7,5,5,muat-slot,tidak,,R and ,R dan
 1450,0,3284,0x23D18,12,11,11,muat-slot,tidak,,C1Zhao Hong,C1Zhao Hong
-1450,0,3285,0x23D24,46,44,44,muat-slot,tidak,,R. Battles with the anti Turban force led by ,R Battles kekuatan anti Turban dipimpin oleh
+1450,0,3285,0x23D24,46,44,44,muat-slot,ya,koreksi-manual,R. Battles with the anti Turban force led by ,R. Perang lawan pasukan anti Turban pimpinan
 1450,0,3286,0x23D52,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
 1450,0,3287,0x23D5C,7,5,5,muat-slot,tidak,,R and ,R dan
 1450,0,3288,0x23D63,10,9,9,muat-slot,tidak,,C1Zhu Jun,C1Zhu Jun
@@ -8835,9 +8835,9 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3290,0x23D98,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
 1450,0,3291,0x23DA2,126,125,125,muat-slot,ya,,"R when trying to flee. Historically, is said to have been modeled after the last Yellow Turban leader at Wan Castle, Sun Xia.","R ketika mencoba kabur. Secara historis, dikatakan dimodelkan setelah pemimpin Kuning Turban terakhir di Wan Castle, Sun Xia."
 1450,0,3292,0x23E78,10,9,9,muat-slot,tidak,,Taishi Ci,Taishi Ci
-1450,0,3293,0x23E83,101,99,97,muat-slot,tidak,,"An officer of Wu. With his strong sense of duty and a feeling of obligation to his mother, he saved ","Seorang perwira dari Wu dengan rasa kuat tugasnya dan perasaan kewajiban ibunya, ia menyelamatkan"
+1450,0,3293,0x23E83,101,99,75,muat-slot,ya,koreksi-manual,"An officer of Wu. With his strong sense of duty and a feeling of obligation to his mother, he saved ","Perwira Wu. Dengan rasa tugas dan bakti besar pada ibunya, ia menyelamatkan"
 1450,0,3294,0x23EE8,12,11,11,muat-slot,tidak,,C1Kong Rong,C1Kong Rong
-1450,0,3295,0x23EF4,58,56,38,muat-slot,ya,,"R, the prefect of Bei Hai, from danger. Later, he served ","R, Kepala Asrama Bei Hai, dari bahaya."
+1450,0,3295,0x23EF4,58,56,56,muat-slot,ya,koreksi-manual,"R, the prefect of Bei Hai, from danger. Later, he served ","R, gubernur Bei Hai, dari bahaya. Kelak ia mengabdi pada"
 1450,0,3296,0x23F2E,11,10,10,muat-slot,tidak,,C1Liu Yong,C1Liu Yong
 1450,0,3297,0x23F39,14,12,10,muat-slot,ya,,R and fought ,R berjuang
 1450,0,3298,0x23F47,9,8,8,muat-slot,tidak,,C1Sun Ce,C1Sun Ce
@@ -8928,7 +8928,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3383,0x249E6,18,16,16,muat-slot,tidak,,"R, left to serve ","R, kiri melayani"
 1450,0,3384,0x249F8,8,7,7,muat-slot,tidak,,C1Lu Bu,C1Lu Bu
 1450,0,3385,0x24A5C,10,9,9,muat-slot,tidak,,Wang Lang,Wang Lang
-1450,0,3386,0x24A67,63,61,40,muat-slot,ya,,"An officer of Wei, formerly of the Later Han. While he served ","Seorang perwira Wei, dulu dari Han lalu."
+1450,0,3386,0x24A67,63,61,61,muat-slot,ya,koreksi-manual,"An officer of Wei, formerly of the Later Han. While he served ","Perwira Wei, sebelumnya dari Han akhir. Saat ia mengabdi pada"
 1450,0,3387,0x24AA6,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
 1450,0,3388,0x24AB0,95,93,83,muat-slot,tidak,,"R, he pressed the Emperor to abdicate. During the Battle of Wei Shui, he tried to debate with ","R, ia menekan Kaisar melepaskan. Selama Tempur Wei Shui, ia mencoba berdebat dengan"
 1450,0,3389,0x24B0F,14,13,13,muat-slot,ya,,C1Zhuge Liang,C1Zhuge Liang
@@ -8936,7 +8936,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3391,0x24BAC,10,9,9,muat-slot,tidak,,Wang Ping,Wang Ping
 1450,0,3392,0x24BB7,76,74,73,muat-slot,tidak,,"A Shu officer, formerly of Wei. During the battle at Han Zhong, he opposed ","Seorang perwira Shu, mantan Wei. Selama tempur di Han Zhong, ia menentang"
 1450,0,3393,0x24C03,11,10,10,muat-slot,tidak,,C1Xu Huang,C1Xu Huang
-1450,0,3394,0x24C0E,118,116,83,muat-slot,ya,,"R and defected to Shu. He went on to serve in both the northern and southern campaigns. At Jie Ting, he served under ",R dan membelot di Shu. Dia melanjutkan melayani baik di utara dan selatan kampanye.
+1450,0,3394,0x24C0E,118,116,95,muat-slot,ya,koreksi-manual,"R and defected to Shu. He went on to serve in both the northern and southern campaigns. At Jie Ting, he served under ","R dan membelot ke Shu. Ia lalu bertugas di kampanye utara dan selatan. Di Jie Ting, ia di bawah"
 1450,0,3395,0x24C84,8,7,7,muat-slot,tidak,,C1Ma Su,C1Ma Su
 1450,0,3396,0x24C8C,45,44,42,muat-slot,tidak,,R and fought well despite losing the battle.,R dan berjuang baik meskipun kalah tempur.
 1450,0,3397,0x24D13,13,12,11,muat-slot,tidak,,|Wang Shuang,Wang Shuang
@@ -8962,7 +8962,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3417,0x24F97,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
 1450,0,3418,0x24FA1,35,33,25,muat-slot,ya,,"R, despite objections, he visited ","R, meskipun keberatan, ia"
 1450,0,3419,0x24FC4,11,10,10,muat-slot,tidak,,C1Yuan Tan,C1Yuan Tan
-1450,0,3420,0x24FCF,33,31,8,muat-slot,ya,,"R's tomb. Admiring his loyalty, ",Makam R.
+1450,0,3420,0x24FCF,33,31,8,muat-slot,ya,koreksi-manual,"R's tomb. Admiring his loyalty, ",Makam R.
 1450,0,3421,0x24FF0,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
 1450,0,3422,0x24FFA,29,28,27,muat-slot,ya,,R made him a Si Jin captain.,R membuatnya jadi Kapten Si
 1450,0,3423,0x2506F,10,9,9,muat-slot,ya,,vWang Yun,VWang Yun
@@ -8994,15 +8994,15 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3449,0x25337,12,11,11,muat-slot,tidak,,C1Yan Liang,C1Yan Liang
 1450,0,3450,0x25343,41,40,38,muat-slot,tidak,,"R to a duel, but was killed in one blow.","R duel, tapi tewas dalam satu pukulan."
 1450,0,3451,0x253C4,8,7,7,muat-slot,tidak,,Wei Yan,Wei Yan
-1450,0,3452,0x253CD,32,30,20,muat-slot,ya,,A Shu officer. He served under ,Seorang perwira Shu.
+1450,0,3452,0x253CD,32,30,29,muat-slot,ya,koreksi-manual,A Shu officer. He served under ,Perwira Shu. Ia mengabdi pada
 1450,0,3453,0x253ED,11,10,10,muat-slot,tidak,,C1Liu Biao,C1Liu Biao
 1450,0,3454,0x253F8,41,39,39,muat-slot,ya,,"R until his death, from which he joined ","R sampai kematiannya, mana ia bergabung"
 1450,0,3455,0x25421,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
-1450,0,3456,0x2542B,54,52,2,muat-slot,ya,,R. Despite his rebellious spirit and disapproval for ,R.
+1450,0,3456,0x2542B,54,52,36,muat-slot,ya,koreksi-manual,R. Despite his rebellious spirit and disapproval for ,R. Meski jiwa pemberontaknya menolak
 1450,0,3457,0x25461,14,13,13,muat-slot,ya,,C1Zhuge Liang,C1Zhuge Liang
 1450,0,3458,0x2546F,4,2,1,muat-slot,tidak,,"R, ",R
 1450,0,3459,0x25473,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
-1450,0,3460,0x2547D,101,99,72,muat-slot,ya,,"R took him in as one of his own, eventually promoting him. He later went on to continue the line of ","R ambil dia sebagai salah satu dari sendiri, akhirnya mempromosikan dia."
+1450,0,3460,0x2547D,101,99,94,muat-slot,ya,koreksi-manual,"R took him in as one of his own, eventually promoting him. He later went on to continue the line of ",R mengangkatnya sebagai anak sendiri dan kelak mempromosikannya. Ia kemudian melanjutkan garis
 1450,0,3461,0x254E2,22,21,21,muat-slot,tidak,,C1Five Tiger Generals,C1Five Tiger Generals
 1450,0,3462,0x254F8,79,78,76,muat-slot,tidak,,R with his bravery and was a major force in the Shu efforts to take the north.,R dengan keberaniannya dan kekuatan besar dalam upaya Shu untuk ambil utara.
 1450,0,3463,0x255A0,9,8,8,muat-slot,tidak,,Wen Chou,Wen Chou
@@ -9012,7 +9012,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3467,0x255ED,12,11,11,muat-slot,tidak,,C1Yan Liang,C1Yan Liang
 1450,0,3468,0x255F9,41,39,32,muat-slot,ya,,"R, he set out for Yan Jin, where he met ","R, dia pergi Yan Jin, dimana dia"
 1450,0,3469,0x25622,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
-1450,0,3470,0x2562C,59,57,29,muat-slot,ya,,R and fought bravely in battle. He managed to defeat both ,R dan berjuang berani tempur.
+1450,0,3470,0x2562C,59,57,54,muat-slot,ya,koreksi-manual,R and fought bravely in battle. He managed to defeat both ,R dan bertarung dengan berani. Ia berhasil mengalahkan
 1450,0,3471,0x25667,13,12,12,muat-slot,tidak,,C1Zhang Liao,C1Zhang Liao
 1450,0,3472,0x25674,7,5,5,muat-slot,tidak,,R and ,R dan
 1450,0,3473,0x2567B,11,10,10,muat-slot,tidak,,C1Xu Huang,C1Xu Huang
@@ -9051,7 +9051,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3506,0x25BDE,11,10,10,muat-slot,tidak,,C1Zhang Hu,C1Zhang Hu
 1450,0,3507,0x25BE9,16,15,15,muat-slot,tidak,,R and Yue Jing.,R dan Yue Jing.
 1450,0,3508,0x25C54,7,6,6,muat-slot,tidak,,Wu Lan,Wu Lan
-1450,0,3509,0x25C5C,39,37,20,muat-slot,ya,,A Shu officer. He was a servant under ,Seorang perwira Shu.
+1450,0,3509,0x25C5C,39,37,32,muat-slot,ya,koreksi-manual,A Shu officer. He was a servant under ,Perwira Shu. Ia pelayan di bawah
 1450,0,3510,0x25C83,12,11,11,muat-slot,tidak,,C1Liu Zhang,C1Liu Zhang
 1450,0,3511,0x25C8F,30,28,28,muat-slot,tidak,,"R, but switched loyalties to ","R, tapi beralih loyalitas ke"
 1450,0,3512,0x25CAD,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
@@ -9101,7 +9101,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3556,0x261C4,13,12,12,muat-slot,tidak,,C1Xiahou Dun,C1Xiahou Dun
 1450,0,3557,0x261D1,9,7,7,muat-slot,tidak,,"R, also ","R, juga"
 1450,0,3558,0x261DA,15,14,14,muat-slot,tidak,,C1Xiahou Shang,C1Xiahou Shang
-1450,0,3559,0x261E9,84,82,78,muat-slot,ya,,"R's older brother. He defended Mt. Tian Dang from attack, but after Shu's officer, ","R kakak. Dia membela Gunung Tian Dang dari serangan, tapi setelah Shu perwira,"
+1450,0,3559,0x261E9,84,82,8,muat-slot,ya,koreksi-manual,"R's older brother. He defended Mt. Tian Dang from attack, but after Shu's officer, ",Kakak R.
 1450,0,3560,0x2623D,10,9,9,muat-slot,tidak,,C1Yan Yan,C1Yan Yan
 1450,0,3561,0x26247,37,35,31,muat-slot,tidak,,"R, set it on fire, he was killed by ","R, membakarnya, ia dibunuh oleh"
 1450,0,3562,0x2626C,10,9,9,muat-slot,tidak,,C1Yan Yan,C1Yan Yan
@@ -9247,7 +9247,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3702,0x2771D,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
 1450,0,3703,0x27727,28,26,22,muat-slot,tidak,,R after being persuaded by ,R setelah dibujuk oleh
 1450,0,3704,0x27743,12,11,11,muat-slot,tidak,,C1Man Chong,C1Man Chong
-1450,0,3705,0x2774F,82,80,56,muat-slot,ya,,"R. He served as an important part of the Wei forces. A wise and valiant general, ",R. Dia menjabat sebagai bagian penting dari pasukan Wei.
+1450,0,3705,0x2774F,82,80,60,muat-slot,ya,koreksi-manual,"R. He served as an important part of the Wei forces. A wise and valiant general, ","R. Ia bagian penting pasukan Wei. Jenderal bijak dan berani,"
 1450,0,3706,0x277A1,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
 1450,0,3707,0x277AB,73,71,65,muat-slot,ya,,"R labeled him ""A match for Sun Tzu!"" after his victory over the army of ","R berlabel dia ""Pertandingan Sun Tzu!"" kemenangannya atas tentara"
 1450,0,3708,0x277F4,10,9,9,muat-slot,tidak,,C1Guan Yu,C1Guan Yu
@@ -9282,13 +9282,13 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3737,0x27AB1,10,9,9,muat-slot,tidak,,C1Lu Jian,C1Lu Jian
 1450,0,3738,0x27ABB,29,28,27,muat-slot,ya,koreksi-manual,R and surrounded Fan castle.,R dan mengepung kastil Fan.
 1450,0,3739,0x27B30,9,8,8,muat-slot,tidak,,Xu Sheng,Xu Sheng
-1450,0,3740,0x27B3A,32,30,19,muat-slot,ya,,A Wu officer. He served in the ,Seorang perwira Wu.
+1450,0,3740,0x27B3A,32,30,29,muat-slot,ya,koreksi-manual,A Wu officer. He served in the ,Perwira Wu. Ia bertugas dalam
 1450,0,3741,0x27B5A,19,18,18,muat-slot,tidak,,C1Battle of Chi Bi,C1Battle of Chi Bi
 1450,0,3742,0x27B6D,48,46,43,muat-slot,tidak,,"R, and in the attacks on He Fei and Jing. When ","R, dan serangan pada He Fei dan Jing. Kapan"
 1450,0,3743,0x27B9D,9,8,8,muat-slot,tidak,,C1Cao Pi,C1Cao Pi
 1450,0,3744,0x27BA6,122,121,121,muat-slot,tidak,,"R attacked Wu, he took a group of troops and built a phony castle, which deceived the Wei forces, allowing him to escape.","R serang Wu, ia ambil sekelompok pasukan dan membangun istana palsu, menipu pasukan Wei, memungkinkan dia melarikan diri."
 1450,0,3745,0x27C78,7,6,6,muat-slot,tidak,,Xu Shu,Xu Shu
-1450,0,3746,0x27C80,82,80,28,muat-slot,ya,,"A disciple of Sima Hui. An expert swordsman, he first served as a strategist for ",Seorang murid dari Sima Hui.
+1450,0,3746,0x27C80,82,80,61,muat-slot,ya,koreksi-manual,"A disciple of Sima Hui. An expert swordsman, he first served as a strategist for ","Murid Sima Hui. Ahli pedang, mula-mula ia jadi penasihat bagi"
 1450,0,3747,0x27CD2,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
 1450,0,3748,0x27CDC,37,35,28,muat-slot,tidak,,R until his mother was kidnapped by ,R sampai ibunya diculik oleh
 1450,0,3749,0x27D01,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
@@ -9442,7 +9442,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3897,0x29203,9,8,8,muat-slot,tidak,,jYan Rou,JYan Rou
 1450,0,3898,0x2920D,79,77,74,muat-slot,ya,,A Wei officer. Protector of Shang Gu during the Late Han. Was captured by the ,Seorang perwira Wei. Pelindung Shang Gu selama Akhir Han. Apakah ditangkap
 1450,0,3899,0x2925C,8,7,7,muat-slot,tidak,,C1Wuwan,C1Wuwan
-1450,0,3900,0x29264,58,56,50,muat-slot,ya,,R as a child and earned their trust. He then usurped the ,R sebagai anak dan mendapatkan kepercayaan mereka.
+1450,0,3900,0x29264,58,56,44,muat-slot,ya,koreksi-manual,R as a child and earned their trust. He then usurped the ,R sejak kecil dan dipercaya. Ia lalu merebut
 1450,0,3901,0x2929E,8,7,7,muat-slot,tidak,,C1Wuwan,C1Wuwan
 1450,0,3902,0x292A6,31,29,23,muat-slot,tidak,,R's position with the help of ,Posisi R dengan bantuan
 1450,0,3903,0x292C5,10,9,9,muat-slot,tidak,,C1Xianbei,C1Xianbei
@@ -9470,7 +9470,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,3925,0x29550,11,10,10,muat-slot,tidak,,C1Yuan Shu,C1Yuan Shu
 1450,0,3926,0x2955B,70,69,62,muat-slot,tidak,,R believed in a prophecy that foretold his ascension and ignored him.,R percaya pada ramalan meramalkan kenaikan dan mengabaikannya.
 1450,0,3927,0x295FC,8,7,7,muat-slot,tidak,,Yan Yan,Yan Yan
-1450,0,3928,0x29605,32,30,20,muat-slot,ya,,A Shu officer. He served under ,Seorang perwira Shu.
+1450,0,3928,0x29605,32,30,29,muat-slot,ya,koreksi-manual,A Shu officer. He served under ,Perwira Shu. Ia mengabdi pada
 1450,0,3929,0x29625,12,11,11,muat-slot,tidak,,C1Liu Zhang,C1Liu Zhang
 1450,0,3930,0x29631,61,59,53,muat-slot,tidak,,R during the protection of the Ba Territory. He fought with ,R selama perlindungan wilayah Ba. Dia berjuang dengan
 1450,0,3931,0x2966E,12,11,11,muat-slot,tidak,,C1Zhang Fei,C1Zhang Fei
@@ -9584,7 +9584,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,4039,0x2A49F,10,9,9,muat-slot,tidak,,C1Wei Yan,C1Wei Yan
 1450,0,4040,0x2A4A9,44,42,38,muat-slot,ya,,R's revolt for directly opposing him after ,Pemberontakan R langsung menentang dia
 1450,0,4041,0x2A4D5,14,13,13,muat-slot,ya,,C1Zhuge Liang,C1Zhuge Liang
-1450,0,4042,0x2A4E3,81,80,11,muat-slot,ya,,R's death. He was ultimately expelled from court for complaining about his rank.,Kematian R.
+1450,0,4042,0x2A4E3,81,80,75,muat-slot,ya,koreksi-manual,R's death. He was ultimately expelled from court for complaining about his rank.,Wafatnya R. Akhirnya ia diusir dari istana karena mengeluh soal pangkatnya.
 1450,0,4043,0x2A58C,6,5,5,muat-slot,tidak,,Yi Ji,Yi Ji
 1450,0,4044,0x2A593,45,43,29,muat-slot,tidak,,Minister of Shu. Originally a strategist of ,Menteri Shu. Awalnya strategi
 1450,0,4045,0x2A5C0,11,10,10,muat-slot,tidak,,C1Liu Biao,C1Liu Biao

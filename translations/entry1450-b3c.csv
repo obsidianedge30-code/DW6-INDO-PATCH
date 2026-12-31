@@ -21,7 +21,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2340,0x1B2F3,9,C1Li Jue,C1Li Jue,YES,Entry1450 ensik cepat
 1450,0,2341,0x1B2FC,159,"R, but dissatisfied with the way he was treated, left for Zhang Xiu. There, he was a brilliant tactician whose strategies resulted in numerous victories over ","R, tapi tak puas dengan cara dia diperlakukan, ditinggalkan Zhang Xiu. Di sana, ia seorang taktik brilian strategi mengakibatkan berbagai kemenangan atas",YES,Entry1450 ensik cepat
 1450,0,2342,0x1B39B,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,2343,0x1B3A5,20,R. He later joined ,R.,YES,Entry1450 ensik cepat
+1450,0,2343,0x1B3A5,20,R. He later joined ,R. Kelak ia ikut,YES,Entry1450 ensik cepat
 1450,0,2344,0x1B3B9,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,2345,0x1B3C3,58,R along with his lord Zhang Xiu and received a promotion.,R bersama dengan tuannya Zhang Xiu dan mendapat promosi.,YES,Entry1450 ensik cepat
 1450,0,2346,0x1B457,11,fJian Yong,FJian Yong,YES,Entry1450 ensik cepat
@@ -443,7 +443,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2762,0x1F1CC,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
 1450,0,2763,0x1F1D7,28,R's but gave up and joined ,R tapi menyerah bergabung,YES,Entry1450 ensik cepat
 1450,0,2764,0x1F1F3,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
-1450,0,2765,0x1F1FC,44,"R instead. After Chi Bi, acted as envoy to ",R sebagai gantinya.,YES,Entry1450 ensik cepat
+1450,0,2765,0x1F1FC,44,"R instead. After Chi Bi, acted as envoy to ","R. Setelah Chi Bi, ia jadi utusan ke",YES,Entry1450 ensik cepat
 1450,0,2766,0x1F228,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,2767,0x1F232,25,R in the arrangement of ,R dalam pengaturan,YES,Entry1450 ensik cepat
 1450,0,2768,0x1F24B,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
@@ -561,17 +561,17 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2880,0x1FFF8,6,Lu Yi,Lu Yi,YES,Entry1450 ensik cepat
 1450,0,2881,0x1FFFF,27,A Shu officer formerly of ,Seorang perwira Shu dulu,YES,Entry1450 ensik cepat
 1450,0,2882,0x2001A,12,C1Liu Zhang,C1Liu Zhang,YES,Entry1450 ensik cepat
-1450,0,2883,0x20026,22,R. Was active during ,R.,YES,Entry1450 ensik cepat
+1450,0,2883,0x20026,22,R. Was active during ,R. Ia aktif di masa,YES,Entry1450 ensik cepat
 1450,0,2884,0x2003C,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,2885,0x20046,146,"R's entry into Shu. Was a Rear Lt. General during the northern campaigns. In the play, Lu Yi was from Nan Yang and an officer of high reputation.","Masuknya R ke Shu. Ia menjabat Letnan Jenderal Belakang saat kampanye utara. Dalam drama, Lu Yi berasal dari Nan Yang dan perwira yang ternama.",YES,Entry1450 ensik cepat
 1450,0,2886,0x2012F,9,~Ma Chao,- Ma,YES,Entry1450 ensik cepat
 1450,0,2887,0x20139,55,"The eldest son of Ma Teng. He received the nickname, ""","Putra tertua Ma Teng. Dia menerima julukan, """,YES,Entry1450 ensik cepat
 1450,0,2888,0x20170,23,C1Ma Chao the Splendid,C1Ma Chao hebat,YES,Entry1450 ensik cepat
-1450,0,2889,0x20187,127,"R"" due to his skills as a warrior. In an attempt to avenge his father, he commanded an army of troops from Xi Liang to attack ","R ""karena kemampuannya sebagai pejuang.",YES,Entry1450 ensik cepat
+1450,0,2889,0x20187,127,"R"" due to his skills as a warrior. In an attempt to avenge his father, he commanded an army of troops from Xi Liang to attack ","R"" karena keahliannya sebagai pejuang. Demi membalas ayahnya, ia memimpin pasukan dari Xi Liang menyerang",YES,Entry1450 ensik cepat
 1450,0,2890,0x20206,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,2891,0x20210,52,"R at Chang An, but lost. He later went on to serve ","R di Chang An, tapi kalah. Dia lalu pergi melayani",YES,Entry1450 ensik cepat
 1450,0,2892,0x20244,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,2893,0x2024E,103,"R where he proposed numerous strategies, such as the capture of Han Zhong. He was counted among Shu's ","R di mana ia mengusulkan berbagai strategi, seperti penangkapan Han Zhong.",YES,Entry1450 ensik cepat
+1450,0,2893,0x2024E,103,"R where he proposed numerous strategies, such as the capture of Han Zhong. He was counted among Shu's ","R tempat ia mengusulkan banyak siasat, seperti merebut Han Zhong. Ia termasuk dalam",YES,Entry1450 ensik cepat
 1450,0,2894,0x202B5,22,C1Five Tiger Generals,C1Five Tiger Generals,YES,Entry1450 ensik cepat
 1450,0,2895,0x20327,8,~Ma Dai,- Ma,YES,Entry1450 ensik cepat
 1450,0,2896,0x20330,26,A Shu officer. He served ,Seorang perwira Shu.,YES,Entry1450 ensik cepat
@@ -757,7 +757,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3076,0x21B4F,13,C1Xiahou Dun,C1Xiahou Dun,YES,Entry1450 ensik cepat
 1450,0,3077,0x21B5C,41,"R. Historically, was made a Marshall by ","R. Historical, dibuat Marshall oleh",YES,Entry1450 ensik cepat
 1450,0,3078,0x21B85,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
-1450,0,3079,0x21B90,66,"R and killed by Li Ma. Along with his comrades, deeply respected ",R dan dibunuh oleh Li Ma.,YES,Entry1450 ensik cepat
+1450,0,3079,0x21B90,66,"R and killed by Li Ma. Along with his comrades, deeply respected ","R dan dibunuh Li Ma. Bersama kawan-kawannya, ia menghormati",YES,Entry1450 ensik cepat
 1450,0,3080,0x21BD2,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
 1450,0,3081,0x21C38,10,Quan Zong,Quan Zong,YES,Entry1450 ensik cepat
 1450,0,3082,0x21C43,82,"An officer of Wu, he was successful in a campaign against bandits. Later, he and ","Seorang perwira Wu, ia berhasil dalam kampanye melawan bandit. Kemudian, dia dan",YES,Entry1450 ensik cepat
@@ -810,13 +810,13 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3129,0x222B0,9,Sima Shi,Sima Shi,YES,Entry1450 ensik cepat
 1450,0,3130,0x222BA,19,The eldest son of ,Anak tertua dari,YES,Entry1450 ensik cepat
 1450,0,3131,0x222CD,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
-1450,0,3132,0x222D7,53,"R. He fought in many battles, including one against ",R.,YES,Entry1450 ensik cepat
+1450,0,3132,0x222D7,53,"R. He fought in many battles, including one against ","R. Ia bertarung di banyak perang, termasuk melawan",YES,Entry1450 ensik cepat
 1450,0,3133,0x2230C,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,3134,0x2231A,240,"R. He and his father assassinated Cao Shung and placed Cao Fang on the throne, where they continued to fight against Wu and Shu. After his father's death, he deposed Cao Fang and took control. He bestowed the throne to his younger brother ","R. Dia dan ayahnya membunuh Cao Shung dan tempatkan Cao Fang di atas takhta, di mana mereka terus melawan Wu dan Shu. Setelah kematian ayahnya, dia menggulingkan Cao Fang dan ambil kendali. Dia beri tahta pada adiknya.",YES,Entry1450 ensik cepat
 1450,0,3135,0x2240A,12,C1Sima Zhao,C1Sima Zhao,YES,Entry1450 ensik cepat
 1450,0,3136,0x22416,18,R before he died.,R dia meninggal.,YES,Entry1450 ensik cepat
 1450,0,3137,0x22480,8,Sima Yi,Sima Yi,YES,Entry1450 ensik cepat
-1450,0,3138,0x22489,38,A Wei officer. He was promoted after ,Seorang perwira Wei.,YES,Entry1450 ensik cepat
+1450,0,3138,0x22489,38,A Wei officer. He was promoted after ,Perwira Wei. Ia dipromosikan setelah,YES,Entry1450 ensik cepat
 1450,0,3139,0x224AF,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,3140,0x224B9,95,"R recognized his talent and ability. In the battle against Shu, he refused to be lured out by ","R mengakui bakat dan kemampuannya. Dalam tempur melawan Shu, ia menolak untuk terpikat oleh",YES,Entry1450 ensik cepat
 1450,0,3141,0x22518,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
@@ -838,7 +838,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3157,0x2287A,12,C1Hou Cheng,C1Hou Cheng,YES,Entry1450 ensik cepat
 1450,0,3158,0x22886,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,3159,0x2288D,9,C1Wei Xu,C1Wei Xu,YES,Entry1450 ensik cepat
-1450,0,3160,0x22896,37,"R. Later, during the battle against ","R Kemudian, selama tempur melawan",YES,Entry1450 ensik cepat
+1450,0,3160,0x22896,37,"R. Later, during the battle against ","R. Kelak, dalam perang melawan",YES,Entry1450 ensik cepat
 1450,0,3161,0x228BB,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
 1450,0,3162,0x228C7,33,"R, he was killed by the general ","R, dia dibunuh oleh Jenderal.",YES,Entry1450 ensik cepat
 1450,0,3163,0x228E8,12,C1Yan Liang,C1Yan Liang,YES,Entry1450 ensik cepat
@@ -856,7 +856,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3175,0x22AE8,7,Sun Ce,Sun Ce,YES,Entry1450 ensik cepat
 1450,0,3176,0x22AF0,19,The oldest son of ,Anak tertua dari,YES,Entry1450 ensik cepat
 1450,0,3177,0x22B03,11,C1Sun Jian,C1Sun Jian,YES,Entry1450 ensik cepat
-1450,0,3178,0x22B0E,51,"R. After his father's death, Sun Ce went to serve ",R.,YES,Entry1450 ensik cepat
+1450,0,3178,0x22B0E,51,"R. After his father's death, Sun Ce went to serve ","R. Setelah ayahnya wafat, Sun Ce mengabdi pada",YES,Entry1450 ensik cepat
 1450,0,3179,0x22B41,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
 1450,0,3180,0x22B4C,54,"R. Later, borrowing 3,000 troops in exchange for the ","R. Kemudian, meminjam 3.000 pasukan pertukaran untuk",YES,Entry1450 ensik cepat
 1450,0,3181,0x22B82,16,C1Imperial Seal,C1Segel Kaisar,YES,Entry1450 ensik cepat
@@ -870,9 +870,9 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3189,0x22D29,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,3190,0x22D34,259,"R. He became the Crown Prince when Sun Quan took the throne as emperor. Both wise and virtuous, he had all the makings of a great man, but died of illness at a young age. On his death bed, willed that his younger brother, Sun He, become the new Crown Prince.","R. Dia jadi Putra Mahkota ketika Sun Quan ambil tahta sebagai kaisar. Baik bijaksana dan berbudi luhur, ia punya bakat dari pria besar, tapi meninggal karena sakit di usia muda. Di tempat tidur kematiannya, berkemauan adiknya, Sun He, jadi Putra Mahkota",YES,Entry1450 ensik cepat
 1450,0,3191,0x22E90,9,Sun Huan,Sun Huan,YES,Entry1450 ensik cepat
-1450,0,3192,0x22E9A,47,Officer of Wu. Granted the Sun family name by ,"Perwira Wu, diberikan nama keluarga Sun.",YES,Entry1450 ensik cepat
+1450,0,3192,0x22E9A,47,Officer of Wu. Granted the Sun family name by ,Perwira Wu. Diberi marga Sun oleh,YES,Entry1450 ensik cepat
 1450,0,3193,0x22EC9,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
-1450,0,3194,0x22ED2,144,"R. Lost his officers Li Yi and Xie Jing at the battle of Yi Ling. Yi Ling Castle was then surrounded by the Shu Army, but he defended it until ",R. Kehilangan perwira Li Yi dan Xie Jing di tempur Yi Ling.,YES,Entry1450 ensik cepat
+1450,0,3194,0x22ED2,144,"R. Lost his officers Li Yi and Xie Jing at the battle of Yi Ling. Yi Ling Castle was then surrounded by the Shu Army, but he defended it until ","R. Ia kehilangan perwira Li Yi dan Xie Jing di perang Yi Ling. Kastel Yi Ling lalu dikepung Pasukan Shu, tapi ia bertahan sampai",YES,Entry1450 ensik cepat
 1450,0,3195,0x22F62,9,C1Lu Xun,C1Lu Xun,YES,Entry1450 ensik cepat
 1450,0,3196,0x22F6B,74,R's reinforcements arrived and defeated the Shu forces with fire attacks.,Bala bantuan R tiba dan kalahkan pasukan Shu dengan serangan api.,YES,Entry1450 ensik cepat
 1450,0,3197,0x23010,9,Sun Jian,Sun Jian,YES,Entry1450 ensik cepat
@@ -916,7 +916,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3235,0x23624,9,Sun Qian,Sun Qian,YES,Entry1450 ensik cepat
 1450,0,3236,0x2362E,15,An officer of ,perwira,YES,Entry1450 ensik cepat
 1450,0,3237,0x2363D,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,3238,0x23647,62,"R. Immediately before his death, Yan Qian recommended him to ",R.,YES,Entry1450 ensik cepat
+1450,0,3238,0x23647,62,"R. Immediately before his death, Yan Qian recommended him to ","R. Tepat sebelum wafat, Yan Qian merekomendasikannya kepada",YES,Entry1450 ensik cepat
 1450,0,3239,0x23685,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,3240,0x2368F,27,R. He aided the wandering ,R.,YES,Entry1450 ensik cepat
 1450,0,3241,0x236AA,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
@@ -953,7 +953,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3272,0x23B55,11,C1Sun Jian,C1Sun Jian,YES,Entry1450 ensik cepat
 1450,0,3273,0x23B60,32,"R, making him the cousins with ","R, membuatnya sepupu dengan",YES,Entry1450 ensik cepat
 1450,0,3274,0x23B80,11,C1Sun Huan,C1Sun Huan,YES,Entry1450 ensik cepat
-1450,0,3275,0x23B8B,46,"R. During the attack against Wei, he opposed ",R.,YES,Entry1450 ensik cepat
+1450,0,3275,0x23B8B,46,"R. During the attack against Wei, he opposed ","R. Saat serangan ke Wei, ia menentang",YES,Entry1450 ensik cepat
 1450,0,3276,0x23BB9,11,C1Xu Sheng,C1Xu Sheng,YES,Entry1450 ensik cepat
 1450,0,3277,0x23BC4,96,"R. Taking control of his troops, he created confusion amongst the Wei troops. With the help of ","R. ambil kendali pasukannya, ia menciptakan kebingungan di antara pasukan Wei. Dengan bantuan",YES,Entry1450 ensik cepat
 1450,0,3278,0x23C24,12,C1Ding Feng,C1Ding Feng,YES,Entry1450 ensik cepat
@@ -963,7 +963,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3282,0x23D05,12,C1Han Zhong,C1Han Zhong,YES,Entry1450 ensik cepat
 1450,0,3283,0x23D11,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,3284,0x23D18,12,C1Zhao Hong,C1Zhao Hong,YES,Entry1450 ensik cepat
-1450,0,3285,0x23D24,46,R. Battles with the anti Turban force led by ,R Battles kekuatan anti Turban dipimpin oleh,YES,Entry1450 ensik cepat
+1450,0,3285,0x23D24,46,R. Battles with the anti Turban force led by ,R. Perang lawan pasukan anti Turban pimpinan,YES,Entry1450 ensik cepat
 1450,0,3286,0x23D52,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,3287,0x23D5C,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,3288,0x23D63,10,C1Zhu Jun,C1Zhu Jun,YES,Entry1450 ensik cepat
@@ -971,9 +971,9 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3290,0x23D98,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,3291,0x23DA2,126,"R when trying to flee. Historically, is said to have been modeled after the last Yellow Turban leader at Wan Castle, Sun Xia.","R ketika mencoba kabur. Secara historis, dikatakan dimodelkan setelah pemimpin Kuning Turban terakhir di Wan Castle, Sun Xia.",YES,Entry1450 ensik cepat
 1450,0,3292,0x23E78,10,Taishi Ci,Taishi Ci,YES,Entry1450 ensik cepat
-1450,0,3293,0x23E83,101,"An officer of Wu. With his strong sense of duty and a feeling of obligation to his mother, he saved ","Seorang perwira dari Wu dengan rasa kuat tugasnya dan perasaan kewajiban ibunya, ia menyelamatkan",YES,Entry1450 ensik cepat
+1450,0,3293,0x23E83,101,"An officer of Wu. With his strong sense of duty and a feeling of obligation to his mother, he saved ","Perwira Wu. Dengan rasa tugas dan bakti besar pada ibunya, ia menyelamatkan",YES,Entry1450 ensik cepat
 1450,0,3294,0x23EE8,12,C1Kong Rong,C1Kong Rong,YES,Entry1450 ensik cepat
-1450,0,3295,0x23EF4,58,"R, the prefect of Bei Hai, from danger. Later, he served ","R, Kepala Asrama Bei Hai, dari bahaya.",YES,Entry1450 ensik cepat
+1450,0,3295,0x23EF4,58,"R, the prefect of Bei Hai, from danger. Later, he served ","R, gubernur Bei Hai, dari bahaya. Kelak ia mengabdi pada",YES,Entry1450 ensik cepat
 1450,0,3296,0x23F2E,11,C1Liu Yong,C1Liu Yong,YES,Entry1450 ensik cepat
 1450,0,3297,0x23F39,14,R and fought ,R berjuang,YES,Entry1450 ensik cepat
 1450,0,3298,0x23F47,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
