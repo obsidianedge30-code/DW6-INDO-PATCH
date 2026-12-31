@@ -98,7 +98,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3417,0x24F97,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,3418,0x24FA1,35,"R, despite objections, he visited ","R, meskipun keberatan, ia",YES,Entry1450 ensik cepat
 1450,0,3419,0x24FC4,11,C1Yuan Tan,C1Yuan Tan,YES,Entry1450 ensik cepat
-1450,0,3420,0x24FCF,33,"R's tomb. Admiring his loyalty, ",Makam R.,YES,Entry1450 ensik cepat
+1450,0,3420,0x24FCF,33,"R's tomb. Admiring his loyalty, ","Makam R. Mengagumi kesetiaan,",YES,Entry1450 ensik cepat
 1450,0,3421,0x24FF0,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,3422,0x24FFA,29,R made him a Si Jin captain.,R membuatnya jadi Kapten Si,YES,Entry1450 ensik cepat
 1450,0,3423,0x2506F,10,vWang Yun,VWang Yun,YES,Entry1450 ensik cepat
@@ -363,7 +363,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3682,0x27460,9,Xin Ping,Xin Ping,YES,Entry1450 ensik cepat
 1450,0,3683,0x2746A,74,"Officer of Han Fu. After Han Fu fled, Xin Ping served the Yuan Family as ","Perwira Han Fu. Usai Han Fu kabur, Xin Ping mengabdi Yuan sebagai",YES,Entry1450 ensik cepat
 1450,0,3684,0x274B4,11,C1Yuan Tan,C1Yuan Tan,YES,Entry1450 ensik cepat
-1450,0,3685,0x274BF,28,R's tactician. When he met ,R 's taktik.,YES,Entry1450 ensik cepat
+1450,0,3685,0x274BF,28,R's tactician. When he met ,Ahli taktik R. Saat jumpa,YES,Entry1450 ensik cepat
 1450,0,3686,0x274DB,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,3687,0x274E5,41,"R as an envoy, he was invited to become ","R sebagai utusan, ia diundang buat jadi",YES,Entry1450 ensik cepat
 1450,0,3688,0x2750E,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -759,7 +759,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4078,0x2AA6F,12,C1Wang Lang,C1Wang Lang,YES,Entry1450 ensik cepat
 1450,0,4079,0x2AA7B,50,"R. Received Yan Bai Hu, who had been defeated by ","R. Menerima Yan Bai Hu, dikalahkan oleh",YES,Entry1450 ensik cepat
 1450,0,4080,0x2AAAD,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
-1450,0,4081,0x2AAB6,29,R. Advised him to not fight ,R.,YES,Entry1450 ensik cepat
+1450,0,4081,0x2AAB6,29,R. Advised him to not fight ,R. Saran: jangan tempur,YES,Entry1450 ensik cepat
 1450,0,4082,0x2AAD3,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
 1450,0,4083,0x2AADC,33,R but was ignored. Submitted to ,R tapi diabaikan. Diberikan ke,YES,Entry1450 ensik cepat
 1450,0,4084,0x2AAFD,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat

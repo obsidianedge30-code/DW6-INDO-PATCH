@@ -677,7 +677,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,996,0xB8B6,20,Unfulfilled Destiny,Takdir belum,YES,Entry1450 ensik cepat
 1450,0,997,0xB8CA,117,"Then suddenly, reports of Wu's withdrawal from He Fei reached the Shu Camp. Distraught by the defeat of his allies, ","Lalu tiba-tiba, laporan penarikan Wu dari He Fei mencapai kamp Shu. Kebingungan oleh kekalahan sekutunya,",YES,Entry1450 ensik cepat
 1450,0,998,0xB93F,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
-1450,0,999,0xB94D,49,"R soon took ill, and never again recovered. The ","R segera sakit, dan tak pernah lagi pulih. The",YES,Entry1450 ensik cepat
+1450,0,999,0xB94D,49,"R soon took ill, and never again recovered. The ","R segera sakit, dan tak pernah lagi pulih.",YES,Entry1450 ensik cepat
 1450,0,1000,0xB97E,18,C1Sleeping Dragon,C1Sleep Dragon,YES,Entry1450 ensik cepat
 1450,0,1001,0xB990,27,R returned to the Heavens.,R kembali ke Surga.,YES,Entry1450 ensik cepat
 1450,0,1002,0xBA02,24,Zhuge Liang's Last Ploy,Zhuge Liang terakhir,YES,Entry1450 ensik cepat
@@ -1011,7 +1011,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1330,0x11D3B,51,R and their son Cao Huan was the last Wei Emperor.,R dan anak mereka Cao Huan Kaisar Wei terakhir.,YES,Entry1450 ensik cepat
 1450,0,1331,0x11DC8,10,Cao Zhang,Cao Zhang,YES,Entry1450 ensik cepat
 1450,0,1332,0x11DD4,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,1333,0x11DDE,152,"R's third son. A brave general said to have killed wild beasts with his bare hands. He was given the nickname, ""The Yellow Beard."" He saved his father ","Anak ketiga R. Seorang jenderal pemberani kata membunuh binatang buas tangan kosong. Dia diberi julukan, ""The Yellow Beard"". Dia menyelamatkan ayahnya",YES,Entry1450 ensik cepat
+1450,0,1333,0x11DDE,152,"R's third son. A brave general said to have killed wild beasts with his bare hands. He was given the nickname, ""The Yellow Beard."" He saved his father ","Anak ketiga R. Seorang jenderal pemberani kata membunuh binatang buas tangan kosong. Dia diberi julukan, """,YES,Entry1450 ensik cepat
 1450,0,1334,0x11E76,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1335,0x11E80,53,R from his pursuers during the assault on Han Zhong.,R pengejar selama penyerangan terhadap Han Zhong.,YES,Entry1450 ensik cepat
 1450,0,1336,0x11F10,9,Cao Zhen,Cao Zhen,YES,Entry1450 ensik cepat

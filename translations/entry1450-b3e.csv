@@ -208,7 +208,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4527,0x2F064,10,C1Cao Xiu,C1Cao Xiu,YES,Entry1450 ensik cepat
 1450,0,4528,0x2F06E,94,"R's army to You Ting, where the Wu army was lying in wait, leading to a great victory for Wu.","Tentara R Anda Ting, mana tentara Wu berbaring di menunggu, menyebabkan menang besar bagi Wu.",YES,Entry1450 ensik cepat
 1450,0,4529,0x2F124,9,Zhou Tai,Zhou Tai,YES,Entry1450 ensik cepat
-1450,0,4530,0x2F12E,31,A Wu officer. Zhou Tai joined ,Perwira Wu.,YES,Entry1450 ensik cepat
+1450,0,4530,0x2F12E,31,A Wu officer. Zhou Tai joined ,Perwira Wu. Zhou Tai gabung,YES,Entry1450 ensik cepat
 1450,0,4531,0x2F14D,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
 1450,0,4532,0x2F156,28,"R with his former comrade, ","R dengan mantan temannya,",YES,Entry1450 ensik cepat
 1450,0,4533,0x2F172,12,C1Jiang Qin,C1Jiang Qin,YES,Entry1450 ensik cepat
@@ -518,7 +518,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4837,0x31B94,13,C1Yuan Shang,C1Yuan Shang,YES,Entry1450 ensik cepat
 1450,0,4838,0x31BA1,56,"R, who had succeeded his father due to the plotting of ","R, berhasil ayahnya karena merencanakan",YES,Entry1450 ensik cepat
 1450,0,4839,0x31BD9,11,C1Shen Pei,C1Shen Pei,YES,Entry1450 ensik cepat
-1450,0,4840,0x31BE4,29,"R, united with his brothers ","R, bersatu",YES,Entry1450 ensik cepat
+1450,0,4840,0x31BE4,29,"R, united with his brothers ","R, bersatu dgn saudaranya",YES,Entry1450 ensik cepat
 1450,0,4841,0x31C01,11,C1Yuan Tan,C1Yuan Tan,YES,Entry1450 ensik cepat
 1450,0,4842,0x31C0C,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,4843,0x31C13,10,C1Yuan Xi,C1Yuan Xi,YES,Entry1450 ensik cepat
@@ -925,7 +925,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5244,0x353DA,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,5245,0x353E5,100,"R sparked his interest by stressing the importance of learning. Surprised at how he had developed, ","R memicu minatnya dengan menekankan pentingnya belajar. Terkejut bagaimana ia dikembangkan,",YES,Entry1450 ensik cepat
 1450,0,5246,0x35449,8,C1Lu Su,C1Lu Su,YES,Entry1450 ensik cepat
-1450,0,5247,0x35451,176,"R said he was ""no longer the A-Meng under Wu."" Lu Meng replied, ""When you meet someone you haven't met for three days, you should see him with a new eye."" From that point on, ","R bilang dia bukan lagi A-Meng di bawah Wu. Sejak saat itu,",YES,Entry1450 ensik cepat
+1450,0,5247,0x35451,176,"R said he was ""no longer the A-Meng under Wu."" Lu Meng replied, ""When you meet someone you haven't met for three days, you should see him with a new eye."" From that point on, ","R bilang dia bukan lagi A-Meng di bawah Wu. Lu Meng menjawab, ""Setelah tiga hari berpisah, orang harus dipandang dengan mata baru."" Sejak saat itu,",YES,Entry1450 ensik cepat
 1450,0,5248,0x35501,8,C1Lu Su,C1Lu Su,YES,Entry1450 ensik cepat
 1450,0,5249,0x35509,22,R started respecting ,R mulai menghormati,YES,Entry1450 ensik cepat
 1450,0,5250,0x3551F,10,C1Lu Meng,C1Lu Meng,YES,Entry1450 ensik cepat

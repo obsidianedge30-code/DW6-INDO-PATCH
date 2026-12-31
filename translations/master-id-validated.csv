@@ -5322,116 +5322,116 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 36,6,10,0x1003,10,Wang Ping,Wang Ping,YES,
 36,6,11,0x100D,10,Xiahou Ba,Xiahou Ba,YES,
 36,6,12,0x1017,8,Cao Cao,Cao Cao,YES,
-81,0,0,0x132C,11,North Fort,Benteng,YES,
+81,0,0,0x132C,11,North Fort,Benteng U,YES,koreksi-manual
 81,0,1,0x1337,11,North Post,Pos Utara,YES,
-81,0,2,0x1342,10,East Fort,East Fort,YES,
-81,0,3,0x134C,19,Alliance Main Camp,Perkemahan Utama,YES,
-81,0,4,0x135F,11,South Fort,South Fort,YES,
-81,0,5,0x136A,15,West Watchpost,Barat,YES,
-81,0,6,0x1379,20,Cao Cao's Main Camp,Perkemahan Utama,YES,
-81,0,7,0x138D,11,West Barge,Barge,YES,
-81,0,8,0x1398,14,Central Barge,Barge Tengah,YES,
-81,0,9,0x13A6,12,South Barge,Barge,YES,
+81,0,2,0x1342,10,East Fort,Benteng T,YES,koreksi-manual
+81,0,3,0x134C,19,Alliance Main Camp,Kamp Utama Sekutu,YES,koreksi-manual
+81,0,4,0x135F,11,South Fort,Benteng S,YES,koreksi-manual
+81,0,5,0x136A,15,West Watchpost,Pos Jaga Barat,YES,koreksi-manual
+81,0,6,0x1379,20,Cao Cao's Main Camp,Kamp Utama Cao Cao,YES,koreksi-manual
+81,0,7,0x138D,11,West Barge,Tongkang B,YES,koreksi-manual
+81,0,8,0x1398,14,Central Barge,Tongkang Tgh,YES,koreksi-manual
+81,0,9,0x13A6,12,South Barge,Tongkang S,YES,koreksi-manual
 81,0,10,0x9618,12,00Go to the ,00Go ke,YES,
 81,0,11,0x9625,8,C4altar,C4altar,YES,
 81,0,12,0x962D,21,R and start praying!,R dan mulai berdoa!,YES,
 81,0,13,0x9642,9,00DUMMY!,00DUMMY!,YES,
-81,0,14,0x964B,14,00Head to the ,00Head to the,YES,
+81,0,14,0x964B,14,00Head to the ,00Menuju ke,YES,koreksi-manual
 81,0,15,0x965A,8,C4Altar,C4Altar,YES,
 81,0,16,0x9662,38,R and protect it against all threats!,R dan melindunginya dari ancaman!,YES,
-81,0,17,0x9688,15,00Hurry to the ,00Cepat ke,YES,
+81,0,17,0x9688,15,00Hurry to the ,00Cepat ke,YES,koreksi-manual
 81,0,18,0x9698,8,C4altar,C4altar,YES,
 81,0,19,0x96A0,21,R and start praying!,R dan mulai berdoa!,YES,
 81,0,20,0x96B8,12,C1Huang Gai,C1Huang Gai,YES,
-81,0,21,0x96C4,18,R is on the move!,R sedang,YES,
+81,0,21,0x96C4,18,R is on the move!,R bergerak!,YES,koreksi-manual
 81,0,22,0x96D9,12,C1Huang Gai,C1Huang Gai,YES,
 81,0,23,0x96E5,19,R has been halted!,R dihentikan!,YES,
-81,0,24,0x96F8,14,00Stop at the ,00Berhenti di,YES,
+81,0,24,0x96F8,14,00Stop at the ,00Berhenti di,YES,koreksi-manual
 81,0,25,0x9707,8,C4altar,C4altar,YES,
 81,0,26,0x970F,39,R and wait for the southeastern winds!,R dan menunggu angin tenggara!,YES,
 81,0,27,0x9739,14,C1Zhuge Liang,C1Zhuge Liang,YES,
 81,0,28,0x9747,23,R has started praying!,R mulai berdoa!,YES,
-81,0,29,0x975E,10,23More of ,23More of,YES,
+81,0,29,0x975E,10,23More of ,23Lagi,YES,koreksi-manual
 81,0,30,0x9769,10,C2Cao Cao,C2Cao Cao,YES,
 81,0,31,0x9773,38,R's soldiers have come out of hiding!,Prajurit R keluar dari persembunyian!,YES,
 81,0,32,0x979C,10,C2Cao Cao,C2Cao Cao,YES,
-81,0,33,0x97A6,43,R's forces have started moving towards the ,Pasukan R mulai bergerak menuju,YES,
+81,0,33,0x97A6,43,R's forces have started moving towards the ,Pasukan R bergerak ke,YES,koreksi-manual
 81,0,34,0x97D2,8,C4altar,C4altar,YES,
 81,0,35,0x97E0,14,C1Zhuge Liang,C1Zhuge Liang,YES,
 81,0,36,0x97EE,23,R has stopped praying!,R berhenti berdoa!,YES,
 81,0,37,0x9808,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,tag-nama-ganda
-81,0,38,0x981B,23,R have infiltrated the ,R menyusup,YES,
+81,0,38,0x981B,23,R have infiltrated the ,R menyusup ke,YES,koreksi-manual
 81,0,39,0x9833,8,C4altar,C4altar,YES,
 81,0,40,0x983B,34,R! The prayer has been abandoned!,R! Doa ditinggalkan!,YES,
-81,0,41,0x985D,12,00Eliminate ,00Ribu,YES,
+81,0,41,0x985D,12,00Eliminate ,00Habisi,YES,koreksi-manual
 81,0,42,0x986A,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,tag-nama-ganda
-81,0,43,0x987D,11,R from the ,R dari,YES,
+81,0,43,0x987D,11,R from the ,R dari,YES,koreksi-manual
 81,0,44,0x9889,8,C4altar,C4altar,YES,
 81,0,45,0x9897,14,C1Zhuge Liang,C1Zhuge Liang,YES,
 81,0,46,0x98A5,26,R has resumed his prayer!,R melanjutkan doanya!,YES,
-81,0,47,0x98BF,26,00The prayer has resumed!,00Ribu Doa kembali!,YES,
-81,0,48,0x98D9,16,00Return to the ,00Kembali ke,YES,
+81,0,47,0x98BF,26,00The prayer has resumed!,00Doa dilanjutkan!,YES,koreksi-manual
+81,0,48,0x98D9,16,00Return to the ,00Kembali ke,YES,koreksi-manual
 81,0,49,0x98EA,8,C4altar,C4altar,YES,
 81,0,50,0x98F2,39,R and wait for the southeastern winds!,R dan menunggu angin tenggara!,YES,
-81,0,51,0x9919,45,23It is too late for the southeastern winds!,23lt sudah terlambat untuk angin tenggara!,YES,
+81,0,51,0x9919,45,23It is too late for the southeastern winds!,23Sudah terlambat: angin tenggara!,YES,koreksi-manual
 81,0,52,0x9946,25,23The prayer has failed!,23Doa gagal!,YES,
-81,0,53,0x995F,63,11The prayer succeeded! Strong southeastern winds are blowing!,11 Doa berhasil! Angin kencang bertiup!,YES,
-81,0,54,0x999E,14,00Head to the ,00Head to the,YES,
+81,0,53,0x995F,63,11The prayer succeeded! Strong southeastern winds are blowing!,11Doa berhasil! Angin timur kencang!,YES,koreksi-manual
+81,0,54,0x999E,14,00Head to the ,00Menuju ke,YES,koreksi-manual
 81,0,55,0x99AD,8,C4docks,C4docks,YES,
-81,0,56,0x99B5,17,R and launch the ,R dan luncurkan,YES,
-81,0,57,0x99C7,13,C4fire ships,Kapal C4Fire,YES,
+81,0,56,0x99B5,17,R and launch the ,R dan luncurkan,YES,koreksi-manual
+81,0,57,0x99C7,13,C4fire ships,C4kapal api,YES,koreksi-manual
 81,0,58,0x99DA,12,C1Huang Gai,C1Huang Gai,YES,
-81,0,59,0x99E6,32,R has resumed moving toward the ,R melanjutkan bergerak menuju,YES,
-81,0,60,0x9A07,13,C4fire ships,Kapal C4Fire,YES,
-81,0,61,0x9A17,9,00Assist ,00Assist,YES,
+81,0,59,0x99E6,32,R has resumed moving toward the ,R lanjut bergerak ke,YES,koreksi-manual
+81,0,60,0x9A07,13,C4fire ships,C4kapal api,YES,koreksi-manual
+81,0,61,0x9A17,9,00Assist ,00Bantu,YES,koreksi-manual
 81,0,62,0x9A21,12,C1Huang Gai,C1Huang Gai,YES,
-81,0,63,0x9A2D,22,R and lead him to the ,R dan membawanya ke,YES,
-81,0,64,0x9A44,13,C4fire ships,Kapal C4Fire,YES,
+81,0,63,0x9A2D,22,R and lead him to the ,R dan bawa dia ke,YES,koreksi-manual
+81,0,64,0x9A44,13,C4fire ships,C4kapal api,YES,koreksi-manual
 81,0,65,0x9A57,14,C1Zhuge Liang,C1Zhuge Liang,YES,
 81,0,66,0x9A65,17,R has withdrawn!,R mundur!,YES,
 81,0,67,0x9A79,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,tag-nama-ganda
-81,0,68,0x9A8C,19,R have spotted the ,R melihat,YES,
-81,0,69,0x9AA0,13,C4fire ships,Kapal C4Fire,YES,
-81,0,70,0x9AB0,12,00Reach the ,00Mencapai,YES,
+81,0,68,0x9A8C,19,R have spotted the ,R melihat,YES,koreksi-manual
+81,0,69,0x9AA0,13,C4fire ships,C4kapal api,YES,koreksi-manual
+81,0,70,0x9AB0,12,00Reach the ,00Capai,YES,koreksi-manual
 81,0,71,0x9ABD,8,C4docks,C4docks,YES,
 81,0,72,0x9AC5,46,R before the messenger reports your position!,R sebelum utusan melaporkan posisi Anda!,YES,
-81,0,73,0x9AF3,7,00Lead ,00Lead,YES,
+81,0,73,0x9AF3,7,00Lead ,00Ajak,YES,koreksi-manual
 81,0,74,0x9AFB,12,C1Huang Gai,C1Huang Gai,YES,
 81,0,75,0x9B07,9,R to the ,R ke,YES,
-81,0,76,0x9B11,13,C4fire ships,Kapal C4Fire,YES,
+81,0,76,0x9B11,13,C4fire ships,C4kapal api,YES,koreksi-manual
 81,0,77,0x9B1E,35,R before the message gets through!,R sebelum pesan lewat!,YES,
 81,0,78,0x9B44,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,tag-nama-ganda
-81,0,79,0x9B57,35,R have learned of the fire attack!,R belajar dari serangan api!,YES,
+81,0,79,0x9B57,35,R have learned of the fire attack!,R tahu soal serangan api!,YES,koreksi-manual
 81,0,80,0x9B7D,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,tag-nama-ganda
 81,0,81,0x9B90,17,R know about the ,R tahu tentang,YES,
-81,0,82,0x9BA2,13,C4fire ships,Kapal C4Fire,YES,
+81,0,82,0x9BA2,13,C4fire ships,C4kapal api,YES,koreksi-manual
 81,0,83,0x9BB2,6,23The ,23The,YES,
 81,0,84,0x9BB9,16,C1Allied Forces,C1Sekutu,YES,koreksi-manual
 81,0,85,0x9BC9,34,R have abandoned the fire attack!,R meninggalkan serangan api!,YES,
 81,0,86,0x9BEE,12,C1Huang Gai,C1Huang Gai,YES,
-81,0,87,0x9BFA,21,R has arrived at the ,R tiba di,YES,
+81,0,87,0x9BFA,21,R has arrived at the ,R tiba di,YES,koreksi-manual
 81,0,88,0x9C10,8,C4docks,C4docks,YES,
-81,0,89,0x9C18,7,R! The ,R! The,YES,
+81,0,89,0x9C18,7,R! The ,R! Itu,YES,koreksi-manual
 81,0,90,0x9C20,13,C4Fire Ships,C4Kapal Api,YES,tag-nama-ganda
 81,0,91,0x9C2D,22,R have been launched!,R diluncurkan!,YES,
 81,0,92,0x9C46,10,C2Cao Cao,C2Cao Cao,YES,
 81,0,93,0x9C50,21,R's fleet is ablaze!,Armada R terbakar!,YES,
-81,0,94,0x9C65,59,"11The fire is spreading, fanned by the southeastern winds!","11 Api menyebar, mengipasi oleh angin tenggara!",YES,
+81,0,94,0x9C65,59,"11The fire is spreading, fanned by the southeastern winds!","11Api menyebar, ditiup angin tenggara!",YES,koreksi-manual
 81,0,95,0x9CA3,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,tag-nama-ganda
 81,0,96,0x9CB6,43,R have suffered heavy losses in the blaze!,R alami kerugian besar dalam kobaran api!,YES,
 81,0,97,0x9CE1,6,11The ,11The,YES,
 81,0,98,0x9CE8,16,C1Allied Forces,C1Sekutu,YES,koreksi-manual
-81,0,99,0x9CF8,35,R have launched an all-out attack!,R melancarkan serangan,YES,
+81,0,99,0x9CF8,35,R have launched an all-out attack!,R lancar serangan besar!,YES,koreksi-manual
 81,0,100,0x9D1E,11,C2Zhang He,C2Zhang He,YES,
-81,0,101,0x9D29,15,R is inspired!,R,YES,
+81,0,101,0x9D29,15,R is inspired!,R bersemangat!,YES,koreksi-manual
 81,0,102,0x9D3B,12,C1Huang Gai,C1Huang Gai,YES,
 81,0,103,0x9D47,14,R has landed!,R mendarat!,YES,
 81,0,104,0x9D58,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,tag-nama-ganda
 81,0,105,0x9D6B,40,R have put out the fire in their fleet!,R memadamkan api di armada mereka!,YES,
-81,0,106,0x9D93,42,00The fire attack has proven ineffective!,00Serangan kebakaran terbukti tak,YES,
+81,0,106,0x9D93,42,00The fire attack has proven ineffective!,00Serangan api gagal!,YES,koreksi-manual
 81,0,107,0x9DC0,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,tag-nama-ganda
 81,0,108,0x9DD3,52,R have abandoned the main camp and are on the move!,R meninggalkan kamp utama dan bergerak!,YES,
-81,0,109,0x9E07,49,00It appears they are planning to flee via ship!,00lt mereka berencana kabur melalui kapal!,YES,
+81,0,109,0x9E07,49,00It appears they are planning to flee via ship!,00Sepertinya mereka kabur lewat kapal!,YES,koreksi-manual
 81,0,110,0x9E3B,10,C2Cao Cao,C2Cao Cao,YES,
 81,0,111,0x9E45,24,R has boarded the ship!,R naik kapal!,YES,
 81,0,112,0x9E60,9,C2Xu Zhu,C2Xu Zhu,YES,tag-nama-ganda
@@ -5446,9 +5446,9 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 81,0,121,0x9EFA,24,R has boarded the ship!,R naik kapal!,YES,
 81,0,122,0x9F15,10,C2Jia Kui,C2Jia Kui,YES,
 81,0,123,0x9F1F,24,R has boarded the ship!,R naik kapal!,YES,
-81,0,124,0x9F3A,10,C2Xun You,C2Kau.,YES,
+81,0,124,0x9F3A,10,C2Xun You,C2Xun You,YES,koreksi-manual
 81,0,125,0x9F44,24,R has boarded the ship!,R naik kapal!,YES,
-81,0,126,0x9F5F,11,C2Yang Xiu,C2Xiu,YES,
+81,0,126,0x9F5F,11,C2Yang Xiu,C2Yang Xiu,YES,koreksi-manual
 81,0,127,0x9F6A,24,R has boarded the ship!,R naik kapal!,YES,
 81,0,128,0x9F85,12,C2Man Chong,C2Man Chong,YES,
 81,0,129,0x9F91,24,R has boarded the ship!,R naik kapal!,YES,
@@ -5460,12 +5460,12 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 81,0,135,0xA023,35,R have reached the opposite shore!,R mencapai pantai berlawanan!,YES,
 81,0,136,0xA049,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,tag-nama-ganda
 81,0,137,0xA05C,38,R have launched a full-scale assault!,R meluncurkan serangan skala penuh!,YES,
-81,0,138,0xA140,31,We must drive off Wei's boats! ,Kita harus pergi kapal Wei!,YES,
+81,0,138,0xA140,31,We must drive off Wei's boats! ,Usir kapal Wei!,YES,koreksi-manual
 81,0,139,0xA160,10,C1Zhou Yu,C1Zhou Yu,YES,
 81,0,140,0xA16A,45,R! I leave command of the army to you!@03279,R! Komando pasukan kuserahkan padamu@03279,YES,koreksi-manual
-81,0,141,0xA197,11,We'll make ,Kami,YES,
+81,0,141,0xA197,11,We'll make ,Kami akan,YES,koreksi-manual
 81,0,142,0xA1A3,10,C2Cao Cao,C2Cao Cao,YES,
-81,0,143,0xA1AD,27,R regret ever coming here! ,R menyesal pernah datang,YES,
+81,0,143,0xA1AD,27,R regret ever coming here! ,R menyesal ke sini!,YES,koreksi-manual
 81,0,144,0xA1C9,10,C1Zhou Yu,C1Zhou Yu,YES,
 81,0,145,0xA1D3,35,R! Tell us what the plan is!@03280,R! Katakan apa rencananya!@03280,YES,koreksi-manual
 81,0,146,0xA1F6,5,Lord ,Tuan,YES,
@@ -5480,9 +5480,9 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 81,0,155,0xA42F,75,I cannot concentrate on this prayer with these enemies here with me.@03288,Aku tak bisa berkonsentrasi pada doa ini dengan musuh di sekitarku.@03288,YES,koreksi-manual
 81,0,156,0xA47A,94,"It can't be helped. Anyone who is free, go to the altar and push back the forces there!@03289","Tak ada jalan lain. Siapa pun yang bebas, pergi ke altar dan tolak pasukan di sana!@03289",YES,koreksi-manual
 81,0,157,0xA4D8,107,The time has come and the land has been prepared! And now I will start the prayer to call the winds!@03290,Waktunya tiba dan tempatnya sudah disiapkan! Kini aku akan mulai doa pemanggil angin!@03290,YES,koreksi-manual
-81,0,158,0xA543,32,Then we shall prepare the fire! ,Kemudian kita mempersiapkan,YES,
+81,0,158,0xA543,32,Then we shall prepare the fire! ,Lalu kita siapkan api!,YES,koreksi-manual
 81,0,159,0xA564,12,C1Huang Gai,C1Huang Gai,YES,
-81,0,160,0xA570,29,R! Head for the boats!@03291,R! Menuju perahu!@03291,YES,koreksi-manual
+81,0,160,0xA570,29,R! Head for the boats!@03291,R! Ke perahu!@03291,YES,koreksi-manual
 81,0,161,0xA58D,77,We have allowed the proper time to pass. I cannot call forth the wind!@03292,Kita biarkan waktu yang tepat lewat. Aku tak bisa panggil angin!@03292,YES,koreksi-manual
 81,0,162,0xA5DB,12,C1Huang Gai,C1Huang Gai,YES,
 81,0,163,0xA5E7,86,R! Wait there for a time! You must move when the wind blows from the southeast!@03293,R! Tunggu di sana! Bergeraklah saat angin bertiup dari tenggara!@03293,YES,koreksi-manual
@@ -5505,14 +5505,14 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 81,0,180,0xA9B2,10,C2Cao Cao,C2Cao Cao,YES,
 81,0,181,0xA9BC,82,"R, huh? This should be a quite a fight! Try to keep up, will ya, Ling Tong?@03775","R, ya? Ini pasti pertarungan seru! Coba ikuti aku, ya, Ling Tong?@03775",YES,koreksi-manual
 81,0,182,0xAA0E,70,There he goes again... Why do I always get stuck with this guy?@03776,Dia mulai lagi... Kenapa aku selalu terjebak dengannya?@03776,YES,koreksi-manual
-81,0,183,0xAA54,53,The enemy will surely move to attack the altar. Lady ,Musuh pasti akan bergerak untuk serang altar. Lady,YES,
+81,0,183,0xAA54,53,The enemy will surely move to attack the altar. Lady ,Musuh pasti serang altar. Nyonya,YES,koreksi-manual
 81,0,184,0xAA8A,11,C1Yue Ying,C1Yue Ying,YES,
 81,0,185,0xAA95,41,"R, may I leave its defense to you?@03777","R, pertahanannya serahkan padamu?@03777",YES,koreksi-manual
 81,0,186,0xAABE,114,"I have reached the limits of what I can accomplish on my own. My lady, will you not fight together with me?@03778","Aku sudah mencapai batas kemampuanku sendiri. Nyonya, maukah kau bertarung bersamaku?@03778",YES,koreksi-manual
 81,0,187,0xAB30,5,Lord ,Tuan,YES,
 81,0,188,0xAB36,14,C1Zhuge Liang,C1Zhuge Liang,YES,
 81,0,189,0xAB44,96,"R, I am moved by your words. Yes, I would be delighted to fight alongside you to victory!@03779","R, aku tersentuh kata-katamu. Ya, aku ikut bertarung sampai menang!@03779",YES,koreksi-manual
-81,0,190,0xABA4,42,The success of this plan hinges on Master ,Keberhasilan rencana bergantung di Guru,YES,
+81,0,190,0xABA4,42,The success of this plan hinges on Master ,Keberhasilan rencana ada di Guru,YES,koreksi-manual
 81,0,191,0xABCF,12,C1Huang Gai,C1Huang Gai,YES,
 81,0,192,0xABDB,13,R's success. ,Sukses R.,YES,koreksi-manual
 81,0,193,0xABE9,12,C1Ling Tong,C1Ling Tong,YES,
@@ -5527,13 +5527,13 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 81,0,202,0xAE2D,86,"It is time to put an end to this battle! Everybody, charge the enemy main camp!@00883","Saatnya mengakhiri pertempuran ini! Semua orang, serbu kemah utama musuh!@00883",YES,koreksi-manual
 81,0,203,0xAE83,69,"Ready your blades, men! I want the enemy main camp by sundown!@00133",Siapkan senjata! Aku ingin kemah utama musuh sebelum petang!@00133,YES,koreksi-manual
 81,0,204,0xAEC8,72,We don't have time to rest! We have more enemies we need to beat!@00773,Tak ada waktu istirahat! Masih banyak musuh harus dikalahkan!@00773,YES,koreksi-manual
-81,0,205,0xAF9C,7,Defeat ,Kalah,YES,
+81,0,205,0xAF9C,7,Defeat ,Habisi,YES,koreksi-manual
 81,0,206,0xAFA4,5,C2%s,C2%s,YES,
 81,0,207,0xAFAD,5,C1%s,C1%s,YES,
 81,0,208,0xAFB2,13,R withdraws.,R mundur.,YES,
 81,0,209,0xAFC0,5,C1%s,C1%s,YES,
 81,0,210,0xAFC5,39,R succeeds in burning Cao Cao's ships.,R berhasil membakar kapal Cao Cao.,YES,
-81,0,211,0xAFEC,5,Take ,Ambi,YES,
+81,0,211,0xAFEC,5,Take ,Sita,YES,koreksi-manual
 81,0,212,0xAFF2,5,C4%s,C4%s,YES,
 81,0,213,0xAFF7,6,R and ,R dan,YES,
 81,0,214,0xAFFE,5,C4%s,C4%s,YES,
@@ -6541,7 +6541,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,996,0xB8B6,20,Unfulfilled Destiny,Takdir belum,YES,
 1450,0,997,0xB8CA,117,"Then suddenly, reports of Wu's withdrawal from He Fei reached the Shu Camp. Distraught by the defeat of his allies, ","Lalu tiba-tiba, laporan penarikan Wu dari He Fei mencapai kamp Shu. Kebingungan oleh kekalahan sekutunya,",YES,
 1450,0,998,0xB93F,14,C1Zhuge Liang,C1Zhuge Liang,YES,
-1450,0,999,0xB94D,49,"R soon took ill, and never again recovered. The ","R segera sakit, dan tak pernah lagi pulih. The",YES,
+1450,0,999,0xB94D,49,"R soon took ill, and never again recovered. The ","R segera sakit, dan tak pernah lagi pulih.",YES,koreksi-manual
 1450,0,1000,0xB97E,18,C1Sleeping Dragon,C1Sleep Dragon,YES,
 1450,0,1001,0xB990,27,R returned to the Heavens.,R kembali ke Surga.,YES,
 1450,0,1002,0xBA02,24,Zhuge Liang's Last Ploy,Zhuge Liang terakhir,YES,
@@ -6875,7 +6875,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,1330,0x11D3B,51,R and their son Cao Huan was the last Wei Emperor.,R dan anak mereka Cao Huan Kaisar Wei terakhir.,YES,
 1450,0,1331,0x11DC8,10,Cao Zhang,Cao Zhang,YES,
 1450,0,1332,0x11DD4,10,C1Cao Cao,C1Cao Cao,YES,
-1450,0,1333,0x11DDE,152,"R's third son. A brave general said to have killed wild beasts with his bare hands. He was given the nickname, ""The Yellow Beard."" He saved his father ","Anak ketiga R. Seorang jenderal pemberani kata membunuh binatang buas tangan kosong. Dia diberi julukan, ""The Yellow Beard"". Dia menyelamatkan ayahnya",YES,
+1450,0,1333,0x11DDE,152,"R's third son. A brave general said to have killed wild beasts with his bare hands. He was given the nickname, ""The Yellow Beard."" He saved his father ","Anak ketiga R. Seorang jenderal pemberani kata membunuh binatang buas tangan kosong. Dia diberi julukan, """,YES,koreksi-manual
 1450,0,1334,0x11E76,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,1335,0x11E80,53,R from his pursuers during the assault on Han Zhong.,R pengejar selama penyerangan terhadap Han Zhong.,YES,
 1450,0,1336,0x11F10,9,Cao Zhen,Cao Zhen,YES,
@@ -8561,7 +8561,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,3016,0x21385,10,C1Cao Ren,C1Cao Ren,YES,
 1450,0,3017,0x2138F,55,R. Niu Jin was stationed in Nan Jun to defend against ,R. Niu Jin ditempatkan di Nan Jun membela melawan,YES,
 1450,0,3018,0x213C6,10,C1Zhou Yu,C1Zhou Yu,YES,
-1450,0,3019,0x213D0,50,"R and the Wu Army. In one battle, Niu Jin defied ",R dan Pasukan Wu.,YES,koreksi-manual
+1450,0,3019,0x213D0,50,"R and the Wu Army. In one battle, Niu Jin defied ","R dan Pasukan Wu. Dalam tempur, Niu Jin",YES,koreksi-manual
 1450,0,3020,0x21402,10,C1Cao Ren,C1Cao Ren,YES,
 1450,0,3021,0x2140C,122,"R's orders and struck out of the castle, whereupon he was immediately surrounded by the Wu Army. He was later rescued by ","Perintah R dan keluar dari kastil, dimana dia segera dikelilingi oleh pasukan Wu. Dia lalu diselamatkan oleh",YES,
 1450,0,3022,0x21486,10,C1Cao Ren,C1Cao Ren,YES,
@@ -8962,7 +8962,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,3417,0x24F97,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,3418,0x24FA1,35,"R, despite objections, he visited ","R, meskipun keberatan, ia",YES,
 1450,0,3419,0x24FC4,11,C1Yuan Tan,C1Yuan Tan,YES,
-1450,0,3420,0x24FCF,33,"R's tomb. Admiring his loyalty, ",Makam R.,YES,koreksi-manual
+1450,0,3420,0x24FCF,33,"R's tomb. Admiring his loyalty, ","Makam R. Mengagumi kesetiaan,",YES,koreksi-manual
 1450,0,3421,0x24FF0,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,3422,0x24FFA,29,R made him a Si Jin captain.,R membuatnya jadi Kapten Si,YES,
 1450,0,3423,0x2506F,10,vWang Yun,VWang Yun,YES,
@@ -9227,7 +9227,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,3682,0x27460,9,Xin Ping,Xin Ping,YES,
 1450,0,3683,0x2746A,74,"Officer of Han Fu. After Han Fu fled, Xin Ping served the Yuan Family as ","Perwira Han Fu. Usai Han Fu kabur, Xin Ping mengabdi Yuan sebagai",YES,koreksi-manual
 1450,0,3684,0x274B4,11,C1Yuan Tan,C1Yuan Tan,YES,
-1450,0,3685,0x274BF,28,R's tactician. When he met ,R 's taktik.,YES,
+1450,0,3685,0x274BF,28,R's tactician. When he met ,Ahli taktik R. Saat jumpa,YES,koreksi-manual
 1450,0,3686,0x274DB,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,3687,0x274E5,41,"R as an envoy, he was invited to become ","R sebagai utusan, ia diundang buat jadi",YES,
 1450,0,3688,0x2750E,10,C1Cao Cao,C1Cao Cao,YES,
@@ -9623,7 +9623,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,4078,0x2AA6F,12,C1Wang Lang,C1Wang Lang,YES,
 1450,0,4079,0x2AA7B,50,"R. Received Yan Bai Hu, who had been defeated by ","R. Menerima Yan Bai Hu, dikalahkan oleh",YES,
 1450,0,4080,0x2AAAD,9,C1Sun Ce,C1Sun Ce,YES,
-1450,0,4081,0x2AAB6,29,R. Advised him to not fight ,R.,YES,koreksi-manual
+1450,0,4081,0x2AAB6,29,R. Advised him to not fight ,R. Saran: jangan tempur,YES,koreksi-manual
 1450,0,4082,0x2AAD3,9,C1Sun Ce,C1Sun Ce,YES,
 1450,0,4083,0x2AADC,33,R but was ignored. Submitted to ,R tapi diabaikan. Diberikan ke,YES,
 1450,0,4084,0x2AAFD,9,C1Sun Ce,C1Sun Ce,YES,
@@ -10072,7 +10072,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,4527,0x2F064,10,C1Cao Xiu,C1Cao Xiu,YES,
 1450,0,4528,0x2F06E,94,"R's army to You Ting, where the Wu army was lying in wait, leading to a great victory for Wu.","Tentara R Anda Ting, mana tentara Wu berbaring di menunggu, menyebabkan menang besar bagi Wu.",YES,
 1450,0,4529,0x2F124,9,Zhou Tai,Zhou Tai,YES,
-1450,0,4530,0x2F12E,31,A Wu officer. Zhou Tai joined ,Perwira Wu.,YES,koreksi-manual
+1450,0,4530,0x2F12E,31,A Wu officer. Zhou Tai joined ,Perwira Wu. Zhou Tai gabung,YES,koreksi-manual
 1450,0,4531,0x2F14D,9,C1Sun Ce,C1Sun Ce,YES,
 1450,0,4532,0x2F156,28,"R with his former comrade, ","R dengan mantan temannya,",YES,
 1450,0,4533,0x2F172,12,C1Jiang Qin,C1Jiang Qin,YES,
@@ -10382,7 +10382,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,4837,0x31B94,13,C1Yuan Shang,C1Yuan Shang,YES,
 1450,0,4838,0x31BA1,56,"R, who had succeeded his father due to the plotting of ","R, berhasil ayahnya karena merencanakan",YES,
 1450,0,4839,0x31BD9,11,C1Shen Pei,C1Shen Pei,YES,
-1450,0,4840,0x31BE4,29,"R, united with his brothers ","R, bersatu",YES,
+1450,0,4840,0x31BE4,29,"R, united with his brothers ","R, bersatu dgn saudaranya",YES,koreksi-manual
 1450,0,4841,0x31C01,11,C1Yuan Tan,C1Yuan Tan,YES,
 1450,0,4842,0x31C0C,7,R and ,R dan,YES,
 1450,0,4843,0x31C13,10,C1Yuan Xi,C1Yuan Xi,YES,
@@ -10789,7 +10789,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5244,0x353DA,11,C1Sun Quan,C1Sun Quan,YES,
 1450,0,5245,0x353E5,100,"R sparked his interest by stressing the importance of learning. Surprised at how he had developed, ","R memicu minatnya dengan menekankan pentingnya belajar. Terkejut bagaimana ia dikembangkan,",YES,
 1450,0,5246,0x35449,8,C1Lu Su,C1Lu Su,YES,
-1450,0,5247,0x35451,176,"R said he was ""no longer the A-Meng under Wu."" Lu Meng replied, ""When you meet someone you haven't met for three days, you should see him with a new eye."" From that point on, ","R bilang dia bukan lagi A-Meng di bawah Wu. Sejak saat itu,",YES,
+1450,0,5247,0x35451,176,"R said he was ""no longer the A-Meng under Wu."" Lu Meng replied, ""When you meet someone you haven't met for three days, you should see him with a new eye."" From that point on, ","R bilang dia bukan lagi A-Meng di bawah Wu. Lu Meng menjawab, ""Setelah tiga hari berpisah, orang harus dipandang dengan mata baru."" Sejak saat itu,",YES,koreksi-manual
 1450,0,5248,0x35501,8,C1Lu Su,C1Lu Su,YES,
 1450,0,5249,0x35509,22,R started respecting ,R mulai menghormati,YES,
 1450,0,5250,0x3551F,10,C1Lu Meng,C1Lu Meng,YES,
@@ -11143,7 +11143,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5598,0x39C1E,7,Shanyu,Shanyu,YES,
 1450,0,5599,0x39C26,31,Title bore by the leader of a ,Judul bosan oleh pemimpin,YES,
 1450,0,5600,0x39C45,10,C1Xiongnu,C1Xiongnu,YES,
-1450,0,5601,0x39C4F,13,R clan. The ,Klan R. The,YES,
+1450,0,5601,0x39C4F,13,R clan. The ,Klan R.,YES,koreksi-manual
 1450,0,5602,0x39C5C,10,C1Xiongnu,C1Xiongnu,YES,
 1450,0,5603,0x39C66,124,"R's power spread in the second century B.C., but they later split apart and went into decline. The Shan Yu of the Southern ","Kekuatan R menyebar pada abad kedua SM, tapi mereka lalu terpisah dan pergi ke menurun. Shan Yu dari Selatan.",YES,
 1450,0,5604,0x39CE2,10,C1Xiongnu,C1Xiongnu,YES,
@@ -11169,7 +11169,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5624,0x3A17F,13,C1Zhang Jiao,C1Zhang Jiao,YES,
 1450,0,5625,0x3A18C,155,"R, who had studied the ""Way of Peace"" by Nan Hua Lao Xian, is said to have cured sick peasants with magic, thereby rapidly gaining followers. Eventually, ","R, mempelajari ""Way of Peace"" oleh Nan Hua Lao Xian, dikatakan menyembuhkan petani sakit dengan sihir, sehingga cepat mendapatkan pengikut. Akhirnya,",YES,
 1450,0,5626,0x3A227,13,C1Zhang Jiao,C1Zhang Jiao,YES,
-1450,0,5627,0x3A234,27,R along with his brothers ,R bersama,YES,
+1450,0,5627,0x3A234,27,R along with his brothers ,R bersama saudaranya,YES,koreksi-manual
 1450,0,5628,0x3A24F,12,C1Zhang Bao,C1Zhang Bao,YES,
 1450,0,5629,0x3A25D,7,R and ,R dan,YES,
 1450,0,5630,0x3A264,14,C1Zhang Liang,C1Zhang Liang,YES,

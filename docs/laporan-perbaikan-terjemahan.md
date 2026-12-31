@@ -149,3 +149,41 @@ jadi setiap perubahan tangan tetap dapat diaudit dan diterapkan ulang.
 - Hasil: sisa pemangkasan nyata = 0. Baris yang masih ditandai oleh pemeriksa
   kalimat hanyalah penggabungan kalimat pendek ("Okay!" -> koma), bukan makna hilang.
 - Anggaran aman: `len(teks) <= OrigLen - len("@NNNN")` (token + spasi ikut dihitung).
+
+## Pemeriksaan mutu lanjutan (kata rusak, tanda baca, fragmen)
+
+Setelah pemangkasan tuntas, dijalankan audit bahasa menyeluruh atas 33.746 baris
+`translations/master-id-validated.csv`. Hasil akhir: **0 pelanggaran slot**, 0 sisa
+pemangkasan kalimat, dan seluruh butir di bawah sudah bersih.
+
+| Pemeriksaan | Sebelum | Sesudah |
+|---|---|---|
+| Kata ganda (`cepat cepat`, `tentara tentara`) | 8 | 0 |
+| Kata rusak (`komkaun`, `Dobet Empress`, `empress dobedding`, `quilling`, `Latter Han`) | 7 | 0 |
+| Kurung/kutip tidak seimbang | 2 | 0 |
+| Teks Inggris tersisa | 25 | 4 (judul resmi "Romance of the Three Kingdoms") |
+| Fragmen terpotong (entry 81, 1450) | 19 | 1 (frasa lengkap, bukan potongan) |
+| Non-ASCII / spasi dobel / spasi sebelum tanda baca | 0 | 0 |
+
+Perbaikan khusus:
+- **Entry 81** (teks misi Pertempuran Chibi): label peta diterjemahkan
+  (`East Fort` -> `Benteng T`, `West Barge` -> `Tongkang B`, `Alliance Main Camp` ->
+  `Kamp Utama Sekutu`), perintah misi diperbaiki (`00Head to the` -> `00Menuju ke `,
+  `00Eliminate` -> `00Habisi`, `00Reach the` -> `00Capai`), salah tulis dibetulkan
+  (`lt sudah terlambat` -> `Sudah terlambat`, `Menyedihk` -> `Menyedihkan`,
+  `Ambi` -> `Sita`), nama tokoh dipulihkan (`C2Kau.` -> `C2Xun You`,
+  `C2Xiu` -> `C2Yang Xiu`), dan kode warna `C4` dikembalikan ke awal kata
+  (`Kapal C4Fire` -> `C4kapal api`).
+- **Entry 1450** (ensiklopedia): `Dobet Empress`/`empress dobedding` -> `permaisuri`,
+  `Latter Han` -> `Han Akhir`, `Romantis dari Tiga Kerajaan` -> `Kisah Tiga Kerajaan`,
+  artikel `The` yang menggantung di ujung baris dibuang, dan fragmen pendek
+  dilengkapi sejauh anggaran slot mengizinkan.
+- **Entry 10/35**: `komkaun` -> `komandan` (6 baris), `Pemkaungan`/`Pkaungan` ->
+  `Pemandangan`/`Pandangan`, kata ganda dirapikan, kalimat terpotong dilengkapi
+  (contoh: `10#1881` "Kau sudah berjuang sepanjang sepanjang sendiri?" ->
+  "Kau berjuang sendirian selama ini? Sekarang aku di sini, kau tak perlu kesepian lagi.").
+
+Catatan tentang `warn_slotlen` (438 baris): ini **bukan** pelanggaran. Aturan patcher
+hanya mewajibkan `len(Translation) <= len(Original)`; kolom `SlotLen` kadang lebih
+sempit daripada teks Inggrisnya sendiri, sehingga baris tersebut tetap muat saat
+ditambal.

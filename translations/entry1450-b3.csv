@@ -677,7 +677,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,996,0xB8B6,20,Unfulfilled Destiny,Takdir belum,YES,Entry1450 ensik cepat
 1450,0,997,0xB8CA,117,"Then suddenly, reports of Wu's withdrawal from He Fei reached the Shu Camp. Distraught by the defeat of his allies, ","Lalu tiba-tiba, laporan penarikan Wu dari He Fei mencapai kamp Shu. Kebingungan oleh kekalahan sekutunya,",YES,Entry1450 ensik cepat
 1450,0,998,0xB93F,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
-1450,0,999,0xB94D,49,"R soon took ill, and never again recovered. The ","R segera sakit, dan tak pernah lagi pulih. The",YES,Entry1450 ensik cepat
+1450,0,999,0xB94D,49,"R soon took ill, and never again recovered. The ","R segera sakit, dan tak pernah lagi pulih.",YES,Entry1450 ensik cepat
 1450,0,1000,0xB97E,18,C1Sleeping Dragon,C1Sleep Dragon,YES,Entry1450 ensik cepat
 1450,0,1001,0xB990,27,R returned to the Heavens.,R kembali ke Surga.,YES,Entry1450 ensik cepat
 1450,0,1002,0xBA02,24,Zhuge Liang's Last Ploy,Zhuge Liang terakhir,YES,Entry1450 ensik cepat
@@ -1011,7 +1011,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1330,0x11D3B,51,R and their son Cao Huan was the last Wei Emperor.,R dan anak mereka Cao Huan Kaisar Wei terakhir.,YES,Entry1450 ensik cepat
 1450,0,1331,0x11DC8,10,Cao Zhang,Cao Zhang,YES,Entry1450 ensik cepat
 1450,0,1332,0x11DD4,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,1333,0x11DDE,152,"R's third son. A brave general said to have killed wild beasts with his bare hands. He was given the nickname, ""The Yellow Beard."" He saved his father ","Anak ketiga R. Seorang jenderal pemberani kata membunuh binatang buas tangan kosong. Dia diberi julukan, ""The Yellow Beard"". Dia menyelamatkan ayahnya",YES,Entry1450 ensik cepat
+1450,0,1333,0x11DDE,152,"R's third son. A brave general said to have killed wild beasts with his bare hands. He was given the nickname, ""The Yellow Beard."" He saved his father ","Anak ketiga R. Seorang jenderal pemberani kata membunuh binatang buas tangan kosong. Dia diberi julukan, """,YES,Entry1450 ensik cepat
 1450,0,1334,0x11E76,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1335,0x11E80,53,R from his pursuers during the assault on Han Zhong.,R pengejar selama penyerangan terhadap Han Zhong.,YES,Entry1450 ensik cepat
 1450,0,1336,0x11F10,9,Cao Zhen,Cao Zhen,YES,Entry1450 ensik cepat
@@ -2697,7 +2697,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3016,0x21385,10,C1Cao Ren,C1Cao Ren,YES,Entry1450 ensik cepat
 1450,0,3017,0x2138F,55,R. Niu Jin was stationed in Nan Jun to defend against ,R. Niu Jin ditempatkan di Nan Jun membela melawan,YES,Entry1450 ensik cepat
 1450,0,3018,0x213C6,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
-1450,0,3019,0x213D0,50,"R and the Wu Army. In one battle, Niu Jin defied ",R dan Pasukan Wu.,YES,Entry1450 ensik cepat
+1450,0,3019,0x213D0,50,"R and the Wu Army. In one battle, Niu Jin defied ","R dan Pasukan Wu. Dalam tempur, Niu Jin",YES,Entry1450 ensik cepat
 1450,0,3020,0x21402,10,C1Cao Ren,C1Cao Ren,YES,Entry1450 ensik cepat
 1450,0,3021,0x2140C,122,"R's orders and struck out of the castle, whereupon he was immediately surrounded by the Wu Army. He was later rescued by ","Perintah R dan keluar dari kastil, dimana dia segera dikelilingi oleh pasukan Wu. Dia lalu diselamatkan oleh",YES,Entry1450 ensik cepat
 1450,0,3022,0x21486,10,C1Cao Ren,C1Cao Ren,YES,Entry1450 ensik cepat
@@ -3098,7 +3098,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3417,0x24F97,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,3418,0x24FA1,35,"R, despite objections, he visited ","R, meskipun keberatan, ia",YES,Entry1450 ensik cepat
 1450,0,3419,0x24FC4,11,C1Yuan Tan,C1Yuan Tan,YES,Entry1450 ensik cepat
-1450,0,3420,0x24FCF,33,"R's tomb. Admiring his loyalty, ",Makam R.,YES,Entry1450 ensik cepat
+1450,0,3420,0x24FCF,33,"R's tomb. Admiring his loyalty, ","Makam R. Mengagumi kesetiaan,",YES,Entry1450 ensik cepat
 1450,0,3421,0x24FF0,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,3422,0x24FFA,29,R made him a Si Jin captain.,R membuatnya jadi Kapten Si,YES,Entry1450 ensik cepat
 1450,0,3423,0x2506F,10,vWang Yun,VWang Yun,YES,Entry1450 ensik cepat
@@ -3363,7 +3363,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3682,0x27460,9,Xin Ping,Xin Ping,YES,Entry1450 ensik cepat
 1450,0,3683,0x2746A,74,"Officer of Han Fu. After Han Fu fled, Xin Ping served the Yuan Family as ","Perwira Han Fu. Usai Han Fu kabur, Xin Ping mengabdi Yuan sebagai",YES,Entry1450 ensik cepat
 1450,0,3684,0x274B4,11,C1Yuan Tan,C1Yuan Tan,YES,Entry1450 ensik cepat
-1450,0,3685,0x274BF,28,R's tactician. When he met ,R 's taktik.,YES,Entry1450 ensik cepat
+1450,0,3685,0x274BF,28,R's tactician. When he met ,Ahli taktik R. Saat jumpa,YES,Entry1450 ensik cepat
 1450,0,3686,0x274DB,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,3687,0x274E5,41,"R as an envoy, he was invited to become ","R sebagai utusan, ia diundang buat jadi",YES,Entry1450 ensik cepat
 1450,0,3688,0x2750E,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -3759,7 +3759,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4078,0x2AA6F,12,C1Wang Lang,C1Wang Lang,YES,Entry1450 ensik cepat
 1450,0,4079,0x2AA7B,50,"R. Received Yan Bai Hu, who had been defeated by ","R. Menerima Yan Bai Hu, dikalahkan oleh",YES,Entry1450 ensik cepat
 1450,0,4080,0x2AAAD,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
-1450,0,4081,0x2AAB6,29,R. Advised him to not fight ,R.,YES,Entry1450 ensik cepat
+1450,0,4081,0x2AAB6,29,R. Advised him to not fight ,R. Saran: jangan tempur,YES,Entry1450 ensik cepat
 1450,0,4082,0x2AAD3,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
 1450,0,4083,0x2AADC,33,R but was ignored. Submitted to ,R tapi diabaikan. Diberikan ke,YES,Entry1450 ensik cepat
 1450,0,4084,0x2AAFD,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
@@ -4208,7 +4208,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4527,0x2F064,10,C1Cao Xiu,C1Cao Xiu,YES,Entry1450 ensik cepat
 1450,0,4528,0x2F06E,94,"R's army to You Ting, where the Wu army was lying in wait, leading to a great victory for Wu.","Tentara R Anda Ting, mana tentara Wu berbaring di menunggu, menyebabkan menang besar bagi Wu.",YES,Entry1450 ensik cepat
 1450,0,4529,0x2F124,9,Zhou Tai,Zhou Tai,YES,Entry1450 ensik cepat
-1450,0,4530,0x2F12E,31,A Wu officer. Zhou Tai joined ,Perwira Wu.,YES,Entry1450 ensik cepat
+1450,0,4530,0x2F12E,31,A Wu officer. Zhou Tai joined ,Perwira Wu. Zhou Tai gabung,YES,Entry1450 ensik cepat
 1450,0,4531,0x2F14D,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
 1450,0,4532,0x2F156,28,"R with his former comrade, ","R dengan mantan temannya,",YES,Entry1450 ensik cepat
 1450,0,4533,0x2F172,12,C1Jiang Qin,C1Jiang Qin,YES,Entry1450 ensik cepat
@@ -4518,7 +4518,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4837,0x31B94,13,C1Yuan Shang,C1Yuan Shang,YES,Entry1450 ensik cepat
 1450,0,4838,0x31BA1,56,"R, who had succeeded his father due to the plotting of ","R, berhasil ayahnya karena merencanakan",YES,Entry1450 ensik cepat
 1450,0,4839,0x31BD9,11,C1Shen Pei,C1Shen Pei,YES,Entry1450 ensik cepat
-1450,0,4840,0x31BE4,29,"R, united with his brothers ","R, bersatu",YES,Entry1450 ensik cepat
+1450,0,4840,0x31BE4,29,"R, united with his brothers ","R, bersatu dgn saudaranya",YES,Entry1450 ensik cepat
 1450,0,4841,0x31C01,11,C1Yuan Tan,C1Yuan Tan,YES,Entry1450 ensik cepat
 1450,0,4842,0x31C0C,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,4843,0x31C13,10,C1Yuan Xi,C1Yuan Xi,YES,Entry1450 ensik cepat
@@ -4925,7 +4925,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5244,0x353DA,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,5245,0x353E5,100,"R sparked his interest by stressing the importance of learning. Surprised at how he had developed, ","R memicu minatnya dengan menekankan pentingnya belajar. Terkejut bagaimana ia dikembangkan,",YES,Entry1450 ensik cepat
 1450,0,5246,0x35449,8,C1Lu Su,C1Lu Su,YES,Entry1450 ensik cepat
-1450,0,5247,0x35451,176,"R said he was ""no longer the A-Meng under Wu."" Lu Meng replied, ""When you meet someone you haven't met for three days, you should see him with a new eye."" From that point on, ","R bilang dia bukan lagi A-Meng di bawah Wu. Sejak saat itu,",YES,Entry1450 ensik cepat
+1450,0,5247,0x35451,176,"R said he was ""no longer the A-Meng under Wu."" Lu Meng replied, ""When you meet someone you haven't met for three days, you should see him with a new eye."" From that point on, ","R bilang dia bukan lagi A-Meng di bawah Wu. Lu Meng menjawab, ""Setelah tiga hari berpisah, orang harus dipandang dengan mata baru."" Sejak saat itu,",YES,Entry1450 ensik cepat
 1450,0,5248,0x35501,8,C1Lu Su,C1Lu Su,YES,Entry1450 ensik cepat
 1450,0,5249,0x35509,22,R started respecting ,R mulai menghormati,YES,Entry1450 ensik cepat
 1450,0,5250,0x3551F,10,C1Lu Meng,C1Lu Meng,YES,Entry1450 ensik cepat
@@ -5279,7 +5279,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5598,0x39C1E,7,Shanyu,Shanyu,YES,Entry1450 ensik cepat
 1450,0,5599,0x39C26,31,Title bore by the leader of a ,Judul bosan oleh pemimpin,YES,Entry1450 ensik cepat
 1450,0,5600,0x39C45,10,C1Xiongnu,C1Xiongnu,YES,Entry1450 ensik cepat
-1450,0,5601,0x39C4F,13,R clan. The ,Klan R. The,YES,Entry1450 ensik cepat
+1450,0,5601,0x39C4F,13,R clan. The ,Klan R.,YES,Entry1450 ensik cepat
 1450,0,5602,0x39C5C,10,C1Xiongnu,C1Xiongnu,YES,Entry1450 ensik cepat
 1450,0,5603,0x39C66,124,"R's power spread in the second century B.C., but they later split apart and went into decline. The Shan Yu of the Southern ","Kekuatan R menyebar pada abad kedua SM, tapi mereka lalu terpisah dan pergi ke menurun. Shan Yu dari Selatan.",YES,Entry1450 ensik cepat
 1450,0,5604,0x39CE2,10,C1Xiongnu,C1Xiongnu,YES,Entry1450 ensik cepat
@@ -5305,7 +5305,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5624,0x3A17F,13,C1Zhang Jiao,C1Zhang Jiao,YES,Entry1450 ensik cepat
 1450,0,5625,0x3A18C,155,"R, who had studied the ""Way of Peace"" by Nan Hua Lao Xian, is said to have cured sick peasants with magic, thereby rapidly gaining followers. Eventually, ","R, mempelajari ""Way of Peace"" oleh Nan Hua Lao Xian, dikatakan menyembuhkan petani sakit dengan sihir, sehingga cepat mendapatkan pengikut. Akhirnya,",YES,Entry1450 ensik cepat
 1450,0,5626,0x3A227,13,C1Zhang Jiao,C1Zhang Jiao,YES,Entry1450 ensik cepat
-1450,0,5627,0x3A234,27,R along with his brothers ,R bersama,YES,Entry1450 ensik cepat
+1450,0,5627,0x3A234,27,R along with his brothers ,R bersama saudaranya,YES,Entry1450 ensik cepat
 1450,0,5628,0x3A24F,12,C1Zhang Bao,C1Zhang Bao,YES,Entry1450 ensik cepat
 1450,0,5629,0x3A25D,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,5630,0x3A264,14,C1Zhang Liang,C1Zhang Liang,YES,Entry1450 ensik cepat
