@@ -48,7 +48,7 @@ SLUS,0,45,0x2B1DA8,15,Defeat - Slain,Kalah - Tewas,YES,Menu SLUS batch1
 SLUS,0,46,0x2B1DC0,25,Defeat - Commander Slain,Kalah - Panglima Tewas,YES,Menu SLUS batch1
 SLUS,0,47,0x2B1DE0,12,Menu Screen,Layar Menu,YES,Menu SLUS batch1
 SLUS,0,48,0x2B1DF0,17,Character Screen,Layar Karakter,YES,Menu SLUS batch1
-SLUS,0,49,0x2B1E08,12,File Select,Pilih File,YES,Menu SLUS batch1
+SLUS,0,49,0x2B1E08,12,File Select,Pilih,YES,Menu SLUS batch1
 SLUS,0,50,0x2B1E18,15,Outlook Screen,Layar Pandang,YES,Menu SLUS batch1
 SLUS,0,51,0x2B1E30,19,Information Screen,Layar Informasi,YES,Menu SLUS batch1
 SLUS,0,52,0x2B1E48,15,Results Screen,Layar Hasil,YES,Menu SLUS batch1
@@ -77,13 +77,13 @@ SLUS,0,74,0x2B7D17,60,R is now available to play in Free Mode and Challenge Mode
 SLUS,0,75,0x2B7D66,54,R has been unlocked in the Voice Gallery in the Camp.,R terbuka di Galeri Suara dalam Kemah.,YES,Menu SLUS batch1
 SLUS,0,76,0x2B7DA4,83,R Master is now available in the Difficulty Settings for Musou Mode and Free Mode.,R Tuan kini tersedia di Pengaturan Kesulitan Mode Musou dan Mode Bebas.,YES,Menu SLUS batch1
 SLUS,0,77,0x2B7E04,82,R Chaos is now available in the Difficulty Settings for Musou Mode and Free Mode.,R Kekacauan kini tersedia di Pengaturan Kesulitan Mode Musou dan Mode Bebas.,YES,Menu SLUS batch1
-SLUS,0,78,0x2B7E60,49,The file will be saved. Do you wish to continue?,File disimpan. Lanjut?,YES,Menu SLUS batch1
-SLUS,0,79,0x2B7EA0,53,There is no data in this file. Cancel the selection?,File kosong. Batalkan pilihan?,YES,Menu SLUS batch1
+SLUS,0,78,0x2B7E60,49,The file will be saved. Do you wish to continue?,Berkas disimpan. Lanjut?,YES,Menu SLUS batch1
+SLUS,0,79,0x2B7EA0,53,There is no data in this file. Cancel the selection?,Berkas kosong. Batalkan pilihan?,YES,Menu SLUS batch1
 SLUS,0,80,0x2B7EE0,93,Hold down the button and select the function you wish to assign it with the directional pad.,Tahan tombol lalu pilih fungsi dengan tombol arah.,YES,Menu SLUS batch1
 SLUS,0,81,0x2B7F40,21,There are no entries,Tidak ada catatan,YES,Menu SLUS batch1
-SLUS,0,82,0x2B7F60,75,This record will be posted to the online ranking. Do you wish to continue?,Rekor dipos ke peringkat online. Lanjut?,YES,Menu SLUS batch1
+SLUS,0,82,0x2B7F60,75,This record will be posted to the online ranking. Do you wish to continue?,Rekor dipos ke peringkat daring. Lanjut?,YES,Menu SLUS batch1
 SLUS,0,83,0x2B7FB0,51,Your record is being loaded. Please wait a moment.,Memuat rekormu. Tunggu sebentar.,YES,Menu SLUS batch1
-SLUS,0,84,0x2B7FF0,111,Your record has been posted successfully. It may take some time for your record to be updated in the rankings.,Rekor terpos. Peringkat bisa lama terbarui.,YES,Menu SLUS batch1
+SLUS,0,84,0x2B7FF0,111,Your record has been posted successfully. It may take some time for your record to be updated in the rankings.,Rekor terkirim. Peringkat bisa lama diperbarui.,YES,Menu SLUS batch1
 SLUS,0,85,0x2B8060,33,Your record could not be posted.,Rekor gagal terpos.,YES,Menu SLUS batch1
 SLUS,0,86,0x2B8090,83,You record was not updated because this record is lower than your previous record.,Rekor tak terbarui karena lebih rendah dari sebelumnya.,YES,Menu SLUS batch1
 SLUS,0,87,0x2B80F0,71,You have been signed out. You will be returned to the previous screen.,Kamu keluar. Kembali ke layar sebelumnya.,YES,Menu SLUS batch1
@@ -95,7 +95,7 @@ SLUS,0,92,0x2B81CB,34,Please choose a horse to release.,Pilih kuda untuk dilepas
 SLUS,0,93,0x2B81F0,29,Begin installing game data? ,Pasang data permainan?,YES,Menu SLUS batch1
 SLUS,0,94,0x2B820D,103, (During installation the HDD light will flash. Please do not turn the power off during installation.),(Saat pemasangan lampu HDD berkedip. Jangan matikan daya.),YES,Menu SLUS batch1
 SLUS,0,95,0x2B8280,30,Game data is being installed.,Menginstall data permainan.,YES,Menu SLUS batch1
-SLUS,0,96,0x2B82A0,39,Do you wish to abort the installation?,Batalkan install?,YES,Menu SLUS batch1
+SLUS,0,96,0x2B82A0,39,Do you wish to abort the installation?,Batalkan pemasangan?,YES,Menu SLUS batch1
 SLUS,0,97,0x2B82D0,22,Installation stopped.,Install berhenti.,YES,Menu SLUS batch1
 SLUS,0,98,0x2B82F0,22,Installation aborted.,Install dibatalkan.,YES,Menu SLUS batch1
 SLUS,0,99,0x2B8310,92,The game data has been successfully installed. Playing the game will require the game disk.,Data game berhasil terinstall. Main butuh cakram permainan.,YES,Menu SLUS batch1

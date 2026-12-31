@@ -146,7 +146,7 @@ SLUS,0,47,0x2BC031,11,PISelect  ,PIPilih,YES,
 SLUS,0,48,0x2B1DF0,17,Character Screen,Layar Karakter,YES,
 SLUS,0,48,0x2B3D10,18,Waiting in Ambush,Menunggu Sergap,YES,
 SLUS,0,48,0x2BC03C,11,PAOutfit  ,PAPakaia,YES,
-SLUS,0,49,0x2B1E08,12,File Select,Pilih File,YES,
+SLUS,0,49,0x2B1E08,12,File Select,Pilih,YES,koreksi-manual
 SLUS,0,49,0x2B3D28,9,Stand By,Siaga,YES,
 SLUS,0,49,0x2BC047,10,PQEnter  ,PQEnter,YES,
 SLUS,0,50,0x2B1E18,15,Outlook Screen,Layar Pandang,YES,
@@ -194,7 +194,7 @@ SLUS,0,63,0x2BC0F1,16,PMExplanation  ,PMPenjelasan,YES,
 SLUS,0,64,0x2B6390,23,Attack increased by 5.,Serangan +5,YES,koreksi-manual
 SLUS,0,64,0x2B7B00,65,The battle will be saved at this point. Do you wish to continue?,Perang disimpan di sini. Lanjut?,YES,
 SLUS,0,64,0x2BC101,7,PRBack,PRBack,YES,
-SLUS,0,65,0x2B63B0,24,Defense increased by 5.,Defense +5,YES,
+SLUS,0,65,0x2B63B0,24,Defense increased by 5.,Bela +5,YES,koreksi-manual
 SLUS,0,65,0x2B7B50,47,Leave the battle and return to the Title Menu?,Tinggalkan perang ke Menu Judul?,YES,
 SLUS,0,65,0x2BC111,23,PHSelect Force/Bases  ,PHPilih,YES,
 SLUS,0,66,0x2B63D0,54,"Max Health, Musou, Attack and Defense increased by 5.",Darah/Musou/Serang/Bela +5,YES,koreksi-manual
@@ -209,7 +209,7 @@ SLUS,0,68,0x2BC141,11,PISelect  ,PIPilih,YES,
 SLUS,0,69,0x2B6450,24,Attack increased by 20.,Serangan +20,YES,koreksi-manual
 SLUS,0,69,0x2B7C10,62,Quit the battle and return to the Character Selection screen?,Keluar ke layar Pilih Karakter?,YES,
 SLUS,0,69,0x2BC14C,10,PQEnter  ,PQEnter,YES,
-SLUS,0,70,0x2B6470,25,Defense increased by 20.,Defense +20,YES,
+SLUS,0,70,0x2B6470,25,Defense increased by 20.,Bela +20,YES,koreksi-manual
 SLUS,0,70,0x2B7C50,46,Quit the battle and return to the Title Menu?,Keluar ke Menu Judul?,YES,
 SLUS,0,70,0x2BC156,19,PRReturn to Battle,PRBalik ke Perang,YES,
 SLUS,0,71,0x2B6490,58,Attack doubled when near death and knocked down (30 sec).,Serangan 2x saat sekarat & roboh (30 dtk).,YES,koreksi-manual
@@ -218,7 +218,7 @@ SLUS,0,71,0x2BC171,15,PAPlay Again  ,PAMain Lagi,YES,
 SLUS,0,72,0x2B64D0,24,Musou increases faster.,Musou naik lebih cepat.,YES,
 SLUS,0,72,0x2B7CA5,21,R is now available. ,R kini tersedia.,YES,
 SLUS,0,72,0x2BC183,11,PRContinue,PRLanjut,YES,
-SLUS,0,73,0x2B64F0,59,Defense doubled when near death and knocked down (30 sec).,Defense 2x saat sekarat & roboh (30 dtk).,YES,
+SLUS,0,73,0x2B64F0,59,Defense doubled when near death and knocked down (30 sec).,Bela 2x saat sekarat & roboh (30 dtk).,YES,koreksi-manual
 SLUS,0,73,0x2B7CBF,72,"R is now available to play in Musou Mode, Free Mode and Challenge Mode.","R kini tersedia di Mode Musou, Mode Bebas, dan Mode Tantangan.",YES,koreksi-manual
 SLUS,0,73,0x2BC191,11,PGSelect  ,PGPilih,YES,
 SLUS,0,74,0x2B6530,34,Nullifies fire elemental attacks.,Kebal serangan api.,YES,
@@ -234,10 +234,10 @@ SLUS,0,77,0x2B65B0,36,Arrow damage taken reduced by half.,Kerusakan panah separu
 SLUS,0,77,0x2B7E04,82,R Chaos is now available in the Difficulty Settings for Musou Mode and Free Mode.,R Kekacauan kini tersedia di Pengaturan Kesulitan Mode Musou dan Mode Bebas.,YES,koreksi-manual
 SLUS,0,77,0x2BC1C1,11,PGSelect  ,PGPilih,YES,
 SLUS,0,78,0x2B65E0,26,Swimming speed increased.,Kecepatan renang naik.,YES,
-SLUS,0,78,0x2B7E60,49,The file will be saved. Do you wish to continue?,File disimpan. Lanjut?,YES,
+SLUS,0,78,0x2B7E60,49,The file will be saved. Do you wish to continue?,Berkas disimpan. Lanjut?,YES,koreksi-manual
 SLUS,0,78,0x2BC1CC,9,POZoom  ,POZoom,YES,
 SLUS,0,79,0x2B6600,52,Movement speed temporarily increased while running.,Kecepatan lari naik sementara.,YES,
-SLUS,0,79,0x2B7EA0,53,There is no data in this file. Cancel the selection?,File kosong. Batalkan pilihan?,YES,
+SLUS,0,79,0x2B7EA0,53,There is no data in this file. Cancel the selection?,Berkas kosong. Batalkan pilihan?,YES,koreksi-manual
 SLUS,0,79,0x2BC1D5,17,PMOfficer Data  ,PMData Perwira,YES,
 SLUS,0,80,0x2B6640,68,Movement speed increases when near death and knocked down (30 sec).,Kecepatan naik saat sekarat & roboh (30 dtk).,YES,
 SLUS,0,80,0x2B7EE0,93,Hold down the button and select the function you wish to assign it with the directional pad.,Tahan tombol lalu pilih fungsi dengan tombol arah.,YES,
@@ -245,14 +245,14 @@ SLUS,0,80,0x2BC1E6,9,PAUndo  ,PABata,YES,
 SLUS,0,81,0x2B6690,35,Improves effect of recovery items.,Efek item pulih lebih baik.,YES,
 SLUS,0,81,0x2B7F40,21,There are no entries,Tidak ada catatan,YES,
 SLUS,0,81,0x2BC1EF,8,PQLearn,PQLearn,YES,
-SLUS,0,82,0x2B66C0,43,Lengthens the duration of temporary items.,Item sementara lebih lama.,YES,
-SLUS,0,82,0x2B7F60,75,This record will be posted to the online ranking. Do you wish to continue?,Rekor dipos ke peringkat online. Lanjut?,YES,
+SLUS,0,82,0x2B66C0,43,Lengthens the duration of temporary items.,Item sementara bertahan lebih lama.,YES,koreksi-manual
+SLUS,0,82,0x2B7F60,75,This record will be posted to the online ranking. Do you wish to continue?,Rekor dipos ke peringkat daring. Lanjut?,YES,koreksi-manual
 SLUS,0,82,0x2BC201,11,PGSelect  ,PGPilih,YES,
-SLUS,0,83,0x2B66F0,95,Increases the chance of success for raids and lengthens the duration of the enemy's confusion.,Peluang raid naik & bingung musuh lebih lama.,YES,
+SLUS,0,83,0x2B66F0,95,Increases the chance of success for raids and lengthens the duration of the enemy's confusion.,Peluang serangan naik & musuh bingung lebih lama.,YES,koreksi-manual
 SLUS,0,83,0x2B7FB0,51,Your record is being loaded. Please wait a moment.,Memuat rekormu. Tunggu sebentar.,YES,
 SLUS,0,83,0x2BC20C,9,POZoom  ,POZoom,YES,
 SLUS,0,84,0x2B6750,75,Makes it easier to encourage your allies and increases its effect on them.,Semangat sekutu lebih mudah & efeknya naik.,YES,
-SLUS,0,84,0x2B7FF0,111,Your record has been posted successfully. It may take some time for your record to be updated in the rankings.,Rekor terpos. Peringkat bisa lama terbarui.,YES,
+SLUS,0,84,0x2B7FF0,111,Your record has been posted successfully. It may take some time for your record to be updated in the rankings.,Rekor terkirim. Peringkat bisa lama diperbarui.,YES,koreksi-manual
 SLUS,0,84,0x2BC215,17,PMOfficer Data  ,PMData Perwira,YES,
 SLUS,0,85,0x2B67A0,54,Allows you to temporarily befriend tigers and wolves.,Bisa jinakkan harimau & serigala sementara.,YES,
 SLUS,0,85,0x2B8060,33,Your record could not be posted.,Rekor gagal terpos.,YES,
@@ -288,7 +288,7 @@ SLUS,0,95,0x2B69B0,79,Inflicts heavy damage on weak enemies by touching them whi
 SLUS,0,95,0x2B8280,30,Game data is being installed.,Menginstall data permainan.,YES,koreksi-manual
 SLUS,0,95,0x2BC2BC,16,PMExplanation  ,PMPenjelasan,YES,
 SLUS,0,96,0x2B6A00,62,Defeats weak enemies by touching them while using True Speed.,Kalahkan musuh lemah dengan sentuhan Kecepatan Sejati.,YES,koreksi-manual
-SLUS,0,96,0x2B82A0,39,Do you wish to abort the installation?,Batalkan install?,YES,
+SLUS,0,96,0x2B82A0,39,Do you wish to abort the installation?,Batalkan pemasangan?,YES,koreksi-manual
 SLUS,0,96,0x2BC2CC,9,PAUndo  ,PABata,YES,
 SLUS,0,97,0x2B6A40,109,Using True Speed gives your allies the ability to dash and the resulting K.O.s are added to your K.O. count.,"Kecepatan Sejati beri sekutu dash, K.O. Masuk hitunganmu.",YES,koreksi-manual
 SLUS,0,97,0x2B82D0,22,Installation stopped.,Install berhenti.,YES,

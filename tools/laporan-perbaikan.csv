@@ -88,7 +88,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,27,0x2869,55,54,54,muat-slot,ya,terjemahan-ulang-model,Do you really think you can elude me in battle?!@00027,Kau pikir bisa menghindariku dalam pertempuran?!@00027
 10,3,28,0x28A0,61,60,57,muat-slot,ya,terjemahan-ulang-model,Charge! Lay waste to any enemy that lies in your path!@00028,Serang! Buang semua sisa musuh yang ada di jalanmu!@00028
 10,3,29,0x28DD,64,63,61,muat-slot,ya,terjemahan-ulang-model,"Stand down, you fool! You cannot do anything on your own!@00029","Mundur, bodoh! Kau tak bisa melakukan apapun sendirian!@00029"
-10,3,30,0x291D,27,26,13,muat-slot,ya,koreksi-manual,Can anyone stop me?!@00030,Adakah!@00030
+10,3,30,0x291D,27,26,23,muat-slot,ya,koreksi-manual,Can anyone stop me?!@00030,Siapa tahan aku?!@00030
 10,3,31,0x2938,30,29,28,muat-slot,tidak,koreksi-manual,This place is ours now!@00031,Tempat ini milik kita!@00031
 10,3,32,0x2956,65,64,54,muat-slot,ya,koreksi-manual,I knew our chance would come if we just kept our chins up!@00032,Aku tahu kesempatan kita akan datang kita tetap!@00032
 10,3,33,0x2997,54,53,50,muat-slot,ya,terjemahan-ulang-model,Maybe we've bitten off more than we can chew...@00033,Kita menggigit dari yang kita bisa kunyah...@00033
@@ -2959,7 +2959,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,5,2898,0x34D83,43,42,32,muat-slot,ya,terjemahan-ulang-model,Me... commander... Me... beat you...@02898,Aku... Komandan... Aku... @02898
 10,5,2899,0x34DAE,41,40,34,muat-slot,ya,terjemahan-ulang-model,Me... defeated... Me... retreat...@02899,Aku... Dikalahkan... Aku... @02899
 10,5,2900,0x34DD7,24,23,13,muat-slot,ya,terjemahan-ulang-model,Me... die here...@02900,Aku... @02900
-10,5,2901,0x34E12,32,31,17,muat-slot,ya,koreksi-manual,Face me! I challenge you!@02901,Hadapi aku!@02901
+10,5,2901,0x34E12,32,31,30,muat-slot,ya,koreksi-manual,Face me! I challenge you!@02901,Hadapi! Aku menantangmu!@02901
 10,5,2902,0x34E32,49,48,39,muat-slot,ya,koreksi-manual,You come alone? Are you making fun of us?!@02902,Sendiri? Kau mempermainkan kami?!@02902
 10,5,2903,0x34E63,52,51,43,muat-slot,ya,koreksi-manual,I shall not spare you even if you are to beg!@02903,Aku tak akan mengampunimu bahkan kau!@02903
 10,5,2904,0x34E97,57,56,46,muat-slot,ya,koreksi-manual,Halt! I will stop you if it's the last thing I do!@02904,Berhenti! Kuhadang walau itu terakhirku!@02904
@@ -3043,7 +3043,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,5,2982,0x3617B,52,51,45,muat-slot,ya,koreksi-manual,It cannot be helped! I shall stop you myself!@02982,Tak bisa dihindari! Kuhentikan sendiri!@02982
 10,5,2983,0x361AF,42,41,41,muat-slot,tidak,terjemahan-ulang-model,Stronger than me! How can this be?!@02983,Lebih kuat dariku! Bagaimana bisa?!@02983
 10,5,2984,0x361D9,37,36,29,muat-slot,ya,terjemahan-ulang-model,To be beaten by such as you...@02984,Buat dikalahkan kau... @02984
-10,5,2985,0x36221,31,30,17,muat-slot,ya,terjemahan-ulang-model,Fight me now! For glory!@02985,Lawan aku! @02985
+10,5,2985,0x36221,31,30,30,muat-slot,ya,koreksi-manual,Fight me now! For glory!@02985,Lawan aku! Demi kejayaan@02985
 10,5,2986,0x36240,62,61,48,muat-slot,ya,koreksi-manual,You think to win alone?! Learn how wrong you truly are!@02986,Kau kira bisa sendiri?! Pelajari salahnya!@02986
 10,5,2987,0x3627E,68,67,59,muat-slot,ya,koreksi-manual,"I must defeat you! My duty demands it. Now, come and face me!@02987",Aku harus kalahkan kau! Tugasku menuntut. Hadapi aku!@02987
 10,5,2988,0x362C2,43,42,39,muat-slot,ya,terjemahan-ulang-model,You cannot escape me now. Now fight!@02988,Kau tak bisa kabur dariku. Lawan!@02988
@@ -3840,7 +3840,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,766,0x11ADE,71,70,43,muat-slot,tidak,,Hahaha... You would have been in the way and you might've gotten hurt!,Hahaha... Kau menghalangi dan bisa terluka!
 35,4,767,0x11B25,66,65,45,muat-slot,tidak,,"Besides, there's nothing special about hunting down a wild beast.",Lagi pula tak istimewa berburu binatang buas.
 35,4,768,0x11B67,57,55,37,muat-slot,tidak,,It was something I should have done at the Hu Lao Gate. ,Harusnya kulakukan di Gerbang Hu Lao.
-35,4,769,0x11BA0,100,99,45,muat-slot,tidak,,"Hmm... You know, I really think that the time has come when you should be calling yourself Emperor.",Hmm... Kurasa waktunya kau sebut diri Kaisar.
+35,4,769,0x11BA0,100,99,56,muat-slot,ya,koreksi-manual,"Hmm... You know, I really think that the time has come when you should be calling yourself Emperor.",Hmm... Kurasa sudah waktunya kau menyebut dirimu Kaisar.
 35,4,770,0x11C04,59,58,50,muat-slot,ya,koreksi-manual,Cause after all! You're brave as can be and really strong!,Lagi pula! Kau paling berani dan benar-benar kuat!
 35,4,771,0x11C3F,67,66,48,muat-slot,tidak,,"Shang Xiang, there are more kinds of strength than of that in war.","Shang Xiang, kekuatan lebih dari sekadar perang."
 35,4,772,0x11C82,28,26,24,muat-slot,tidak,,"See, I feel quite content. ","Kulihat, aku cukup puas."
@@ -3981,7 +3981,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,907,0x1435D,36,35,26,muat-slot,tidak,,"Hm? Is something wrong, Master Liu?","Hm? Ada masalah, Tuan Liu?"
 35,4,908,0x14381,68,66,52,muat-slot,tidak,,"This victory... We're only treating the symptoms, not the illness. ","Kemenangan ini... Cuma obati gejala, bukan penyakit."
 35,4,909,0x143C5,92,91,62,muat-slot,tidak,,We are fighting our war against misguided peasants. That will not cure this world of chaos.,Kita lawan petani tersesat. Itu tak sembuhkan dunia kacau ini.
-35,4,910,0x14421,85,84,39,muat-slot,tidak,,"Tell me then, what is your solution? What would your duty lead you to fight against?",Jadi solusimu? Tugasmu suruh lawan apa?
+35,4,910,0x14421,85,84,57,muat-slot,ya,koreksi-manual,"Tell me then, what is your solution? What would your duty lead you to fight against?","Coba katakan, apa solusimu? Tugasmu menyuruhmu lawan apa?"
 35,4,911,0x14476,99,98,65,muat-slot,tidak,,I'd begin at its very core. It is corruption that ruins the land; a blight that harms the people!!,"Mulai dari intinya. Korupsi rusak negeri, hama bahayakan rakyat!!"
 35,4,912,0x144D9,116,115,68,muat-slot,tidak,,"I see. It would please me greatly, if I were allowed to help you in this endeavor... A sword of your noble purpose.",Kupaham. Senang bila boleh bantu usaha ini... Pedang tujuan muliamu.
 35,4,913,0x1454D,64,63,42,muat-slot,tidak,,Ooh! To have even one man such as yourself is worth a thousand!,Ooh! Satu orang sepertimu bernilai seribu!
@@ -4253,7 +4253,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1179,0x1905E,96,95,75,muat-slot,tidak,,I must grow in strength to fulfill my dream of peace. That is how to save the world from chaos!,Harus tumbuh kuat wujudkan mimpi damai. Begitu selamatkan dunia dari kacau!
 35,4,1180,0x190BE,64,63,37,muat-slot,tidak,,"Tell me, are you acquainted with a man by the name of Yuan Shu?","Katakan, kenal pria bernama Yuan Shu?"
 35,4,1181,0x190FE,113,112,82,muat-slot,tidak,,"Yes, by name. Though I never actually met him. At the battle against Dong Zhuo, I think I saw him at a distance.","Ya, nama saja. Tak pernah jumpa. Di perang lawan Dong Zhuo kurasa lihat dari jauh."
-35,4,1182,0x1916F,88,87,42,muat-slot,tidak,,"Truly. Some rumors have come to my ears, saying he has possession of the Imperial Seal.",Benar. Ada rumor dia pegang Imperial Seal.
+35,4,1182,0x1916F,88,87,41,muat-slot,ya,koreksi-manual,"Truly. Some rumors have come to my ears, saying he has possession of the Imperial Seal.",Benar. Ada rumor dia pegang Segel Kaisar.
 35,4,1183,0x191C7,62,60,42,muat-slot,tidak,,I hope that he has no plans to do anything disloyal with it. ,Kuharap tak ada rencana khianat dengannya.
 35,4,1184,0x19205,81,80,58,muat-slot,tidak,,"Master Cao Cao, could you lend, for a short time - a few of your horsemen to me?","Tuan Cao Cao, pinjamkan sebentar beberapa kavaleri padaku?"
 35,4,1185,0x19256,80,79,60,muat-slot,tidak,,"So, you require horsemen, eh? I would not refuse you, not when you need my aid.","Butuh kavaleri, ya? Takkan kutolak saat kau butuh bantuanku."
@@ -4739,7 +4739,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1665,0x1FBA5,30,29,25,muat-slot,ya,,Jeez... what an annoying guy.,Uh... Nyebelin orang ini.
 35,4,1666,0x1FBC3,41,40,28,muat-slot,tidak,,"What are you doing? Let's go, Ling Tong!","Ngapain kau? Ayo, Ling Tong!"
 35,4,1667,0x1FBEC,26,25,24,muat-slot,tidak,,I said to leave me alone!,Kubilang tinggalkan aku!
-35,4,1668,0x1FC06,54,53,24,muat-slot,tidak,,"Are you, still angry about what happened to your dad?",Masih marah soal ayahmu?
+35,4,1668,0x1FC06,54,53,28,muat-slot,ya,koreksi-manual,"Are you, still angry about what happened to your dad?",Kau masih marah soal ayahmu?
 35,4,1669,0x1FC3C,39,38,33,muat-slot,tidak,,"You killed him, why don't you tell me?","Kau bunuh dia, kenapa tak bilang?"
 35,4,1670,0x1FC63,41,40,36,muat-slot,tidak,,"Hey, are the two of you still bickering?","Hei, masih bertengkar kalian berdua?"
 35,4,1671,0x1FC8C,44,43,35,muat-slot,tidak,,"We'll still win the battle, so don't worry.","Kita tetap menang, jangan khawatir."
@@ -5908,7 +5908,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,363,0x414E,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
 1450,0,364,0x4158,49,47,42,muat-slot,tidak,,"R called off the pursuit in the end, commending ","R akhirnya menghentikan pengejaran, memuji"
 1450,0,365,0x4189,10,9,9,muat-slot,tidak,,C1Guan Yu,C1Guan Yu
-1450,0,366,0x4193,19,18,7,muat-slot,ya,koreksi-manual,R for his loyalty.,R atas.
+1450,0,366,0x4193,19,18,16,muat-slot,ya,koreksi-manual,R for his loyalty.,R atas setianya.
 1450,0,367,0x41FE,18,17,14,muat-slot,ya,koreksi-manual,Battle of Guan Du,Perang Guan Du
 1450,0,368,0x4210,38,36,35,muat-slot,tidak,,"Despite suffering two major defeats, ","Meskipun alami dua kekalahan besar,"
 1450,0,369,0x4236,12,11,11,muat-slot,tidak,,C1Yuan Shao,C1Yuan Shao
@@ -12338,7 +12338,7 @@ SLUS,0,47,0x2BC031,11,8,7,muat-slot,tidak,,PISelect  ,PIPilih
 SLUS,0,48,0x2B1DF0,17,16,14,muat-slot,tidak,,Character Screen,Layar Karakter
 SLUS,0,48,0x2B3D10,18,17,15,muat-slot,tidak,,Waiting in Ambush,Menunggu Sergap
 SLUS,0,48,0x2BC03C,11,8,8,muat-slot,ya,,PAOutfit  ,PAPakaia
-SLUS,0,49,0x2B1E08,12,11,10,muat-slot,tidak,,File Select,Pilih File
+SLUS,0,49,0x2B1E08,12,11,5,muat-slot,ya,koreksi-manual,File Select,Pilih
 SLUS,0,49,0x2B3D28,9,8,5,muat-slot,tidak,,Stand By,Siaga
 SLUS,0,49,0x2BC047,10,7,7,muat-slot,tidak,,PQEnter  ,PQEnter
 SLUS,0,50,0x2B1E18,15,14,13,muat-slot,tidak,,Outlook Screen,Layar Pandang
@@ -12386,7 +12386,7 @@ SLUS,0,63,0x2BC0F1,16,13,12,muat-slot,tidak,,PMExplanation  ,PMPenjelasan
 SLUS,0,64,0x2B6390,23,22,11,muat-slot,ya,koreksi-manual,Attack increased by 5.,Serangan +5
 SLUS,0,64,0x2B7B00,65,64,32,muat-slot,tidak,,The battle will be saved at this point. Do you wish to continue?,Perang disimpan di sini. Lanjut?
 SLUS,0,64,0x2BC101,7,6,6,muat-slot,tidak,,PRBack,PRBack
-SLUS,0,65,0x2B63B0,24,23,10,muat-slot,tidak,,Defense increased by 5.,Defense +5
+SLUS,0,65,0x2B63B0,24,23,7,muat-slot,ya,koreksi-manual,Defense increased by 5.,Bela +5
 SLUS,0,65,0x2B7B50,47,46,32,muat-slot,tidak,,Leave the battle and return to the Title Menu?,Tinggalkan perang ke Menu Judul?
 SLUS,0,65,0x2BC111,23,20,7,muat-slot,ya,,PHSelect Force/Bases  ,PHPilih
 SLUS,0,66,0x2B63D0,54,53,26,muat-slot,ya,koreksi-manual,"Max Health, Musou, Attack and Defense increased by 5.",Darah/Musou/Serang/Bela +5
@@ -12401,7 +12401,7 @@ SLUS,0,68,0x2BC141,11,8,7,muat-slot,tidak,,PISelect  ,PIPilih
 SLUS,0,69,0x2B6450,24,23,12,muat-slot,ya,koreksi-manual,Attack increased by 20.,Serangan +20
 SLUS,0,69,0x2B7C10,62,61,31,muat-slot,tidak,,Quit the battle and return to the Character Selection screen?,Keluar ke layar Pilih Karakter?
 SLUS,0,69,0x2BC14C,10,7,7,muat-slot,tidak,,PQEnter  ,PQEnter
-SLUS,0,70,0x2B6470,25,24,11,muat-slot,tidak,,Defense increased by 20.,Defense +20
+SLUS,0,70,0x2B6470,25,24,8,muat-slot,ya,koreksi-manual,Defense increased by 20.,Bela +20
 SLUS,0,70,0x2B7C50,46,45,21,muat-slot,tidak,,Quit the battle and return to the Title Menu?,Keluar ke Menu Judul?
 SLUS,0,70,0x2BC156,19,18,17,muat-slot,tidak,,PRReturn to Battle,PRBalik ke Perang
 SLUS,0,71,0x2B6490,58,57,42,muat-slot,ya,koreksi-manual,Attack doubled when near death and knocked down (30 sec).,Serangan 2x saat sekarat & roboh (30 dtk).
@@ -12410,7 +12410,7 @@ SLUS,0,71,0x2BC171,15,12,11,muat-slot,tidak,,PAPlay Again  ,PAMain Lagi
 SLUS,0,72,0x2B64D0,24,23,23,muat-slot,tidak,,Musou increases faster.,Musou naik lebih cepat.
 SLUS,0,72,0x2B7CA5,21,19,16,muat-slot,tidak,,R is now available. ,R kini tersedia.
 SLUS,0,72,0x2BC183,11,10,8,muat-slot,tidak,,PRContinue,PRLanjut
-SLUS,0,73,0x2B64F0,59,58,41,muat-slot,tidak,,Defense doubled when near death and knocked down (30 sec).,Defense 2x saat sekarat & roboh (30 dtk).
+SLUS,0,73,0x2B64F0,59,58,38,muat-slot,ya,koreksi-manual,Defense doubled when near death and knocked down (30 sec).,Bela 2x saat sekarat & roboh (30 dtk).
 SLUS,0,73,0x2B7CBF,72,71,62,muat-slot,ya,koreksi-manual,"R is now available to play in Musou Mode, Free Mode and Challenge Mode.","R kini tersedia di Mode Musou, Mode Bebas, dan Mode Tantangan."
 SLUS,0,73,0x2BC191,11,8,7,muat-slot,tidak,,PGSelect  ,PGPilih
 SLUS,0,74,0x2B6530,34,33,19,muat-slot,tidak,,Nullifies fire elemental attacks.,Kebal serangan api.
@@ -12426,10 +12426,10 @@ SLUS,0,77,0x2B65B0,36,35,24,muat-slot,ya,koreksi-manual,Arrow damage taken reduc
 SLUS,0,77,0x2B7E04,82,81,76,muat-slot,ya,koreksi-manual,R Chaos is now available in the Difficulty Settings for Musou Mode and Free Mode.,R Kekacauan kini tersedia di Pengaturan Kesulitan Mode Musou dan Mode Bebas.
 SLUS,0,77,0x2BC1C1,11,8,7,muat-slot,tidak,,PGSelect  ,PGPilih
 SLUS,0,78,0x2B65E0,26,25,22,muat-slot,tidak,,Swimming speed increased.,Kecepatan renang naik.
-SLUS,0,78,0x2B7E60,49,48,22,muat-slot,tidak,,The file will be saved. Do you wish to continue?,File disimpan. Lanjut?
+SLUS,0,78,0x2B7E60,49,48,24,muat-slot,ya,koreksi-manual,The file will be saved. Do you wish to continue?,Berkas disimpan. Lanjut?
 SLUS,0,78,0x2BC1CC,9,6,6,muat-slot,tidak,,POZoom  ,POZoom
 SLUS,0,79,0x2B6600,52,51,30,muat-slot,tidak,,Movement speed temporarily increased while running.,Kecepatan lari naik sementara.
-SLUS,0,79,0x2B7EA0,53,52,30,muat-slot,tidak,,There is no data in this file. Cancel the selection?,File kosong. Batalkan pilihan?
+SLUS,0,79,0x2B7EA0,53,52,32,muat-slot,ya,koreksi-manual,There is no data in this file. Cancel the selection?,Berkas kosong. Batalkan pilihan?
 SLUS,0,79,0x2BC1D5,17,14,14,muat-slot,tidak,,PMOfficer Data  ,PMData Perwira
 SLUS,0,80,0x2B6640,68,67,45,muat-slot,tidak,,Movement speed increases when near death and knocked down (30 sec).,Kecepatan naik saat sekarat & roboh (30 dtk).
 SLUS,0,80,0x2B7EE0,93,92,50,muat-slot,tidak,,Hold down the button and select the function you wish to assign it with the directional pad.,Tahan tombol lalu pilih fungsi dengan tombol arah.
@@ -12437,14 +12437,14 @@ SLUS,0,80,0x2BC1E6,9,6,6,muat-slot,ya,,PAUndo  ,PABata
 SLUS,0,81,0x2B6690,35,34,27,muat-slot,tidak,,Improves effect of recovery items.,Efek item pulih lebih baik.
 SLUS,0,81,0x2B7F40,21,20,17,muat-slot,tidak,,There are no entries,Tidak ada catatan
 SLUS,0,81,0x2BC1EF,8,7,7,muat-slot,tidak,,PQLearn,PQLearn
-SLUS,0,82,0x2B66C0,43,42,26,muat-slot,tidak,,Lengthens the duration of temporary items.,Item sementara lebih lama.
-SLUS,0,82,0x2B7F60,75,74,40,muat-slot,tidak,,This record will be posted to the online ranking. Do you wish to continue?,Rekor dipos ke peringkat online. Lanjut?
+SLUS,0,82,0x2B66C0,43,42,35,muat-slot,ya,koreksi-manual,Lengthens the duration of temporary items.,Item sementara bertahan lebih lama.
+SLUS,0,82,0x2B7F60,75,74,40,muat-slot,ya,koreksi-manual,This record will be posted to the online ranking. Do you wish to continue?,Rekor dipos ke peringkat daring. Lanjut?
 SLUS,0,82,0x2BC201,11,8,7,muat-slot,tidak,,PGSelect  ,PGPilih
-SLUS,0,83,0x2B66F0,95,94,45,muat-slot,tidak,,Increases the chance of success for raids and lengthens the duration of the enemy's confusion.,Peluang raid naik & bingung musuh lebih lama.
+SLUS,0,83,0x2B66F0,95,94,49,muat-slot,ya,koreksi-manual,Increases the chance of success for raids and lengthens the duration of the enemy's confusion.,Peluang serangan naik & musuh bingung lebih lama.
 SLUS,0,83,0x2B7FB0,51,50,32,muat-slot,tidak,,Your record is being loaded. Please wait a moment.,Memuat rekormu. Tunggu sebentar.
 SLUS,0,83,0x2BC20C,9,6,6,muat-slot,tidak,,POZoom  ,POZoom
 SLUS,0,84,0x2B6750,75,74,43,muat-slot,tidak,,Makes it easier to encourage your allies and increases its effect on them.,Semangat sekutu lebih mudah & efeknya naik.
-SLUS,0,84,0x2B7FF0,111,110,43,muat-slot,tidak,,Your record has been posted successfully. It may take some time for your record to be updated in the rankings.,Rekor terpos. Peringkat bisa lama terbarui.
+SLUS,0,84,0x2B7FF0,111,110,47,muat-slot,ya,koreksi-manual,Your record has been posted successfully. It may take some time for your record to be updated in the rankings.,Rekor terkirim. Peringkat bisa lama diperbarui.
 SLUS,0,84,0x2BC215,17,14,14,muat-slot,tidak,,PMOfficer Data  ,PMData Perwira
 SLUS,0,85,0x2B67A0,54,53,43,muat-slot,tidak,,Allows you to temporarily befriend tigers and wolves.,Bisa jinakkan harimau & serigala sementara.
 SLUS,0,85,0x2B8060,33,32,19,muat-slot,tidak,,Your record could not be posted.,Rekor gagal terpos.
@@ -12480,7 +12480,7 @@ SLUS,0,95,0x2B69B0,79,78,61,muat-slot,ya,koreksi-manual,Inflicts heavy damage on
 SLUS,0,95,0x2B8280,30,29,27,muat-slot,ya,koreksi-manual,Game data is being installed.,Menginstall data permainan.
 SLUS,0,95,0x2BC2BC,16,13,12,muat-slot,tidak,,PMExplanation  ,PMPenjelasan
 SLUS,0,96,0x2B6A00,62,61,54,muat-slot,ya,koreksi-manual,Defeats weak enemies by touching them while using True Speed.,Kalahkan musuh lemah dengan sentuhan Kecepatan Sejati.
-SLUS,0,96,0x2B82A0,39,38,17,muat-slot,tidak,,Do you wish to abort the installation?,Batalkan install?
+SLUS,0,96,0x2B82A0,39,38,20,muat-slot,ya,koreksi-manual,Do you wish to abort the installation?,Batalkan pemasangan?
 SLUS,0,96,0x2BC2CC,9,6,6,muat-slot,ya,,PAUndo  ,PABata
 SLUS,0,97,0x2B6A40,109,108,57,muat-slot,ya,koreksi-manual,Using True Speed gives your allies the ability to dash and the resulting K.O.s are added to your K.O. count.,"Kecepatan Sejati beri sekutu dash, K.O. Masuk hitunganmu."
 SLUS,0,97,0x2B82D0,22,21,17,muat-slot,tidak,,Installation stopped.,Install berhenti.

@@ -87,7 +87,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2898,0x34D83,43,Me... commander... Me... beat you...@02898,Aku... Komandan... Aku... @02898,YES,Entry10 s5 batch C idx2813-3012
 10,5,2899,0x34DAE,41,Me... defeated... Me... retreat...@02899,Aku... Dikalahkan... Aku... @02899,YES,Entry10 s5 batch C idx2813-3012
 10,5,2900,0x34DD7,24,Me... die here...@02900,Aku... @02900,YES,Entry10 s5 batch C idx2813-3012
-10,5,2901,0x34E12,32,Face me! I challenge you!@02901,Hadapi aku!@02901,YES,Entry10 s5 batch C idx2813-3012
+10,5,2901,0x34E12,32,Face me! I challenge you!@02901,Hadapi! Aku menantangmu!@02901,YES,Entry10 s5 batch C idx2813-3012
 10,5,2902,0x34E32,49,You come alone? Are you making fun of us?!@02902,Sendiri? Kau mempermainkan kami?!@02902,YES,Entry10 s5 batch C idx2813-3012
 10,5,2903,0x34E63,52,I shall not spare you even if you are to beg!@02903,Aku tak akan mengampunimu bahkan kau!@02903,YES,Entry10 s5 batch C idx2813-3012
 10,5,2904,0x34E97,57,Halt! I will stop you if it's the last thing I do!@02904,Berhenti! Kuhadang walau itu terakhirku!@02904,YES,Entry10 s5 batch C idx2813-3012
@@ -171,7 +171,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2982,0x3617B,52,It cannot be helped! I shall stop you myself!@02982,Tak bisa dihindari! Kuhentikan sendiri!@02982,YES,Entry10 s5 batch C idx2813-3012
 10,5,2983,0x361AF,42,Stronger than me! How can this be?!@02983,Lebih kuat dariku! Bagaimana bisa?!@02983,YES,Entry10 s5 batch C idx2813-3012
 10,5,2984,0x361D9,37,To be beaten by such as you...@02984,Buat dikalahkan kau... @02984,YES,Entry10 s5 batch C idx2813-3012
-10,5,2985,0x36221,31,Fight me now! For glory!@02985,Lawan aku! @02985,YES,Entry10 s5 batch C idx2813-3012
+10,5,2985,0x36221,31,Fight me now! For glory!@02985,Lawan aku! Demi kejayaan@02985,YES,Entry10 s5 batch C idx2813-3012
 10,5,2986,0x36240,62,You think to win alone?! Learn how wrong you truly are!@02986,Kau kira bisa sendiri?! Pelajari salahnya!@02986,YES,Entry10 s5 batch C idx2813-3012
 10,5,2987,0x3627E,68,"I must defeat you! My duty demands it. Now, come and face me!@02987",Aku harus kalahkan kau! Tugasku menuntut. Hadapi aku!@02987,YES,Entry10 s5 batch C idx2813-3012
 10,5,2988,0x362C2,43,You cannot escape me now. Now fight!@02988,Kau tak bisa kabur dariku. Lawan!@02988,YES,Entry10 s5 batch C idx2813-3012

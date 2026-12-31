@@ -377,3 +377,33 @@ Ditemukan lewat pemindaian baris pendek tanpa spasi yang isinya berbeda dari asl
 Total 64 baris diperbaiki. Catatan keterbatasan: beberapa baris ensiklopedia
 (`1450`) memang hanya punya slot 2-6 karakter (`R,`, `R sent`, `R, but`) sehingga
 kata kerja tidak bisa dimuat; baris itu dibiarkan sependek slot, bukan bug baru.
+
+## Lapis kesepuluh: istilah Inggris di menu & kalimat yang dipadatkan berlebihan
+
+Pemindaian 1: istilah Inggris yang masih tampil (Defense, raid, install, file,
+online, item, rank, stage, dst.). Pemindaian 2: baris yang berupa kalimat utuh
+tetapi terjemahannya < 55% panjang aslinya (indikasi makna hilang).
+
+| Entry | Sebelum | Sesudah |
+|---|---|---|
+| `SLUS#65` | `Defense +5` | `Bela +5` (juga `#70` +20, `#73` → `Bela 2x saat sekarat & roboh (30 dtk).`) |
+| `SLUS#96` | `Batalkan install?` | `Batalkan pemasangan?` |
+| `SLUS#83` | `Peluang raid naik & bingung musuh lebih lama.` | `Peluang serangan naik & musuh bingung lebih lama.` |
+| `SLUS#84` | `Rekor terpos. Peringkat bisa lama terbarui.` | `Rekor terkirim. Peringkat bisa lama diperbarui.` |
+| `SLUS#82` | `Rekor dipos ke peringkat online. Lanjut?` | `Rekor dipos ke peringkat daring. Lanjut?` |
+| `SLUS#49/#78/#79` | `Pilih File`, `File disimpan. Lanjut?`, `File kosong. ...` | `Pilih Berkas`, `Berkas disimpan. Lanjut?`, `Berkas kosong. ...` |
+| `10#30` | `Adakah!` | `Siapa tahan aku?!` |
+| `10#2901` | `Hadapi aku!` | `Hadapi! Aku menantangmu!` |
+| `10#2985` | `Lawan aku!` | `Lawan aku! Demi kejayaan` |
+| `35#769` | `Hmm... Kurasa waktunya kau sebut diri Kaisar.` | `Hmm... Kurasa sudah waktunya kau menyebut dirimu Kaisar.` |
+| `35#910` | `Jadi solusimu? Tugasmu suruh lawan apa?` | `Coba katakan, apa solusimu? Tugasmu menyuruhmu lawan apa?` |
+| `35#1182` | `... dia pegang Imperial Seal.` | `... dia pegang Segel Kaisar.` |
+| `1450#366` | `R atas.` | `R atas setianya.` |
+| `SLUS#82` | `Item sementara lebih lama.` | `Item sementara bertahan lebih lama.` |
+
+Sisa istilah yang dibiarkan: `Menu` (4) dan `Item` (1) — keduanya sudah kata baku
+Indonesia (KBBI); `Rank` di `SLUS#93` tetap karena slot 21 karakter tidak cukup
+untuk `Peringkat` (butuh 23).
+
+Catatan: 78 baris lain juga lebih pendek dari aslinya, tetapi itu pemadatan wajar
+untuk dialog lisan 1 baris (mis. `My lord!` → `Tuanku!`), bukan kehilangan makna.

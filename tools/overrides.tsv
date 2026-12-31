@@ -2824,3 +2824,23 @@ SLUS|0|33|0x2B3BE8|Markas Jatuh
 35|5|22|0x223D0|Menteri Utama
 35|5|117|0x22B5D|Menteri Utama
 35|5|147|0x22D65|Menteri Utama
+# --- lapis kesepuluh: istilah Inggris di menu & kalimat terlalu pendek ---
+1450|0|366|0x4193|R atas setianya.
+10|3|30|0x291D|Siapa tahan aku?!@00030
+10|5|2901|0x34E12|Hadapi! Aku menantangmu!@02901
+10|5|2985|0x36221|Lawan aku! Demi kejayaan@02985
+35|4|769|0x11BA0|Hmm... Kurasa sudah waktunya kau menyebut dirimu Kaisar.
+35|4|910|0x14421|Coba katakan, apa solusimu? Tugasmu menyuruhmu lawan apa?
+35|4|1182|0x1916F|Benar. Ada rumor dia pegang Segel Kaisar.
+35|4|1668|0x1FC06|Kau masih marah soal ayahmu?
+SLUS|0|65|0x2B63B0|Bela +5
+SLUS|0|70|0x2B6470|Bela +20
+SLUS|0|73|0x2B64F0|Bela 2x saat sekarat & roboh (30 dtk).
+SLUS|0|82|0x2B66C0|Item sementara bertahan lebih lama.
+SLUS|0|82|0x2B7F60|Rekor dipos ke peringkat daring. Lanjut?
+SLUS|0|83|0x2B66F0|Peluang serangan naik & musuh bingung lebih lama.
+SLUS|0|84|0x2B7FF0|Rekor terkirim. Peringkat bisa lama diperbarui.
+SLUS|0|96|0x2B82A0|Batalkan pemasangan?
+SLUS|0|49|0x2B1E08|Pilih Berkas
+SLUS|0|78|0x2B7E60|Berkas disimpan. Lanjut?
+SLUS|0|79|0x2B7EA0|Berkas kosong. Batalkan pilihan?

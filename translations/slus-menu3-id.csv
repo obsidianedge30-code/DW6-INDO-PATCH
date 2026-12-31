@@ -64,15 +64,15 @@ SLUS,0,61,0x2B3E30,23,Praise - (subordinate),Pujian - (bawahan),YES,Menu SLUS ba
 SLUS,0,62,0x2B6350,27,Max Health increased by 5.,Darah +5,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,63,0x2B6370,26,Max Musou increased by 5.,Musou +5,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,64,0x2B6390,23,Attack increased by 5.,Serangan +5,YES,Menu SLUS batch3 stage/kontrol/efek
-SLUS,0,65,0x2B63B0,24,Defense increased by 5.,Defense +5,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,65,0x2B63B0,24,Defense increased by 5.,Bela +5,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,66,0x2B63D0,54,"Max Health, Musou, Attack and Defense increased by 5.",Darah/Musou/Serang/Bela +5,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,67,0x2B6410,28,Max Health increased by 20.,Darah +20,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,68,0x2B6430,27,Max Musou increased by 20.,Musou +20,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,69,0x2B6450,24,Attack increased by 20.,Serangan +20,YES,Menu SLUS batch3 stage/kontrol/efek
-SLUS,0,70,0x2B6470,25,Defense increased by 20.,Defense +20,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,70,0x2B6470,25,Defense increased by 20.,Bela +20,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,71,0x2B6490,58,Attack doubled when near death and knocked down (30 sec).,Serangan 2x saat sekarat & roboh (30 dtk).,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,72,0x2B64D0,24,Musou increases faster.,Musou naik lebih cepat.,YES,Menu SLUS batch3 stage/kontrol/efek
-SLUS,0,73,0x2B64F0,59,Defense doubled when near death and knocked down (30 sec).,Defense 2x saat sekarat & roboh (30 dtk).,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,73,0x2B64F0,59,Defense doubled when near death and knocked down (30 sec).,Bela 2x saat sekarat & roboh (30 dtk).,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,74,0x2B6530,34,Nullifies fire elemental attacks.,Kebal serangan api.,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,75,0x2B6560,33,Nullifies ice elemental attacks.,Kebal serangan es.,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,76,0x2B6590,29,Nullifies lightning attacks.,Kebal serangan petir.,YES,Menu SLUS batch3 stage/kontrol/efek
@@ -81,8 +81,8 @@ SLUS,0,78,0x2B65E0,26,Swimming speed increased.,Kecepatan renang naik.,YES,Menu 
 SLUS,0,79,0x2B6600,52,Movement speed temporarily increased while running.,Kecepatan lari naik sementara.,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,80,0x2B6640,68,Movement speed increases when near death and knocked down (30 sec).,Kecepatan naik saat sekarat & roboh (30 dtk).,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,81,0x2B6690,35,Improves effect of recovery items.,Efek item pulih lebih baik.,YES,Menu SLUS batch3 stage/kontrol/efek
-SLUS,0,82,0x2B66C0,43,Lengthens the duration of temporary items.,Item sementara lebih lama.,YES,Menu SLUS batch3 stage/kontrol/efek
-SLUS,0,83,0x2B66F0,95,Increases the chance of success for raids and lengthens the duration of the enemy's confusion.,Peluang raid naik & bingung musuh lebih lama.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,82,0x2B66C0,43,Lengthens the duration of temporary items.,Item sementara bertahan lebih lama.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,83,0x2B66F0,95,Increases the chance of success for raids and lengthens the duration of the enemy's confusion.,Peluang serangan naik & musuh bingung lebih lama.,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,84,0x2B6750,75,Makes it easier to encourage your allies and increases its effect on them.,Semangat sekutu lebih mudah & efeknya naik.,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,85,0x2B67A0,54,Allows you to temporarily befriend tigers and wolves.,Bisa jinakkan harimau & serigala sementara.,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,86,0x2B67E0,26,Movement speed increased.,Kecepatan gerak naik.,YES,Menu SLUS batch3 stage/kontrol/efek

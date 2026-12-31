@@ -88,7 +88,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,27,0x2869,55,Do you really think you can elude me in battle?!@00027,Kau pikir bisa menghindariku dalam pertempuran?!@00027,YES,terjemahan-ulang-model
 10,3,28,0x28A0,61,Charge! Lay waste to any enemy that lies in your path!@00028,Serang! Buang semua sisa musuh yang ada di jalanmu!@00028,YES,terjemahan-ulang-model
 10,3,29,0x28DD,64,"Stand down, you fool! You cannot do anything on your own!@00029","Mundur, bodoh! Kau tak bisa melakukan apapun sendirian!@00029",YES,terjemahan-ulang-model
-10,3,30,0x291D,27,Can anyone stop me?!@00030,Adakah!@00030,YES,koreksi-manual
+10,3,30,0x291D,27,Can anyone stop me?!@00030,Siapa tahan aku?!@00030,YES,koreksi-manual
 10,3,31,0x2938,30,This place is ours now!@00031,Tempat ini milik kita!@00031,YES,koreksi-manual
 10,3,32,0x2956,65,I knew our chance would come if we just kept our chins up!@00032,Aku tahu kesempatan kita akan datang kita tetap!@00032,YES,koreksi-manual
 10,3,33,0x2997,54,Maybe we've bitten off more than we can chew...@00033,Kita menggigit dari yang kita bisa kunyah...@00033,YES,terjemahan-ulang-model
@@ -2959,7 +2959,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2898,0x34D83,43,Me... commander... Me... beat you...@02898,Aku... Komandan... Aku... @02898,YES,terjemahan-ulang-model
 10,5,2899,0x34DAE,41,Me... defeated... Me... retreat...@02899,Aku... Dikalahkan... Aku... @02899,YES,terjemahan-ulang-model
 10,5,2900,0x34DD7,24,Me... die here...@02900,Aku... @02900,YES,terjemahan-ulang-model
-10,5,2901,0x34E12,32,Face me! I challenge you!@02901,Hadapi aku!@02901,YES,koreksi-manual
+10,5,2901,0x34E12,32,Face me! I challenge you!@02901,Hadapi! Aku menantangmu!@02901,YES,koreksi-manual
 10,5,2902,0x34E32,49,You come alone? Are you making fun of us?!@02902,Sendiri? Kau mempermainkan kami?!@02902,YES,koreksi-manual
 10,5,2903,0x34E63,52,I shall not spare you even if you are to beg!@02903,Aku tak akan mengampunimu bahkan kau!@02903,YES,koreksi-manual
 10,5,2904,0x34E97,57,Halt! I will stop you if it's the last thing I do!@02904,Berhenti! Kuhadang walau itu terakhirku!@02904,YES,koreksi-manual
@@ -3043,7 +3043,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2982,0x3617B,52,It cannot be helped! I shall stop you myself!@02982,Tak bisa dihindari! Kuhentikan sendiri!@02982,YES,koreksi-manual
 10,5,2983,0x361AF,42,Stronger than me! How can this be?!@02983,Lebih kuat dariku! Bagaimana bisa?!@02983,YES,terjemahan-ulang-model
 10,5,2984,0x361D9,37,To be beaten by such as you...@02984,Buat dikalahkan kau... @02984,YES,terjemahan-ulang-model
-10,5,2985,0x36221,31,Fight me now! For glory!@02985,Lawan aku! @02985,YES,terjemahan-ulang-model
+10,5,2985,0x36221,31,Fight me now! For glory!@02985,Lawan aku! Demi kejayaan@02985,YES,koreksi-manual
 10,5,2986,0x36240,62,You think to win alone?! Learn how wrong you truly are!@02986,Kau kira bisa sendiri?! Pelajari salahnya!@02986,YES,koreksi-manual
 10,5,2987,0x3627E,68,"I must defeat you! My duty demands it. Now, come and face me!@02987",Aku harus kalahkan kau! Tugasku menuntut. Hadapi aku!@02987,YES,koreksi-manual
 10,5,2988,0x362C2,43,You cannot escape me now. Now fight!@02988,Kau tak bisa kabur dariku. Lawan!@02988,YES,terjemahan-ulang-model
@@ -3840,7 +3840,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,766,0x11ADE,71,Hahaha... You would have been in the way and you might've gotten hurt!,Hahaha... Kau menghalangi dan bisa terluka!,YES,
 35,4,767,0x11B25,66,"Besides, there's nothing special about hunting down a wild beast.",Lagi pula tak istimewa berburu binatang buas.,YES,
 35,4,768,0x11B67,57,It was something I should have done at the Hu Lao Gate. ,Harusnya kulakukan di Gerbang Hu Lao.,YES,
-35,4,769,0x11BA0,100,"Hmm... You know, I really think that the time has come when you should be calling yourself Emperor.",Hmm... Kurasa waktunya kau sebut diri Kaisar.,YES,
+35,4,769,0x11BA0,100,"Hmm... You know, I really think that the time has come when you should be calling yourself Emperor.",Hmm... Kurasa sudah waktunya kau menyebut dirimu Kaisar.,YES,koreksi-manual
 35,4,770,0x11C04,59,Cause after all! You're brave as can be and really strong!,Lagi pula! Kau paling berani dan benar-benar kuat!,YES,koreksi-manual
 35,4,771,0x11C3F,67,"Shang Xiang, there are more kinds of strength than of that in war.","Shang Xiang, kekuatan lebih dari sekadar perang.",YES,
 35,4,772,0x11C82,28,"See, I feel quite content. ","Kulihat, aku cukup puas.",YES,
@@ -3981,7 +3981,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,907,0x1435D,36,"Hm? Is something wrong, Master Liu?","Hm? Ada masalah, Tuan Liu?",YES,
 35,4,908,0x14381,68,"This victory... We're only treating the symptoms, not the illness. ","Kemenangan ini... Cuma obati gejala, bukan penyakit.",YES,
 35,4,909,0x143C5,92,We are fighting our war against misguided peasants. That will not cure this world of chaos.,Kita lawan petani tersesat. Itu tak sembuhkan dunia kacau ini.,YES,
-35,4,910,0x14421,85,"Tell me then, what is your solution? What would your duty lead you to fight against?",Jadi solusimu? Tugasmu suruh lawan apa?,YES,
+35,4,910,0x14421,85,"Tell me then, what is your solution? What would your duty lead you to fight against?","Coba katakan, apa solusimu? Tugasmu menyuruhmu lawan apa?",YES,koreksi-manual
 35,4,911,0x14476,99,I'd begin at its very core. It is corruption that ruins the land; a blight that harms the people!!,"Mulai dari intinya. Korupsi rusak negeri, hama bahayakan rakyat!!",YES,
 35,4,912,0x144D9,116,"I see. It would please me greatly, if I were allowed to help you in this endeavor... A sword of your noble purpose.",Kupaham. Senang bila boleh bantu usaha ini... Pedang tujuan muliamu.,YES,
 35,4,913,0x1454D,64,Ooh! To have even one man such as yourself is worth a thousand!,Ooh! Satu orang sepertimu bernilai seribu!,YES,
@@ -4253,7 +4253,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1179,0x1905E,96,I must grow in strength to fulfill my dream of peace. That is how to save the world from chaos!,Harus tumbuh kuat wujudkan mimpi damai. Begitu selamatkan dunia dari kacau!,YES,
 35,4,1180,0x190BE,64,"Tell me, are you acquainted with a man by the name of Yuan Shu?","Katakan, kenal pria bernama Yuan Shu?",YES,
 35,4,1181,0x190FE,113,"Yes, by name. Though I never actually met him. At the battle against Dong Zhuo, I think I saw him at a distance.","Ya, nama saja. Tak pernah jumpa. Di perang lawan Dong Zhuo kurasa lihat dari jauh.",YES,
-35,4,1182,0x1916F,88,"Truly. Some rumors have come to my ears, saying he has possession of the Imperial Seal.",Benar. Ada rumor dia pegang Imperial Seal.,YES,
+35,4,1182,0x1916F,88,"Truly. Some rumors have come to my ears, saying he has possession of the Imperial Seal.",Benar. Ada rumor dia pegang Segel Kaisar.,YES,koreksi-manual
 35,4,1183,0x191C7,62,I hope that he has no plans to do anything disloyal with it. ,Kuharap tak ada rencana khianat dengannya.,YES,
 35,4,1184,0x19205,81,"Master Cao Cao, could you lend, for a short time - a few of your horsemen to me?","Tuan Cao Cao, pinjamkan sebentar beberapa kavaleri padaku?",YES,
 35,4,1185,0x19256,80,"So, you require horsemen, eh? I would not refuse you, not when you need my aid.","Butuh kavaleri, ya? Takkan kutolak saat kau butuh bantuanku.",YES,
@@ -4739,7 +4739,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1665,0x1FBA5,30,Jeez... what an annoying guy.,Uh... Nyebelin orang ini.,YES,
 35,4,1666,0x1FBC3,41,"What are you doing? Let's go, Ling Tong!","Ngapain kau? Ayo, Ling Tong!",YES,
 35,4,1667,0x1FBEC,26,I said to leave me alone!,Kubilang tinggalkan aku!,YES,
-35,4,1668,0x1FC06,54,"Are you, still angry about what happened to your dad?",Masih marah soal ayahmu?,YES,
+35,4,1668,0x1FC06,54,"Are you, still angry about what happened to your dad?",Kau masih marah soal ayahmu?,YES,koreksi-manual
 35,4,1669,0x1FC3C,39,"You killed him, why don't you tell me?","Kau bunuh dia, kenapa tak bilang?",YES,
 35,4,1670,0x1FC63,41,"Hey, are the two of you still bickering?","Hei, masih bertengkar kalian berdua?",YES,
 35,4,1671,0x1FC8C,44,"We'll still win the battle, so don't worry.","Kita tetap menang, jangan khawatir.",YES,
@@ -5908,7 +5908,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,363,0x414E,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,364,0x4158,49,"R called off the pursuit in the end, commending ","R akhirnya menghentikan pengejaran, memuji",YES,
 1450,0,365,0x4189,10,C1Guan Yu,C1Guan Yu,YES,
-1450,0,366,0x4193,19,R for his loyalty.,R atas.,YES,koreksi-manual
+1450,0,366,0x4193,19,R for his loyalty.,R atas setianya.,YES,koreksi-manual
 1450,0,367,0x41FE,18,Battle of Guan Du,Perang Guan Du,YES,koreksi-manual
 1450,0,368,0x4210,38,"Despite suffering two major defeats, ","Meskipun alami dua kekalahan besar,",YES,
 1450,0,369,0x4236,12,C1Yuan Shao,C1Yuan Shao,YES,

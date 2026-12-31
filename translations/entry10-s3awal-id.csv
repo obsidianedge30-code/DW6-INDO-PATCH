@@ -29,7 +29,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,27,0x2869,55,Do you really think you can elude me in battle?!@00027,Kau pikir bisa menghindariku dalam pertempuran?!@00027,YES,Entry10 s3 awal idx0-149
 10,3,28,0x28A0,61,Charge! Lay waste to any enemy that lies in your path!@00028,Serang! Buang semua sisa musuh yang ada di jalanmu!@00028,YES,Entry10 s3 awal idx0-149
 10,3,29,0x28DD,64,"Stand down, you fool! You cannot do anything on your own!@00029","Mundur, bodoh! Kau tak bisa melakukan apapun sendirian!@00029",YES,Entry10 s3 awal idx0-149
-10,3,30,0x291D,27,Can anyone stop me?!@00030,Adakah!@00030,YES,Entry10 s3 awal idx0-149
+10,3,30,0x291D,27,Can anyone stop me?!@00030,Siapa tahan aku?!@00030,YES,Entry10 s3 awal idx0-149
 10,3,31,0x2938,30,This place is ours now!@00031,Tempat ini milik kita!@00031,YES,Entry10 s3 awal idx0-149
 10,3,32,0x2956,65,I knew our chance would come if we just kept our chins up!@00032,Aku tahu kesempatan kita akan datang kita tetap!@00032,YES,Entry10 s3 awal idx0-149
 10,3,33,0x2997,54,Maybe we've bitten off more than we can chew...@00033,Kita menggigit dari yang kita bisa kunyah...@00033,YES,Entry10 s3 awal idx0-149
