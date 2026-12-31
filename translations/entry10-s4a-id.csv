@@ -119,7 +119,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1527,0x1CC89,22,"Well done, son!@01527","Bagus, Nak!@01527",YES,Entry10 s4 batch A idx1410-1729
 10,4,1528,0x1CC9F,64,"Come with me, son! I shall show you the path of conquest!@01528","Ikut aku, Anakku! Kutunjukkan jalan penaklukan!@01528",YES,Entry10 s4 batch A idx1410-1729
 10,4,1529,0x1CCE6,59,We must not allow them to have all the glory! Fight!@01529,Kita tak boleh biarkan mereka punya kemuliaan! @01529,YES,Entry10 s4 batch A idx1410-1729
-10,4,1530,0x1CD21,32,You have come? My thanks!@01530,Kau datang?(Aku Maha @01530,YES,Entry10 s4 batch A idx1410-1729
+10,4,1530,0x1CD21,32,You have come? My thanks!@01530,Kau datang? Terima kasih!@01530,YES,Entry10 s4 batch A idx1410-1729
 10,4,1531,0x1CD41,75,"Fighting alone. That is a bad habit. However, the result was superb!@01531",Bertarung sendiri itu kebiasaan buruk. Tapi hasilnya luar biasa!@01531,YES,Entry10 s4 batch A idx1410-1729
 10,4,1532,0x1CD8C,57,"You have brought the foe here. Now, it is my turn.@01532","Kau membawa musuh kemari. Sekarang, giliranku.@01532",YES,Entry10 s4 batch A idx1410-1729
 10,4,1533,0x1CDC5,66,I believe they now realize the stupidity of their actions. @01533,Aku percaya mereka menyadari kebodohan tindakan mereka.@01533,YES,Entry10 s4 batch A idx1410-1729
@@ -186,7 +186,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1594,0x1DB36,74,Father! Why are you fighting by yourself! I want to fight with you!@01594,Ayah! Kenapa kau berjuang sendirian! Aku ingin bertarung denganmu!@01594,YES,Entry10 s4 batch A idx1410-1729
 10,4,1595,0x1DB80,84,"I never thought you would use this trick, Father. Well, I get to finish them!@01595","Tak kusangka kau pakai tipuan ini, Ayah. Baiklah, sisanya kuurus!@01595",YES,Entry10 s4 batch A idx1410-1729
 10,4,1596,0x1DBD4,51,"We did it, Father! We work so well together!@01596","Kita berhasil, Ayah! Kerja sama kita hebat!@01596",YES,Entry10 s4 batch A idx1410-1729
-10,4,1597,0x1DC07,43,"I expected no less from you, Father!@01597","Aku mengharapkan tak kurang kau, @01597",YES,Entry10 s4 batch A idx1410-1729
+10,4,1597,0x1DC07,43,"I expected no less from you, Father!@01597","Kau tak mengecewakanku, Ayah!@01597",YES,Entry10 s4 batch A idx1410-1729
 10,4,1598,0x1DC32,57,"Father, come on! I want to show you what I can do!@01598","Ayah, ayo! Aku mau tunjukkan kemampuanku!@01598",YES,Entry10 s4 batch A idx1410-1729
 10,4,1599,0x1DC6B,40,"Well done, my lord! Now watch me!@01599","Bagus, Tuanku! Lihat aku!@01599",YES,Entry10 s4 batch A idx1410-1729
 10,4,1600,0x1DC93,51,You've come to save me? How can I thank you?@01600,Kau datang selamatkanku? Terima kasih!@01600,YES,Entry10 s4 batch A idx1410-1729
@@ -291,7 +291,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1699,0x1F642,83,Master <ESC>C1Liu Bei<ESC>R! It is too risky to fight alone! I will join your fight!@01699,Tuan <ESC>C1Liu Bei<ESC>R! Terlalu berbahaya bertarung sendiri! Aku ikut!@01699,YES,Entry10 s4 batch A idx1410-1729
 10,4,1700,0x1F695,111,"Master <ESC>C1Liu Bei<ESC>R, what you do is reckless! Leave the enemy to me and quickly get to a safer position.@01700","Tuan <ESC>C1Liu Bei<ESC>R, itu nekat! Serahkan musuh padaku dan cepat mundur ke posisi aman.@01700",YES,Entry10 s4 batch A idx1410-1729
 10,4,1701,0x1F704,97,"I am honored to fight with you, Master <ESC>C1Liu Bei<ESC>R! It is more than I could ever ask for.@01701","Aku merasa terhormat bisa bertarung denganmu, Master. <ESC>C1Liu Bei<ESC>R! @01701",YES,Entry10 s4 batch A idx1410-1729
-10,4,1702,0x1F765,60,"Master <ESC>C1Liu Bei<ESC>R, your swordsmanship is unrivaled!@01702","Tuan <ESC>C1Liu Bei<ESC>R""Kemampuan Pedang-mu Tak @01702",YES,Entry10 s4 batch A idx1410-1729
+10,4,1702,0x1F765,60,"Master <ESC>C1Liu Bei<ESC>R, your swordsmanship is unrivaled!@01702","Master <ESC>C1Liu Bei<ESC>R, ilmu pedangmu tak tertandingi!@01702",YES,Entry10 s4 batch A idx1410-1729
 10,4,1703,0x1F7A1,57,"Let's go, Master! I will defend you with my spear!@01703","Ayo, Tuan! Aku akan membelamu dengan tombakku!@01703",YES,Entry10 s4 batch A idx1410-1729
 10,4,1704,0x1F7EF,54,Yes! Spectacular! I will try hard to match you!@01704,Ya! Luar biasa! Aku akan berusaha menyamaimu!@01704,YES,Entry10 s4 batch A idx1410-1729
 10,4,1705,0x1F825,72,Thank you for coming. Together we will annihilate these villains.@01705,Makasih datang. Bersama-sama kita akan memusnahkan penjahat @01705,YES,Entry10 s4 batch A idx1410-1729

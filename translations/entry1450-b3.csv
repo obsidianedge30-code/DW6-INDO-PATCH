@@ -607,7 +607,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,926,0xAAA2,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,927,0xAAB0,102,"R used a ploy to cast suspicions of treason upon Jiang Wei, and eventually convinced him to join Shu.","R pakai taktik melemparkan kecurigaan pengkhianatan Jiang Wei, akhirnya meyakinkan dia bergabung Shu.",YES,Entry1450 ensik cepat
 1450,0,928,0xAB6E,17,Sima Yi's Return,Kembalinya Sima,YES,Entry1450 ensik cepat
-1450,0,929,0xAB7F,39,"With Shu winning battle after battle, ","Shu memenangkan tempur tempur,",YES,Entry1450 ensik cepat
+1450,0,929,0xAB7F,39,"With Shu winning battle after battle, ","Shu menang tempur demi tempur,",YES,Entry1450 ensik cepat
 1450,0,930,0xABA6,10,C1Cao Rui,C1Cao Rui,YES,Entry1450 ensik cepat
 1450,0,931,0xABB0,34,R had no choice but to reinstate ,R tak punya pilihan selain,YES,Entry1450 ensik cepat
 1450,0,932,0xABD2,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
@@ -947,7 +947,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1266,0x113FC,7,Cao Pi,Cao Pi,YES,Entry1450 ensik cepat
 1450,0,1267,0x11405,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1268,0x1140F,148,"R's second son, and first Emperor of Wei. Intelligent and highly skilled in battle, he served his father in the field from a young age. During the ","Anak kedua R, dan Kaisar Wei pertama. Cerdas dan terampil dalam tempur, ia melayani ayahnya di lapangan dari usia muda. Selama",YES,Entry1450 ensik cepat
-1450,0,1269,0x114A3,21,C1Struggle at He Bei,C1Struggle at He Bei,YES,Entry1450 ensik cepat
+1450,0,1269,0x114A3,21,C1Struggle at He Bei,C1Pertempuran He Bei,YES,Entry1450 ensik cepat
 1450,0,1270,0x114B8,36,"R, he captured the renowned beauty ","R, ia tangkap kecantikan terkenal",YES,Entry1450 ensik cepat
 1450,0,1271,0x114DC,10,C1Zhen Ji,C1Zhen Ji,YES,Entry1450 ensik cepat
 1450,0,1272,0x114E6,124,"R, and made her his wife. Following the death of his father, he succeeded the rulership of Wei, and was later made emperor.","R, dan menjadikannya istrinya. Setelah kematian ayahnya, ia berhasil rulership Wei, dan lalu jadi kaisar.",YES,Entry1450 ensik cepat
@@ -1153,7 +1153,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1472,0x13028,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1473,0x13032,55,"R, but appointed to a good post because of his skills.","R, tapi ditunjuk posisi baik karena kemampuannya.",YES,Entry1450 ensik cepat
 1450,0,1474,0x130C4,9,Chen Qun,Chen Qun,YES,Entry1450 ensik cepat
-1450,0,1475,0x130CE,36,"Minister of Wei. On his death bed, ",Menteri Wei.,YES,Entry1450 ensik cepat
+1450,0,1475,0x130CE,36,"Minister of Wei. On his death bed, ","Menteri Wei. Di ranjang wafatnya,",YES,Entry1450 ensik cepat
 1450,0,1476,0x130F2,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1477,0x130FC,28,"R entrusted him, Cao Gong, ","R mempercayakannya, Cao",YES,Entry1450 ensik cepat
 1450,0,1478,0x13118,11,C1Cao Zhen,C1Cao Zhen,YES,Entry1450 ensik cepat
@@ -2085,7 +2085,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2404,0x1BC47,9,mJu Shou,MJu Shou,YES,Entry1450 ensik cepat
 1450,0,2405,0x1BC51,15,An officer of ,Perwira,YES,Entry1450 ensik cepat
 1450,0,2406,0x1BC60,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
-1450,0,2407,0x1BC6C,31,R. He often advised to strike ,R.,YES,Entry1450 ensik cepat
+1450,0,2407,0x1BC6C,31,R. He often advised to strike ,R. Sering sarankan serang,YES,Entry1450 ensik cepat
 1450,0,2408,0x1BC8B,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,2409,0x1BC95,8,"R, but ","R,",YES,Entry1450 ensik cepat
 1450,0,2410,0x1BC9D,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
@@ -3237,7 +3237,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3556,0x261C4,13,C1Xiahou Dun,C1Xiahou Dun,YES,Entry1450 ensik cepat
 1450,0,3557,0x261D1,9,"R, also ","R, juga",YES,Entry1450 ensik cepat
 1450,0,3558,0x261DA,15,C1Xiahou Shang,C1Xiahou Shang,YES,Entry1450 ensik cepat
-1450,0,3559,0x261E9,84,"R's older brother. He defended Mt. Tian Dang from attack, but after Shu's officer, ",Kakak R.,YES,Entry1450 ensik cepat
+1450,0,3559,0x261E9,84,"R's older brother. He defended Mt. Tian Dang from attack, but after Shu's officer, ","Kakak R. Ia pertahankan Gunung Tian Dang dari serangan, tapi setelah perwira Shu,",YES,Entry1450 ensik cepat
 1450,0,3560,0x2623D,10,C1Yan Yan,C1Yan Yan,YES,Entry1450 ensik cepat
 1450,0,3561,0x26247,37,"R, set it on fire, he was killed by ","R, membakarnya, ia dibunuh oleh",YES,Entry1450 ensik cepat
 1450,0,3562,0x2626C,10,C1Yan Yan,C1Yan Yan,YES,Entry1450 ensik cepat
@@ -4407,7 +4407,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4726,0x31099,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
 1450,0,4727,0x310A4,39,"R, vowed to take Jiang Dong. With the ","R, bersumpah ambil Jiang Dong. Dengan",YES,Entry1450 ensik cepat
 1450,0,4728,0x310CB,16,C1Imperial Seal,C1Imperial Seal,YES,Entry1450 ensik cepat
-1450,0,4729,0x310DB,90,"R as collateral, he borrowed soldiers for an army. He was joined by the veteran officers ","R sebagai jaminan, ia meminjam tentara tentara. Dia bergabung dengan perwira veteran",YES,Entry1450 ensik cepat
+1450,0,4729,0x310DB,90,"R as collateral, he borrowed soldiers for an army. He was joined by the veteran officers ","R sebagai jaminan, ia meminjam tentara. Dia bergabung dengan perwira veteran",YES,Entry1450 ensik cepat
 1450,0,4730,0x31135,11,C1Cheng Pu,C1Cheng Pu,YES,Entry1450 ensik cepat
 1450,0,4731,0x31140,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,4732,0x31147,12,C1Huang Gai,C1Huang Gai,YES,Entry1450 ensik cepat
@@ -4768,7 +4768,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5087,0x33611,64,R tried to escape to Yi Province but was captured and slain by ,R mencoba kabur ke Provinsi Yi tapi ditangkap dan dibunuh oleh,YES,Entry1450 ensik cepat
 1450,0,5088,0x33651,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,5089,0x336B1,19,aBattle of Yi Ling,Tempur Yi Ling,YES,Entry1450 ensik cepat
-1450,0,5090,0x336C5,43,Wu forces suffered defeat after defeat to ,Wu pasukan menderita kekalahan kekalahan,YES,Entry1450 ensik cepat
+1450,0,5090,0x336C5,43,Wu forces suffered defeat after defeat to ,Wu kalah berturut-turut hingga,YES,Entry1450 ensik cepat
 1450,0,5091,0x336F0,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,5092,0x336FA,35,"R, who thirsted for revenge after ","R, haus membalas dendam setelah",YES,Entry1450 ensik cepat
 1450,0,5093,0x3371D,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
@@ -4778,7 +4778,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5097,0x3376E,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,5098,0x33779,67,"R, put up a stubborn defense. Thinking the enemy was intimidated, ","R, beri pertahanan keras kepala. Berpikir musuh terintimidasi,",YES,Entry1450 ensik cepat
 1450,0,5099,0x337BC,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,5100,0x337C6,111,"R escaped the scorching heat by spreading his forces in a long line along the Chang Jiang River. Seeing this, ","R lolos dari panas panas menyebarkan pasukannya dalam garis panjang sepanjang Sungai Chang Jiang. Lihat ini,",YES,Entry1450 ensik cepat
+1450,0,5100,0x337C6,111,"R escaped the scorching heat by spreading his forces in a long line along the Chang Jiang River. Seeing this, ","R lolos dari panas terik dengan menyebarkan pasukannya berbaris panjang di Sungai Chang Jiang. Lihat ini,",YES,Entry1450 ensik cepat
 1450,0,5101,0x33835,9,C1Lu Xun,C1Lu Xun,YES,Entry1450 ensik cepat
 1450,0,5102,0x3383E,90,R waited until nightfall to set the Shu encampments ablaze and launch incessant attacks. ,R menunggu sampai malam mengatur markas Shu terbakar meluncurkan serangan tak,YES,Entry1450 ensik cepat
 1450,0,5103,0x33898,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
@@ -5009,7 +5009,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5328,0x36499,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,5329,0x364A3,56,R and affection for Liu Chan in heart-wrenching detail.,R dan kasih sayang untuk Liu Chan secara rinci.,YES,Entry1450 ensik cepat
 1450,0,5330,0x3652E,13,Consort clan,Menghibur,YES,Entry1450 ensik cepat
-1450,0,5331,0x3653C,316,"Clan related to an empress dowager or a wife of an emperor. Many Latter Han emperors were children, leaving their mothers, the empress dowager, as the true authority. The empress dowager's clan would monopolize political power, but as the emperor grew, he typically wished to act on his own, leading to a rift. The ","Klan berhubungan dengan Dobet Empress atau istri kaisar. Banyak kaisar Latter Han anak-anak, meninggalkan ibu mereka, empress dobedding, sebagai otoritas sejati. Klan pencinta emas akan memonopoli kekuatan politik, tapi saat kaisar tumbuh, dia biasanya ingin bertindak sendiri, menuju keretakan. The",YES,Entry1450 ensik cepat
+1450,0,5331,0x3653C,316,"Clan related to an empress dowager or a wife of an emperor. Many Latter Han emperors were children, leaving their mothers, the empress dowager, as the true authority. The empress dowager's clan would monopolize political power, but as the emperor grew, he typically wished to act on his own, leading to a rift. The ","Klan yang berhubungan dengan permaisuri atau istri kaisar. Banyak kaisar Han Akhir masih anak-anak, sehingga ibu mereka, sang permaisuri, menjadi penguasa sejati. Klan permaisuri memonopoli kekuasaan politik, tapi saat kaisar tumbuh dewasa, ia ingin bertindak sendiri, sehingga timbul keretakan. Klan",YES,Entry1450 ensik cepat
 1450,0,5332,0x36678,10,C1eunuchs,C1kasim,YES,Entry1450 ensik cepat
 1450,0,5333,0x36682,166,"R of the inner palace would often take political matters into their own hands, and by the Later Han Dynasty, there was frequent rivalry between the consort clan and ","R dari istana bagian dalam sering membawa masalah politik ke tangan mereka sendiri, dan oleh Dinasti Han Kemudian, sering ada persaingan antara klan permaisuri dan",YES,Entry1450 ensik cepat
 1450,0,5334,0x36728,10,C1eunuchs,C1kasim,YES,Entry1450 ensik cepat
@@ -5026,7 +5026,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5345,0x368FB,12,C1Huang Gai,C1Huang Gai,YES,Entry1450 ensik cepat
 1450,0,5346,0x36907,22,R would switch sides.,R akan beralih sisi.,YES,Entry1450 ensik cepat
 1450,0,5347,0x36972,22,Empty castle strategy,Strategi kastil,YES,Entry1450 ensik cepat
-1450,0,5348,0x36989,64,"A strategy used in the ""Romance of the Three Kingdoms."" At the ","Strategi digunakan dalam ""Romance of the Three Kingdoms"". Di",YES,Entry1450 ensik cepat
+1450,0,5348,0x36989,64,"A strategy used in the ""Romance of the Three Kingdoms."" At the ","Strategi dalam ""Romance of the Three Kingdoms"". Pada",YES,Entry1450 ensik cepat
 1450,0,5349,0x369C9,22,C1Battle of Han Zhong,C1Battle of Han Zhong,YES,Entry1450 ensik cepat
 1450,0,5350,0x369DF,4,"R, ",R,YES,Entry1450 ensik cepat
 1450,0,5351,0x369E3,11,C1Zhao Yun,C1Zhao Yun,YES,Entry1450 ensik cepat
@@ -5091,7 +5091,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5410,0x37478,12,C1Zhang Fei,C1Zhang Fei,YES,Entry1450 ensik cepat
 1450,0,5411,0x37484,41,"R being called ""tiger officers"" therein.","R disebut ""perwira harimau"" di dalamnya.",YES,Entry1450 ensik cepat
 1450,0,5412,0x37502,17,Four Clans of Wu,Empat Klan Wu,YES,Entry1450 ensik cepat
-1450,0,5413,0x37514,244,"Refers to the four powerful clans Zhang, Lu, Zhu, and Gu of the Wu Territory. The ""A New Account of Tales of the World,"" associated Zhang with culture, Lu with the military arts, Zhu with loyalty, and Gu with generosity. Among the Four Clans, ","Tinggal untuk empat klan kuat Zhang, Lu, Zhu, dan Gu dari Wilayah Wu. ""A New Account of Tales of the World"", terkait dengan budaya Zhang, Lu dengan seni militer, Zhu dengan kesetiaan, dan Gu dengan kemurahan hati. Di antara Four Clans,",YES,Entry1450 ensik cepat
+1450,0,5413,0x37514,244,"Refers to the four powerful clans Zhang, Lu, Zhu, and Gu of the Wu Territory. The ""A New Account of Tales of the World,"" associated Zhang with culture, Lu with the military arts, Zhu with loyalty, and Gu with generosity. Among the Four Clans, ","Merujuk pada empat klan kuat Zhang, Lu, Zhu, dan Gu dari Wilayah Wu. ""A New Account of Tales of the World"" mengaitkan Zhang dengan budaya, Lu dengan seni militer, Zhu dengan kesetiaan, dan Gu dengan kemurahan hati. Di antara Empat Klan,",YES,Entry1450 ensik cepat
 1450,0,5414,0x37608,10,C1Gu Yong,C1Gu Yong,YES,Entry1450 ensik cepat
 1450,0,5415,0x37612,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,5416,0x37619,9,C1Lu Xun,C1Lu Xun,YES,Entry1450 ensik cepat
@@ -5119,7 +5119,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5438,0x37B66,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,5439,0x37B70,20,"R ""Imperial Uncle.""","R ""Imperial Paman"".",YES,Entry1450 ensik cepat
 1450,0,5440,0x37BD6,15,Kingdom's bane,Kutukan,YES,Entry1450 ensik cepat
-1450,0,5441,0x37BE6,339,"Refers to a woman so captivating that a ruler ignores the affairs of state, bringing ruin upon his nation. Its origin lies in the phrase ""her beauty could stun not only the capital but also the entire nation"" from a poem Li Yannian wrote when recommending his sister as a consort to Emperor Wu of Han. In ""Romance of the Three Kingdoms,"" ","Menyewa wanita begitu menawan sehingga penguasa mengabaikan urusan negara, menghancurkan bangsanya. Asal usulnya terletak frase ""kecantikannya bisa melumpuhkan tak hanya ibukota tapi seluruh bangsa"" dari puisi ditulis Li Yannan ketika merekomendasikan adiknya sebagai permaisuri Kaisar Wu dari Han. Dalam ""Romantis dari Tiga Kerajaan"",",YES,Entry1450 ensik cepat
+1450,0,5441,0x37BE6,339,"Refers to a woman so captivating that a ruler ignores the affairs of state, bringing ruin upon his nation. Its origin lies in the phrase ""her beauty could stun not only the capital but also the entire nation"" from a poem Li Yannian wrote when recommending his sister as a consort to Emperor Wu of Han. In ""Romance of the Three Kingdoms,"" ","Menyewa wanita begitu menawan sehingga penguasa mengabaikan urusan negara, menghancurkan bangsanya. Asal usulnya terletak frase ""kecantikannya bisa melumpuhkan tak hanya ibukota tapi seluruh bangsa"" dari puisi ditulis Li Yannan ketika merekomendasikan adiknya sebagai permaisuri Kaisar Wu dari Han. Dalam ""Kisah Tiga Kerajaan"",",YES,Entry1450 ensik cepat
 1450,0,5442,0x37D39,9,C1Cao Pi,C1Cao Pi,YES,Entry1450 ensik cepat
 1450,0,5443,0x37D42,13,R's consort ,Istri R,YES,Entry1450 ensik cepat
 1450,0,5444,0x37D4F,10,C1Zhen Ji,C1Zhen Ji,YES,Entry1450 ensik cepat
@@ -5213,7 +5213,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5532,0x38E18,12,C1Zhang Fei,C1Zhang Fei,YES,Entry1450 ensik cepat
 1450,0,5533,0x38E24,30,R in the peach garden behind ,R kebun persik di belakang,YES,Entry1450 ensik cepat
 1450,0,5534,0x38E42,12,C1Zhang Fei,C1Zhang Fei,YES,Entry1450 ensik cepat
-1450,0,5535,0x38E4E,385,"R's home in 184. A famous portion of the oath can be translated as ""Though we were not born in the same day of the same month of the same year, we wish to die on the same day of the same month of the same year."" The oath is the famous first scene in the ""Romance of the Three Kingdoms"" where the three become sworn brothers, but there is no historical proof that it actually happened.","Rumah R di tahun 184. Bagian terkenal dari sumpah dapat diterjemahkan sebagai ""Meskipun kami tak lahir pada hari sama pada bulan sama pada tahun sama, kami ingin mati pada hari sama pada bulan sama pada tahun sama sama."" Sumpah adegan pertama terkenal dalam ""Romance of the Three Kingdoms"" di mana ketiga orang jadi saudara, tapi tak ada bukti sejarah bahwa benar-benar terjadi.",YES,Entry1450 ensik cepat
+1450,0,5535,0x38E4E,385,"R's home in 184. A famous portion of the oath can be translated as ""Though we were not born in the same day of the same month of the same year, we wish to die on the same day of the same month of the same year."" The oath is the famous first scene in the ""Romance of the Three Kingdoms"" where the three become sworn brothers, but there is no historical proof that it actually happened.","Rumah R di tahun 184. Bagian terkenal dari sumpah dapat diterjemahkan sebagai ""Meskipun kami tak lahir pada hari, bulan, dan tahun yang sama, kami ingin mati pada hari, bulan, dan tahun yang sama."" Sumpah itu adegan pertama terkenal dalam ""Romance of the Three Kingdoms"" tempat ketiganya jadi saudara angkat, tapi tak ada bukti sejarah bahwa itu benar-benar terjadi.",YES,Entry1450 ensik cepat
 1450,0,5536,0x39022,13,Qiang People,Rakyat Qiang,YES,Entry1450 ensik cepat
 1450,0,5537,0x39030,304,"A nomadic people of northwest China. The Chinese character for Qiang means people who herd sheep. Like other ethnic groups, they battled the central government while at other times submitting to its rule from the Han Dynasty to the Three Kingdoms Period. It is said many of their people were members of ","Orang nomaden dari Cina Barat Laut. Karakter Cina untuk Qiang berarti orang kawanan domba. Seperti kelompok etnis lainnya, mereka melawan pemerintah pusat sementara di lain waktu menyerahkan kekuasaannya dari Dinasti Han ke Periode Tiga Kerajaan. Dikatakan banyak dari mereka anggota",YES,Entry1450 ensik cepat
 1450,0,5538,0x39160,11,C1Zhang Lu,C1Zhang Lu,YES,Entry1450 ensik cepat
@@ -5227,7 +5227,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5546,0x39298,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,5547,0x392A2,13,R's forces. ,Pasukan R.,YES,Entry1450 ensik cepat
 1450,0,5548,0x392AF,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,5549,0x392B9,355,"R forced the surrender of hundreds of thousands of soldiers when quelling the Yellow Turban Rebellion in Qing Province. He selected the best among them to form the Qing Zhou Army and incorporated them into his own forces. The Yellow Turbans in Qing Province are historically noted as being fearless and highly experienced in warfare. From that point on, ",R memaksa penyerahan ratusan ribu tentara ketika quelling Pemberontakan Turban Kuning di Provinsi Qing. Dia memilih terbaik di antara mereka membentuk Tentara Qing Zhou dan menggabungkan mereka ke dalam pasukannya sendiri. The Yellow Turbans in Qing Provinsi secara historis dicatat sebagai tak kenal takut dan berpengalaman dalam perang. Sejak saat,YES,Entry1450 ensik cepat
+1450,0,5549,0x392B9,355,"R forced the surrender of hundreds of thousands of soldiers when quelling the Yellow Turban Rebellion in Qing Province. He selected the best among them to form the Qing Zhou Army and incorporated them into his own forces. The Yellow Turbans in Qing Province are historically noted as being fearless and highly experienced in warfare. From that point on, ",R memaksa penyerahan ratusan ribu tentara saat menumpas Pemberontakan Turban Kuning di Provinsi Qing. Ia memilih yang terbaik di antara mereka untuk membentuk Tentara Qing Zhou dan menggabungkan mereka ke pasukannya sendiri. Turban Kuning di Provinsi Qing tercatat dalam sejarah sebagai tak kenal takut dan sangat berpengalaman dalam perang. Sejak saat,YES,Entry1450 ensik cepat
 1450,0,5550,0x3941C,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,5551,0x39426,104,"R was a step ahead of the governors, and in later ages it was said this was the beginning of his power.","R langkah di depan gubernur, dan di lalu usia dikatakan ini awal kekuatannya.",YES,Entry1450 ensik cepat
 1450,0,5552,0x394E2,26,Seven Scholars of Jian An,Tujuh Pelajar Jian An,YES,Entry1450 ensik cepat
@@ -5287,7 +5287,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5606,0x39D1B,10,C1Liu Bao,C1Liu Bao,YES,Entry1450 ensik cepat
 1450,0,5607,0x39D25,298,"R and descendent of clan of Shan Yu, was himself named Shan Yu by Jin. He later named himself King of Han and began pressuring Jin, precipitating the chaos of the Sixteen Kingdoms period. Later, the Rouran, who controlled the Mongolian steppes, renamed the title Shan Yu to Khagan or ""Great Khan.""","R dan keturunan suku Shan Yu, dia bernama Shan Yu oleh Jin. Dia lalu menamakan dirinya Raja Han dan mulai menekan Jin, memicu kekacauan dari periode 16 kerajaan. Kemudian, Rouran, mengendalikan steppe Mongolia, mengubah nama Shan Yu jadi Khagan atau ""Khan Agung"".",YES,Entry1450 ensik cepat
 1450,0,5608,0x39EA2,16,Sleeping Dragon,Naga Tidur,YES,Entry1450 ensik cepat
-1450,0,5609,0x39EB3,240,"Refers to a dragon that is sleeping but could ascend to the heavens if given the chance. It is metaphor for a great wise man who has exceptional ability but is hidden in the wilderness. In the ""Romance of the Three Kingdoms,"" it refers to ","Tinggal dengan naga sedang tidur tapi bisa naik ke langit jika diberi kesempatan. Ini metafora untuk orang bijaksana besar memiliki kemampuan luar biasa tapi tersembunyi di padang gurun. Dalam ""Romantis dari Tiga Kerajaan"", mengacu pada",YES,Entry1450 ensik cepat
+1450,0,5609,0x39EB3,240,"Refers to a dragon that is sleeping but could ascend to the heavens if given the chance. It is metaphor for a great wise man who has exceptional ability but is hidden in the wilderness. In the ""Romance of the Three Kingdoms,"" it refers to ","Tinggal dengan naga sedang tidur tapi bisa naik ke langit jika diberi kesempatan. Ini metafora untuk orang bijaksana besar memiliki kemampuan luar biasa tapi tersembunyi di padang gurun. Dalam ""Kisah Tiga Kerajaan"", mengacu pada",YES,Entry1450 ensik cepat
 1450,0,5610,0x39FA3,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,5611,0x39FB1,91,"R, who was living secretly in the wilderness. Pang De of Xiang Yang was the first to call ","R, hidup diam-diam di padang gurun. Pang De dari Xiang pertama menelepon",YES,Entry1450 ensik cepat
 1450,0,5612,0x3A00C,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
@@ -5310,14 +5310,14 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5629,0x3A25D,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,5630,0x3A264,14,C1Zhang Liang,C1Zhang Liang,YES,Entry1450 ensik cepat
 1450,0,5631,0x3A272,143,"R hatched a plan to rebel against the Han Dynasty, but after word of this leaked, they were forced to rise up before they were fully prepared.","R merencanakan pemberontakan terhadap Dinasti Han, tapi setelah kabar ini bocor, mereka terpaksa bangkit sebelum mereka sepenuhnya siap.",YES,Entry1450 ensik cepat
-1450,0,5632,0x3A356,29,The Blue Sky has perished...,The Blue Sky binasa...,YES,Entry1450 ensik cepat
+1450,0,5632,0x3A356,29,The Blue Sky has perished...,Langit Biru telah sirna...,YES,Entry1450 ensik cepat
 1450,0,5633,0x3A374,22,The entire phrase by ,Seluruh frase oleh,YES,Entry1450 ensik cepat
 1450,0,5634,0x3A38A,13,C1Zhang Jiao,C1Zhang Jiao,YES,Entry1450 ensik cepat
 1450,0,5635,0x3A397,14,"R, leader of ","R, pemimpin",YES,Entry1450 ensik cepat
 1450,0,5636,0x3A3A5,30,C1The Yellow Turban Rebellion,C1Pemberontakan Yellow Turban,YES,Entry1450 ensik cepat
 1450,0,5637,0x3A3C3,365,"R, is ""The Blue Sky has perished, the Yellow Sky shall now rise. In this year of Jia Zi, there shall be prosperity across the land!"" Blue Sky referred to the Han Dynasty and Yellow Sky to the Yellow Turbans. It is supposedly based on the Theory of Five Elements, but an inconsistency arises due to the fact that red, not blue, was the color representing Later Han.","R, ""Langit Biru binasa, Langit Kuning sekarang akan bangkit. Thn Jia Zi ini, akan ada kemakmuran di seluruh negeri!"" Blue Sky mengacu pada Dinasti Han dan Langit Kuning untuk Turbans Kuning. Hal ini seharusnya didasarkan pada Teori Lima Elemen, tapi ketidakkonsistenan muncul karena fakta bahwa merah, tak biru, warna mewakili Kemudian Han.",YES,Entry1450 ensik cepat
 1450,0,5638,0x3A582,24,The Capture of Meng Huo,Penangkapan Meng Huo,YES,Entry1450 ensik cepat
-1450,0,5639,0x3A59B,41,"In the ""Romance of the Three Kingdoms,"" ","Dalam ""Romantis dari Tiga Kerajaan"",",YES,Entry1450 ensik cepat
+1450,0,5639,0x3A59B,41,"In the ""Romance of the Three Kingdoms,"" ","Dalam ""Kisah Tiga Kerajaan"",",YES,Entry1450 ensik cepat
 1450,0,5640,0x3A5C4,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,5641,0x3A5D2,122,"R invades the south and battles Meng Huo, capturing and releasing him seven times, whereupon Meng Huo finally surrenders ","R serang selatan dan tempur Meng Huo, tangkap dan melepaskan dia tujuh kali, Dimana Meng Huo akhirnya menyerah",YES,Entry1450 ensik cepat
 1450,0,5642,0x3A64C,9,C1Nanman,C1Neman,YES,Entry1450 ensik cepat

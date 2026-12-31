@@ -607,7 +607,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,926,0xAAA2,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,927,0xAAB0,102,"R used a ploy to cast suspicions of treason upon Jiang Wei, and eventually convinced him to join Shu.","R pakai taktik melemparkan kecurigaan pengkhianatan Jiang Wei, akhirnya meyakinkan dia bergabung Shu.",YES,Entry1450 ensik cepat
 1450,0,928,0xAB6E,17,Sima Yi's Return,Kembalinya Sima,YES,Entry1450 ensik cepat
-1450,0,929,0xAB7F,39,"With Shu winning battle after battle, ","Shu memenangkan tempur tempur,",YES,Entry1450 ensik cepat
+1450,0,929,0xAB7F,39,"With Shu winning battle after battle, ","Shu menang tempur demi tempur,",YES,Entry1450 ensik cepat
 1450,0,930,0xABA6,10,C1Cao Rui,C1Cao Rui,YES,Entry1450 ensik cepat
 1450,0,931,0xABB0,34,R had no choice but to reinstate ,R tak punya pilihan selain,YES,Entry1450 ensik cepat
 1450,0,932,0xABD2,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
@@ -947,7 +947,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1266,0x113FC,7,Cao Pi,Cao Pi,YES,Entry1450 ensik cepat
 1450,0,1267,0x11405,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1268,0x1140F,148,"R's second son, and first Emperor of Wei. Intelligent and highly skilled in battle, he served his father in the field from a young age. During the ","Anak kedua R, dan Kaisar Wei pertama. Cerdas dan terampil dalam tempur, ia melayani ayahnya di lapangan dari usia muda. Selama",YES,Entry1450 ensik cepat
-1450,0,1269,0x114A3,21,C1Struggle at He Bei,C1Struggle at He Bei,YES,Entry1450 ensik cepat
+1450,0,1269,0x114A3,21,C1Struggle at He Bei,C1Pertempuran He Bei,YES,Entry1450 ensik cepat
 1450,0,1270,0x114B8,36,"R, he captured the renowned beauty ","R, ia tangkap kecantikan terkenal",YES,Entry1450 ensik cepat
 1450,0,1271,0x114DC,10,C1Zhen Ji,C1Zhen Ji,YES,Entry1450 ensik cepat
 1450,0,1272,0x114E6,124,"R, and made her his wife. Following the death of his father, he succeeded the rulership of Wei, and was later made emperor.","R, dan menjadikannya istrinya. Setelah kematian ayahnya, ia berhasil rulership Wei, dan lalu jadi kaisar.",YES,Entry1450 ensik cepat
@@ -1153,7 +1153,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1472,0x13028,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1473,0x13032,55,"R, but appointed to a good post because of his skills.","R, tapi ditunjuk posisi baik karena kemampuannya.",YES,Entry1450 ensik cepat
 1450,0,1474,0x130C4,9,Chen Qun,Chen Qun,YES,Entry1450 ensik cepat
-1450,0,1475,0x130CE,36,"Minister of Wei. On his death bed, ",Menteri Wei.,YES,Entry1450 ensik cepat
+1450,0,1475,0x130CE,36,"Minister of Wei. On his death bed, ","Menteri Wei. Di ranjang wafatnya,",YES,Entry1450 ensik cepat
 1450,0,1476,0x130F2,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1477,0x130FC,28,"R entrusted him, Cao Gong, ","R mempercayakannya, Cao",YES,Entry1450 ensik cepat
 1450,0,1478,0x13118,11,C1Cao Zhen,C1Cao Zhen,YES,Entry1450 ensik cepat

@@ -35,7 +35,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2846,0x34141,67,"You're impressive, even alone. That's what I like about you!@02846",Kau mengesankan sendirian. Itu yang kusuka!@02846,YES,Entry10 s5 batch C idx2813-3012
 10,5,2847,0x34184,50,Well done! But you won't beat me so easily!@02847,Bagus! Tapi kau tak mudah kalahkanku!@02847,YES,Entry10 s5 batch C idx2813-3012
 10,5,2848,0x341B6,71,"Halt, <ESC>C1Taishi Ci<ESC>R! You wouldn't run away from me, would you? @02848","Berhenti, <ESC>C1Taishi Ci<ESC>R! Kau tidak akan lari dariku, kan?@02848",YES,Entry10 s5 batch C idx2813-3012
-10,5,2849,0x341FD,68,"Who cares about being commander. Let's fight, <ESC>C1Taishi Ci<ESC>R!@02849",Siapa peduli menjadi komkaun. Mari kita <ESC>C1Taishi Ci<ESC>R! @02849,YES,Entry10 s5 batch C idx2813-3012
+10,5,2849,0x341FD,68,"Who cares about being commander. Let's fight, <ESC>C1Taishi Ci<ESC>R!@02849",Siapa peduli menjadi komandan. Mari kita <ESC>C1Taishi Ci<ESC>R! @02849,YES,Entry10 s5 batch C idx2813-3012
 10,5,2850,0x34241,56,"You hit hard, <ESC>C1Taishi Ci<ESC>R! Today was my loss. @02850","Pukulanmu keras, <ESC>C1Taishi Ci<ESC>R! Aku kalah.@02850",YES,Entry10 s5 batch C idx2813-3012
 10,5,2851,0x34279,46,"Well done, <ESC>C1Taishi Ci<ESC>R, well done...@02851","Bagus sekali, <ESC>C1Taishi Ci<ESC>R Bagus...@02851",YES,Entry10 s5 batch C idx2813-3012
 10,5,2852,0x342C3,24,Come and face me!@02852,Datang hadapi @02852,YES,Entry10 s5 batch C idx2813-3012
@@ -135,7 +135,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2946,0x35918,57,Your deeds cannot be forgiven. Face heaven's will!@02946,Tak termaafkan. Hadapi kehendak langit!@02946,YES,Entry10 s5 batch C idx2813-3012
 10,5,2947,0x35951,64,Your death shall further the cause of the Yellow Turbans!@02947,Kematianmu akan lebih lanjut penyebab Yellow Turbans!@02947,YES,Entry10 s5 batch C idx2813-3012
 10,5,2948,0x35991,25,I am being tested.@02948,Aku sedang diuji.@02948,YES,Entry10 s5 batch C idx2813-3012
-10,5,2949,0x359AA,40,The Yellow Turbans have fallen...@02949,The Turban Kuning telah jatuh...@02949,YES,Entry10 s5 batch C idx2813-3012
+10,5,2949,0x359AA,40,The Yellow Turbans have fallen...@02949,Turban Kuning telah jatuh...@02949,YES,Entry10 s5 batch C idx2813-3012
 10,5,2950,0x359F5,37,Allow me to test your resolve.@02950,Izinkan aku buat menguji @02950,YES,Entry10 s5 batch C idx2813-3012
 10,5,2951,0x35A1A,73,You have come alone? Are you not getting a bit ahead of yourself? @02951,Kau datang sendirian? Apa kau tidak terlalu melebih-lebihkan?@02951,YES,Entry10 s5 batch C idx2813-3012
 10,5,2952,0x35A63,80,"I see you are the rough type. Well, allow me to soften those rough edges.@02952","Sepertinya kau tipe kasar. Baiklah, biar kuhaluskan sedikit.@02952",YES,Entry10 s5 batch C idx2813-3012

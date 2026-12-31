@@ -407,7 +407,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4726,0x31099,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
 1450,0,4727,0x310A4,39,"R, vowed to take Jiang Dong. With the ","R, bersumpah ambil Jiang Dong. Dengan",YES,Entry1450 ensik cepat
 1450,0,4728,0x310CB,16,C1Imperial Seal,C1Imperial Seal,YES,Entry1450 ensik cepat
-1450,0,4729,0x310DB,90,"R as collateral, he borrowed soldiers for an army. He was joined by the veteran officers ","R sebagai jaminan, ia meminjam tentara tentara. Dia bergabung dengan perwira veteran",YES,Entry1450 ensik cepat
+1450,0,4729,0x310DB,90,"R as collateral, he borrowed soldiers for an army. He was joined by the veteran officers ","R sebagai jaminan, ia meminjam tentara. Dia bergabung dengan perwira veteran",YES,Entry1450 ensik cepat
 1450,0,4730,0x31135,11,C1Cheng Pu,C1Cheng Pu,YES,Entry1450 ensik cepat
 1450,0,4731,0x31140,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,4732,0x31147,12,C1Huang Gai,C1Huang Gai,YES,Entry1450 ensik cepat
@@ -768,7 +768,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5087,0x33611,64,R tried to escape to Yi Province but was captured and slain by ,R mencoba kabur ke Provinsi Yi tapi ditangkap dan dibunuh oleh,YES,Entry1450 ensik cepat
 1450,0,5088,0x33651,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,5089,0x336B1,19,aBattle of Yi Ling,Tempur Yi Ling,YES,Entry1450 ensik cepat
-1450,0,5090,0x336C5,43,Wu forces suffered defeat after defeat to ,Wu pasukan menderita kekalahan kekalahan,YES,Entry1450 ensik cepat
+1450,0,5090,0x336C5,43,Wu forces suffered defeat after defeat to ,Wu kalah berturut-turut hingga,YES,Entry1450 ensik cepat
 1450,0,5091,0x336F0,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,5092,0x336FA,35,"R, who thirsted for revenge after ","R, haus membalas dendam setelah",YES,Entry1450 ensik cepat
 1450,0,5093,0x3371D,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
@@ -778,7 +778,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5097,0x3376E,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,5098,0x33779,67,"R, put up a stubborn defense. Thinking the enemy was intimidated, ","R, beri pertahanan keras kepala. Berpikir musuh terintimidasi,",YES,Entry1450 ensik cepat
 1450,0,5099,0x337BC,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,5100,0x337C6,111,"R escaped the scorching heat by spreading his forces in a long line along the Chang Jiang River. Seeing this, ","R lolos dari panas panas menyebarkan pasukannya dalam garis panjang sepanjang Sungai Chang Jiang. Lihat ini,",YES,Entry1450 ensik cepat
+1450,0,5100,0x337C6,111,"R escaped the scorching heat by spreading his forces in a long line along the Chang Jiang River. Seeing this, ","R lolos dari panas terik dengan menyebarkan pasukannya berbaris panjang di Sungai Chang Jiang. Lihat ini,",YES,Entry1450 ensik cepat
 1450,0,5101,0x33835,9,C1Lu Xun,C1Lu Xun,YES,Entry1450 ensik cepat
 1450,0,5102,0x3383E,90,R waited until nightfall to set the Shu encampments ablaze and launch incessant attacks. ,R menunggu sampai malam mengatur markas Shu terbakar meluncurkan serangan tak,YES,Entry1450 ensik cepat
 1450,0,5103,0x33898,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat

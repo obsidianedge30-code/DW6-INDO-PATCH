@@ -85,7 +85,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,233,0x8804,56,"After all this, I still find myself on the battlefield.","Sesudah semua ini, aku masih berada di medan perang.",YES,Batch2 pool idx 150-299
 35,4,234,0x883C,95,Master Dong Zhuo. Master Lu Bu. Neither of them led me to the true path of the warrior I seek.,Tuan Dong Zhuo. Tuan Lu Bu. Keduanya tak membawaku ke jalan sejati kesatria yang kucari.,YES,Batch2 pool idx 150-299
 35,4,235,0x889B,82,"But misguided strength can lead to violence. What will lead me to it, the path...",Tapi kekuatan sesat jadi kekerasan. Apa yang menuntunku ke jalan itu...,YES,Batch2 pool idx 150-299
-35,4,236,0x88ED,73,"Hey, hey! The image of The Troubled Warrior would make a lovely picture.",Hei! Gambaran The Troubled Warrior itu akan jadi lukisan indah.,YES,Batch2 pool idx 150-299
+35,4,236,0x88ED,73,"Hey, hey! The image of The Troubled Warrior would make a lovely picture.",Hei! Gambaran Sang Pejuang Gelisah itu akan jadi lukisan indah.,YES,Batch2 pool idx 150-299
 35,4,237,0x8936,44,How about it? Let's get to the job at hand!,Bagaimana? Ayo kita mulai bekerja!,YES,Batch2 pool idx 150-299
 35,4,238,0x8962,86,"I'm sure that you know, I'll be counting on your help in the battle that lies ahead. ","Aku yakin kau tahu, aku akan mengandalkan bantuanmu di perang mendatang.",YES,Batch2 pool idx 150-299
 35,4,239,0x89B8,61,"Yes, I know. Then for now, we'll destroy every single enemy.","Ya, tahu. Sekarang kita hancurkan semua musuh.",YES,Batch2 pool idx 150-299

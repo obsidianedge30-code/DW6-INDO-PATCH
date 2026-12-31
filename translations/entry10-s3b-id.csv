@@ -97,7 +97,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,560,0xB831,84,We've been waiting for you! Look around... You've fallen right into our trap!@00560,Kami sudah menunggumu! Lihat sekeliling... Kau masuk perangkap kami!@00560,YES,Entry10 s3 batch B idx465-779
 10,3,561,0xB885,107,"Okay, let's stop here for the time being. If we meet up with our friends, the battle will go easier.@00561","Kita berhenti di sini dulu. Bila bertemu kawan kita, perang akan lebih mudah.@00561",YES,Entry10 s3 batch B idx465-779
 10,3,562,0xB8F0,98,The enemy doesn't deserve such a splendid base. What do you say we take it off their hands?@00562,Musuh tak layak punya markas sebaik ini. Bagaimana kalau kita rebut saja?@00562,YES,Entry10 s3 batch B idx465-779
-10,3,563,0xB952,89," If we hurry and get this over with, we can still make it home in time for supper!@00563","Kita cepat cepat menyelesaikannya, kita bisa pulang tepat waktu buat makan malam! @00563",YES,Entry10 s3 batch B idx465-779
+10,3,563,0xB952,89," If we hurry and get this over with, we can still make it home in time for supper!@00563","Bergegas selesaikan ini, kita masih bisa pulang tepat waktu makan malam!@00563",YES,Entry10 s3 batch B idx465-779
 10,3,564,0xB9AB,103,Looks like we're a little late. Just try and blend in with everybody and maybe nobody'll notice.@00564,"Sepertinya kita agak terlambat. Coba menyatu dengan yang lain, semoga tak ada yang sadar.@00564",YES,Entry10 s3 batch B idx465-779
 10,3,565,0xBA12,80,Important places like this need to be defended. Looks like it's up to us!@00565,Tempat penting seperti ini harus dijaga. Sepertinya giliran kita!@00565,YES,Entry10 s3 batch B idx465-779
 10,3,566,0xBA62,92,"We shouldn't drive the men too hard. Nice work, everybody! Now fall back to the base!@00566",Jangan terlalu memforsir pasukan. Kerja bagus! Sekarang mundur ke markas!@00566,YES,Entry10 s3 batch B idx465-779
@@ -208,7 +208,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,671,0xD754,81,It seems someone is getting overexcited. I will soon make them see reason.@00671,Sepertinya ada yang terlalu bersemangat. Akan kusadarkan dia.@00671,YES,Entry10 s3 batch B idx465-779
 10,3,672,0xD7A5,69,Send reinforcements. Only a fool would leave a base unguarded.@00672,Kirim bala bantuan. Bodoh membiarkan markas tanpa penjaga.@00672,YES,Entry10 s3 batch B idx465-779
 10,3,673,0xD7EA,78,"This is no time for indecision. All forces, strike the enemy main camp.@00673","Ini bukan waktu buat ragu-ragu. Pasukan, serang markas utama musuh.@00673",YES,Entry10 s3 batch B idx465-779
-10,3,674,0xD838,44,"Leave the thinking to me, and defend.@00674","Tinggalkan pemikiran padaku, @00674",YES,Entry10 s3 batch B idx465-779
+10,3,674,0xD838,44,"Leave the thinking to me, and defend.@00674","Biar aku yang berpikir, kau bertahan.@00674",YES,Entry10 s3 batch B idx465-779
 10,3,675,0xD864,46,"Ha... Devious, aren't they? Impressive.@00675","Ha... Devious, bukan? Mengesankan.@00675",YES,Entry10 s3 batch B idx465-779
 10,3,676,0xD892,46,Such a pathetic excuse for an ambush...@00676,Alasan menyedihkan untuk penyergapan...@00676,YES,Entry10 s3 batch B idx465-779
 10,3,677,0xD8C0,88,Maintain your equilibrium. Only a fool would be rattled by such juvenile tactics.@00677,Jaga keseimbanganmu. Hanya orang bodoh yang akan bingung dengan taktik remaja @00677,YES,Entry10 s3 batch B idx465-779
@@ -251,7 +251,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,714,0xE1AC,65,We cannot sit and watch an ally fall. We must provide aid!@00714,Kita tak bisa diam saat sekutu jatuh. Kita harus bantu!@00714,YES,Entry10 s3 batch B idx465-779
 10,3,715,0xE1ED,88,This shall be where we draw the line. Make preparations to defend this territory.@00715,Di sinilah batasnya. Bersiap mempertahankan wilayah ini.@00715,YES,Entry10 s3 batch B idx465-779
 10,3,716,0xE245,68,"We will return as soon as we can. For now, we must fall back.@00716","Kami akan kembali secepat. Buat saat ini, kita harus mundur.@00716",YES,Entry10 s3 batch B idx465-779
-10,3,717,0xE289,51,That coward - stand and fight until the end!@00717,Pengecut - berjuang berjuang sampai akhir! @00717,YES,Entry10 s3 batch B idx465-779
+10,3,717,0xE289,51,That coward - stand and fight until the end!@00717,Pengecut - bertahan sampai akhir!@00717,YES,Entry10 s3 batch B idx465-779
 10,3,718,0xE2BC,58,"I dislike using trickery, but I will do as need be.@00718","Aku tak suka menggunakan tipuan, tapi aku akan @00718",YES,Entry10 s3 batch B idx465-779
 10,3,719,0xE2F6,71,Your life is not yours alone. Think of your allies at all times!@00719,Hidupmu bukan milikmu sendiri. Pikirkan sekutumu setiap saat!@00719,YES,Entry10 s3 batch B idx465-779
 10,3,720,0xE33D,36,One more for the glory of Wu!@00720,Satu lagi untuk kemuliaan Wu!@00720,YES,Entry10 s3 batch B idx465-779
@@ -266,7 +266,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,729,0xE54B,61,It is time to show the fruits of our training. Charge!@00729,Waktunya buat menunjukkan hasil dari pelatihan kita. @00729,YES,Entry10 s3 batch B idx465-779
 10,3,730,0xE588,49,Defend this territory with your very life!@00730,Pertahankan wilayah ini dengan nyawamu!@00730,YES,Entry10 s3 batch B idx465-779
 10,3,731,0xE5B9,76,Do not let that coward escape - victory in this battle depends on it!@00731,Jangan biarkan pengecut lolos - menang tempur bergantung di hal @00731,YES,Entry10 s3 batch B idx465-779
-10,3,732,0xE605,57,Remain alert! There are bases which are in danger.@00732,Tetap waspada! @00732,YES,Entry10 s3 batch B idx465-779
+10,3,732,0xE605,57,Remain alert! There are bases which are in danger.@00732,Tetap waspada! Ada markas yang dalam bahaya.@00732,YES,Entry10 s3 batch B idx465-779
 10,3,733,0xE63E,70,Momentum is with us - we must strike at the heart of the enemy.@00733,Momentum bersama kami - kita harus menyerang jantung musuh.@00733,YES,Entry10 s3 batch B idx465-779
 10,3,734,0xE684,83,Momentum means nothing - we will hold out until the tide turns in our favor!@00734,Momentum berarti apa-apa - kita akan bertahan sampai pasang berbalik @00734,YES,Entry10 s3 batch B idx465-779
 10,3,735,0xE6D7,78,The enemy were lying in wait?! I am clearly not at my sharpest today...@00735,Musuh sedang menunggu?! Aku jelas tidak setajam hari ini...@00735,YES,Entry10 s3 batch B idx465-779

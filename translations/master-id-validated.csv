@@ -230,7 +230,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,169,0x4E26,92,"What am I doing... I was so caught up in the battle, I lost sight of the big picture.@00169","Apa yang kulakukan... Saya terjebak dalam tempur, saya kehilangan pandangan besar.@00169",YES,terjemahan-ulang-model
 10,3,170,0x4E82,100,I've been waiting for you! You should know better than to venture into enemy territory alone!@00170,Aku menunggumu! Kau seharusnya tahu lebih baik daripada pergi ke wilayah musuh sendirian!@00170,YES,terjemahan-ulang-model
 10,3,171,0x4EE6,87,We must wait here to join up with our allies. Patrol the area until they arrive!@00171,Kita tunggu di sini untuk gabung sekutu. Berpatroli sampai mereka datang!@00171,YES,koreksi-manual
-10,3,172,0x4F3D,59,Our orders are to take down the enemy base! Forward!@00172,( Kami perintahkan) Kami tundukkan ( musuh-musuhnya @00172,YES,terjemahan-ulang-model
+10,3,172,0x4F3D,59,Our orders are to take down the enemy base! Forward!@00172,Perintah kita: jatuhkan markas musuh! Maju!@00172,YES,koreksi-manual
 10,3,173,0x4F78,59,Any enemy that stands in your way is to be cut down!@00173,Musuh apapun yang menghalangi jalanmu buat ditebang!@00173,YES,terjemahan-ulang-model
 10,3,174,0x4FB3,95,"Okay, it's time to move! We must meet up with our allies and crush the enemy resistance!@00174",Saatnya bergerak! Gabung dengan sekutu dan hancurkan perlawanan musuh!@00174,YES,koreksi-manual
 10,3,175,0x5012,76,"If we cannot hang on to this position, we will never win this battle!@00175","Kita tak bertahan posisi, kita tak akan pernah memenangkan tempur @00175",YES,terjemahan-ulang-model
@@ -621,7 +621,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,560,0xB831,84,We've been waiting for you! Look around... You've fallen right into our trap!@00560,Kami sudah menunggumu! Lihat sekeliling... Kau masuk perangkap kami!@00560,YES,koreksi-manual
 10,3,561,0xB885,107,"Okay, let's stop here for the time being. If we meet up with our friends, the battle will go easier.@00561","Kita berhenti di sini dulu. Bila bertemu kawan kita, perang akan lebih mudah.@00561",YES,koreksi-manual
 10,3,562,0xB8F0,98,The enemy doesn't deserve such a splendid base. What do you say we take it off their hands?@00562,Musuh tak layak punya markas sebaik ini. Bagaimana kalau kita rebut saja?@00562,YES,koreksi-manual
-10,3,563,0xB952,89," If we hurry and get this over with, we can still make it home in time for supper!@00563","Kita cepat cepat menyelesaikannya, kita bisa pulang tepat waktu buat makan malam! @00563",YES,terjemahan-ulang-model
+10,3,563,0xB952,89," If we hurry and get this over with, we can still make it home in time for supper!@00563","Bergegas selesaikan ini, kita masih bisa pulang tepat waktu makan malam!@00563",YES,koreksi-manual
 10,3,564,0xB9AB,103,Looks like we're a little late. Just try and blend in with everybody and maybe nobody'll notice.@00564,"Sepertinya kita agak terlambat. Coba menyatu dengan yang lain, semoga tak ada yang sadar.@00564",YES,koreksi-manual
 10,3,565,0xBA12,80,Important places like this need to be defended. Looks like it's up to us!@00565,Tempat penting seperti ini harus dijaga. Sepertinya giliran kita!@00565,YES,koreksi-manual
 10,3,566,0xBA62,92,"We shouldn't drive the men too hard. Nice work, everybody! Now fall back to the base!@00566",Jangan terlalu memforsir pasukan. Kerja bagus! Sekarang mundur ke markas!@00566,YES,koreksi-manual
@@ -732,7 +732,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,671,0xD754,81,It seems someone is getting overexcited. I will soon make them see reason.@00671,Sepertinya ada yang terlalu bersemangat. Akan kusadarkan dia.@00671,YES,koreksi-manual
 10,3,672,0xD7A5,69,Send reinforcements. Only a fool would leave a base unguarded.@00672,Kirim bala bantuan. Bodoh membiarkan markas tanpa penjaga.@00672,YES,koreksi-manual
 10,3,673,0xD7EA,78,"This is no time for indecision. All forces, strike the enemy main camp.@00673","Ini bukan waktu buat ragu-ragu. Pasukan, serang markas utama musuh.@00673",YES,terjemahan-ulang-model
-10,3,674,0xD838,44,"Leave the thinking to me, and defend.@00674","Tinggalkan pemikiran padaku, @00674",YES,terjemahan-ulang-model
+10,3,674,0xD838,44,"Leave the thinking to me, and defend.@00674","Biar aku yang berpikir, kau bertahan.@00674",YES,koreksi-manual
 10,3,675,0xD864,46,"Ha... Devious, aren't they? Impressive.@00675","Ha... Devious, bukan? Mengesankan.@00675",YES,terjemahan-ulang-model
 10,3,676,0xD892,46,Such a pathetic excuse for an ambush...@00676,Alasan menyedihkan untuk penyergapan...@00676,YES,terjemahan-ulang-model
 10,3,677,0xD8C0,88,Maintain your equilibrium. Only a fool would be rattled by such juvenile tactics.@00677,Jaga keseimbanganmu. Hanya orang bodoh yang akan bingung dengan taktik remaja @00677,YES,terjemahan-ulang-model
@@ -775,7 +775,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,714,0xE1AC,65,We cannot sit and watch an ally fall. We must provide aid!@00714,Kita tak bisa diam saat sekutu jatuh. Kita harus bantu!@00714,YES,koreksi-manual
 10,3,715,0xE1ED,88,This shall be where we draw the line. Make preparations to defend this territory.@00715,Di sinilah batasnya. Bersiap mempertahankan wilayah ini.@00715,YES,koreksi-manual
 10,3,716,0xE245,68,"We will return as soon as we can. For now, we must fall back.@00716","Kami akan kembali secepat. Buat saat ini, kita harus mundur.@00716",YES,terjemahan-ulang-model
-10,3,717,0xE289,51,That coward - stand and fight until the end!@00717,Pengecut - berjuang berjuang sampai akhir! @00717,YES,terjemahan-ulang-model
+10,3,717,0xE289,51,That coward - stand and fight until the end!@00717,Pengecut - bertahan sampai akhir!@00717,YES,koreksi-manual
 10,3,718,0xE2BC,58,"I dislike using trickery, but I will do as need be.@00718","Aku tak suka menggunakan tipuan, tapi aku akan @00718",YES,terjemahan-ulang-model
 10,3,719,0xE2F6,71,Your life is not yours alone. Think of your allies at all times!@00719,Hidupmu bukan milikmu sendiri. Pikirkan sekutumu setiap saat!@00719,YES,terjemahan-ulang-model
 10,3,720,0xE33D,36,One more for the glory of Wu!@00720,Satu lagi untuk kemuliaan Wu!@00720,YES,terjemahan-ulang-model
@@ -790,7 +790,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,729,0xE54B,61,It is time to show the fruits of our training. Charge!@00729,Waktunya buat menunjukkan hasil dari pelatihan kita. @00729,YES,terjemahan-ulang-model
 10,3,730,0xE588,49,Defend this territory with your very life!@00730,Pertahankan wilayah ini dengan nyawamu!@00730,YES,terjemahan-ulang-model
 10,3,731,0xE5B9,76,Do not let that coward escape - victory in this battle depends on it!@00731,Jangan biarkan pengecut lolos - menang tempur bergantung di hal @00731,YES,terjemahan-ulang-model
-10,3,732,0xE605,57,Remain alert! There are bases which are in danger.@00732,Tetap waspada! @00732,YES,terjemahan-ulang-model
+10,3,732,0xE605,57,Remain alert! There are bases which are in danger.@00732,Tetap waspada! Ada markas yang dalam bahaya.@00732,YES,koreksi-manual
 10,3,733,0xE63E,70,Momentum is with us - we must strike at the heart of the enemy.@00733,Momentum bersama kami - kita harus menyerang jantung musuh.@00733,YES,terjemahan-ulang-model
 10,3,734,0xE684,83,Momentum means nothing - we will hold out until the tide turns in our favor!@00734,Momentum berarti apa-apa - kita akan bertahan sampai pasang berbalik @00734,YES,terjemahan-ulang-model
 10,3,735,0xE6D7,78,The enemy were lying in wait?! I am clearly not at my sharpest today...@00735,Musuh sedang menunggu?! Aku jelas tidak setajam hari ini...@00735,YES,terjemahan-ulang-model
@@ -1588,7 +1588,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1527,0x1CC89,22,"Well done, son!@01527","Bagus, Nak!@01527",YES,terjemahan-ulang-model
 10,4,1528,0x1CC9F,64,"Come with me, son! I shall show you the path of conquest!@01528","Ikut aku, Anakku! Kutunjukkan jalan penaklukan!@01528",YES,koreksi-manual
 10,4,1529,0x1CCE6,59,We must not allow them to have all the glory! Fight!@01529,Kita tak boleh biarkan mereka punya kemuliaan! @01529,YES,terjemahan-ulang-model
-10,4,1530,0x1CD21,32,You have come? My thanks!@01530,Kau datang?(Aku Maha @01530,YES,terjemahan-ulang-model
+10,4,1530,0x1CD21,32,You have come? My thanks!@01530,Kau datang? Terima kasih!@01530,YES,koreksi-manual
 10,4,1531,0x1CD41,75,"Fighting alone. That is a bad habit. However, the result was superb!@01531",Bertarung sendiri itu kebiasaan buruk. Tapi hasilnya luar biasa!@01531,YES,koreksi-manual
 10,4,1532,0x1CD8C,57,"You have brought the foe here. Now, it is my turn.@01532","Kau membawa musuh kemari. Sekarang, giliranku.@01532",YES,terjemahan-ulang-model
 10,4,1533,0x1CDC5,66,I believe they now realize the stupidity of their actions. @01533,Aku percaya mereka menyadari kebodohan tindakan mereka.@01533,YES,terjemahan-ulang-model
@@ -1655,7 +1655,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1594,0x1DB36,74,Father! Why are you fighting by yourself! I want to fight with you!@01594,Ayah! Kenapa kau berjuang sendirian! Aku ingin bertarung denganmu!@01594,YES,terjemahan-ulang-model
 10,4,1595,0x1DB80,84,"I never thought you would use this trick, Father. Well, I get to finish them!@01595","Tak kusangka kau pakai tipuan ini, Ayah. Baiklah, sisanya kuurus!@01595",YES,koreksi-manual
 10,4,1596,0x1DBD4,51,"We did it, Father! We work so well together!@01596","Kita berhasil, Ayah! Kerja sama kita hebat!@01596",YES,koreksi-manual
-10,4,1597,0x1DC07,43,"I expected no less from you, Father!@01597","Aku mengharapkan tak kurang kau, @01597",YES,terjemahan-ulang-model
+10,4,1597,0x1DC07,43,"I expected no less from you, Father!@01597","Kau tak mengecewakanku, Ayah!@01597",YES,koreksi-manual
 10,4,1598,0x1DC32,57,"Father, come on! I want to show you what I can do!@01598","Ayah, ayo! Aku mau tunjukkan kemampuanku!@01598",YES,koreksi-manual
 10,4,1599,0x1DC6B,40,"Well done, my lord! Now watch me!@01599","Bagus, Tuanku! Lihat aku!@01599",YES,terjemahan-ulang-model
 10,4,1600,0x1DC93,51,You've come to save me? How can I thank you?@01600,Kau datang selamatkanku? Terima kasih!@01600,YES,koreksi-manual
@@ -1760,7 +1760,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1699,0x1F642,83,Master <ESC>C1Liu Bei<ESC>R! It is too risky to fight alone! I will join your fight!@01699,Tuan <ESC>C1Liu Bei<ESC>R! Terlalu berbahaya bertarung sendiri! Aku ikut!@01699,YES,koreksi-manual
 10,4,1700,0x1F695,111,"Master <ESC>C1Liu Bei<ESC>R, what you do is reckless! Leave the enemy to me and quickly get to a safer position.@01700","Tuan <ESC>C1Liu Bei<ESC>R, itu nekat! Serahkan musuh padaku dan cepat mundur ke posisi aman.@01700",YES,koreksi-manual
 10,4,1701,0x1F704,97,"I am honored to fight with you, Master <ESC>C1Liu Bei<ESC>R! It is more than I could ever ask for.@01701","Aku merasa terhormat bisa bertarung denganmu, Master. <ESC>C1Liu Bei<ESC>R! @01701",YES,terjemahan-ulang-model
-10,4,1702,0x1F765,60,"Master <ESC>C1Liu Bei<ESC>R, your swordsmanship is unrivaled!@01702","Tuan <ESC>C1Liu Bei<ESC>R""Kemampuan Pedang-mu Tak @01702",YES,terjemahan-ulang-model
+10,4,1702,0x1F765,60,"Master <ESC>C1Liu Bei<ESC>R, your swordsmanship is unrivaled!@01702","Master <ESC>C1Liu Bei<ESC>R, ilmu pedangmu tak tertandingi!@01702",YES,koreksi-manual
 10,4,1703,0x1F7A1,57,"Let's go, Master! I will defend you with my spear!@01703","Ayo, Tuan! Aku akan membelamu dengan tombakku!@01703",YES,terjemahan-ulang-model
 10,4,1704,0x1F7EF,54,Yes! Spectacular! I will try hard to match you!@01704,Ya! Luar biasa! Aku akan berusaha menyamaimu!@01704,YES,koreksi-manual
 10,4,1705,0x1F825,72,Thank you for coming. Together we will annihilate these villains.@01705,Makasih datang. Bersama-sama kita akan memusnahkan penjahat @01705,YES,terjemahan-ulang-model
@@ -1840,7 +1840,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1779,0x20EFA,45,Amazing... You have gained my respect.@01779,Menakjubkan... Kau kuhormati.@01779,YES,koreksi-manual
 10,4,1780,0x20F27,87,Let us move to a forward position. I will need your strength to achieve victory.@01780,Ayo ke posisi depan. Aku butuh kekuatanmu untuk menang.@01780,YES,koreksi-manual
 10,4,1781,0x20F7E,80,"Nice work, <ESC>C1Yue Ying<ESC>R. I am pleased to be able to fight alongside you.@01781","Kerja bagus, <ESC>C1Yue Ying<ESC>R. Saya senang bisa berjuang bersama kau.@01781",YES,terjemahan-ulang-model
-10,4,1782,0x20FCE,93,"I feign weakness to trap the enemy. <ESC>C1Yue Ying<ESC>R, you were quick to see my plan, yes?@01782","Aku berpura-pura lemah buat menjebak musuh. <ESC>C1Yue Ying<ESC>R Kau cepat lihat rencanaku, @01782",YES,terjemahan-ulang-model
+10,4,1782,0x20FCE,93,"I feign weakness to trap the enemy. <ESC>C1Yue Ying<ESC>R, you were quick to see my plan, yes?@01782","Pura-pura lemah jebak musuh aku. <ESC>C1Yue Ying<ESC>R, cepat lihat rencanaku kau, ya?@01782",YES,koreksi-manual
 10,4,1783,0x2102B,108,"Although seeing you hold them off alone fills me with pride, as your husband, I fear for your safety.@01783","Meskipun lihat kau menahan mereka sendirian mengisi saya bangga, suami kau, saya takut buat @01783",YES,terjemahan-ulang-model
 10,4,1784,0x21097,106,"Putting yourself in danger to lure the enemy... <ESC>C1Yue Ying<ESC>R, you may be too great a woman for me.@01784",Menempatkan diri dalam bahaya buat memikat musuh... <ESC>C1Yue Ying<ESC>R Kau wanita yang hebat untukku.@01784,YES,terjemahan-ulang-model
 10,4,1785,0x21101,109,"That went well. Even though it is a matter of course for a husband and wife, it fills me with delight.@01785","Itu berjalan baik. Walau wajar bagi suami istri, aku tetap gembira.@01785",YES,koreksi-manual
@@ -1939,7 +1939,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1878,0x22AD0,49,We're leaving! You are coming with us too!@01878,Kita pergi! Kau juga ikut dengan kami!@01878,YES,terjemahan-ulang-model
 10,4,1879,0x22B01,59,Ooh! That's great! I'm gonna try that too! Watch me.@01879,Ooh! Itu bagus! Aku akan mencobanya juga! Lihat aku.@01879,YES,terjemahan-ulang-model
 10,4,1880,0x22B3C,72,Umm... these guys are kinda strong. Thanks for coming to help me.@01880,Umm... Mereka cukup kuat. Terima kasih sudah membantuku.@01880,YES,koreksi-manual
-10,4,1881,0x22B84,109,"You've been fighting all along by yourself? Well, I'm here now so you don't have to be lonely anymore.@01881",Kau sudah berjuang sepanjang sepanjang sendiri? Aku di sini sekarang jadi kau tak perlu kesepian lagi.@01881,YES,terjemahan-ulang-model
+10,4,1881,0x22B84,109,"You've been fighting all along by yourself? Well, I'm here now so you don't have to be lonely anymore.@01881","Kau berjuang sendirian selama ini? Sekarang aku di sini, kau tak perlu kesepian lagi.@01881",YES,koreksi-manual
 10,4,1882,0x22BF1,62,Hmm? Are they being bad? Then they need to be punished!@01882,Hmm? Mereka nakal? Kalau begitu harus dihukum!@01882,YES,koreksi-manual
 10,4,1883,0x22C2F,52,"We did it, huh!? Thanks for fighting with me.@01883",Berhasil! Makasih sudah bertarung denganku.@01883,YES,koreksi-manual
 10,4,1884,0x22C63,53,You're doing really good! Really great I mean!@01884,Kau melakukannya dengan baik! Maksudku hebat!@01884,YES,terjemahan-ulang-model
@@ -2557,7 +2557,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2496,0x2EC8B,60,"You come alone? You are sure of yourself, aren't you?@02496","Kau datang sendiri? Kau yakin sekali, ya?@02496",YES,koreksi-manual
 10,5,2497,0x2ECC7,40,<ESC>C1Guan Yu<ESC>R! Do not be arrogant!@02497,<ESC>C1Guan Yu<ESC>R! Jangan arogan!@02497,YES,koreksi-manual
 10,5,2498,0x2ECEF,50,"Halt, <ESC>C1Guan Yu<ESC>R! Your rampage ends here!@02498","Berhenti, <ESC>C1Guan Yu<ESC>R! Amukanmu berakhir!@02498",YES,koreksi-manual
-10,5,2499,0x2ED21,88,"I am the commander, but I would face you as one warrior to another, <ESC>C1Guan Yu<ESC>R!@02499","Aku komkaun, tapi aku hadapimu sebagai pejuang, <ESC>C1Guan Yu<ESC>R!@02499",YES,koreksi-manual
+10,5,2499,0x2ED21,88,"I am the commander, but I would face you as one warrior to another, <ESC>C1Guan Yu<ESC>R!@02499","Aku komandan, tapi aku hadapimu sebagai pejuang, <ESC>C1Guan Yu<ESC>R!@02499",YES,koreksi-manual
 10,5,2500,0x2ED79,54,Now I know why Cousin was so interested in you!@02500,Aku tahu mengapa Sepupu tertarik padamu!@02500,YES,terjemahan-ulang-model
 10,5,2501,0x2EDAF,53,<ESC>C1Guan Yu<ESC>R... I cannot lose... Not to you...@02501,<ESC>C1Guan Yu<ESC>R... Tak boleh kalah... Padamu?@02501,YES,koreksi-manual
 10,5,2502,0x2EE00,53,"Meeting me? Today is just not your day, is it!@02502","Melawanku? Hari ini bukan harimu, kan!@02502",YES,koreksi-manual
@@ -2585,14 +2585,14 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2524,0x2F355,49,Alone? You must trust your skill greatly. @02524,Sendirian? Kau percaya kemampuanmu.@02524,YES,koreksi-manual
 10,5,2525,0x2F386,80,"A fine display of skill! But against me, you do not stand a chance alone!@02525","Kemampuan bagus! Tapi melawanku, sendirian kau tak punya peluang!@02525",YES,koreksi-manual
 10,5,2526,0x2F3D6,42,Hold up! I shall stop your rampage!@02526,Tunggu! Kuhentikan amukanmu!@02526,YES,koreksi-manual
-10,5,2527,0x2F400,53,"As commander of these forces, I will face you!@02527","Komkaun pasukan, aku akan menghadapimu! @02527",YES,terjemahan-ulang-model
+10,5,2527,0x2F400,53,"As commander of these forces, I will face you!@02527","Komandan pasukan, aku akan menghadapimu! @02527",YES,terjemahan-ulang-model
 10,5,2528,0x2F435,80,"Hah... I shall pull back for now. However, we shall meet in battle again!@02528",Hah... Aku mundur dulu. Tapi kita akan bertemu lagi di perang!@02528,YES,koreksi-manual
 10,5,2529,0x2F485,52,Is this where the path of the warrior ends...@02529,Apakah tempat dimana jalan prajurit @02529,YES,terjemahan-ulang-model
 10,5,2530,0x2F4B9,62,Master <ESC>C1Guan Yu<ESC>R! I would challenge you to fight me!@02530,Tuan <ESC>C1Guan Yu<ESC>R! Aku menantangmu bertarung!@02530,YES,koreksi-manual
 10,5,2531,0x2F4F7,46,"Alone? You are confident, are you not? @02531","Apa kau sendirian? Kau yakin, bukan?@02531",YES,terjemahan-ulang-model
 10,5,2532,0x2F525,66,"Well done, Master <ESC>C1Guan Yu<ESC>R! Now let us see you face me!@02532","Bagus, Master <ESC>C1Guan Yu<ESC>R! Mari kita lihat wajah kau saya!@02532",YES,terjemahan-ulang-model
-10,5,2533,0x2F567,45,"I shall stop you, Master <ESC>C1Guan Yu<ESC>R!@02533",Tuan. <ESC>C1Guan Yu<ESC>R!@02533,YES,terjemahan-ulang-model
-10,5,2534,0x2F594,94,"Though I may be the commander, as one warrior to another I challenge you, <ESC>C1Guan Yu<ESC>R!@02534","Meskipun aku komkaun, sebagai salah satu prajurit lain Aku menantang kau, <ESC>C1Guan Yu<ESC>R!@02534",YES,terjemahan-ulang-model
+10,5,2533,0x2F567,45,"I shall stop you, Master <ESC>C1Guan Yu<ESC>R!@02533",<ESC>C1Guan Yu<ESC>R! Kuhentikan kau!@02533,YES,koreksi-manual
+10,5,2534,0x2F594,94,"Though I may be the commander, as one warrior to another I challenge you, <ESC>C1Guan Yu<ESC>R!@02534","Meskipun aku komandan, salah satu prajurit lain Aku menantang kau, <ESC>C1Guan Yu<ESC>R! @02534",YES,terjemahan-ulang-model
 10,5,2535,0x2F5F2,42,A grand fight. We shall meet again!@02535,Pertarungan hebat. Sampai lagi!@02535,YES,koreksi-manual
 10,5,2536,0x2F61C,44,I had thought my skills sufficient...@02536,Aku sudah cukup berpikir...@02536,YES,terjemahan-ulang-model
 10,5,2537,0x2F664,61,You dare to stand before me! Pay for your presumption!@02537,Kau berani berdiri di depanku! Bayar atas anggapanmu!@02537,YES,terjemahan-ulang-model
@@ -2725,7 +2725,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2664,0x315C6,57,Master <ESC>C1Xu Huang<ESC>R! You wish to fight me alone? @02664,Tuan <ESC>C1Xu Huang<ESC>R! Kau ingin melawanku sendirian?@02664,YES,terjemahan-ulang-model
 10,5,2665,0x315FF,85,"Well fought, Master <ESC>C1Xu Huang<ESC>R! Now, let us see how well you do against me!@02665","Pertarungan bagus, Tuan <ESC>C1Xu Huang<ESC>R! Sekarang lihat bisakah kau melawanku!@02665",YES,koreksi-manual
 10,5,2666,0x31654,45,Master <ESC>C1Xu Huang<ESC>R! I must stop you!@02666,Tuan <ESC>C1Xu Huang<ESC>R! Kuhentikan kau!@02666,YES,koreksi-manual
-10,5,2667,0x31681,85,"You would challenge me, Master <ESC>C1Xu Huang<ESC>R? Though I am commander, I accept!@02667","Kau akan menantangku, Tuan <ESC>C1Xu Huang<ESC>R? Meskipun aku komkaun, aku terima!@02667",YES,terjemahan-ulang-model
+10,5,2667,0x31681,85,"You would challenge me, Master <ESC>C1Xu Huang<ESC>R? Though I am commander, I accept!@02667","Kau akan menantangku, Tuan <ESC>C1Xu Huang<ESC>R? Meskipun aku komandan, aku terima!@02667",YES,terjemahan-ulang-model
 10,5,2668,0x316D6,80,"Excellently well done, Master <ESC>C1Xu Huang<ESC>R. Let us compare skills again!@02668","Bagus sekali, Master <ESC>C1Xu Huang<ESC>R. Mari kita bandingkan keterampilan @02668",YES,terjemahan-ulang-model
 10,5,2669,0x31726,81,"This is a fitting end to a warrior's life! Farewell, Master <ESC>C1Xu Huang<ESC>R!@02669","Akhir tepat buat kehidupan prajurit! Selamat tinggal, <ESC>C1Xu Huang<ESC>R! @02669",YES,terjemahan-ulang-model
 10,5,2670,0x3177E,32,Are you ready to face me?@02670,Apa kau siap @02670,YES,terjemahan-ulang-model
@@ -2739,7 +2739,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2678,0x31912,73,"You have come as I planned. Alone, you will be easy to deal with. @02678","Kau datang seperti rencanaku. Sendirian, kau mudah diurus.@02678",YES,koreksi-manual
 10,5,2679,0x3195B,96,There is a weakness in those who believe themselves strong. So easily you are drawn out. @02679,Ada kelemahan pada orang yang percaya diri kuat. Jadi mudah kau ditarik keluar.@02679,YES,terjemahan-ulang-model
 10,5,2680,0x319BB,94,I have finally caught up with you. I have prepared a punishment worthy of your crimes. @02680,Akhirnya aku bisa menemukanmu. Aku menyiapkan hukuman yang pantas atas kejahatanmu.@02680,YES,terjemahan-ulang-model
-10,5,2681,0x31A19,79,"You show wisdom in seeking out the commander. However, it helps you not.@02681",Kau bijak mencari komkaun. Namun itu tak menolongmu.@02681,YES,koreksi-manual
+10,5,2681,0x31A19,79,"You show wisdom in seeking out the commander. However, it helps you not.@02681",Kau bijak mencari komandan. Namun itu tak menolongmu.@02681,YES,koreksi-manual
 10,5,2682,0x31A68,38,We shall pull back as planned. @02682,Kami akan menarik kembali @02682,YES,terjemahan-ulang-model
 10,5,2683,0x31A8E,47,"Fate can sometimes be cruel, can it not?@02683","Takdir kadang-kadang bisa kejam, bukan?@02683",YES,terjemahan-ulang-model
 10,5,2684,0x31AE0,59,Traitors! I shall oppose you in the name of the Han!@02684,Pembelot! Aku akan menentangmu atas nama Han!@02684,YES,terjemahan-ulang-model
@@ -2809,7 +2809,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2748,0x32A8E,77,You came alone? Let us see if your skill is as great as your arrogance@02748,Kau sendiri? Mari lihat apakah kemampuanmu sebesar keangkuhanmu.@02748,YES,koreksi-manual
 10,5,2749,0x32ADB,71,I bow before your accomplishments. I would challenge you myself!@02749,Aku tunduk pada prestasimu. Aku akan menantangmu sendiri!@02749,YES,terjemahan-ulang-model
 10,5,2750,0x32B22,51,Wait! Why do you flee a warrior's challenge?@02750,Tunggu! Kenapa lari dari tantanganku?@02750,YES,koreksi-manual
-10,5,2751,0x32B55,69,"Though I am a commander, I am also a warrior. I challenge you!@02751","Walau aku komkaun, aku juga pejuang. Aku menantangmu!@02751",YES,koreksi-manual
+10,5,2751,0x32B55,69,"Though I am a commander, I am also a warrior. I challenge you!@02751","Walau aku komandan, aku juga pejuang. Aku menantangmu!@02751",YES,koreksi-manual
 10,5,2752,0x32B9A,59,An excellent display of skill! We shall fight again!@02752,Kemampuan bagus! Kita bertarung lagi!@02752,YES,koreksi-manual
 10,5,2753,0x32BD5,72,I have never seen such skill! This is how a warrior should die...@02753,Belum pernah kulihat begitu! Beginilah pejuang mati...@02753,YES,koreksi-manual
 10,5,2754,0x32C1D,54,Master <ESC>C1Guan Yu<ESC>R! I am glad to see you well!@02754,Tuan <ESC>C1Guan Yu<ESC>R! Aku senang kau sehat!@02754,YES,koreksi-manual
@@ -2823,7 +2823,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2762,0x32E3B,54,You are alone? Was it my beauty that drew you? @02762,Kau sendiri? Kecantikanku yang menarikmu?@02762,YES,koreksi-manual
 10,5,2763,0x32E71,68,"The stronger my opponent, the greater I shine! I welcome you!@02763","Makin kuat lawan, makin bersinar aku! Aku menyambutmu!@02763",YES,koreksi-manual
 10,5,2764,0x32EB5,43,Stop! You are destined to fall here!@02764,Berhenti! Kau gugur di sini!@02764,YES,koreksi-manual
-10,5,2765,0x32EE0,71,You stand before the commander. Let us make it a glorious fight!@02765,Kau di depan komkaun. Mari buat pertarungan gemilang!@02765,YES,koreksi-manual
+10,5,2765,0x32EE0,71,You stand before the commander. Let us make it a glorious fight!@02765,Kau di depan komandan. Mari buat pertarungan gemilang!@02765,YES,koreksi-manual
 10,5,2766,0x32F27,62,My beauty must not be soiled by defeat. I shall return!@02766,Kecantikanku tak boleh ternoda. Aku kembali!@02766,YES,koreksi-manual
 10,5,2767,0x32F65,55,How could my beauty have fallen in such a way...@02767,Bagaimana bisa kecantikanku jatuh seperti ini...@02767,YES,terjemahan-ulang-model
 10,5,2768,0x32FBF,70,"If it's a fight you want, then you've come to the right place. @02768","Jika pertarungan kau inginkan, maka kau datang tempat tepat. @02768",YES,terjemahan-ulang-model
@@ -2865,7 +2865,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2804,0x3386E,53,You are alone? I pay tribute to your courage. @02804,Kau sendiri? Aku hormati keberanianmu.@02804,YES,koreksi-manual
 10,5,2805,0x338A3,88,"I do not underestimate your strength, even alone. I shall do my best against you!@02805","Aku tak meremehkan kekuatanmu, walau sendiri. Aku beri yang terbaik!@02805",YES,koreksi-manual
 10,5,2806,0x338FB,54,Enough! Here is a worthy place for you to fall!@02806,Cukup! Ini tempat yang layak untukmu jatuh!@02806,YES,terjemahan-ulang-model
-10,5,2807,0x33931,70,To me has been entrusted the fate of Wu! I shall be victorious!@02807,Nasib Wu! Aku akan menang!@02807,YES,terjemahan-ulang-model
+10,5,2807,0x33931,70,To me has been entrusted the fate of Wu! I shall be victorious!@02807,Nasib Wu dipercayakan padaku! Aku akan menang!@02807,YES,koreksi-manual
 10,5,2808,0x33977,71,I shall pull back for now. But next time it will not be so easy!@02808,Aku akan mundur untuk saat ini. Tapi lain kali tidak akan mudah!@02808,YES,terjemahan-ulang-model
 10,5,2809,0x339BE,66,How could this be. I thought I had learned more than this. @02809,Bagaimana ini bisa terjadi. Kukira aku telah belajar lebih @02809,YES,terjemahan-ulang-model
 10,5,2810,0x33A00,45,<ESC>C1Guan Yu<ESC>R! Come and meet your fate!@02810,<ESC>C1Guan Yu<ESC>R! Hadapi takdirmu!@02810,YES,koreksi-manual
@@ -2907,7 +2907,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2846,0x34141,67,"You're impressive, even alone. That's what I like about you!@02846",Kau mengesankan sendirian. Itu yang kusuka!@02846,YES,koreksi-manual
 10,5,2847,0x34184,50,Well done! But you won't beat me so easily!@02847,Bagus! Tapi kau tak mudah kalahkanku!@02847,YES,koreksi-manual
 10,5,2848,0x341B6,71,"Halt, <ESC>C1Taishi Ci<ESC>R! You wouldn't run away from me, would you? @02848","Berhenti, <ESC>C1Taishi Ci<ESC>R! Kau tidak akan lari dariku, kan?@02848",YES,terjemahan-ulang-model
-10,5,2849,0x341FD,68,"Who cares about being commander. Let's fight, <ESC>C1Taishi Ci<ESC>R!@02849",Siapa peduli menjadi komkaun. Mari kita <ESC>C1Taishi Ci<ESC>R! @02849,YES,terjemahan-ulang-model
+10,5,2849,0x341FD,68,"Who cares about being commander. Let's fight, <ESC>C1Taishi Ci<ESC>R!@02849",Siapa peduli menjadi komandan. Mari kita <ESC>C1Taishi Ci<ESC>R! @02849,YES,terjemahan-ulang-model
 10,5,2850,0x34241,56,"You hit hard, <ESC>C1Taishi Ci<ESC>R! Today was my loss. @02850","Pukulanmu keras, <ESC>C1Taishi Ci<ESC>R! Aku kalah.@02850",YES,koreksi-manual
 10,5,2851,0x34279,46,"Well done, <ESC>C1Taishi Ci<ESC>R, well done...@02851","Bagus sekali, <ESC>C1Taishi Ci<ESC>R Bagus...@02851",YES,terjemahan-ulang-model
 10,5,2852,0x342C3,24,Come and face me!@02852,Datang hadapi @02852,YES,terjemahan-ulang-model
@@ -3007,7 +3007,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2946,0x35918,57,Your deeds cannot be forgiven. Face heaven's will!@02946,Tak termaafkan. Hadapi kehendak langit!@02946,YES,koreksi-manual
 10,5,2947,0x35951,64,Your death shall further the cause of the Yellow Turbans!@02947,Kematianmu akan lebih lanjut penyebab Yellow Turbans!@02947,YES,terjemahan-ulang-model
 10,5,2948,0x35991,25,I am being tested.@02948,Aku sedang diuji.@02948,YES,terjemahan-ulang-model
-10,5,2949,0x359AA,40,The Yellow Turbans have fallen...@02949,The Turban Kuning telah jatuh...@02949,YES,terjemahan-ulang-model
+10,5,2949,0x359AA,40,The Yellow Turbans have fallen...@02949,Turban Kuning telah jatuh...@02949,YES,koreksi-manual
 10,5,2950,0x359F5,37,Allow me to test your resolve.@02950,Izinkan aku buat menguji @02950,YES,terjemahan-ulang-model
 10,5,2951,0x35A1A,73,You have come alone? Are you not getting a bit ahead of yourself? @02951,Kau datang sendirian? Apa kau tidak terlalu melebih-lebihkan?@02951,YES,terjemahan-ulang-model
 10,5,2952,0x35A63,80,"I see you are the rough type. Well, allow me to soften those rough edges.@02952","Sepertinya kau tipe kasar. Baiklah, biar kuhaluskan sedikit.@02952",YES,koreksi-manual
@@ -3307,7 +3307,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,233,0x8804,56,"After all this, I still find myself on the battlefield.","Sesudah semua ini, aku masih berada di medan perang.",YES,
 35,4,234,0x883C,95,Master Dong Zhuo. Master Lu Bu. Neither of them led me to the true path of the warrior I seek.,Tuan Dong Zhuo. Tuan Lu Bu. Keduanya tak membawaku ke jalan sejati kesatria yang kucari.,YES,
 35,4,235,0x889B,82,"But misguided strength can lead to violence. What will lead me to it, the path...",Tapi kekuatan sesat jadi kekerasan. Apa yang menuntunku ke jalan itu...,YES,
-35,4,236,0x88ED,73,"Hey, hey! The image of The Troubled Warrior would make a lovely picture.",Hei! Gambaran The Troubled Warrior itu akan jadi lukisan indah.,YES,
+35,4,236,0x88ED,73,"Hey, hey! The image of The Troubled Warrior would make a lovely picture.",Hei! Gambaran Sang Pejuang Gelisah itu akan jadi lukisan indah.,YES,koreksi-manual
 35,4,237,0x8936,44,How about it? Let's get to the job at hand!,Bagaimana? Ayo kita mulai bekerja!,YES,
 35,4,238,0x8962,86,"I'm sure that you know, I'll be counting on your help in the battle that lies ahead. ","Aku yakin kau tahu, aku akan mengandalkan bantuanmu di perang mendatang.",YES,
 35,4,239,0x89B8,61,"Yes, I know. Then for now, we'll destroy every single enemy.","Ya, tahu. Sekarang kita hancurkan semua musuh.",YES,
@@ -4226,7 +4226,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1152,0x18869,68,"You must live. I have no more need for your strategies, it's true. ","Kau harus hidup. Tak butuh strategimu lagi, benar.",YES,
 35,4,1153,0x188AD,82,"After all that you've done, you must live in the land, that you helped to create.","Setelah semua kaulakukan, hidup di negeri yang kau bantu ciptakan.",YES,
 35,4,1154,0x188FF,11,My lord...,Tuanku...,YES,
-35,4,1155,0x1890A,44,Are you sure you're strong enough to be up?,Yakin kuat bangun?,YES,
+35,4,1155,0x1890A,44,Are you sure you're strong enough to be up?,Kau yakin cukup kuat untuk bangun?,YES,koreksi-manual
 35,4,1156,0x18936,84,Yes. It appears that it is not yet my time to visit those who have left us forever.,Ya. Rupanya belum waktunya jumpa yang pergi selamanya.,YES,
 35,4,1157,0x1898A,20,Of course it isn't.,Tentu belum.,YES,
 35,4,1158,0x1899E,79,"You must not forget, you swore that you would walk by my side in the new land.","Jangan lupa, kau bersumpah jalan di sisiku di negeri baru.",YES,
@@ -4386,7 +4386,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1312,0x1B238,27,It's not like that at all.,Bukan begitu sama sekali.,YES,
 35,4,1313,0x1B253,102,I have no hidden purpose. I merely wish to repay the kindness I received from the man I call father. ,Tak ada tujuan tersembunyi. Cuma balas kebaikan pria yang kupanggil ayah.,YES,
 35,4,1314,0x1B2B9,97,What a faithful daughter you are. I wish you well in your pursuit of your ambitions and dreams. ,Anak setia sekali kau. Semoga cita-cita dan mimpimu tercapai.,YES,
-35,4,1315,0x1B31A,95,"And yet, it fills me with curiosity to speculate what his dream would be, were it left to him.",Namun penasaran mimpinya apa kalau bebas.,YES,
+35,4,1315,0x1B31A,95,"And yet, it fills me with curiosity to speculate what his dream would be, were it left to him.",Namun aku penasaran membayangkan apa mimpinya bila itu diserahkan padanya.,YES,koreksi-manual
 35,4,1316,0x1B379,27,My Lord Lu Bu? His dream? ,Tuan Lu Bu? Mimpinya?,YES,
 35,4,1317,0x1B394,117,"If Dong Zhuo and Cao Cao have anything in common, it's ambition. They both were using the glory of the Imperial Han.","Kalau Dong Zhuo dan Cao Cao sama, itu ambisi. Keduanya pakai kemuliaan Han.",YES,
 35,4,1318,0x1B409,79,"I wish there was a way we could return the Han, to its former power and glory.",Kuharap ada cara kembalikan Han ke kuasa dan kemuliaan dulu.,YES,
@@ -4415,7 +4415,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1341,0x1B906,62,My newest desire is living with you in peace. Just you and I.,Keinginanku kini hidup damai bersamamu. Kau dan aku saja.,YES,
 35,4,1342,0x1B944,79,Why!! Wasn't I the one who killed Dong Zhuo! So why must I leave the capital?!,Kenapa!! Aku yang bunuh Dong Zhuo! Kenapa tinggalkan ibu kota?!,YES,
 35,4,1343,0x1B993,48,I fail to see the benefit in yelling about it. ,Tak lihat guna teriak soal itu.,YES,
-35,4,1344,0x1B9C3,79,"Besides which, are you saying that you have some interest in remaining there? ",Lagipula kau mau tetap di sana?,YES,
+35,4,1344,0x1B9C3,79,"Besides which, are you saying that you have some interest in remaining there? ","Lagipula, apa kau bilang kau punya minat untuk tetap di sana?",YES,koreksi-manual
 35,4,1345,0x1BA12,106,"Ah, life in the capital! The warriors are gone and what remains in the dusty halls is ambition and greed.","Ah hidup ibu kota! Kesatria pergi, sisa di aula ambisi dan serakah.",YES,
 35,4,1346,0x1BA7C,10,Grrrrr...,Grrrrr...,YES,
 35,4,1347,0x1BA86,86,In my opinion there must be a land more suited to you where you would be appreciated.,Menurutku ada negeri lebih cocok dan kau dihargai di sana.,YES,
@@ -4621,7 +4621,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1547,0x1E6DD,64,There is no room for his antiquated ideals in this world today.,Tak ada tempat ideal kunonya di dunia kini.,YES,
 35,4,1548,0x1E71D,31,And neither for yours as well.,Juga tidak untuk punyamu.,YES,
 35,4,1549,0x1E73C,7,Hyaah!,Hyaah!,YES,
-35,4,1550,0x1E743,39,"Father, is it to your satisfaction...?","Ayah, puas...?",YES,
+35,4,1550,0x1E743,39,"Father, is it to your satisfaction...?","Ayah, apakah itu memuaskan...?",YES,koreksi-manual
 35,4,1551,0x1E76A,35,Hmph... It's a little bit stiff...,Hmph... Sedikit kaku...,YES,
 35,4,1552,0x1E78D,49,Is this new world that Cao Pi envisions of real?,Dunia baru Cao Pi ini nyata?,YES,
 35,4,1553,0x1E7BE,48,Does he have the power to forge the path there?,Punya kuasa tempa jalan ke sana?,YES,
@@ -6471,7 +6471,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,926,0xAAA2,14,C1Zhuge Liang,C1Zhuge Liang,YES,
 1450,0,927,0xAAB0,102,"R used a ploy to cast suspicions of treason upon Jiang Wei, and eventually convinced him to join Shu.","R pakai taktik melemparkan kecurigaan pengkhianatan Jiang Wei, akhirnya meyakinkan dia bergabung Shu.",YES,
 1450,0,928,0xAB6E,17,Sima Yi's Return,Kembalinya Sima,YES,
-1450,0,929,0xAB7F,39,"With Shu winning battle after battle, ","Shu memenangkan tempur tempur,",YES,
+1450,0,929,0xAB7F,39,"With Shu winning battle after battle, ","Shu menang tempur demi tempur,",YES,koreksi-manual
 1450,0,930,0xABA6,10,C1Cao Rui,C1Cao Rui,YES,
 1450,0,931,0xABB0,34,R had no choice but to reinstate ,R tak punya pilihan selain,YES,
 1450,0,932,0xABD2,10,C1Sima Yi,C1Sima Yi,YES,
@@ -6811,7 +6811,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,1266,0x113FC,7,Cao Pi,Cao Pi,YES,
 1450,0,1267,0x11405,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,1268,0x1140F,148,"R's second son, and first Emperor of Wei. Intelligent and highly skilled in battle, he served his father in the field from a young age. During the ","Anak kedua R, dan Kaisar Wei pertama. Cerdas dan terampil dalam tempur, ia melayani ayahnya di lapangan dari usia muda. Selama",YES,
-1450,0,1269,0x114A3,21,C1Struggle at He Bei,C1Struggle at He Bei,YES,
+1450,0,1269,0x114A3,21,C1Struggle at He Bei,C1Pertempuran He Bei,YES,koreksi-manual
 1450,0,1270,0x114B8,36,"R, he captured the renowned beauty ","R, ia tangkap kecantikan terkenal",YES,
 1450,0,1271,0x114DC,10,C1Zhen Ji,C1Zhen Ji,YES,
 1450,0,1272,0x114E6,124,"R, and made her his wife. Following the death of his father, he succeeded the rulership of Wei, and was later made emperor.","R, dan menjadikannya istrinya. Setelah kematian ayahnya, ia berhasil rulership Wei, dan lalu jadi kaisar.",YES,
@@ -7017,7 +7017,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,1472,0x13028,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,1473,0x13032,55,"R, but appointed to a good post because of his skills.","R, tapi ditunjuk posisi baik karena kemampuannya.",YES,
 1450,0,1474,0x130C4,9,Chen Qun,Chen Qun,YES,
-1450,0,1475,0x130CE,36,"Minister of Wei. On his death bed, ",Menteri Wei.,YES,koreksi-manual
+1450,0,1475,0x130CE,36,"Minister of Wei. On his death bed, ","Menteri Wei. Di ranjang wafatnya,",YES,koreksi-manual
 1450,0,1476,0x130F2,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,1477,0x130FC,28,"R entrusted him, Cao Gong, ","R mempercayakannya, Cao",YES,
 1450,0,1478,0x13118,11,C1Cao Zhen,C1Cao Zhen,YES,
@@ -7949,7 +7949,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,2404,0x1BC47,9,mJu Shou,MJu Shou,YES,
 1450,0,2405,0x1BC51,15,An officer of ,Perwira,YES,
 1450,0,2406,0x1BC60,12,C1Yuan Shao,C1Yuan Shao,YES,
-1450,0,2407,0x1BC6C,31,R. He often advised to strike ,R.,YES,koreksi-manual
+1450,0,2407,0x1BC6C,31,R. He often advised to strike ,R. Sering sarankan serang,YES,koreksi-manual
 1450,0,2408,0x1BC8B,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,2409,0x1BC95,8,"R, but ","R,",YES,
 1450,0,2410,0x1BC9D,12,C1Yuan Shao,C1Yuan Shao,YES,
@@ -9101,7 +9101,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,3556,0x261C4,13,C1Xiahou Dun,C1Xiahou Dun,YES,
 1450,0,3557,0x261D1,9,"R, also ","R, juga",YES,
 1450,0,3558,0x261DA,15,C1Xiahou Shang,C1Xiahou Shang,YES,
-1450,0,3559,0x261E9,84,"R's older brother. He defended Mt. Tian Dang from attack, but after Shu's officer, ",Kakak R.,YES,koreksi-manual
+1450,0,3559,0x261E9,84,"R's older brother. He defended Mt. Tian Dang from attack, but after Shu's officer, ","Kakak R. Ia pertahankan Gunung Tian Dang dari serangan, tapi setelah perwira Shu,",YES,koreksi-manual
 1450,0,3560,0x2623D,10,C1Yan Yan,C1Yan Yan,YES,
 1450,0,3561,0x26247,37,"R, set it on fire, he was killed by ","R, membakarnya, ia dibunuh oleh",YES,
 1450,0,3562,0x2626C,10,C1Yan Yan,C1Yan Yan,YES,
@@ -10271,7 +10271,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,4726,0x31099,11,C1Yuan Shu,C1Yuan Shu,YES,
 1450,0,4727,0x310A4,39,"R, vowed to take Jiang Dong. With the ","R, bersumpah ambil Jiang Dong. Dengan",YES,
 1450,0,4728,0x310CB,16,C1Imperial Seal,C1Imperial Seal,YES,
-1450,0,4729,0x310DB,90,"R as collateral, he borrowed soldiers for an army. He was joined by the veteran officers ","R sebagai jaminan, ia meminjam tentara tentara. Dia bergabung dengan perwira veteran",YES,
+1450,0,4729,0x310DB,90,"R as collateral, he borrowed soldiers for an army. He was joined by the veteran officers ","R sebagai jaminan, ia meminjam tentara. Dia bergabung dengan perwira veteran",YES,koreksi-manual
 1450,0,4730,0x31135,11,C1Cheng Pu,C1Cheng Pu,YES,
 1450,0,4731,0x31140,7,R and ,R dan,YES,
 1450,0,4732,0x31147,12,C1Huang Gai,C1Huang Gai,YES,
@@ -10632,7 +10632,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5087,0x33611,64,R tried to escape to Yi Province but was captured and slain by ,R mencoba kabur ke Provinsi Yi tapi ditangkap dan dibunuh oleh,YES,
 1450,0,5088,0x33651,11,C1Sun Quan,C1Sun Quan,YES,
 1450,0,5089,0x336B1,19,aBattle of Yi Ling,Tempur Yi Ling,YES,
-1450,0,5090,0x336C5,43,Wu forces suffered defeat after defeat to ,Wu pasukan menderita kekalahan kekalahan,YES,
+1450,0,5090,0x336C5,43,Wu forces suffered defeat after defeat to ,Wu kalah berturut-turut hingga,YES,koreksi-manual
 1450,0,5091,0x336F0,10,C1Liu Bei,C1Liu Bei,YES,
 1450,0,5092,0x336FA,35,"R, who thirsted for revenge after ","R, haus membalas dendam setelah",YES,
 1450,0,5093,0x3371D,10,C1Guan Yu,C1Guan Yu,YES,
@@ -10642,7 +10642,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5097,0x3376E,11,C1Sun Quan,C1Sun Quan,YES,
 1450,0,5098,0x33779,67,"R, put up a stubborn defense. Thinking the enemy was intimidated, ","R, beri pertahanan keras kepala. Berpikir musuh terintimidasi,",YES,
 1450,0,5099,0x337BC,10,C1Liu Bei,C1Liu Bei,YES,
-1450,0,5100,0x337C6,111,"R escaped the scorching heat by spreading his forces in a long line along the Chang Jiang River. Seeing this, ","R lolos dari panas panas menyebarkan pasukannya dalam garis panjang sepanjang Sungai Chang Jiang. Lihat ini,",YES,
+1450,0,5100,0x337C6,111,"R escaped the scorching heat by spreading his forces in a long line along the Chang Jiang River. Seeing this, ","R lolos dari panas terik dengan menyebarkan pasukannya berbaris panjang di Sungai Chang Jiang. Lihat ini,",YES,koreksi-manual
 1450,0,5101,0x33835,9,C1Lu Xun,C1Lu Xun,YES,
 1450,0,5102,0x3383E,90,R waited until nightfall to set the Shu encampments ablaze and launch incessant attacks. ,R menunggu sampai malam mengatur markas Shu terbakar meluncurkan serangan tak,YES,
 1450,0,5103,0x33898,10,C1Liu Bei,C1Liu Bei,YES,
@@ -10873,7 +10873,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5328,0x36499,10,C1Liu Bei,C1Liu Bei,YES,
 1450,0,5329,0x364A3,56,R and affection for Liu Chan in heart-wrenching detail.,R dan kasih sayang untuk Liu Chan secara rinci.,YES,
 1450,0,5330,0x3652E,13,Consort clan,Menghibur,YES,
-1450,0,5331,0x3653C,316,"Clan related to an empress dowager or a wife of an emperor. Many Latter Han emperors were children, leaving their mothers, the empress dowager, as the true authority. The empress dowager's clan would monopolize political power, but as the emperor grew, he typically wished to act on his own, leading to a rift. The ","Klan berhubungan dengan Dobet Empress atau istri kaisar. Banyak kaisar Latter Han anak-anak, meninggalkan ibu mereka, empress dobedding, sebagai otoritas sejati. Klan pencinta emas akan memonopoli kekuatan politik, tapi saat kaisar tumbuh, dia biasanya ingin bertindak sendiri, menuju keretakan. The",YES,
+1450,0,5331,0x3653C,316,"Clan related to an empress dowager or a wife of an emperor. Many Latter Han emperors were children, leaving their mothers, the empress dowager, as the true authority. The empress dowager's clan would monopolize political power, but as the emperor grew, he typically wished to act on his own, leading to a rift. The ","Klan yang berhubungan dengan permaisuri atau istri kaisar. Banyak kaisar Han Akhir masih anak-anak, sehingga ibu mereka, sang permaisuri, menjadi penguasa sejati. Klan permaisuri memonopoli kekuasaan politik, tapi saat kaisar tumbuh dewasa, ia ingin bertindak sendiri, sehingga timbul keretakan. Klan",YES,koreksi-manual
 1450,0,5332,0x36678,10,C1eunuchs,C1kasim,YES,
 1450,0,5333,0x36682,166,"R of the inner palace would often take political matters into their own hands, and by the Later Han Dynasty, there was frequent rivalry between the consort clan and ","R dari istana bagian dalam sering membawa masalah politik ke tangan mereka sendiri, dan oleh Dinasti Han Kemudian, sering ada persaingan antara klan permaisuri dan",YES,
 1450,0,5334,0x36728,10,C1eunuchs,C1kasim,YES,
@@ -10890,7 +10890,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5345,0x368FB,12,C1Huang Gai,C1Huang Gai,YES,
 1450,0,5346,0x36907,22,R would switch sides.,R akan beralih sisi.,YES,
 1450,0,5347,0x36972,22,Empty castle strategy,Strategi kastil,YES,
-1450,0,5348,0x36989,64,"A strategy used in the ""Romance of the Three Kingdoms."" At the ","Strategi digunakan dalam ""Romance of the Three Kingdoms"". Di",YES,
+1450,0,5348,0x36989,64,"A strategy used in the ""Romance of the Three Kingdoms."" At the ","Strategi dalam ""Romance of the Three Kingdoms"". Pada",YES,koreksi-manual
 1450,0,5349,0x369C9,22,C1Battle of Han Zhong,C1Battle of Han Zhong,YES,
 1450,0,5350,0x369DF,4,"R, ",R,YES,
 1450,0,5351,0x369E3,11,C1Zhao Yun,C1Zhao Yun,YES,
@@ -10955,7 +10955,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5410,0x37478,12,C1Zhang Fei,C1Zhang Fei,YES,
 1450,0,5411,0x37484,41,"R being called ""tiger officers"" therein.","R disebut ""perwira harimau"" di dalamnya.",YES,
 1450,0,5412,0x37502,17,Four Clans of Wu,Empat Klan Wu,YES,
-1450,0,5413,0x37514,244,"Refers to the four powerful clans Zhang, Lu, Zhu, and Gu of the Wu Territory. The ""A New Account of Tales of the World,"" associated Zhang with culture, Lu with the military arts, Zhu with loyalty, and Gu with generosity. Among the Four Clans, ","Tinggal untuk empat klan kuat Zhang, Lu, Zhu, dan Gu dari Wilayah Wu. ""A New Account of Tales of the World"", terkait dengan budaya Zhang, Lu dengan seni militer, Zhu dengan kesetiaan, dan Gu dengan kemurahan hati. Di antara Four Clans,",YES,
+1450,0,5413,0x37514,244,"Refers to the four powerful clans Zhang, Lu, Zhu, and Gu of the Wu Territory. The ""A New Account of Tales of the World,"" associated Zhang with culture, Lu with the military arts, Zhu with loyalty, and Gu with generosity. Among the Four Clans, ","Merujuk pada empat klan kuat Zhang, Lu, Zhu, dan Gu dari Wilayah Wu. ""A New Account of Tales of the World"" mengaitkan Zhang dengan budaya, Lu dengan seni militer, Zhu dengan kesetiaan, dan Gu dengan kemurahan hati. Di antara Empat Klan,",YES,koreksi-manual
 1450,0,5414,0x37608,10,C1Gu Yong,C1Gu Yong,YES,
 1450,0,5415,0x37612,7,R and ,R dan,YES,
 1450,0,5416,0x37619,9,C1Lu Xun,C1Lu Xun,YES,
@@ -10983,7 +10983,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5438,0x37B66,10,C1Liu Bei,C1Liu Bei,YES,
 1450,0,5439,0x37B70,20,"R ""Imperial Uncle.""","R ""Imperial Paman"".",YES,
 1450,0,5440,0x37BD6,15,Kingdom's bane,Kutukan,YES,
-1450,0,5441,0x37BE6,339,"Refers to a woman so captivating that a ruler ignores the affairs of state, bringing ruin upon his nation. Its origin lies in the phrase ""her beauty could stun not only the capital but also the entire nation"" from a poem Li Yannian wrote when recommending his sister as a consort to Emperor Wu of Han. In ""Romance of the Three Kingdoms,"" ","Menyewa wanita begitu menawan sehingga penguasa mengabaikan urusan negara, menghancurkan bangsanya. Asal usulnya terletak frase ""kecantikannya bisa melumpuhkan tak hanya ibukota tapi seluruh bangsa"" dari puisi ditulis Li Yannan ketika merekomendasikan adiknya sebagai permaisuri Kaisar Wu dari Han. Dalam ""Romantis dari Tiga Kerajaan"",",YES,
+1450,0,5441,0x37BE6,339,"Refers to a woman so captivating that a ruler ignores the affairs of state, bringing ruin upon his nation. Its origin lies in the phrase ""her beauty could stun not only the capital but also the entire nation"" from a poem Li Yannian wrote when recommending his sister as a consort to Emperor Wu of Han. In ""Romance of the Three Kingdoms,"" ","Menyewa wanita begitu menawan sehingga penguasa mengabaikan urusan negara, menghancurkan bangsanya. Asal usulnya terletak frase ""kecantikannya bisa melumpuhkan tak hanya ibukota tapi seluruh bangsa"" dari puisi ditulis Li Yannan ketika merekomendasikan adiknya sebagai permaisuri Kaisar Wu dari Han. Dalam ""Kisah Tiga Kerajaan"",",YES,koreksi-manual
 1450,0,5442,0x37D39,9,C1Cao Pi,C1Cao Pi,YES,
 1450,0,5443,0x37D42,13,R's consort ,Istri R,YES,
 1450,0,5444,0x37D4F,10,C1Zhen Ji,C1Zhen Ji,YES,
@@ -11077,7 +11077,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5532,0x38E18,12,C1Zhang Fei,C1Zhang Fei,YES,
 1450,0,5533,0x38E24,30,R in the peach garden behind ,R kebun persik di belakang,YES,
 1450,0,5534,0x38E42,12,C1Zhang Fei,C1Zhang Fei,YES,
-1450,0,5535,0x38E4E,385,"R's home in 184. A famous portion of the oath can be translated as ""Though we were not born in the same day of the same month of the same year, we wish to die on the same day of the same month of the same year."" The oath is the famous first scene in the ""Romance of the Three Kingdoms"" where the three become sworn brothers, but there is no historical proof that it actually happened.","Rumah R di tahun 184. Bagian terkenal dari sumpah dapat diterjemahkan sebagai ""Meskipun kami tak lahir pada hari sama pada bulan sama pada tahun sama, kami ingin mati pada hari sama pada bulan sama pada tahun sama sama."" Sumpah adegan pertama terkenal dalam ""Romance of the Three Kingdoms"" di mana ketiga orang jadi saudara, tapi tak ada bukti sejarah bahwa benar-benar terjadi.",YES,
+1450,0,5535,0x38E4E,385,"R's home in 184. A famous portion of the oath can be translated as ""Though we were not born in the same day of the same month of the same year, we wish to die on the same day of the same month of the same year."" The oath is the famous first scene in the ""Romance of the Three Kingdoms"" where the three become sworn brothers, but there is no historical proof that it actually happened.","Rumah R di tahun 184. Bagian terkenal dari sumpah dapat diterjemahkan sebagai ""Meskipun kami tak lahir pada hari, bulan, dan tahun yang sama, kami ingin mati pada hari, bulan, dan tahun yang sama."" Sumpah itu adegan pertama terkenal dalam ""Romance of the Three Kingdoms"" tempat ketiganya jadi saudara angkat, tapi tak ada bukti sejarah bahwa itu benar-benar terjadi.",YES,koreksi-manual
 1450,0,5536,0x39022,13,Qiang People,Rakyat Qiang,YES,
 1450,0,5537,0x39030,304,"A nomadic people of northwest China. The Chinese character for Qiang means people who herd sheep. Like other ethnic groups, they battled the central government while at other times submitting to its rule from the Han Dynasty to the Three Kingdoms Period. It is said many of their people were members of ","Orang nomaden dari Cina Barat Laut. Karakter Cina untuk Qiang berarti orang kawanan domba. Seperti kelompok etnis lainnya, mereka melawan pemerintah pusat sementara di lain waktu menyerahkan kekuasaannya dari Dinasti Han ke Periode Tiga Kerajaan. Dikatakan banyak dari mereka anggota",YES,
 1450,0,5538,0x39160,11,C1Zhang Lu,C1Zhang Lu,YES,
@@ -11091,7 +11091,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5546,0x39298,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,5547,0x392A2,13,R's forces. ,Pasukan R.,YES,
 1450,0,5548,0x392AF,10,C1Cao Cao,C1Cao Cao,YES,
-1450,0,5549,0x392B9,355,"R forced the surrender of hundreds of thousands of soldiers when quelling the Yellow Turban Rebellion in Qing Province. He selected the best among them to form the Qing Zhou Army and incorporated them into his own forces. The Yellow Turbans in Qing Province are historically noted as being fearless and highly experienced in warfare. From that point on, ",R memaksa penyerahan ratusan ribu tentara ketika quelling Pemberontakan Turban Kuning di Provinsi Qing. Dia memilih terbaik di antara mereka membentuk Tentara Qing Zhou dan menggabungkan mereka ke dalam pasukannya sendiri. The Yellow Turbans in Qing Provinsi secara historis dicatat sebagai tak kenal takut dan berpengalaman dalam perang. Sejak saat,YES,
+1450,0,5549,0x392B9,355,"R forced the surrender of hundreds of thousands of soldiers when quelling the Yellow Turban Rebellion in Qing Province. He selected the best among them to form the Qing Zhou Army and incorporated them into his own forces. The Yellow Turbans in Qing Province are historically noted as being fearless and highly experienced in warfare. From that point on, ",R memaksa penyerahan ratusan ribu tentara saat menumpas Pemberontakan Turban Kuning di Provinsi Qing. Ia memilih yang terbaik di antara mereka untuk membentuk Tentara Qing Zhou dan menggabungkan mereka ke pasukannya sendiri. Turban Kuning di Provinsi Qing tercatat dalam sejarah sebagai tak kenal takut dan sangat berpengalaman dalam perang. Sejak saat,YES,koreksi-manual
 1450,0,5550,0x3941C,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,5551,0x39426,104,"R was a step ahead of the governors, and in later ages it was said this was the beginning of his power.","R langkah di depan gubernur, dan di lalu usia dikatakan ini awal kekuatannya.",YES,
 1450,0,5552,0x394E2,26,Seven Scholars of Jian An,Tujuh Pelajar Jian An,YES,
@@ -11151,7 +11151,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5606,0x39D1B,10,C1Liu Bao,C1Liu Bao,YES,
 1450,0,5607,0x39D25,298,"R and descendent of clan of Shan Yu, was himself named Shan Yu by Jin. He later named himself King of Han and began pressuring Jin, precipitating the chaos of the Sixteen Kingdoms period. Later, the Rouran, who controlled the Mongolian steppes, renamed the title Shan Yu to Khagan or ""Great Khan.""","R dan keturunan suku Shan Yu, dia bernama Shan Yu oleh Jin. Dia lalu menamakan dirinya Raja Han dan mulai menekan Jin, memicu kekacauan dari periode 16 kerajaan. Kemudian, Rouran, mengendalikan steppe Mongolia, mengubah nama Shan Yu jadi Khagan atau ""Khan Agung"".",YES,
 1450,0,5608,0x39EA2,16,Sleeping Dragon,Naga Tidur,YES,
-1450,0,5609,0x39EB3,240,"Refers to a dragon that is sleeping but could ascend to the heavens if given the chance. It is metaphor for a great wise man who has exceptional ability but is hidden in the wilderness. In the ""Romance of the Three Kingdoms,"" it refers to ","Tinggal dengan naga sedang tidur tapi bisa naik ke langit jika diberi kesempatan. Ini metafora untuk orang bijaksana besar memiliki kemampuan luar biasa tapi tersembunyi di padang gurun. Dalam ""Romantis dari Tiga Kerajaan"", mengacu pada",YES,
+1450,0,5609,0x39EB3,240,"Refers to a dragon that is sleeping but could ascend to the heavens if given the chance. It is metaphor for a great wise man who has exceptional ability but is hidden in the wilderness. In the ""Romance of the Three Kingdoms,"" it refers to ","Tinggal dengan naga sedang tidur tapi bisa naik ke langit jika diberi kesempatan. Ini metafora untuk orang bijaksana besar memiliki kemampuan luar biasa tapi tersembunyi di padang gurun. Dalam ""Kisah Tiga Kerajaan"", mengacu pada",YES,koreksi-manual
 1450,0,5610,0x39FA3,14,C1Zhuge Liang,C1Zhuge Liang,YES,
 1450,0,5611,0x39FB1,91,"R, who was living secretly in the wilderness. Pang De of Xiang Yang was the first to call ","R, hidup diam-diam di padang gurun. Pang De dari Xiang pertama menelepon",YES,
 1450,0,5612,0x3A00C,14,C1Zhuge Liang,C1Zhuge Liang,YES,
@@ -11174,14 +11174,14 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5629,0x3A25D,7,R and ,R dan,YES,
 1450,0,5630,0x3A264,14,C1Zhang Liang,C1Zhang Liang,YES,
 1450,0,5631,0x3A272,143,"R hatched a plan to rebel against the Han Dynasty, but after word of this leaked, they were forced to rise up before they were fully prepared.","R merencanakan pemberontakan terhadap Dinasti Han, tapi setelah kabar ini bocor, mereka terpaksa bangkit sebelum mereka sepenuhnya siap.",YES,
-1450,0,5632,0x3A356,29,The Blue Sky has perished...,The Blue Sky binasa...,YES,
+1450,0,5632,0x3A356,29,The Blue Sky has perished...,Langit Biru telah sirna...,YES,koreksi-manual
 1450,0,5633,0x3A374,22,The entire phrase by ,Seluruh frase oleh,YES,
 1450,0,5634,0x3A38A,13,C1Zhang Jiao,C1Zhang Jiao,YES,
 1450,0,5635,0x3A397,14,"R, leader of ","R, pemimpin",YES,
 1450,0,5636,0x3A3A5,30,C1The Yellow Turban Rebellion,C1Pemberontakan Yellow Turban,YES,
 1450,0,5637,0x3A3C3,365,"R, is ""The Blue Sky has perished, the Yellow Sky shall now rise. In this year of Jia Zi, there shall be prosperity across the land!"" Blue Sky referred to the Han Dynasty and Yellow Sky to the Yellow Turbans. It is supposedly based on the Theory of Five Elements, but an inconsistency arises due to the fact that red, not blue, was the color representing Later Han.","R, ""Langit Biru binasa, Langit Kuning sekarang akan bangkit. Thn Jia Zi ini, akan ada kemakmuran di seluruh negeri!"" Blue Sky mengacu pada Dinasti Han dan Langit Kuning untuk Turbans Kuning. Hal ini seharusnya didasarkan pada Teori Lima Elemen, tapi ketidakkonsistenan muncul karena fakta bahwa merah, tak biru, warna mewakili Kemudian Han.",YES,
 1450,0,5638,0x3A582,24,The Capture of Meng Huo,Penangkapan Meng Huo,YES,
-1450,0,5639,0x3A59B,41,"In the ""Romance of the Three Kingdoms,"" ","Dalam ""Romantis dari Tiga Kerajaan"",",YES,
+1450,0,5639,0x3A59B,41,"In the ""Romance of the Three Kingdoms,"" ","Dalam ""Kisah Tiga Kerajaan"",",YES,koreksi-manual
 1450,0,5640,0x3A5C4,14,C1Zhuge Liang,C1Zhuge Liang,YES,
 1450,0,5641,0x3A5D2,122,"R invades the south and battles Meng Huo, capturing and releasing him seven times, whereupon Meng Huo finally surrenders ","R serang selatan dan tempur Meng Huo, tangkap dan melepaskan dia tujuh kali, Dimana Meng Huo akhirnya menyerah",YES,
 1450,0,5642,0x3A64C,9,C1Nanman,C1Neman,YES,

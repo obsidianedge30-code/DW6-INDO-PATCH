@@ -186,7 +186,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1152,0x18869,68,"You must live. I have no more need for your strategies, it's true. ","Kau harus hidup. Tak butuh strategimu lagi, benar.",YES,Batch8 pool idx 1118-1267
 35,4,1153,0x188AD,82,"After all that you've done, you must live in the land, that you helped to create.","Setelah semua kaulakukan, hidup di negeri yang kau bantu ciptakan.",YES,Batch8 pool idx 1118-1267
 35,4,1154,0x188FF,11,My lord...,Tuanku...,YES,Batch8 pool idx 1118-1267
-35,4,1155,0x1890A,44,Are you sure you're strong enough to be up?,Yakin kuat bangun?,YES,Batch8 pool idx 1118-1267
+35,4,1155,0x1890A,44,Are you sure you're strong enough to be up?,Kau yakin cukup kuat untuk bangun?,YES,Batch8 pool idx 1118-1267
 35,4,1156,0x18936,84,Yes. It appears that it is not yet my time to visit those who have left us forever.,Ya. Rupanya belum waktunya jumpa yang pergi selamanya.,YES,Batch8 pool idx 1118-1267
 35,4,1157,0x1898A,20,Of course it isn't.,Tentu belum.,YES,Batch8 pool idx 1118-1267
 35,4,1158,0x1899E,79,"You must not forget, you swore that you would walk by my side in the new land.","Jangan lupa, kau bersumpah jalan di sisiku di negeri baru.",YES,Batch8 pool idx 1118-1267
@@ -346,7 +346,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1312,0x1B238,27,It's not like that at all.,Bukan begitu sama sekali.,YES,Batch8 pool idx 1268-1417
 35,4,1313,0x1B253,102,I have no hidden purpose. I merely wish to repay the kindness I received from the man I call father. ,Tak ada tujuan tersembunyi. Cuma balas kebaikan pria yang kupanggil ayah.,YES,Batch8 pool idx 1268-1417
 35,4,1314,0x1B2B9,97,What a faithful daughter you are. I wish you well in your pursuit of your ambitions and dreams. ,Anak setia sekali kau. Semoga cita-cita dan mimpimu tercapai.,YES,Batch8 pool idx 1268-1417
-35,4,1315,0x1B31A,95,"And yet, it fills me with curiosity to speculate what his dream would be, were it left to him.",Namun penasaran mimpinya apa kalau bebas.,YES,Batch8 pool idx 1268-1417
+35,4,1315,0x1B31A,95,"And yet, it fills me with curiosity to speculate what his dream would be, were it left to him.",Namun aku penasaran membayangkan apa mimpinya bila itu diserahkan padanya.,YES,Batch8 pool idx 1268-1417
 35,4,1316,0x1B379,27,My Lord Lu Bu? His dream? ,Tuan Lu Bu? Mimpinya?,YES,Batch8 pool idx 1268-1417
 35,4,1317,0x1B394,117,"If Dong Zhuo and Cao Cao have anything in common, it's ambition. They both were using the glory of the Imperial Han.","Kalau Dong Zhuo dan Cao Cao sama, itu ambisi. Keduanya pakai kemuliaan Han.",YES,Batch8 pool idx 1268-1417
 35,4,1318,0x1B409,79,"I wish there was a way we could return the Han, to its former power and glory.",Kuharap ada cara kembalikan Han ke kuasa dan kemuliaan dulu.,YES,Batch8 pool idx 1268-1417
@@ -375,7 +375,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1341,0x1B906,62,My newest desire is living with you in peace. Just you and I.,Keinginanku kini hidup damai bersamamu. Kau dan aku saja.,YES,Batch8 pool idx 1268-1417
 35,4,1342,0x1B944,79,Why!! Wasn't I the one who killed Dong Zhuo! So why must I leave the capital?!,Kenapa!! Aku yang bunuh Dong Zhuo! Kenapa tinggalkan ibu kota?!,YES,Batch8 pool idx 1268-1417
 35,4,1343,0x1B993,48,I fail to see the benefit in yelling about it. ,Tak lihat guna teriak soal itu.,YES,Batch8 pool idx 1268-1417
-35,4,1344,0x1B9C3,79,"Besides which, are you saying that you have some interest in remaining there? ",Lagipula kau mau tetap di sana?,YES,Batch8 pool idx 1268-1417
+35,4,1344,0x1B9C3,79,"Besides which, are you saying that you have some interest in remaining there? ","Lagipula, apa kau bilang kau punya minat untuk tetap di sana?",YES,Batch8 pool idx 1268-1417
 35,4,1345,0x1BA12,106,"Ah, life in the capital! The warriors are gone and what remains in the dusty halls is ambition and greed.","Ah hidup ibu kota! Kesatria pergi, sisa di aula ambisi dan serakah.",YES,Batch8 pool idx 1268-1417
 35,4,1346,0x1BA7C,10,Grrrrr...,Grrrrr...,YES,Batch8 pool idx 1268-1417
 35,4,1347,0x1BA86,86,In my opinion there must be a land more suited to you where you would be appreciated.,Menurutku ada negeri lebih cocok dan kau dihargai di sana.,YES,Batch8 pool idx 1268-1417

@@ -10,7 +10,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2496,0x2EC8B,60,"You come alone? You are sure of yourself, aren't you?@02496","Kau datang sendiri? Kau yakin sekali, ya?@02496",YES,Entry10 s5 batch A idx2488-2647
 10,5,2497,0x2ECC7,40,<ESC>C1Guan Yu<ESC>R! Do not be arrogant!@02497,<ESC>C1Guan Yu<ESC>R! Jangan arogan!@02497,YES,Entry10 s5 batch A idx2488-2647
 10,5,2498,0x2ECEF,50,"Halt, <ESC>C1Guan Yu<ESC>R! Your rampage ends here!@02498","Berhenti, <ESC>C1Guan Yu<ESC>R! Amukanmu berakhir!@02498",YES,Entry10 s5 batch A idx2488-2647
-10,5,2499,0x2ED21,88,"I am the commander, but I would face you as one warrior to another, <ESC>C1Guan Yu<ESC>R!@02499","Aku komkaun, tapi aku hadapimu sebagai pejuang, <ESC>C1Guan Yu<ESC>R!@02499",YES,Entry10 s5 batch A idx2488-2647
+10,5,2499,0x2ED21,88,"I am the commander, but I would face you as one warrior to another, <ESC>C1Guan Yu<ESC>R!@02499","Aku komandan, tapi aku hadapimu sebagai pejuang, <ESC>C1Guan Yu<ESC>R!@02499",YES,Entry10 s5 batch A idx2488-2647
 10,5,2500,0x2ED79,54,Now I know why Cousin was so interested in you!@02500,Aku tahu mengapa Sepupu tertarik padamu!@02500,YES,Entry10 s5 batch A idx2488-2647
 10,5,2501,0x2EDAF,53,<ESC>C1Guan Yu<ESC>R... I cannot lose... Not to you...@02501,<ESC>C1Guan Yu<ESC>R... Tak boleh kalah... Padamu?@02501,YES,Entry10 s5 batch A idx2488-2647
 10,5,2502,0x2EE00,53,"Meeting me? Today is just not your day, is it!@02502","Melawanku? Hari ini bukan harimu, kan!@02502",YES,Entry10 s5 batch A idx2488-2647
@@ -38,14 +38,14 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2524,0x2F355,49,Alone? You must trust your skill greatly. @02524,Sendirian? Kau percaya kemampuanmu.@02524,YES,Entry10 s5 batch A idx2488-2647
 10,5,2525,0x2F386,80,"A fine display of skill! But against me, you do not stand a chance alone!@02525","Kemampuan bagus! Tapi melawanku, sendirian kau tak punya peluang!@02525",YES,Entry10 s5 batch A idx2488-2647
 10,5,2526,0x2F3D6,42,Hold up! I shall stop your rampage!@02526,Tunggu! Kuhentikan amukanmu!@02526,YES,Entry10 s5 batch A idx2488-2647
-10,5,2527,0x2F400,53,"As commander of these forces, I will face you!@02527","Komkaun pasukan, aku akan menghadapimu! @02527",YES,Entry10 s5 batch A idx2488-2647
+10,5,2527,0x2F400,53,"As commander of these forces, I will face you!@02527","Komandan pasukan, aku akan menghadapimu! @02527",YES,Entry10 s5 batch A idx2488-2647
 10,5,2528,0x2F435,80,"Hah... I shall pull back for now. However, we shall meet in battle again!@02528",Hah... Aku mundur dulu. Tapi kita akan bertemu lagi di perang!@02528,YES,Entry10 s5 batch A idx2488-2647
 10,5,2529,0x2F485,52,Is this where the path of the warrior ends...@02529,Apakah tempat dimana jalan prajurit @02529,YES,Entry10 s5 batch A idx2488-2647
 10,5,2530,0x2F4B9,62,Master <ESC>C1Guan Yu<ESC>R! I would challenge you to fight me!@02530,Tuan <ESC>C1Guan Yu<ESC>R! Aku menantangmu bertarung!@02530,YES,Entry10 s5 batch A idx2488-2647
 10,5,2531,0x2F4F7,46,"Alone? You are confident, are you not? @02531","Apa kau sendirian? Kau yakin, bukan?@02531",YES,Entry10 s5 batch A idx2488-2647
 10,5,2532,0x2F525,66,"Well done, Master <ESC>C1Guan Yu<ESC>R! Now let us see you face me!@02532","Bagus, Master <ESC>C1Guan Yu<ESC>R! Mari kita lihat wajah kau saya!@02532",YES,Entry10 s5 batch A idx2488-2647
-10,5,2533,0x2F567,45,"I shall stop you, Master <ESC>C1Guan Yu<ESC>R!@02533",Tuan. <ESC>C1Guan Yu<ESC>R!@02533,YES,Entry10 s5 batch A idx2488-2647
-10,5,2534,0x2F594,94,"Though I may be the commander, as one warrior to another I challenge you, <ESC>C1Guan Yu<ESC>R!@02534","Meskipun aku komkaun, sebagai salah satu prajurit lain Aku menantang kau, <ESC>C1Guan Yu<ESC>R!@02534",YES,Entry10 s5 batch A idx2488-2647
+10,5,2533,0x2F567,45,"I shall stop you, Master <ESC>C1Guan Yu<ESC>R!@02533",<ESC>C1Guan Yu<ESC>R! Kuhentikan kau!@02533,YES,Entry10 s5 batch A idx2488-2647
+10,5,2534,0x2F594,94,"Though I may be the commander, as one warrior to another I challenge you, <ESC>C1Guan Yu<ESC>R!@02534","Meskipun aku komandan, salah satu prajurit lain Aku menantang kau, <ESC>C1Guan Yu<ESC>R! @02534",YES,Entry10 s5 batch A idx2488-2647
 10,5,2535,0x2F5F2,42,A grand fight. We shall meet again!@02535,Pertarungan hebat. Sampai lagi!@02535,YES,Entry10 s5 batch A idx2488-2647
 10,5,2536,0x2F61C,44,I had thought my skills sufficient...@02536,Aku sudah cukup berpikir...@02536,YES,Entry10 s5 batch A idx2488-2647
 10,5,2537,0x2F664,61,You dare to stand before me! Pay for your presumption!@02537,Kau berani berdiri di depanku! Bayar atas anggapanmu!@02537,YES,Entry10 s5 batch A idx2488-2647

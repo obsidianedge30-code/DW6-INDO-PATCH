@@ -21,7 +21,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,169,0x4E26,92,"What am I doing... I was so caught up in the battle, I lost sight of the big picture.@00169","Apa yang kulakukan... Saya terjebak dalam tempur, saya kehilangan pandangan besar.@00169",YES,Entry10 s3 batch A idx150-464
 10,3,170,0x4E82,100,I've been waiting for you! You should know better than to venture into enemy territory alone!@00170,Aku menunggumu! Kau seharusnya tahu lebih baik daripada pergi ke wilayah musuh sendirian!@00170,YES,Entry10 s3 batch A idx150-464
 10,3,171,0x4EE6,87,We must wait here to join up with our allies. Patrol the area until they arrive!@00171,Kita tunggu di sini untuk gabung sekutu. Berpatroli sampai mereka datang!@00171,YES,Entry10 s3 batch A idx150-464
-10,3,172,0x4F3D,59,Our orders are to take down the enemy base! Forward!@00172,( Kami perintahkan) Kami tundukkan ( musuh-musuhnya @00172,YES,Entry10 s3 batch A idx150-464
+10,3,172,0x4F3D,59,Our orders are to take down the enemy base! Forward!@00172,Perintah kita: jatuhkan markas musuh! Maju!@00172,YES,Entry10 s3 batch A idx150-464
 10,3,173,0x4F78,59,Any enemy that stands in your way is to be cut down!@00173,Musuh apapun yang menghalangi jalanmu buat ditebang!@00173,YES,Entry10 s3 batch A idx150-464
 10,3,174,0x4FB3,95,"Okay, it's time to move! We must meet up with our allies and crush the enemy resistance!@00174",Saatnya bergerak! Gabung dengan sekutu dan hancurkan perlawanan musuh!@00174,YES,Entry10 s3 batch A idx150-464
 10,3,175,0x5012,76,"If we cannot hang on to this position, we will never win this battle!@00175","Kita tak bertahan posisi, kita tak akan pernah memenangkan tempur @00175",YES,Entry10 s3 batch A idx150-464
