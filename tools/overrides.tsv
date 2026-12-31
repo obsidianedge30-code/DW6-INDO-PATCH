@@ -280,7 +280,17 @@
 1450|0|5661|0x3A98C|R tangis perintah
 1450|0|6132|0x3F4BB|R weds
 
-# --- batch penulisan ulang padat entry 10 ---
+
+# --- batch tulis ulang padat entry 10 ---
+10|3|47|0x2CB3|Argh! Dari mana mereka muncul?!
+10|3|221|0x5C28|Musuh itu tak boleh dibiarkan! Baiklah, serahkan padaku!
+10|3|237|0x60CB|Lari sejauh apa pun, kau takkan lolos dariku!
+10|3|243|0x6213|Musuh tampak kuat... Ayo semua, kerahkan tenaga!
+10|3|308|0x73CC|Aku harus... terus bertarung...
+10|3|317|0x764F|Penyergapan... Semua, kita harus cepat hadapi serangan mereka!
+10|3|332|0x7A00|Mereka kuat, tapi jangan goyah! Kita bisa kalahkan mereka!
+
+# --- batch tulis ulang padat entry 10 ---
 10|3|10|0x23D1|Rapatkan barisan! Kita pertahanan terakhir!
 10|3|12|0x244B|Perkuat pertahanan markas! Manfaatkan medan untuk keuntungan kita!
 10|3|15|0x2540|Ini jebakan musuh! Semua waspada dan terus bergerak!
@@ -391,3 +401,108 @@
 10|3|317|0x764F|Penyergapan... Semua, kita harus cepat hadapi serangan mereka!
 10|3|327|0x78C4|Kejar mereka! Jangan biarkan kabur!
 10|3|332|0x7A00|Mereka kuat, tapi jangan goyah! Kita bisa kalahkan mereka!
+
+# --- batch tulis ulang padat entry 10 ---
+10|3|334|0x7A81|Mereka mendesak kita... Di sinilah kita tunjukkan tekad kita!
+10|3|335|0x7AD6|Kita takkan menyerah! Bila harus mati, matilah dengan hormat!
+10|3|339|0x7BDA|Serbu musuh! Ikuti aku menembus barisan mereka!
+10|3|341|0x7C73|Kekuatan yang mengesankan... Serahkan yang ini padaku!
+10|3|343|0x7D06|Semua unit, serang atas perintahku! Bersiap rebut markas utama musuh!
+10|3|346|0x7E0B|Hahaha! Lama aku tak lihat serangan mendadak yang begitu menyedihkan!
+10|3|354|0x806A|Sekutu kita sedang bertempur dengan musuh... Kita harus segera membantu!
+10|3|355|0x80CB|Semua unit, berhenti! Di sini kita dirikan pertahanan!
+10|3|356|0x8114|Pasukan mulai lelah... Kita mundur ke markas dan beristirahat.
+10|3|359|0x81DD|Pertempuran ini tak bisa kau menangkan sendiri! Lihat gambaran besar!
+10|3|363|0x82A4|Musuh ini kuat... Tapi itu tak pernah menghentikanku!
+10|3|371|0x8477|Biar kuhadapi yang itu... Ini pasti lucu!
+10|3|373|0x8522|Kita tak maju-maju! Semua, serang markas utama musuh!
+10|3|376|0x860C|Pengecut! Kenapa? Takut lawan aku secara adil?!
+10|3|383|0x8791|Ayo bergerak. Kalau musuh muncul, buat mereka menyesal lahir!
+10|3|387|0x88E0|Kejar! Musuh itu tak boleh sampai lolos!
+10|3|401|0x8C95|Biar kuhadapi yang itu. Yang lain cukup ikuti rencana kita.
+10|3|406|0x8E8A|Serangan mendadak itu taktik kelas rendah. Kau harus bidik yang lebih tinggi.
+10|3|411|0x9046|Tak bijak kita lanjut sendirian. Kita harus menunggu sekutu.
+10|3|415|0x9171|Tempat ini vital bagi strategi kita. Kita harus bertahan mati-matian.
+10|3|419|0x92D3|Ada batas bagi satu orang. Ingat, bertarunglah dalam kerangka strategi kita.
+10|3|422|0x93B1|Usaha yang luar biasa! Semua, ikuti aku ke kemenangan!
+10|3|423|0x93F0|Kita kalah jumlah... Tapi itu tak boleh melemahkan kita!
+10|3|424|0x9434|Ini tak bagus... Cepat kirim bantuan!
+10|3|428|0x951C|Yang kuminta... hanya ada yang mengakhiri kekacauan ini...
+10|3|429|0x9563|Bertarunglah sebagai satu! Serbu barisan musuh!
+10|3|431|0x95FE|Ada yang terlalu menikmati perang ini... Aku tak bisa memaafkan yang menganggapnya olahraga!
+10|3|432|0x9667|Bila markas jatuh, logistik kita ikut hilang. Kirim bala bantuan segera!
+10|3|435|0x9785|Ini jebakan! Orang berbudi tak akan pakai taktik pengecut!
+10|3|436|0x97D2|Pasukan dilatih selalu waspada. Serangan begitu tak mempan pada kami!
+10|3|437|0x9820|Aku lengah... Tak kuduga ada serangan mendadak di sini.
+10|3|441|0x995B|Aku tak bisa sendiri. Kita tunggu sekutu bergabung.
+10|3|445|0x9A50|Ini posisi strategis dalam pertempuran... Kita harus menjaganya!
+10|3|446|0x9AA6|Semua, mundur. Kembali ke markas dan kumpulkan pasukan.
+10|3|447|0x9AEA|Berhenti! Kau tak boleh lolos!
+10|3|449|0x9B66|Tunggu! Kau tak perlu sendirian! Ada perwira cakap yang bisa membantumu.
+10|3|452|0x9C1C|Keadaan mulai berpihak pada kita! Terus bertarung!
+10|3|454|0x9CB8|Keadaan memburuk. Aku tak tahu apakah bisa melewatinya...
+10|3|459|0x9DFB|Serbu! Bila hati dan tekad kita satu, kita tak terkalahkan!
+10|3|460|0x9E43|Kita harus fokus bertahan! Aku tahu sulit, tapi bertahanlah!
+10|3|462|0x9EEE|Bila markas jatuh, kita tak punya tempat pulang... Butuh bala bantuan segera!
+10|3|465|0x9FCF|Kukira aku ahli taktik... Ternyata masih banyak harus kupelajari.
+10|3|469|0xA104|Di mana aku... Aku lupa arah tujuanku...
+10|3|470|0xA13D|Lihat, ambisius sekali. Tapi sampai di sini batasmu.
+10|3|474|0xA255|Beberapa unit sudah bertempur. Ayo bantu mereka.
+10|3|476|0xA2E7|Kelelahan tampak di wajah semua orang. Kita kembali ke markas dulu.
+10|3|479|0xA396|Terlalu berbahaya sendirian. Kau harus belajar percaya pada sekitarmu.
+10|3|482|0xA441|Kita punya peluang rebut pertempuran ini... Jangan sia-siakan!
+10|3|483|0xA487|Hmph! Mereka lumayan...
+10|3|493|0xA66C|Semua unit, serbu markas utama musuh! Itu satu-satunya tugas!
+10|3|494|0xA6B1|Lupakan yang lemah itu! Semua fokus pada pertahanan!
+10|3|496|0xA742|Kau kira itu mempan padaku?! Kau tahu siapa aku?!
+10|3|499|0xA81A|Hmph! Kau kira bisa menang hanya karena aku sendirian?
+10|3|501|0xA8BB|Hmph! Aku benci menunggu, tapi tampaknya tak ada pilihan...
+10|3|505|0xA9C1|Kita bertahan di sini sebentar. Duduk dan tunggu musuh datang!
+10|3|509|0xAAE5|Kemampuanmu jauh di bawahku. Kembali dan gabung dengan unit!
+10|3|512|0xAB97|Wah... Bila berusaha keras, kita mungkin bisa menang!
+10|3|518|0xACD6|Maaf... Aku tak bisa lanjut...
+10|3|520|0xAD2F|Pertahanan itu penting! Jangan mundur!
+10|3|522|0xADA6|Tanpa markas, kita tak bisa makan! Jadi jaga baik-baik, ya?
+10|3|526|0xAEC5|Huh? Kenapa kau bersembunyi di balik semak itu?
+10|3|528|0xAF35|Mereka terus datang... Tak bisakah beri aku jeda?
+10|3|531|0xAFEF|Semua, berhenti! Kita tunggu kawan kita menyusul.
+10|3|532|0xB033|Pasti ada makanan di markas musuh. Ayo, waktunya makan!
+10|3|534|0xB0D9|Kita harus bantu kawan yang bertempur di sana. Hei! Bertahanlah! Bantuan datang!
+10|3|535|0xB137|Aku terlalu lelah... Ayo duduk dan jaga tempat ini sebentar.
+10|3|538|0xB1FD|Musuh belum sadar... Ayo beri mereka kejutan besar!
+10|3|542|0xB31E|Cukup sudah. Sekarang saatnya kita tunjukkan kemampuan kita!
+10|3|544|0xB3BE|Hei, kau! Butuh bantuan di sini!
+10|3|545|0xB3EC|Kita belum kalah selama semangat belum patah! Jangan menyerah!
+10|3|548|0xB4B8|Lucu juga... Tak pernah kubayangkan ada di situasi ini...
+10|3|552|0xB5F8|Hei! Markas butuh lebih banyak penjaga! Apa jadinya bila markas jatuh?
+10|3|559|0xB7F6|Apa?! Tunggu... Apa aku kena jebakan mereka...?
+10|3|560|0xB831|Kami sudah menunggumu! Lihat sekeliling... Kau masuk perangkap kami!
+10|3|561|0xB885|Kita berhenti di sini dulu. Bila bertemu kawan kita, perang akan lebih mudah.
+10|3|562|0xB8F0|Musuh tak layak punya markas sebaik ini. Bagaimana kalau kita rebut saja?
+10|3|564|0xB9AB|Sepertinya kita agak terlambat. Coba menyatu dengan yang lain, semoga tak ada yang sadar.
+10|3|565|0xBA12|Tempat penting seperti ini harus dijaga. Sepertinya giliran kita!
+10|3|566|0xBA62|Jangan terlalu memforsir pasukan. Kerja bagus! Sekarang mundur ke markas!
+10|3|567|0xBABE|Musuh terlemah pun bisa jadi ancaman. Kita lacak yang ini sekarang juga!
+10|3|568|0xBB23|Meski tampak begini, aku jago serangan mendadak... Mau kutunjukkan?
+10|3|573|0xBC9A|Kita jauh kalah jumlah. Tapi ini kesempatan mengasah kemampuanku!
+10|3|574|0xBCFB|Kita terdesak... Kita harus menyiapkan serangan balik!
+10|3|579|0xBE6F|Serang! Kekuatan kita akan menang atas musuh yang tak terlatih!
+10|3|588|0xC0F9|Musuh tak punya harga diri?! Meski begitu, kita harus tenang!
+10|3|593|0xC24A|Tunjukkan kemampuan kita! Semua, bertarung!
+10|3|595|0xC2D4|Tugas kita menjaga daerah ini. Kita tak boleh mengecewakan Tuan!
+10|3|596|0xC322|Kita harus mundur dulu! Semua, kembali ke markas sampai berkumpul lagi!
+10|3|602|0xC4DC|Aku rasa arus pertempuran berpihak pada kita. Bersiaplah rebut peluang!
+10|3|605|0xC5AE|Kita tak boleh kalah dalam perang ini. Semua, inilah giliran kita bersinar!
+10|3|610|0xC710|Ada keindahan dalam pertahanan yang tertata... Sulit dijelaskan.
+10|3|617|0xC95C|Serangan mendadak?! Harus kuakui kau membuatku lengah juga...
+10|3|622|0xCAB4|Ayo rebut markas musuh! Ini akan jadi pemandangan indah!
+10|3|624|0xCB53|Kudengar suara pertempuran di dekat... Kita harus ikut simfoni tergelap ini!
+10|3|627|0xCC77|Masa jayamu sudah habis. Aku tak mau dikalahkan siapa pun!
+10|3|633|0xCE06|Tak ada pertempuran dimenangkan yang lemah hati. Jangan patah oleh kekuatan mereka!
+10|3|635|0xCE95|Bertarunglah sampai akhir. Percayalah pada kawanmu!
+10|3|642|0xD04B|Kirim lebih banyak orang dan tahan markas. Jauhkan musuh dari sini!
+10|3|643|0xD093|Saatnya tiba. Semua pasukan, rebut markas utama musuh!
+10|3|644|0xD0D3|Markas utama prioritas kita. Jaga mati-matian!
+10|3|646|0xD16B|Kau kira bisa menyerangku saat lengah? Pertahananku tak mudah ditembus.
+10|3|648|0xD1F5|Serangan mendadak... Tenang, panik itu sekutu terbaik musuh.
+10|3|653|0xD350|Kita maju! Himpit musuh sampai kehilangan semangat melawan.
