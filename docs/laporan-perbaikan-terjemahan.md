@@ -598,3 +598,21 @@ konsistensi ejaan nama tempat:
 
 Pemindaian ulang: `Imperial Seal`, `Little Conqueror`, `Chengdu`, `Strategi Long`,
 `C1Among` = **0**.
+
+## Lapis kesembilan belas: tata bahasa kaku `adalah buat …`
+
+Pemindaian pola terjemahan harfiah `adalah buat/untuk …` dan kalimat kaku lain di
+dialog pertempuran (`10`) serta ensiklopedia:
+
+| Baris | Sebelum | Sesudah |
+|---|---|---|
+| `10#352` | `Tujuan kita adalah buat tangkap markas musuh!` | `Tujuan kita rebut markas musuh!` |
+| `10#999` | `Ini adalah apa yang kita berlatih buat!` | `Inilah yang kita latih selama ini!` |
+| `10#1364` | `Kunci menang dalam tempur adalah buat tak dikalahkan...` | `Kunci menang dalam tempur: jangan sampai kalah...` |
+| `10#1489` | `Tanggung jawabmu adalah inspirasi bagi kita semua!` | `Tanggung jawabmu menginspirasi kita semua!` |
+| `10#185` | `Jadi ini adalah sejauh kemampuan aku...` | `Jadi inilah batas kemampuanku...` |
+| `10#1085` | `Tak... Tak. Klanku tak pernah tahu kekalahan...` | `Tak... Mustahil. Klanku tak pernah kalah...` |
+| `10#2853` | `Kau sendirian? Tak, tak ada nama.` | `Kau sendirian? Tak, tanpa nama.` |
+| `1450#598` | `Kebajikan R, dan putuskan bahwa dialah harus dipercayakan pada Yi.` | `Atas kebajikan R, ia putuskan dialah yang layak dipercaya memegang Yi.` |
+
+Pemindaian ulang pola `adalah buat/untuk/sejauh` = **0**.

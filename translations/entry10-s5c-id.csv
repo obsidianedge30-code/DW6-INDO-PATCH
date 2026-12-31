@@ -39,7 +39,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2850,0x34241,56,"You hit hard, <ESC>C1Taishi Ci<ESC>R! Today was my loss. @02850","Pukulanmu keras, <ESC>C1Taishi Ci<ESC>R! Aku kalah.@02850",YES,Entry10 s5 batch C idx2813-3012
 10,5,2851,0x34279,46,"Well done, <ESC>C1Taishi Ci<ESC>R, well done...@02851","Bagus sekali, <ESC>C1Taishi Ci<ESC>R Bagus...@02851",YES,Entry10 s5 batch C idx2813-3012
 10,5,2852,0x342C3,24,Come and face me!@02852,Datang hadapi!@02852,YES,Entry10 s5 batch C idx2813-3012
-10,5,2853,0x342DB,64,"You're by yourself? No, no names. I'll forget you anyway!@02853","Kau sendirian? Tak, tak ada nama. Aku akan melupakanmu!@02853",YES,Entry10 s5 batch C idx2813-3012
+10,5,2853,0x342DB,64,"You're by yourself? No, no names. I'll forget you anyway!@02853","Kau sendirian? Tak, tanpa nama. Aku kan melupakanmu!@02853",YES,Entry10 s5 batch C idx2813-3012
 10,5,2854,0x3431B,51,You have done enough. This is where you end!@02854,Kau cukup membantu. Di sinilah kau berakhir!@02854,YES,Entry10 s5 batch C idx2813-3012
 10,5,2855,0x3434E,54,Halt! You must be stopped for the future of Wu!@02855,Stop! Kau harus dihentikan buat masa depan Wu!@02855,YES,Entry10 s5 batch C idx2813-3012
 10,5,2856,0x34384,77,You have defeated many of my men and leaders. Now I shall avenge them!@02856,Kau kalahkan banyak pasukanku dan perwiraku. Sekarang kubalas!@02856,YES,Entry10 s5 batch C idx2813-3012

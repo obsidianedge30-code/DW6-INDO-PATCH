@@ -243,7 +243,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,182,0x51FD,96,We cannot afford to lose this battle... Now! This is our chance to reclaim the advantage!@00182,Pertempuran ini tak boleh kalah... Sekarang! Saat kita rebut keunggulan!@00182,YES,koreksi-manual
 10,3,183,0x525D,36,The enemy is most formidable.@00183,Musuh yang paling tangguh.@00183,YES,terjemahan-ulang-model
 10,3,184,0x5281,65,"We are being driven back... However, we mustn't give in...@00184",Kita terdesak... Tapi kita tak boleh menyerah...@00184,YES,koreksi-manual
-10,3,185,0x52C2,47,So this is the extent of my abilities...@00185,Jadi ini adalah sejauh kemampuan aku...@00185,YES,koreksi-manual
+10,3,185,0x52C2,47,So this is the extent of my abilities...@00185,Jadi inilah batas kemampuanku...@00185,YES,koreksi-manual
 10,3,186,0x52F1,49,I am a True Warrior of the Three Kingdoms!@00186,Aku Pejuang sejati dari Tiga Kerajaan!@00186,YES,terjemahan-ulang-model
 10,3,187,0x5322,56,This is not how I envisioned the battle to end...@00187,Bukan begini caraku membayangkan akhir tempur.@00187,YES,koreksi-manual
 10,3,188,0x535A,55,I had so much more to accomplish in this life...@00188,Aku punya banyak hal buat dicapai dalam hidup.@00188,YES,koreksi-manual
@@ -410,7 +410,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,349,0x7F04,70,I have allowed the enemy to lead me right where they want me...@00349,Aku biarkan musuh menuntunku ke tempat yang mereka inginkan...@00349,YES,terjemahan-ulang-model
 10,3,350,0x7F4A,87,"Your passion is admirable, yet foolish if you think you can take us by yourself!@00350","Gairahmu mengagumkan, tapi bodoh jika kau pikir kau bisa membawa kami sendiri!@00350",YES,terjemahan-ulang-model
 10,3,351,0x7FA1,60,We are to wait here until our reinforcements arrive! @00351,Kita menunggu sini sampai bala bantuan kita tiba! @00351,YES,terjemahan-ulang-model
-10,3,352,0x7FDD,59,Forward! Our objective is to capture the enemy base!@00352,Maju! Tujuan kita adalah buat tangkap markas musuh!@00352,YES,terjemahan-ulang-model
+10,3,352,0x7FDD,59,Forward! Our objective is to capture the enemy base!@00352,Maju! Tujuan kita rebut markas musuh!@00352,YES,koreksi-manual
 10,3,353,0x8018,82,Time to move out! Smash the enemy resistance and bring victory to our lord!@00353,Waktunya bergerak! Hancurkan perlawanan musuh dan bawa menang di Tuan kita!@00353,YES,terjemahan-ulang-model
 10,3,354,0x806A,97,Our allies are currently engaged with the enemy forces... We must go to their aid at once!@00354,Sekutu kita sedang bertempur dengan musuh... Kita harus segera membantu!@00354,YES,koreksi-manual
 10,3,355,0x80CB,73,"All units, halt! This place is to be where we set up our defenses!@00355","Semua unit, berhenti! Di sini kita dirikan pertahanan!@00355",YES,koreksi-manual
@@ -1057,7 +1057,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,996,0x12468,59,Oh yeah!! I am a True Warrior of the Three Kingdoms!@00996,Oh yeah!! Aku Pejuang sejati dari Tiga Kerajaan!@00996,YES,terjemahan-ulang-model
 10,3,997,0x124A3,50,Haah... I must withdraw to catch my breath.@00997,Haah... Aku harus ambil napas.@00997,YES,terjemahan-ulang-model
 10,3,998,0x124D5,38,Father... did I make you proud?@00998,Ayah... Apa kau bangga padaku?@00998,YES,koreksi-manual
-10,3,999,0x124FB,53,Forward! This is what we've been training for!@00999,Maju! Ini adalah apa yang kita berlatih buat!@00999,YES,terjemahan-ulang-model
+10,3,999,0x124FB,53,Forward! This is what we've been training for!@00999,Maju! Inilah yang kita latih selama ini!@00999,YES,koreksi-manual
 10,3,1000,0x12530,51,Hold your positions! We shall be a fortress!@01000,Tahan posisi! Kita akan jadi benteng!@01000,YES,koreksi-manual
 10,3,1001,0x12563,55,That's it! All we have to do is defeat that one!@01001,Itu dia! Yang harus kita lakukan kalahkan!@01001,YES,koreksi-manual
 10,3,1002,0x1259A,66,Everything depends on this base! Defend it with your lives!@01002,Semua bergantung pada markas ini! Jaga sampai mati!@01002,YES,koreksi-manual
@@ -1143,7 +1143,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,1082,0x13B02,93,That is why I chose you to be an officer! We won't get a better opportunity than this!@01082,Itulah alasan kau kupilih jadi perwira! Peluang sebaik ini tak datang lagi!@01082,YES,koreksi-manual
 10,3,1083,0x13B5F,97,"The enemy is quite formidable... but, little do they know that my forces cannot be beaten!@01083","Musuh cukup tangguh... Tapi, mereka tidak tahu bahwa pasukan aku tidak dapat dikalahkan!@01083",YES,terjemahan-ulang-model
 10,3,1084,0x13BC0,53,Agh! What are you doing? Someone come quickly!@01084,Agh! Apa yang kau lakukan? Cepat kemari!@01084,YES,koreksi-manual
-10,3,1085,0x13BF5,58,No... impossible. My clan has never known defeat...@01085,Tak... Tak. Klanku tak pernah tahu kekalahan...@01085,YES,terjemahan-ulang-model
+10,3,1085,0x13BF5,58,No... impossible. My clan has never known defeat...@01085,Tak... Mustahil. Klanku tak pernah kalah...@01085,YES,koreksi-manual
 10,3,1086,0x13C2F,63,Honor me! For I am a True Warrior of the Three Kingdoms!@01086,Hormati aku! Akulah Pejuang Sejati Tiga Kerajaan!@01086,YES,koreksi-manual
 10,3,1087,0x13C6E,73,I... I must see to the preparations for the next battle. Cover me!@01087,Aku... Aku harus mempersiapkan tempur berikutnya. Lindungi aku!@01087,YES,terjemahan-ulang-model
 10,3,1088,0x13CB7,55,The line... of my forefathers... ends with me...@01088,Keturunan... Leluhurku... Habis padaku...@01088,YES,koreksi-manual
@@ -1422,7 +1422,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,1361,0x1847E,66,I know a troublemaker when I see one... That is our target!@01361,Aku tahu pembuat onar bila melihatnya... Itu target kita!@01361,YES,koreksi-manual
 10,3,1362,0x184C0,88,The base must not fall! Prepare the defenses and rotate in fresh troops! Quickly!@01362,Dasarnya tak boleh jatuh! Siapkan pertahanan dan berputar dalam pasukan segar! @01362,YES,terjemahan-ulang-model
 10,3,1363,0x18518,86,"Altogether now, attack the enemy main camp! It is a simple, yet bold, strategy.@01363","Bersama-sama, serang markas utama musuh! Ini sederhana, namun berani, strategi.@01363",YES,terjemahan-ulang-model
-10,3,1364,0x1856E,92,"The key to victory in battle is to not be defeated... Everyone, defend the main camp!@01364","Kunci menang dalam tempur adalah buat tak dikalahkan... Semuanya, tahan kamp utama!@01364",YES,terjemahan-ulang-model
+10,3,1364,0x1856E,92,"The key to victory in battle is to not be defeated... Everyone, defend the main camp!@01364","Kunci menang dalam tempur: jangan sampai kalah... Semuanya, tahan kamp utama!@01364",YES,koreksi-manual
 10,3,1365,0x185CA,71,"If I'd been paying attention, I would have foreseen this trap...@01365","Jika aku memperhatikan, aku akan meramalkan perangkap ini...@01365",YES,terjemahan-ulang-model
 10,3,1366,0x18611,77,There's no point in a surprise attack if the target knows it's coming.@01366,Tidak ada gunanya serangan mendadak jika target tahu itu akan datang.@01366,YES,terjemahan-ulang-model
 10,3,1367,0x1865E,54,Nobody panic! That's just what the enemy wants.@01367,Jangan panik! Itu yang musuh inginkan.@01367,YES,koreksi-manual
@@ -1547,7 +1547,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1486,0x1C2A9,58,We shall go forward! Come with me if you are able. @01486,Kita maju! Ikut aku kalau mampu.@01486,YES,koreksi-manual
 10,4,1487,0x1C2E3,81,An impressive display! My men and I will join you on this road to victory!@01487,Mengesankan! Aku dan pasukanku ikut menuju kemenangan!@01487,YES,koreksi-manual
 10,4,1488,0x1C334,39,Thank you for coming to my aid. @01488,Terima kasih sudah membantuku.@01488,YES,terjemahan-ulang-model
-10,4,1489,0x1C35B,89,Your charge was an inspiration to us all! I ask your permission to accompany you. @01489,Tanggung jawabmu adalah inspirasi bagi kita semua! Aku minta izin buat menemanimu.@01489,YES,terjemahan-ulang-model
+10,4,1489,0x1C35B,89,Your charge was an inspiration to us all! I ask your permission to accompany you. @01489,Tanggung jawabmu menginspirasi kita semua! Aku minta izin menemanimu.@01489,YES,koreksi-manual
 10,4,1490,0x1C3B4,55,So these will be my next opponent? As you wish. @01490,Jadi ini lawanku berikutnya? Baiklah.@01490,YES,koreksi-manual
 10,4,1491,0x1C3EB,85,Truly remarkable! You have shown me the next stage on the path of the warrior!@01491,Luar biasa! Kau telah menunjukkanku tahap berikutnya di jalan prajurit!@01491,YES,terjemahan-ulang-model
 10,4,1492,0x1C440,54,Incredible! I am truly impressed by your skill!@01492,Luar biasa! Aku terkesan dengan kemampuanmu!@01492,YES,terjemahan-ulang-model
@@ -2911,7 +2911,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2850,0x34241,56,"You hit hard, <ESC>C1Taishi Ci<ESC>R! Today was my loss. @02850","Pukulanmu keras, <ESC>C1Taishi Ci<ESC>R! Aku kalah.@02850",YES,koreksi-manual
 10,5,2851,0x34279,46,"Well done, <ESC>C1Taishi Ci<ESC>R, well done...@02851","Bagus sekali, <ESC>C1Taishi Ci<ESC>R Bagus...@02851",YES,terjemahan-ulang-model
 10,5,2852,0x342C3,24,Come and face me!@02852,Datang hadapi!@02852,YES,koreksi-manual
-10,5,2853,0x342DB,64,"You're by yourself? No, no names. I'll forget you anyway!@02853","Kau sendirian? Tak, tak ada nama. Aku akan melupakanmu!@02853",YES,terjemahan-ulang-model
+10,5,2853,0x342DB,64,"You're by yourself? No, no names. I'll forget you anyway!@02853","Kau sendirian? Tak, tanpa nama. Aku kan melupakanmu!@02853",YES,koreksi-manual
 10,5,2854,0x3431B,51,You have done enough. This is where you end!@02854,Kau cukup membantu. Di sinilah kau berakhir!@02854,YES,terjemahan-ulang-model
 10,5,2855,0x3434E,54,Halt! You must be stopped for the future of Wu!@02855,Stop! Kau harus dihentikan buat masa depan Wu!@02855,YES,terjemahan-ulang-model
 10,5,2856,0x34384,77,You have defeated many of my men and leaders. Now I shall avenge them!@02856,Kau kalahkan banyak pasukanku dan perwiraku. Sekarang kubalas!@02856,YES,koreksi-manual
@@ -6141,7 +6141,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,595,0x6D6A,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,596,0x6D74,32,R. Zhang Song was impressed by ,R. Zhang Song terkesan oleh,YES,
 1450,0,597,0x6D94,10,C1Liu Bei,C1Liu Bei,YES,
-1450,0,598,0x6D9E,77,"R's virtue, and decided that he was the one who should be entrusted with Yi.","Kebajikan R, dan putuskan bahwa dialah harus dipercayakan pada Yi.",YES,
+1450,0,598,0x6D9E,77,"R's virtue, and decided that he was the one who should be entrusted with Yi.","Atas kebajikan R, ia putuskan dialah yang layak dipercaya memegang Yi.",YES,koreksi-manual
 1450,0,599,0x6E42,23,Liu Bei departs for Yi,Liu Bei berangkat Yi,YES,
 1450,0,600,0x6E59,54,"Zhang Song then returned to Yi, and advised his lord ","Zhang Song lalu kembali ke Yi, menyarankan tuannya",YES,
 1450,0,601,0x6E8F,12,C1Liu Zhang,C1Liu Zhang,YES,

@@ -218,7 +218,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,996,0x12468,59,Oh yeah!! I am a True Warrior of the Three Kingdoms!@00996,Oh yeah!! Aku Pejuang sejati dari Tiga Kerajaan!@00996,YES,Entry10 s3 batch C idx780-1094
 10,3,997,0x124A3,50,Haah... I must withdraw to catch my breath.@00997,Haah... Aku harus ambil napas.@00997,YES,Entry10 s3 batch C idx780-1094
 10,3,998,0x124D5,38,Father... did I make you proud?@00998,Ayah... Apa kau bangga padaku?@00998,YES,Entry10 s3 batch C idx780-1094
-10,3,999,0x124FB,53,Forward! This is what we've been training for!@00999,Maju! Ini adalah apa yang kita berlatih buat!@00999,YES,Entry10 s3 batch C idx780-1094
+10,3,999,0x124FB,53,Forward! This is what we've been training for!@00999,Maju! Inilah yang kita latih selama ini!@00999,YES,Entry10 s3 batch C idx780-1094
 10,3,1000,0x12530,51,Hold your positions! We shall be a fortress!@01000,Tahan posisi! Kita akan jadi benteng!@01000,YES,Entry10 s3 batch C idx780-1094
 10,3,1001,0x12563,55,That's it! All we have to do is defeat that one!@01001,Itu dia! Yang harus kita lakukan kalahkan!@01001,YES,Entry10 s3 batch C idx780-1094
 10,3,1002,0x1259A,66,Everything depends on this base! Defend it with your lives!@01002,Semua bergantung pada markas ini! Jaga sampai mati!@01002,YES,Entry10 s3 batch C idx780-1094
@@ -304,7 +304,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,1082,0x13B02,93,That is why I chose you to be an officer! We won't get a better opportunity than this!@01082,Itulah alasan kau kupilih jadi perwira! Peluang sebaik ini tak datang lagi!@01082,YES,Entry10 s3 batch C idx780-1094
 10,3,1083,0x13B5F,97,"The enemy is quite formidable... but, little do they know that my forces cannot be beaten!@01083","Musuh cukup tangguh... Tapi, mereka tidak tahu bahwa pasukan aku tidak dapat dikalahkan!@01083",YES,Entry10 s3 batch C idx780-1094
 10,3,1084,0x13BC0,53,Agh! What are you doing? Someone come quickly!@01084,Agh! Apa yang kau lakukan? Cepat kemari!@01084,YES,Entry10 s3 batch C idx780-1094
-10,3,1085,0x13BF5,58,No... impossible. My clan has never known defeat...@01085,Tak... Tak. Klanku tak pernah tahu kekalahan...@01085,YES,Entry10 s3 batch C idx780-1094
+10,3,1085,0x13BF5,58,No... impossible. My clan has never known defeat...@01085,Tak... Mustahil. Klanku tak pernah kalah...@01085,YES,Entry10 s3 batch C idx780-1094
 10,3,1086,0x13C2F,63,Honor me! For I am a True Warrior of the Three Kingdoms!@01086,Hormati aku! Akulah Pejuang Sejati Tiga Kerajaan!@01086,YES,Entry10 s3 batch C idx780-1094
 10,3,1087,0x13C6E,73,I... I must see to the preparations for the next battle. Cover me!@01087,Aku... Aku harus mempersiapkan tempur berikutnya. Lindungi aku!@01087,YES,Entry10 s3 batch C idx780-1094
 10,3,1088,0x13CB7,55,The line... of my forefathers... ends with me...@01088,Keturunan... Leluhurku... Habis padaku...@01088,YES,Entry10 s3 batch C idx780-1094

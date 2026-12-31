@@ -34,7 +34,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,182,0x51FD,96,We cannot afford to lose this battle... Now! This is our chance to reclaim the advantage!@00182,Pertempuran ini tak boleh kalah... Sekarang! Saat kita rebut keunggulan!@00182,YES,Entry10 s3 batch A idx150-464
 10,3,183,0x525D,36,The enemy is most formidable.@00183,Musuh yang paling tangguh.@00183,YES,Entry10 s3 batch A idx150-464
 10,3,184,0x5281,65,"We are being driven back... However, we mustn't give in...@00184",Kita terdesak... Tapi kita tak boleh menyerah...@00184,YES,Entry10 s3 batch A idx150-464
-10,3,185,0x52C2,47,So this is the extent of my abilities...@00185,Jadi ini adalah sejauh kemampuan aku...@00185,YES,Entry10 s3 batch A idx150-464
+10,3,185,0x52C2,47,So this is the extent of my abilities...@00185,Jadi inilah batas kemampuanku...@00185,YES,Entry10 s3 batch A idx150-464
 10,3,186,0x52F1,49,I am a True Warrior of the Three Kingdoms!@00186,Aku Pejuang sejati dari Tiga Kerajaan!@00186,YES,Entry10 s3 batch A idx150-464
 10,3,187,0x5322,56,This is not how I envisioned the battle to end...@00187,Bukan begini caraku membayangkan akhir tempur.@00187,YES,Entry10 s3 batch A idx150-464
 10,3,188,0x535A,55,I had so much more to accomplish in this life...@00188,Aku punya banyak hal buat dicapai dalam hidup.@00188,YES,Entry10 s3 batch A idx150-464
@@ -201,7 +201,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,349,0x7F04,70,I have allowed the enemy to lead me right where they want me...@00349,Aku biarkan musuh menuntunku ke tempat yang mereka inginkan...@00349,YES,Entry10 s3 batch A idx150-464
 10,3,350,0x7F4A,87,"Your passion is admirable, yet foolish if you think you can take us by yourself!@00350","Gairahmu mengagumkan, tapi bodoh jika kau pikir kau bisa membawa kami sendiri!@00350",YES,Entry10 s3 batch A idx150-464
 10,3,351,0x7FA1,60,We are to wait here until our reinforcements arrive! @00351,Kita menunggu sini sampai bala bantuan kita tiba! @00351,YES,Entry10 s3 batch A idx150-464
-10,3,352,0x7FDD,59,Forward! Our objective is to capture the enemy base!@00352,Maju! Tujuan kita adalah buat tangkap markas musuh!@00352,YES,Entry10 s3 batch A idx150-464
+10,3,352,0x7FDD,59,Forward! Our objective is to capture the enemy base!@00352,Maju! Tujuan kita rebut markas musuh!@00352,YES,Entry10 s3 batch A idx150-464
 10,3,353,0x8018,82,Time to move out! Smash the enemy resistance and bring victory to our lord!@00353,Waktunya bergerak! Hancurkan perlawanan musuh dan bawa menang di Tuan kita!@00353,YES,Entry10 s3 batch A idx150-464
 10,3,354,0x806A,97,Our allies are currently engaged with the enemy forces... We must go to their aid at once!@00354,Sekutu kita sedang bertempur dengan musuh... Kita harus segera membantu!@00354,YES,Entry10 s3 batch A idx150-464
 10,3,355,0x80CB,73,"All units, halt! This place is to be where we set up our defenses!@00355","Semua unit, berhenti! Di sini kita dirikan pertahanan!@00355",YES,Entry10 s3 batch A idx150-464

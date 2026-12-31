@@ -268,7 +268,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,1361,0x1847E,66,I know a troublemaker when I see one... That is our target!@01361,Aku tahu pembuat onar bila melihatnya... Itu target kita!@01361,YES,Entry10 s3 batch D idx1095-1409
 10,3,1362,0x184C0,88,The base must not fall! Prepare the defenses and rotate in fresh troops! Quickly!@01362,Dasarnya tak boleh jatuh! Siapkan pertahanan dan berputar dalam pasukan segar! @01362,YES,Entry10 s3 batch D idx1095-1409
 10,3,1363,0x18518,86,"Altogether now, attack the enemy main camp! It is a simple, yet bold, strategy.@01363","Bersama-sama, serang markas utama musuh! Ini sederhana, namun berani, strategi.@01363",YES,Entry10 s3 batch D idx1095-1409
-10,3,1364,0x1856E,92,"The key to victory in battle is to not be defeated... Everyone, defend the main camp!@01364","Kunci menang dalam tempur adalah buat tak dikalahkan... Semuanya, tahan kamp utama!@01364",YES,Entry10 s3 batch D idx1095-1409
+10,3,1364,0x1856E,92,"The key to victory in battle is to not be defeated... Everyone, defend the main camp!@01364","Kunci menang dalam tempur: jangan sampai kalah... Semuanya, tahan kamp utama!@01364",YES,Entry10 s3 batch D idx1095-1409
 10,3,1365,0x185CA,71,"If I'd been paying attention, I would have foreseen this trap...@01365","Jika aku memperhatikan, aku akan meramalkan perangkap ini...@01365",YES,Entry10 s3 batch D idx1095-1409
 10,3,1366,0x18611,77,There's no point in a surprise attack if the target knows it's coming.@01366,Tidak ada gunanya serangan mendadak jika target tahu itu akan datang.@01366,YES,Entry10 s3 batch D idx1095-1409
 10,3,1367,0x1865E,54,Nobody panic! That's just what the enemy wants.@01367,Jangan panik! Itu yang musuh inginkan.@01367,YES,Entry10 s3 batch D idx1095-1409
