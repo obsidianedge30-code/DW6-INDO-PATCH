@@ -1633,7 +1633,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1572,0x1D627,64,"I do not know what happened. But, I thank you for coming!@01572",Terima kasih sudah datang! Aku tak tahu kejadiannya.@01572,YES,koreksi-manual
 10,4,1573,0x1D667,74,You are masterful even alone. Allow me to learn more at your side. @01573,Kau hebat walau sendirian. Biar aku belajar di sisimu.@01573,YES,koreksi-manual
 10,4,1574,0x1D6B1,82,Master Lu? Ahh... You have lured them here. Then allow me to aid your plan!@01574,Tuan Lu? Ahh... Kau memancing mereka ke sini. Biar kubantu rencanamu!@01574,YES,koreksi-manual
-10,4,1575,0x1D703,52,"Thank you , Master Lu! We work well together!@01575","Terima kasih, Tuan Lu!@01575",YES,koreksi-manual
+10,4,1575,0x1D703,52,"Thank you , Master Lu! We work well together!@01575","Terima kasih, Tuan Lu! Kerja sama bagus!@01575",YES,koreksi-manual
 10,4,1576,0x1D737,44,"Your example is inspiring, Master Lu!@01576","Teladanmu menginspirasi, Tuan Lu!@01576",YES,terjemahan-ulang-model
 10,4,1577,0x1D763,67,"Let us go, Master Lu! I shall gain victory with these hands!@01577","Mari kita pergi, Master Lu! Aku bakal menang dengan tangan @01577",YES,terjemahan-ulang-model
 10,4,1578,0x1D7BB,64,That's incredible! Alright! I'm not going to lose to you!@01578,Itu luar biasa! Baiklah! Aku tidak akan kalah darimu!@01578,YES,terjemahan-ulang-model
