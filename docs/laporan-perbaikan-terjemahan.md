@@ -556,3 +556,27 @@ aslinya, 18 baris diperbaiki karena maknanya hilang atau tata bahasanya rusak:
 | `35#695` | `Lalu? Trik kecil apa kali ini?` | `Lalu? Trik kecil apa yang kau simpan kali ini?` |
 
 Sisanya (`739`, `793`, `614`, `855`, `1059`, `1367`) juga dirapikan tanpa mengubah maksud.
+
+## Lapis ketujuh belas: possessive `R 's` di ensiklopedia
+
+Bug sistematis: token nama `R` dipulihkan dengan spasi, lalu akhiran milik bahasa
+Inggris `'s` tertinggal — hasilnya `R 's kematian` (41 baris). Ditemukan lewat
+pemindaian pola `R '`.
+
+Perbaikan di pipeline: `normalize()` sekarang membalik susunan possessive Inggris
+menjadi susunan Indonesia (`X R`), bukan sekadar membuang `'s`:
+
+| Pola asli | Sebelum | Sesudah |
+|---|---|---|
+| `R's death, he ...` | `R 's kematian, ia ...` | `Setelah R wafat, ia ...` |
+| `R's eight riders.` | `R 's delapan penunggang.` | `Delapan Penunggang R.` |
+| `R's tactician.` | `R 's taktik.` | `Ahli taktik R.` |
+| `R's side.` | `R 's side.` (Inggris utuh) | `Pihak R.` |
+| `R's care.` | `R 's care` (Inggris utuh) | `Diasuh R.` |
+| `R's, a 7-star jeweled blade` | `R 's, pisau permata bintang 7` | `Milik R, pisau permata bintang 7` |
+| `R's half-brother` | `R 's half- saudara` | `Saudara tiri R` |
+| `R's Northern Expedition in 234` | `R 's North Expedition di 234` | `Ekspedisi Utara R pada 234` |
+
+Glosarium ditambah: `Eight Riders`→`Delapan Penunggang`, `North Expedition`→
+`Ekspedisi Utara`, `Side`→`Pihak`, `Care`→`Diasuh`, `Half- saudara`→`Saudara tiri`.
+Hasil pemindaian ulang: pola `R '` = **0**, istilah Inggris tersebut = **0**.

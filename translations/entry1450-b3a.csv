@@ -190,7 +190,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,509,0x5ADA,20,Surrender or Fight?,Menyerah Bertarung?,YES,Entry1450 ensik cepat
 1450,0,510,0x5AEE,112,"The Wu Camp was divided between those who sought surrender and those who sought a battle. However, it would be ","Markas Wu terbagi antara yang ingin menyerah dan yang ingin bertempur. Namun, akan",YES,Entry1450 ensik cepat
 1450,0,511,0x5B5E,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
-1450,0,512,0x5B6C,42,R's deft rhetoric that would bring about ,R 's deft retorika akan membawa tentang,YES,Entry1450 ensik cepat
+1450,0,512,0x5B6C,42,R's deft rhetoric that would bring about ,Retorika lincah R yang akan membawa,YES,Entry1450 ensik cepat
 1450,0,513,0x5B96,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,514,0x5BA1,32,"R's final decision. In 208 AD, ",Keputusan terakhir R.,YES,Entry1450 ensik cepat
 1450,0,515,0x5BC1,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
@@ -697,7 +697,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1016,0xBC3E,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
 1450,0,1017,0xBC48,27,R observed the remains of ,R mengamati sisa-sisa,YES,Entry1450 ensik cepat
 1450,0,1018,0xBC63,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
-1450,0,1019,0xBC71,74,"R's encampment, and declared him to be the ""Greatest Mind under Heaven."" ","R 's markas, dan menyatakan dia jadi ""Pikiran Terhebat di bawah Surga"".",YES,Entry1450 ensik cepat
+1450,0,1019,0xBC71,74,"R's encampment, and declared him to be the ""Greatest Mind under Heaven."" ","Markas R, dan menyatakan dia ""Pikiran Terhebat di bawah Langit"".",YES,Entry1450 ensik cepat
 1450,0,1020,0xBCBB,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
 1450,0,1021,0xBCC5,56,"R then returned to Chang An, marking the end of an era.","R lalu kembali ke Chang An, menandai akhir era.",YES,Entry1450 ensik cepat
 1450,0,1022,0xBD56,28,After the Northern Campaign,Setelah Kampanye Utara,YES,Entry1450 ensik cepat
@@ -793,7 +793,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1112,0xD5FA,22,Sima Shi to Sima Zhao,Sima Shi ke Sima Zhao,YES,Entry1450 ensik cepat
 1450,0,1113,0xD610,7,After ,Usai,YES,Entry1450 ensik cepat
 1450,0,1114,0xD617,11,C1Sima Shi,C1Sima Shi,YES,Entry1450 ensik cepat
-1450,0,1115,0xD622,123,"R's death, his brother Sima Shao succeeded the rank of Grand General, but the turmoil continued. Zhuge Dan, the cousin of ","R 's kematian, saudaranya Sima Shao berhasil peringkat Jenderal Besar, tapi gejolak terus. Zhuge Dan, sepupu",YES,Entry1450 ensik cepat
+1450,0,1115,0xD622,123,"R's death, his brother Sima Shao succeeded the rank of Grand General, but the turmoil continued. Zhuge Dan, the cousin of ","Setelah R wafat, saudaranya Sima Shao naik ke pangkat Jenderal Besar, tapi gejolak berlanjut. Zhuge Dan, sepupu",YES,Entry1450 ensik cepat
 1450,0,1116,0xD69D,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,1117,0xD6AB,40,"R, began a large scale rebellion which ","R, mulai pemberontakan skala besar",YES,Entry1450 ensik cepat
 1450,0,1118,0xD6D3,12,C1Sima Zhao,C1Sima Zhao,YES,Entry1450 ensik cepat
@@ -972,7 +972,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1291,0x117DF,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,1292,0x117EA,32,"R. However, when he learned of ","R. Namun, saat ia tahu soal",YES,Entry1450 ensik cepat
 1450,0,1293,0x1180A,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
-1450,0,1294,0x11818,156,"R's death, he grew complacent and eventually squandered his country's resources on such endeavors as the expansion of his palace before he died of illness.","R 's kematian, ia tumbuh puas dan akhirnya menyia-nyiakan sumber daya negaranya di upaya sebagai ekspansi istananya sebelum ia meninggal karena penyakit.",YES,Entry1450 ensik cepat
+1450,0,1294,0x11818,156,"R's death, he grew complacent and eventually squandered his country's resources on such endeavors as the expansion of his palace before he died of illness.","Kematian R, ia tumbuh puas dan akhirnya menyia-nyiakan sumber daya negaranya di upaya sebagai ekspansi istananya sebelum ia meninggal karena penyakit.",YES,Entry1450 ensik cepat
 1450,0,1295,0x1190C,9,Cao Xing,Cao Xing,YES,Entry1450 ensik cepat
 1450,0,1296,0x11916,18,An officer under ,Perwira bawah,YES,Entry1450 ensik cepat
 1450,0,1297,0x11928,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat

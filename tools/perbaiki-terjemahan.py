@@ -90,6 +90,9 @@ def overlaps(start, end, spans):
     return any(a < end and start < b for a, b in spans)
 
 GLOSSARY = [
+    ('Eight Riders', 'Delapan Penunggang'), ('eight riders', 'delapan penunggang'),
+    ('North Expedition', 'Ekspedisi Utara'), ('Half- saudara', 'Saudara tiri'),
+    ('half- saudara', 'saudara tiri'), ('Side ', 'Pihak '), (' Care', ' Diasuh'),
     ('Petugas Shu', 'Perwira Shu'), ('petugas Shu', 'perwira Shu'),
     ('Petugas Wei', 'Perwira Wei'), ('Petugas Wu', 'Perwira Wu'),
     ('Eyebrows Putih', 'Alis Putih'), ('pelanggaran Anda', 'seranganmu'),
@@ -163,6 +166,14 @@ def normalize(o, t, is_dialog=False):
     t = re.sub(r'(<ESC>[A-Z0-9]{2}[^<]*<ESC>R)(?=[A-Za-z])', r'\1 ', t)
     if o_tag:
         t = t + o_tag
+    # Possessive Inggris pada token nama: "R 's X, ..." -> "X R, ..."
+    # (bug lama: token R dipulihkan lalu menyisakan "'s" bahasa Inggris)
+    t = re.sub(r"(?<![A-Za-z])R\s+'s\s+([^,.]{1,40}?),", r"\1 R,", t)
+    t = re.sub(r"(?<![A-Za-z])R\s+'s\s+([^,.]{1,40})\.", r"\1 R.", t)
+    t = re.sub(r"(?<![A-Za-z])R\s+'s\s+([^,.]{1,40})$", r"\1 R", t)
+    t = re.sub(r"(?<![A-Za-z])R\s+'s(?![A-Za-z])", r"R", t)
+    t = re.sub(r"(?<![A-Za-z])R\s+(?=')", r"R", t)
+
     if NL:
         t = t.replace(NL, '\n')
     if ESC_TOK.findall(o) != ESC_TOK.findall(t):

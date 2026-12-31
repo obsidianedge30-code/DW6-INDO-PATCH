@@ -190,7 +190,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,509,0x5ADA,20,Surrender or Fight?,Menyerah Bertarung?,YES,Entry1450 ensik cepat
 1450,0,510,0x5AEE,112,"The Wu Camp was divided between those who sought surrender and those who sought a battle. However, it would be ","Markas Wu terbagi antara yang ingin menyerah dan yang ingin bertempur. Namun, akan",YES,Entry1450 ensik cepat
 1450,0,511,0x5B5E,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
-1450,0,512,0x5B6C,42,R's deft rhetoric that would bring about ,R 's deft retorika akan membawa tentang,YES,Entry1450 ensik cepat
+1450,0,512,0x5B6C,42,R's deft rhetoric that would bring about ,Retorika lincah R yang akan membawa,YES,Entry1450 ensik cepat
 1450,0,513,0x5B96,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,514,0x5BA1,32,"R's final decision. In 208 AD, ",Keputusan terakhir R.,YES,Entry1450 ensik cepat
 1450,0,515,0x5BC1,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
@@ -697,7 +697,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1016,0xBC3E,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
 1450,0,1017,0xBC48,27,R observed the remains of ,R mengamati sisa-sisa,YES,Entry1450 ensik cepat
 1450,0,1018,0xBC63,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
-1450,0,1019,0xBC71,74,"R's encampment, and declared him to be the ""Greatest Mind under Heaven."" ","R 's markas, dan menyatakan dia jadi ""Pikiran Terhebat di bawah Surga"".",YES,Entry1450 ensik cepat
+1450,0,1019,0xBC71,74,"R's encampment, and declared him to be the ""Greatest Mind under Heaven."" ","Markas R, dan menyatakan dia ""Pikiran Terhebat di bawah Langit"".",YES,Entry1450 ensik cepat
 1450,0,1020,0xBCBB,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
 1450,0,1021,0xBCC5,56,"R then returned to Chang An, marking the end of an era.","R lalu kembali ke Chang An, menandai akhir era.",YES,Entry1450 ensik cepat
 1450,0,1022,0xBD56,28,After the Northern Campaign,Setelah Kampanye Utara,YES,Entry1450 ensik cepat
@@ -793,7 +793,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1112,0xD5FA,22,Sima Shi to Sima Zhao,Sima Shi ke Sima Zhao,YES,Entry1450 ensik cepat
 1450,0,1113,0xD610,7,After ,Usai,YES,Entry1450 ensik cepat
 1450,0,1114,0xD617,11,C1Sima Shi,C1Sima Shi,YES,Entry1450 ensik cepat
-1450,0,1115,0xD622,123,"R's death, his brother Sima Shao succeeded the rank of Grand General, but the turmoil continued. Zhuge Dan, the cousin of ","R 's kematian, saudaranya Sima Shao berhasil peringkat Jenderal Besar, tapi gejolak terus. Zhuge Dan, sepupu",YES,Entry1450 ensik cepat
+1450,0,1115,0xD622,123,"R's death, his brother Sima Shao succeeded the rank of Grand General, but the turmoil continued. Zhuge Dan, the cousin of ","Setelah R wafat, saudaranya Sima Shao naik ke pangkat Jenderal Besar, tapi gejolak berlanjut. Zhuge Dan, sepupu",YES,Entry1450 ensik cepat
 1450,0,1116,0xD69D,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,1117,0xD6AB,40,"R, began a large scale rebellion which ","R, mulai pemberontakan skala besar",YES,Entry1450 ensik cepat
 1450,0,1118,0xD6D3,12,C1Sima Zhao,C1Sima Zhao,YES,Entry1450 ensik cepat
@@ -972,7 +972,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1291,0x117DF,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,1292,0x117EA,32,"R. However, when he learned of ","R. Namun, saat ia tahu soal",YES,Entry1450 ensik cepat
 1450,0,1293,0x1180A,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
-1450,0,1294,0x11818,156,"R's death, he grew complacent and eventually squandered his country's resources on such endeavors as the expansion of his palace before he died of illness.","R 's kematian, ia tumbuh puas dan akhirnya menyia-nyiakan sumber daya negaranya di upaya sebagai ekspansi istananya sebelum ia meninggal karena penyakit.",YES,Entry1450 ensik cepat
+1450,0,1294,0x11818,156,"R's death, he grew complacent and eventually squandered his country's resources on such endeavors as the expansion of his palace before he died of illness.","Kematian R, ia tumbuh puas dan akhirnya menyia-nyiakan sumber daya negaranya di upaya sebagai ekspansi istananya sebelum ia meninggal karena penyakit.",YES,Entry1450 ensik cepat
 1450,0,1295,0x1190C,9,Cao Xing,Cao Xing,YES,Entry1450 ensik cepat
 1450,0,1296,0x11916,18,An officer under ,Perwira bawah,YES,Entry1450 ensik cepat
 1450,0,1297,0x11928,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
@@ -1032,7 +1032,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1351,0x120DB,11,C1Yang Xiu,C1Yang Xiu,YES,Entry1450 ensik cepat
 1450,0,1352,0x120E6,43,R's suggestion and lost the throne. After ,Saran R dan kehilangan takhta. Setelah,YES,Entry1450 ensik cepat
 1450,0,1353,0x12111,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,1354,0x1211B,36,"R's death, he was almost killed by ","R 's kematian, ia hampir dibunuh",YES,Entry1450 ensik cepat
+1450,0,1354,0x1211B,36,"R's death, he was almost killed by ","Kematian R, ia hampir dibunuh oleh",YES,Entry1450 ensik cepat
 1450,0,1355,0x1213F,9,C1Cao Pi,C1Cao Pi,YES,Entry1450 ensik cepat
 1450,0,1356,0x12148,130,"R but wrote the ""Poem of 7 Steps"" and avoided death. Skilled with words, he wrote many great poems, such as ""The Luo God's Poem.""","R tapi menulis ""Puisi Tujuh Langkah"" dan lolos dari maut. Cakap bersastra, ia menulis banyak puisi, seperti ""Puisi Dewi Luo.""",YES,Entry1450 ensik cepat
 1450,0,1357,0x12224,9,Chen Dao,Chen Dao,YES,Entry1450 ensik cepat
@@ -1205,7 +1205,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1524,0x1389C,9,Cheng Yi,Cheng Yi,YES,Entry1450 ensik cepat
 1450,0,1525,0x138A6,8,One of ,Salah,YES,Entry1450 ensik cepat
 1450,0,1526,0x138AE,10,C1Han Sui,C1Han Sui,YES,Entry1450 ensik cepat
-1450,0,1527,0x138B8,31,R's eight riders. He assisted ,R 's delapan penunggang.,YES,Entry1450 ensik cepat
+1450,0,1527,0x138B8,31,R's eight riders. He assisted ,Delapan Penunggang R. Dia,YES,Entry1450 ensik cepat
 1450,0,1528,0x138D7,10,C1Ma Chao,C1Ma Chao,YES,Entry1450 ensik cepat
 1450,0,1529,0x138E1,81,"R in his siege of Chang An, and later at Tong Gate led a small band of men into ","R pengepungan Chang An, dan lalu di Tong Gerb. Memimpin sekelompok kecil orang",YES,Entry1450 ensik cepat
 1450,0,1530,0x13932,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -1218,7 +1218,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1537,0x13A40,10,Cheng Yin,Cheng Yin,YES,Entry1450 ensik cepat
 1450,0,1538,0x13A4B,8,One of ,Salah,YES,Entry1450 ensik cepat
 1450,0,1539,0x13A53,10,C1Han Sui,C1Han Sui,YES,Entry1450 ensik cepat
-1450,0,1540,0x13A5D,31,R's eight riders. He assisted ,R 's delapan penunggang.,YES,Entry1450 ensik cepat
+1450,0,1540,0x13A5D,31,R's eight riders. He assisted ,Delapan Penunggang R. Dia,YES,Entry1450 ensik cepat
 1450,0,1541,0x13A7C,10,C1Ma Chao,C1Ma Chao,YES,Entry1450 ensik cepat
 1450,0,1542,0x13A86,163,"R in his siege of Chang An, but was killed during the later siege of Tong Gate. According to the official history, however, he escaped to Han Zhong following the ","R dalam pengepungan Chang An, tapi tewas selama pengepungan Gerbang Tong. Menurut sejarah resmi, bagaimanapun, ia melarikan diri ke Han Zhong berikut",YES,Entry1450 ensik cepat
 1450,0,1543,0x13B29,20,C1Battle of Guan Du,C1Perang Guan Du,YES,Entry1450 ensik cepat
@@ -1256,7 +1256,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1575,0x14037,9,oCui Yan,OCui Yan,YES,Entry1450 ensik cepat
 1450,0,1576,0x14041,26,"A Wei Minister, formerly ","Menteri Wei, dulu",YES,Entry1450 ensik cepat
 1450,0,1577,0x1405B,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
-1450,0,1578,0x14067,36,R's vassal. He was displeased with ,R 's pengikut. Dia tak senang,YES,Entry1450 ensik cepat
+1450,0,1578,0x14067,36,R's vassal. He was displeased with ,Pengikut R. Dia tak senang dengan,YES,Entry1450 ensik cepat
 1450,0,1579,0x1408B,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1580,0x14095,114,R who overworked the citizens of his newly acquired bountiful Ji province. He was imprisoned for arguing against ,R bekerja berlebihan dengan warga provinsi Ji baru diperoleh. Dia dipenjara karena berdebat melawan,YES,Entry1450 ensik cepat
 1450,0,1581,0x14107,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat

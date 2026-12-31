@@ -25,7 +25,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4344,0x2D2B1,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
 1450,0,4345,0x2D2B9,10,R. After ,R,YES,Entry1450 ensik cepat
 1450,0,4346,0x2D2C3,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
-1450,0,4347,0x2D2CB,28,"R's death, he served under ","R 's kematian, ia menjabat",YES,Entry1450 ensik cepat
+1450,0,4347,0x2D2CB,28,"R's death, he served under ","Kematian R, ia menjabat",YES,Entry1450 ensik cepat
 1450,0,4348,0x2D2E7,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,4349,0x2D2F1,184,"R. During his defense of He Fei, he managed to repel over 100,000 Wu troops with just 800 men. He was feared throughout the land. He was promoted to the head of the Wei Five Generals.","R. Selama pembelaannya di He Fei, dia berhasil usir lebih dari 100.000 pasukan Wu hanya 800 orang. Dia ketakutan di seluruh negeri. Dia dipromosikan jadi kepala dari Wei Lima jend.",YES,Entry1450 ensik cepat
 1450,0,4350,0x2D404,9,Zhang Lu,Zhang Lu,YES,Entry1450 ensik cepat
@@ -108,7 +108,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4427,0x2DFEC,9,Zhang Yi,Zhang Yi,YES,Entry1450 ensik cepat
 1450,0,4428,0x2DFF8,24,Officer of Shu. During ,Perwira Shu.,YES,Entry1450 ensik cepat
 1450,0,4429,0x2E010,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
-1450,0,4430,0x2E01E,28,R's southern campaign into ,R 's selatan kampanye ke,YES,Entry1450 ensik cepat
+1450,0,4430,0x2E01E,28,R's southern campaign into ,Kampanye selatan R ke,YES,Entry1450 ensik cepat
 1450,0,4431,0x2E03A,9,C1Nanman,C1Nanman,YES,Entry1450 ensik cepat
 1450,0,4432,0x2E043,36,"R, was on the receiving end of the ","R, berada di ujung penerima",YES,Entry1450 ensik cepat
 1450,0,4433,0x2E067,9,C1Nanman,C1Nanman,YES,Entry1450 ensik cepat
@@ -490,7 +490,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4809,0x318E2,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
 1450,0,4810,0x318EE,80,"R to quickly strike Xu Chang, but after his advice was ignored, he defected to ","R cepat serang Xu Chang, tapi setelah nasihatnya diabaikan, ia membelot ke",YES,Entry1450 ensik cepat
 1450,0,4811,0x3193E,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,4812,0x31948,11,R's side. ,R 's side,YES,Entry1450 ensik cepat
+1450,0,4812,0x31948,11,R's side. ,Pihak R.,YES,Entry1450 ensik cepat
 1450,0,4813,0x31953,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,4814,0x3195D,55,R launched a surprise attack on Wu Chao as advised by ,R meluncurkan serangan mendadak Wu Chao disarankan,YES,Entry1450 ensik cepat
 1450,0,4815,0x31994,9,C1Xu You,C1Xu You,YES,Entry1450 ensik cepat
@@ -692,7 +692,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5011,0x32DE3,12,C1Ling Tong,C1Ling Tong,YES,Entry1450 ensik cepat
 1450,0,5012,0x32DEF,20,R was fighting off ,R berkelahi,YES,Entry1450 ensik cepat
 1450,0,5013,0x32E03,13,C1Zhang Liao,C1Zhang Liao,YES,Entry1450 ensik cepat
-1450,0,5014,0x32E10,130,"R's fierce attack, but the bridge was brought down. He nevertheless escaped by forcing his horse to jump across. In this battle, ","R 's serangan sengit, tapi jembatan dibawa turun. Dia tetap melarikan diri dengan memaksa kudanya melompat. Dalam tempur ini,",YES,Entry1450 ensik cepat
+1450,0,5014,0x32E10,130,"R's fierce attack, but the bridge was brought down. He nevertheless escaped by forcing his horse to jump across. In this battle, ","Serangan sengit R, tapi jembatan dibawa turun. Dia tetap melarikan diri dengan memaksa kudanya melompat. Dalam tempur ini,",YES,Entry1450 ensik cepat
 1450,0,5015,0x32E92,13,C1Zhang Liao,C1Zhang Liao,YES,Entry1450 ensik cepat
 1450,0,5016,0x32E9F,30,R gained a fierce reputation.,R mendapatkan reputasi sengit,YES,Entry1450 ensik cepat
 1450,0,5017,0x32F11,21,SBattle of Ru Xu Kou,SPerang Ru Xu Kou,YES,Entry1450 ensik cepat
@@ -745,7 +745,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5064,0x33421,22,`Battle of Fan Castle,`Perang Kastel Fan,YES,Entry1450 ensik cepat
 1450,0,5065,0x33438,11,Following ,Mengikuti,YES,Entry1450 ensik cepat
 1450,0,5066,0x33443,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,5067,0x3344D,28,"R's conquest of Han Zhong, ","R 's penaklukan Han Zhong,",YES,Entry1450 ensik cepat
+1450,0,5067,0x3344D,28,"R's conquest of Han Zhong, ","Penaklukan Han Zhong R,",YES,Entry1450 ensik cepat
 1450,0,5068,0x33469,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
 1450,0,5069,0x33473,42,R began marching north. He laid siege to ,R mulai berbaris ke utara. Dia mengepung,YES,Entry1450 ensik cepat
 1450,0,5070,0x3349D,10,C1Cao Ren,C1Cao Ren,YES,Entry1450 ensik cepat
@@ -855,7 +855,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5174,0x34111,12,C1Man Chong,C1Man Chong,YES,Entry1450 ensik cepat
 1450,0,5175,0x3411D,74,R built the nearly impregnable He Fei Castle in northern He Fei. Joining ,R membangun Kastel He Fei nyaris tak tertembus di utara He Fei. Ikut,YES,Entry1450 ensik cepat
 1450,0,5176,0x34167,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
-1450,0,5177,0x34175,33,"R's Northern Expedition in 234, ","R 's North Expedition di 234,",YES,Entry1450 ensik cepat
+1450,0,5177,0x34175,33,"R's Northern Expedition in 234, ","Ekspedisi Utara R pada 234,",YES,Entry1450 ensik cepat
 1450,0,5178,0x34196,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,5179,0x341A1,86,"R himself led a massive force of 100,000 men to attack the castle. At the same time, ","R sendiri memimpin kekuatan besar 100.000 orang buat serang benteng. Pada saat sama,",YES,Entry1450 ensik cepat
 1450,0,5180,0x341F7,9,C1Lu Xun,C1Lu Xun,YES,Entry1450 ensik cepat

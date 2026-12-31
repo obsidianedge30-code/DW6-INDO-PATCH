@@ -145,7 +145,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5464,0x3808B,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,5465,0x38099,23,R when agreeing to be ,R ketika setuju jadi,YES,Entry1450 ensik cepat
 1450,0,5466,0x380B0,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,5467,0x380BA,25,R's tactician after the ,R 's taktik setelah,YES,Entry1450 ensik cepat
+1450,0,5467,0x380BA,25,R's tactician after the ,Ahli taktik R setelah,YES,Entry1450 ensik cepat
 1450,0,5468,0x380D3,15,C1Three Visits,C1Kunjungan,YES,Entry1450 ensik cepat
 1450,0,5469,0x380E2,137,"R. The plan called for first securing Jing Province as a base, and then taking Yi Province, thereby creating a state of balance between ","R. Rencananya lebih dulu menguasai Provinsi Jing sebagai markas, lalu merebut Provinsi Yi, sehingga tercipta keseimbangan antara",YES,Entry1450 ensik cepat
 1450,0,5470,0x3816B,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
@@ -361,7 +361,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5680,0x3AD5A,17,C1Longzhong Plan,C1Strategi Long,YES,Entry1450 ensik cepat
 1450,0,5681,0x3AD6B,20,R and agreed to be ,R dan setuju untuk,YES,Entry1450 ensik cepat
 1450,0,5682,0x3AD7F,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,5683,0x3AD89,15,R's tactician.,R 's taktik.,YES,Entry1450 ensik cepat
+1450,0,5683,0x3AD89,15,R's tactician.,Ahli taktik R.,YES,Entry1450 ensik cepat
 1450,0,5684,0x3ADEA,15,The Two Zhangs,Dua Zhang,YES,Entry1450 ensik cepat
 1450,0,5685,0x3ADFA,21,Collective name for ,Nama koleksi untuk,YES,Entry1450 ensik cepat
 1450,0,5686,0x3AE0F,13,C1Zhang Zhao,C1Zhang Zhao,YES,Entry1450 ensik cepat
@@ -399,7 +399,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5718,0x3B540,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,5719,0x3B54B,22,"R, most likely after ","R, kemungkinan besar",YES,Entry1450 ensik cepat
 1450,0,5720,0x3B561,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
-1450,0,5721,0x3B56A,27,"R's death, but before the ","R 's kematian, tapi",YES,Entry1450 ensik cepat
+1450,0,5721,0x3B56A,27,"R's death, but before the ","Kematian R, tapi sebelum",YES,Entry1450 ensik cepat
 1450,0,5722,0x3B585,19,C1Battle of Chi Bi,C1Perang Chi Bi,YES,Entry1450 ensik cepat
 1450,0,5723,0x3B598,47,R. After correctly analyzing the movements of ,R. Setelah benar menganalisis gerakan,YES,Entry1450 ensik cepat
 1450,0,5724,0x3B5C7,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
