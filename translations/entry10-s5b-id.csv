@@ -11,7 +11,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2657,0x313F8,56,You come before me alone? Do you have some plan? @02657,Kau datang sendiri? Kau punya rencana?@02657,YES,Entry10 s5 batch B idx2648-2812
 10,5,2658,0x31430,72,You intend to win this battle alone? Then let it be decided here!@02658,Kau mau menangi perang ini sendiri? Mari putuskan di sini!@02658,YES,Entry10 s5 batch B idx2648-2812
 10,5,2659,0x31478,44,Master <ESC>C1Cao Cao<ESC>R! I will stop you!@02659,Tuan <ESC>C1Cao Cao<ESC>R! Kuhentikan kau!@02659,YES,Entry10 s5 batch B idx2648-2812
-10,5,2660,0x314A4,75,I must fulfill my brother's will. Master <ESC>C1Cao Cao<ESC>R! Let us fight!@02660,Aku harus memenuhi wasiat kakakku. Tuan <ESC>C1Cao Cao<ESC>R! @02660,YES,Entry10 s5 batch B idx2648-2812
+10,5,2660,0x314A4,75,I must fulfill my brother's will. Master <ESC>C1Cao Cao<ESC>R! Let us fight!@02660,Aku harus tunaikan wasiat kakakku. Tuan <ESC>C1Cao Cao<ESC>R! Bertarung!@02660,YES,Entry10 s5 batch B idx2648-2812
 10,5,2661,0x314EF,86,Master <ESC>C1Cao Cao<ESC>R! You are talented with a weapon as well. I will fall back. @02661,Tuan <ESC>C1Cao Cao<ESC>R! Kau berbakat dengan senjata juga. Aku akan mundur.@02661,YES,Entry10 s5 batch B idx2648-2812
 10,5,2662,0x31545,83,"Master <ESC>C1Cao Cao<ESC>R, it would seem your principles have surpassed my duty...@02662","Tuan <ESC>C1Cao Cao<ESC>R, tampaknya prinsip-prinsip kau melampaui tugas saya...@02662",YES,Entry10 s5 batch B idx2648-2812
 10,5,2663,0x31598,46,Master <ESC>C1Xu Huang<ESC>R! I shall face you!@02663,Tuan <ESC>C1Xu Huang<ESC>R! Aku hadapi kau!@02663,YES,Entry10 s5 batch B idx2648-2812
@@ -131,7 +131,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2777,0x331FE,73,Have you had enough of going it alone? Then let me end it for you!@02777,Sudah cukup kau sendiri? Biar kuakhiri untukmu!@02777,YES,Entry10 s5 batch B idx2648-2812
 10,5,2778,0x33247,48,Wait! I shall calm you down. Permanently!@02778,Tunggu! Aku akan menenangkanmu. Permanen!@02778,YES,Entry10 s5 batch B idx2648-2812
 10,5,2779,0x33277,86,You know who I am and you still would face me? Then I shall grant you no mercy!@02779,Kau tahu siapa aku dan tetap mau hadapi aku? Maka aku tak bakal memberi ampun!@02779,YES,Entry10 s5 batch B idx2648-2812
-10,5,2780,0x332CD,31,Hmph. This must not be. @02780,- Aku tak tahu. @02780,YES,Entry10 s5 batch B idx2648-2812
+10,5,2780,0x332CD,31,Hmph. This must not be. @02780,Hmph. Tak jadi.@02780,YES,Entry10 s5 batch B idx2648-2812
 10,5,2781,0x332EC,61,I suppose death is something even I cannot overcome...@02781,Kurasa kematian sesuatu bahkan aku tak mengatasi... @02781,YES,Entry10 s5 batch B idx2648-2812
 10,5,2782,0x33329,42,"Face me if you dare, <ESC>C1Sun Quan<ESC>R.@02782","Jika kau berani, <ESC>C1Sun Quan<ESC>R.@02782",YES,Entry10 s5 batch B idx2648-2812
 10,5,2783,0x33353,82,<ESC>C1Sun Quan<ESC>R! No bodyguards? Are you looking to be put out of your misery?@02783,<ESC>C1Sun Quan<ESC>R! Tanpa pengawal? Kau mau dihabisi?@02783,YES,Entry10 s5 batch B idx2648-2812
