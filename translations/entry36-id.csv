@@ -1,7 +1,7 @@
 Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 36,4,0,0x308,56,"Look! It is the great sage, Master Zhang Jiao, himself!",Lihat! Itu Guru Besar Zhang Jiao sendiri!,YES,
 36,4,1,0x340,56,Forward! The time has come for us to build a new world!,Maju! Saatnya kita membangun dunia baru!,YES,
-36,4,2,0x378,60,The Yellow Turbans will rise! Long live the Yellow Turbans!,Turban Kuning akan bangkit! Hidup Turban Kuning!,YES,
+36,4,2,0x378,60,The Yellow Turbans will rise! Long live the Yellow Turbans!,Serban Kuning akan bangkit! Hidup Serban Kuning!,YES,
 36,4,3,0x3B4,19,What is happening?,Apa yang terjadi?,YES,
 36,4,4,0x3C7,19,Aah! Look at that!,Aah! Lihat itu!,YES,
 36,4,5,0x3DA,12,It's Lu Bu!,Itu Lu Bu!,YES,
@@ -56,7 +56,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 36,4,54,0xDD1,39,Okay! Prepare to finish them for good!,Baik! Bersiaplah menghabisi mereka!,YES,
 36,4,55,0xDF8,45,"So, the enemy has set up camp on the summit.","Jadi, musuh berkemah di puncak gunung.",YES,
 36,4,56,0xE25,17,Light the fires!,Nyalakan api!,YES,
-36,5,0,0xE70,29,Leader of the Yellow Turbans,Pemimpin Turban Kuning,YES,
+36,5,0,0xE70,29,Leader of the Yellow Turbans,Pemimpin Serban Kuning,YES,
 36,5,1,0xE8D,11,King of Wu,Raja Wu,YES,
 36,5,2,0xE98,18,King of Han Zhong,Raja Han Zhong,YES,
 36,5,3,0xEAA,12,King of Wei,Raja Wei,YES,

@@ -76,9 +76,9 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2562,0x2FD8D,79,"You think yourself my equal? You think highly of yourself, <ESC>C1Liu Bei<ESC>R!@02562",Kau pikir dirimu setara denganku? Kau memikirkan dirimu <ESC>C1Liu Bei<ESC>R! @02562,YES,Entry10 s5 batch A idx2488-2647
 10,5,2563,0x2FDDC,81,"You have surpassed me? <ESC>C1Liu Bei<ESC>R, you too have the makings of a hero...@02563",Kau telah melampauiku? <ESC>C1Liu Bei<ESC>R Kau juga memiliki bakat pahlawan...@02563,YES,Entry10 s5 batch A idx2488-2647
 10,5,2564,0x2FE2D,50,Gentle ignorance cannot change the world...@02564,Ketidaktahuan lembut tak mengubah dunia... @02564,YES,Entry10 s5 batch A idx2488-2647
-10,5,2565,0x2FE5F,79,Hmph! So you are the son of the Tiger. Let us see what you are made of. @02565,Hmph! Jadi kau putra dari Tiger. Mari kita lihat apa yang kau terbuat.@02565,YES,Entry10 s5 batch A idx2488-2647
+10,5,2565,0x2FE5F,79,Hmph! So you are the son of the Tiger. Let us see what you are made of. @02565,Hmph! Jadi kau putra dari Macan. Mari kita lihat apa yang kau terbuat.@02565,YES,Entry10 s5 batch A idx2488-2647
 10,5,2566,0x2FEAE,61,So the wisdom of Wu is to charge like a wounded boar? @02566,Jadi kebijaksanaan Wu buat mengisi babi terluka? @02566,YES,Entry10 s5 batch A idx2488-2647
-10,5,2567,0x2FEEB,87,Excellent skills I see. But no further! It is time to make the Tiger the hunted!@02567,Kemampuan yang bagus. Tapi jangan jauh! Waktunya buat membuat Tiger diburu!@02567,YES,Entry10 s5 batch A idx2488-2647
+10,5,2567,0x2FEEB,87,Excellent skills I see. But no further! It is time to make the Tiger the hunted!@02567,Kemampuan yang bagus. Tapi jangan jauh! Waktunya buat membuat Macan diburu!@02567,YES,Entry10 s5 batch A idx2488-2647
 10,5,2568,0x2FF42,44,Son of the Tiger! Your fate has come!@02568,Anak Harimau! Takdirmu telah datang!@02568,YES,Entry10 s5 batch A idx2488-2647
 10,5,2569,0x2FF6E,90,The future I see is clear! What of you? What future do you have to offer the land?!@02569,Masa depan yang kulihat jelas! Kau? Masa depan apa yang kau tawarkan?@02569,YES,Entry10 s5 batch A idx2488-2647
 10,5,2570,0x2FFC8,72,How could I do this? I underestimated the strength of Jiang Dong.@02570,Bagaimana bisa? Aku meremehkan kekuatan Jiang Dong.@02570,YES,Entry10 s5 batch A idx2488-2647

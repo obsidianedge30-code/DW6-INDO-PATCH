@@ -29,7 +29,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,108,0x1EC9,31,R at the Capital of Luo Yang. ,R di Ibu Kota Luo Yang.,YES,Entry1450 ensik b2
 1450,0,109,0x1EE8,11,C1Sun Jian,C1Sun Jian,YES,Entry1450 ensik b2
 1450,0,110,0x1EF3,70,"R, the leader of the advance force, headed east towards Si Shui Gate.","R, pemimpin pasukan depan, menuju ke timur ke arah Gerbang Si Shui.",YES,Entry1450 ensik b2
-1450,0,111,0x1F92,23,Battle of Si Shui Gate,Perang Si Shui Gate,YES,Entry1450 ensik b2
+1450,0,111,0x1F92,23,Battle of Si Shui Gate,Perang Gerbang Si Shui,YES,Entry1450 ensik b2
 1450,0,112,0x1FAA,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik b2
 1450,0,113,0x1FB6,10,R placed ,R taruh,YES,Entry1450 ensik b2
 1450,0,114,0x1FC0,12,C1Hua Xiong,C1Hua Xiong,YES,Entry1450 ensik b2
@@ -53,7 +53,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,132,0x223B,34,R returned to the main camp with ,R kembali ke kamp utama dengan,YES,Entry1450 ensik b2
 1450,0,133,0x225D,12,C1Hua Xiong,C1Hua Xiong,YES,Entry1450 ensik b2
 1450,0,134,0x2269,10,R's head.,Kepala R.,YES,Entry1450 ensik b2
-1450,0,135,0x22CA,22,Battle of Hu Lao Gate,Perang Hu Lao Gate,YES,Entry1450 ensik b2
+1450,0,135,0x22CA,22,Battle of Hu Lao Gate,Perang Gerbang Hu Lao,YES,Entry1450 ensik b2
 1450,0,136,0x22E0,26,Upon hearing the news of ,Dengar kabar tentang,YES,Entry1450 ensik b2
 1450,0,137,0x22FA,12,C1Hua Xiong,C1Hua Xiong,YES,Entry1450 ensik b2
 1450,0,138,0x2306,13,"R's demise, ","Kematian R,",YES,Entry1450 ensik b2

@@ -210,7 +210,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1618,0x1E0BA,51,Wow! I never knew you could fight like that!@01618,Wow! Aku tak pernah tahu kau bisa bertarung!@01618,YES,Entry10 s4 batch A idx1410-1729
 10,4,1619,0x1E0ED,62,"Okay, let's be going! It's time for us to win this war!@01619",Ayo bergerak! Saatnya kita menangi perang ini!@01619,YES,Entry10 s4 batch A idx1410-1729
 10,4,1620,0x1E12B,86,"Well, well, aren't you a tough one! Now it's time for me to kick it up a notch!@01620","Wah, wah, wah, bukankah kau yang sulit! Sekarang saatnya bagiku untuk memulai!@01620",YES,Entry10 s4 batch A idx1410-1729
-10,4,1621,0x1E181,85,"Wha?! We were doing fine! Whatever, you're here now, so let's go wipe 'em out!@01621","Wha?! Kami baik-baik! Terserah, kau di sini, jadi ayo kita habisi mereka!@01621",YES,Entry10 s4 batch A idx1410-1729
+10,4,1621,0x1E181,85,"Wha?! We were doing fine! Whatever, you're here now, so let's go wipe 'em out!@01621","Apa?! Kami baik-baik! Terserah, kau di sini, jadi ayo habisi mereka!@01621",YES,Entry10 s4 batch A idx1410-1729
 10,4,1622,0x1E1D6,60,"Well, aren't you all fired up? Lemme get a piece too!@01622","Wah, semangat sekali? Beri aku bagian juga!@01622",YES,Entry10 s4 batch A idx1410-1729
 10,4,1623,0x1E212,77,"Huh? You can't even beat these jokers? Whatever, leave the rest to me!@01623","Huh? Kau kalah oleh mereka? Sudahlah, sisanya kuurus!@01623",YES,Entry10 s4 batch A idx1410-1729
 10,4,1624,0x1E25F,35,"Oh yeah! We did it, partner!@01624","Ya! Kita berhasil, Kawan!@01624",YES,Entry10 s4 batch A idx1410-1729
@@ -221,7 +221,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1629,0x1E37C,97,"Whew... You're really taking this serious, huh! Okay, but lemme get a piece of the action!@01629","Wah... Kau benar-benar serius, huh! Oke, tapi biar aku saja yang beraksi!@01629",YES,Entry10 s4 batch A idx1410-1729
 10,4,1630,0x1E3DD,38,Why don't you leave this to me?@01630,Mengapa kau tak meninggalkan?@01630,YES,Entry10 s4 batch A idx1410-1729
 10,4,1631,0x1E403,77,Oh yeah! Now this is how it's done! I'm grateful for your cooperation.@01631,Oh ya! Begini caranya! Terima kasih atas kerja samanya.@01631,YES,Entry10 s4 batch A idx1410-1729
-10,4,1632,0x1E450,35,Whoa! How awesome was that?!@01632,Whoa! Betapa mengagumkan!@01632,YES,Entry10 s4 batch A idx1410-1729
+10,4,1632,0x1E450,35,Whoa! How awesome was that?!@01632,Wah! Betapa mengagumkan!@01632,YES,Entry10 s4 batch A idx1410-1729
 10,4,1633,0x1E473,56,"Hey, let's go already. Put your life in my hands!@01633","Hei, ayo bergerak. Serahkan nyawamu padaku!@01633",YES,Entry10 s4 batch A idx1410-1729
 10,4,1634,0x1E4AB,83,"That's it, old man! I'll give you a head start, but I won't let you beat me!@01634","Itu dia, Orang Tua! Kukasih kau awalan, tapi tak kan kubiarkan menang!@01634",YES,Entry10 s4 batch A idx1410-1729
 10,4,1635,0x1E4FE,41,"Hahaha... My bad, old man. Thanks.@01635","Hahaha... Kesalahanku, orang tua. @01635",YES,Entry10 s4 batch A idx1410-1729
@@ -231,7 +231,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1639,0x1E5D5,30,"I'm impressed, old man!@01639","Aku terkesan, orang!@01639",YES,Entry10 s4 batch A idx1410-1729
 10,4,1640,0x1E5F3,94,"Let's go, old man. For some reason, I feel like cracking some heads when you're around.@01640","Ayo, Orang Tua. Entah kenapa aku mau memecahkan kepala bila kau di sini.@01640",YES,Entry10 s4 batch A idx1410-1729
 10,4,1641,0x1E651,81,"Hmph! <ESC>C1Ling Tong<ESC>R is all worked up! Well, I better not let him beat me.@01641","Hmph! <ESC>C1Ling Tong<ESC>R sudah panas! Baiklah, aku tak boleh kalah.@01641",YES,Entry10 s4 batch A idx1410-1729
-10,4,1642,0x1E6A2,51,Whaddaya want?! You come to make fun of me?!@01642,Whaddaya mau?! Kau datang untuk mengejekku?!@01642,YES,Entry10 s4 batch A idx1410-1729
+10,4,1642,0x1E6A2,51,Whaddaya want?! You come to make fun of me?!@01642,Apa maumu?! Kau datang untuk mengejekku?!@01642,YES,Entry10 s4 batch A idx1410-1729
 10,4,1643,0x1E6D5,82,"Don't get ahead of yourself, <ESC>C1Ling Tong<ESC>R. Let me show you how it's done.@01643","Jangan terlalu muluk, <ESC>C1Ling Tong<ESC>R. Biar kutunjukkan caranya.@01643",YES,Entry10 s4 batch A idx1410-1729
 10,4,1644,0x1E727,80,"Oh? You brought the enemy to me? That's using your brain, <ESC>C1Ling Tong<ESC>R.@01644","Oh? Kau membawa musuh kepadaku? Itu menggunakan otak kau, <ESC>C1Ling Tong<ESC>R.@01644",YES,Entry10 s4 batch A idx1410-1729
 10,4,1645,0x1E777,68,"I never thought we'd work this well together, <ESC>C1Ling Tong<ESC>R!@01645",Aku tak pernah berpikir kita akan bekerja <ESC>C1Ling Tong<ESC>R! @01645,YES,Entry10 s4 batch A idx1410-1729
@@ -250,7 +250,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1658,0x1EB09,95,"We defeat this lot, and we still need to press the attack? Haha! You push your men hard!@01658","Kita kalahkan mereka, lalu terus menekan? Haha! Kau keras pada pasukanmu!@01658",YES,Entry10 s4 batch A idx1410-1729
 10,4,1659,0x1EB68,120,"If you can stand shoulder to shoulder with the Tiger of Jiang Dong, you are indeed a soldier of uncommon quality.@01659","Jika kau bisa berdiri bahu-membahu dengan Harimau Jiang Dong, kau memang prajurit dengan kualitas yang tak biasa.@01659",YES,Entry10 s4 batch A idx1410-1729
 10,4,1660,0x1EBE0,45,Ohh! That's it! Show us how it's done!@01660,Ohh! Itu dia! Tunjukkan caranya!@01660,YES,Entry10 s4 batch A idx1410-1729
-10,4,1661,0x1EC0D,59,Let us move forward. Allow the Tiger to open a path.@01661,Mari kita lanjutkan. Biarkan Tiger membuka jalan.@01661,YES,Entry10 s4 batch A idx1410-1729
+10,4,1661,0x1EC0D,59,Let us move forward. Allow the Tiger to open a path.@01661,Mari kita lanjutkan. Biarkan Macan membuka jalan.@01661,YES,Entry10 s4 batch A idx1410-1729
 10,4,1662,0x1EC48,91,"Haha! You fight vigorously, daughter. And I will fight with increased vigor as well!@01662","Haha! Kau bertarung gigih, Putriku. Aku pun akan lebih gigih!@01662",YES,Entry10 s4 batch A idx1410-1729
 10,4,1663,0x1ECA3,74,"Shang Xiang, I know you are concerned for me, but I am glad for it.@01663","Shang Xiang, aku tahu kau peduli padaku, tapi aku senang untuk itu.@01663",YES,Entry10 s4 batch A idx1410-1729
 10,4,1664,0x1ECED,79,"Shang Xiang, you have charged in too far! I suppose it is in your blood.@01664","Shang Xiang, kau serang terlalu jauh! Kurasa itu ada dalam darahmu.@01664",YES,Entry10 s4 batch A idx1410-1729
@@ -270,7 +270,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1678,0x1F065,67,"You're a tough one Quan, to attack them head on by yourself.@01678","Kau sangat tangguh Quan, untuk menyerang mereka sendiri.@01678",YES,Entry10 s4 batch A idx1410-1729
 10,4,1679,0x1F0A8,86,"You let yourself get separated, Quan? Of course not, you're too smart for that.@01679","Kau terpisah, Quan? Tentu saja tidak, kau terlalu pintar untuk itu.@01679",YES,Entry10 s4 batch A idx1410-1729
 10,4,1680,0x1F0FE,76,"Ohh! You held your own, Quan! I am proud to fight alongside you, son.@01680","Ohh! Kau pegang sendiri, Quan! Aku bangga berjuang bersamamu, Nak.@01680",YES,Entry10 s4 batch A idx1410-1729
-10,4,1681,0x1F14A,56,"Excellent, Quan! You have the blood of the Tiger!@01681","Bagus sekali, Quan! Kau memiliki darah Tiger!@01681",YES,Entry10 s4 batch A idx1410-1729
+10,4,1681,0x1F14A,56,"Excellent, Quan! You have the blood of the Tiger!@01681","Bagus sekali, Quan! Kau memiliki darah Macan!@01681",YES,Entry10 s4 batch A idx1410-1729
 10,4,1682,0x1F182,47,"Now we can only advance, Quan. Let's go.@01682","Kita bisa maju, Quan. Ayo pergi.@01682",YES,Entry10 s4 batch A idx1410-1729
 10,4,1683,0x1F1B8,65,Hey! Good job. I can't let myself fall too far behind you!@01683,Hei! Kerja bagus. Aku tak boleh jauh tertinggal darimu!@01683,YES,Entry10 s4 batch A idx1410-1729
 10,4,1684,0x1F1F9,93,"Oh, are you going to lend a hand? We need the help. Let's cut down the enemy together!@01684","Oh, apa kau akan membantu? Kami butuh bantuan. Mari kita turunkan musuh bersama-sama!@01684",YES,Entry10 s4 batch A idx1410-1729

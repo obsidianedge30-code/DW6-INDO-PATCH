@@ -65,7 +65,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,581,0xEBFB,99,"Everything in it's time. Understand? In order to move forward, we must pull back and defend here. ",Semua ada waktunya. Paham? Maju harus mundur bertahan di sini.,YES,Batch5 pool idx 518-667 run2
 35,4,582,0xEC5E,79,I don't understand. What is it I'm supposed to be doing? If only Ce were here.,Aku tak paham. Aku harus apa? Andai Ce ada di sini.,YES,Batch5 pool idx 518-667 run2
 35,4,583,0xECAD,75,Do I owe you my thanks again? You convinced my brother it's time to fight.,Terima kasih lagi? Kau yakinkan kakakku saatnya berperang.,YES,Batch5 pool idx 518-667 run2
-35,4,584,0xECF8,52,"Ah, Lady Shang Xiang. I have not seen you since Wu.",Lady Shang Xiang. Lama tak jumpa sejak Wu.,YES,Batch5 pool idx 518-667 run2
+35,4,584,0xECF8,52,"Ah, Lady Shang Xiang. I have not seen you since Wu.",Nyonya Shang Xiang. Lama tak jumpa sejak Wu.,YES,Batch5 pool idx 518-667 run2
 35,4,585,0xED2C,68,I have heard what happened to Master Ce. You have my  condolences. ,Kudengar soal Tuan Ce. Turut berduka cita.,YES,Batch5 pool idx 518-667 run2
 35,4,586,0xED70,76,I will fight with Wu against Cao Cao. I have a dream and I must further it!,"Bertarung bersama Wu lawan Cao Cao. Aku punya mimpi, harus kuwujudkan!",YES,Batch5 pool idx 518-667 run2
 35,4,587,0xEDBC,94,"I believe it was Master Quan, who decided we must all share the same purpose, for the moment.","Kurasa Tuan Quan putuskan kita harus satu tujuan, untuk sekarang.",YES,Batch5 pool idx 518-667 run2
@@ -80,13 +80,13 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,596,0xEFBF,76,I will fight with Wu against Cao Cao. I have a dream and I must further it!,"Bertarung bersama Wu lawan Cao Cao. Aku punya mimpi, harus kuwujudkan!",YES,Batch5 pool idx 518-667 run2
 35,4,597,0xF00B,40,I will stand behind him no matter what.,Aku di belakangnya apa pun terjadi.,YES,Batch5 pool idx 518-667 run2
 35,4,598,0xF033,65,"You must show me that I have not been mistaken, my Lord Liu Bei!","Tunjukkan aku tak keliru, Tuan Liu Bei!",YES,Batch5 pool idx 518-667 run2
-35,4,599,0xF074,92,Lady Shang Xiang. I'm sparing Yi. I have blood ties with too many of them. I cannot attack.,Lady Shang Xiang. Kubiarkan Yi. Terlalu banyak darahku di sana. Tak bisa serang.,YES,Batch5 pool idx 518-667 run2
+35,4,599,0xF074,92,Lady Shang Xiang. I'm sparing Yi. I have blood ties with too many of them. I cannot attack.,Nyonya Shang Xiang. Kubiarkan Yi. Terlalu banyak darahku di sana. Tak bisa serang.,YES,Batch5 pool idx 518-667 run2
 35,4,600,0xF0D0,102,"Even when you don't like doing things, you have to do them. How else will you build your land, silly?","Kadang harus lakukan yang tak suka. Kalau tidak, bagaimana bangun negerimu, bodoh?",YES,Batch5 pool idx 518-667 run2
 35,4,601,0xF136,94,My brother had to use the Imperial Seal to gain the troops needed to recover the land of Wu. ,Kakakku pakai Imperial Seal dapat pasukan rebut Wu.,YES,Batch5 pool idx 518-667 run2
 35,4,602,0xF194,96,"So, if you really want to build a dream, then you've gotta be a lot more flexible! Whatdya say?","Kalau mau bangun mimpi, harus lebih luwes! Bagaimana?",YES,Batch5 pool idx 518-667 run2
 35,4,603,0xF1F4,22,More flexible? Right.,Lebih luwes? Baik.,YES,Batch5 pool idx 518-667 run2
 35,4,604,0xF20A,100,Ugh... When we go into battle I hope you don't plan on leading your men with such a sad expression.,Ugh... Di perang kuharap tak pimpin pasukan bermuka sedih.,YES,Batch5 pool idx 518-667 run2
-35,4,605,0xF26E,62,"Battle? Lady Shang Xiang, do you intend to ride into battle?!","Perang? Lady Shang Xiang, mau ikut ke medan perang?!",YES,Batch5 pool idx 518-667 run2
+35,4,605,0xF26E,62,"Battle? Lady Shang Xiang, do you intend to ride into battle?!","Perang? Nyonya Shang Xiang, mau ikut ke medan perang?!",YES,Batch5 pool idx 518-667 run2
 35,4,606,0xF2AC,74,Of course! That's why I came here. To love you forever and see the world!,Tentu! Makanya ku di sini. Cintai selamanya dan lihat dunia!,YES,Batch5 pool idx 518-667 run2
 35,4,607,0xF2F6,87,Those blackhearts of Wu! They'll pay for this. I shall avenge their murder of Guan Yu!,Dasar Wu berhati hitam! Mereka akan membayar. Aku akan membalas pembunuhan Guan Yu!,YES,Batch5 pool idx 518-667 run2
 35,4,608,0xF34D,16,Lord Liu Bei...,Tuan Liu Bei...,YES,Batch5 pool idx 518-667 run2
@@ -116,7 +116,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,632,0xF8FF,82,May I offer you my congratulations. We have created a new land and we have peace!,Selamat. Kita ciptakan negeri baru dan kedamaian!,YES,Batch5 pool idx 518-667 run2
 35,4,633,0xF951,76,Yes. But many... so many have gone. My brother Guan Yu first and foremost. ,Ya. Tapi banyak... Begitu banyak pergi. Saudaraku Guan Yu pertama.,YES,Batch5 pool idx 518-667 run2
 35,4,634,0xF99D,77,I strove my hardest to get where I am. But now I feel more sorrow than joy. ,Kuberjuang keras sampai di sini. Tapi kini sedih melebihi senang.,YES,Batch5 pool idx 518-667 run2
-35,4,635,0xF9EA,86,"Lady Shang Xiang, I fear I will never be a hero like some men, like your brother was.","Lady Shang Xiang, kutakut takkan jadi pahlawan seperti orang lain, seperti kakakmu.",YES,Batch5 pool idx 518-667 run2
+35,4,635,0xF9EA,86,"Lady Shang Xiang, I fear I will never be a hero like some men, like your brother was.","Nyonya Shang Xiang, kutakut takkan jadi pahlawan seperti orang lain, seperti kakakmu.",YES,Batch5 pool idx 518-667 run2
 35,4,636,0xFA40,66,You don't have to be a hero. We don't need one. I don't need one.,Tak perlu jadi pahlawan. Tak butuh. Aku tak butuh.,YES,Batch5 pool idx 518-667 run2
 35,4,637,0xFA82,88,"Walking at the side of one who you care about, holding hands and sharing life together.","Berjalan di sisi tersayang, gandeng tangan, hidup bersama.",YES,Batch5 pool idx 518-667 run2
 35,4,638,0xFADA,71,That is what's important. That is what I think the world truly needs. ,Itulah yang penting. Itu yang dunia benar-benar butuhkan.,YES,Batch5 pool idx 518-667 run2

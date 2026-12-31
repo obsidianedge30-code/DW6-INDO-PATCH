@@ -1,7 +1,7 @@
 Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,968,0x155B3,86,"Yes, and no matter what kind of trouble might still face us, we must honor that oath!","Ya, apa pun masalahnya, kita harus hormati sumpah itu!",YES,Batch8 pool idx 968-1117
 35,4,969,0x15609,98,"We are nearing the end. Soon, Brother. Just one more battle. And then we will realize your dream.","Hampir akhir. Segera, Saudaraku. Satu perang lagi. Lalu wujudkan mimpimu.",YES,Batch8 pool idx 968-1117
-35,4,970,0x1566B,76,"Yeah, from beating up on Yellow Turban bandits to this. Whoda guessed, huh?","Ya, dari hajar bandit Turban Kuning sampai ini. Siapa sangka, ya?",YES,Batch8 pool idx 968-1117
+35,4,970,0x1566B,76,"Yeah, from beating up on Yellow Turban bandits to this. Whoda guessed, huh?","Ya, dari hajar bandit Serban Kuning sampai ini. Siapa sangka, ya?",YES,Batch8 pool idx 968-1117
 35,4,971,0x156B7,95,"Who knew back then, that I would ever be calling you my friend? Or should I say, ""my brother?""","Dulu siapa sangka kupanggil kau teman? Atau ""saudaraku?""",YES,Batch8 pool idx 968-1117
 35,4,972,0x15716,40,"Ooohh, you looked like a weakling then.","Ooohh, dulu kau kelihatan lemah.",YES,Batch8 pool idx 968-1117
 35,4,973,0x1573E,42,"Hahaha... I did not look weak, Zhang Fei.","Hahaha... Tak kelihatan lemah, Zhang Fei.",YES,Batch8 pool idx 968-1117
@@ -12,7 +12,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,978,0x15848,108,You say you want me to become the Grand General and take total control over all of the armies of the land? ,Kau mau aku jadi Panglima Agung kuasai semua pasukan negeri?,YES,Batch8 pool idx 968-1117
 35,4,979,0x158B4,84,"And yet, brother. We have won peace. There is no more need for armies or fighting. ",Tapi Saudaraku. Kita sudah damai. Tak perlu pasukan atau perang lagi.,YES,Batch8 pool idx 968-1117
 35,4,980,0x15908,86,Still yet. The proud bold figure of a true warrior will act like a deterrent to some.,Tetap saja. Sosok kesatria sejati berani jadi penghalang bagi sebagian.,YES,Batch8 pool idx 968-1117
-35,4,981,0x1595E,112,"The sight of Guan Yu carrying the Blue Dragon, will help keep the world a place of peace without chaos and war.","Guan Yu bawa Blue Dragon, bantu dunia tetap damai tanpa kacau perang.",YES,Batch8 pool idx 968-1117
+35,4,981,0x1595E,112,"The sight of Guan Yu carrying the Blue Dragon, will help keep the world a place of peace without chaos and war.","Guan Yu bawa Naga Biru, bantu dunia tetap damai tanpa kacau perang.",YES,Batch8 pool idx 968-1117
 35,4,982,0x159CE,39,Brother... That is part of the dream. ,Saudaraku... Itu bagian mimpi.,YES,Batch8 pool idx 968-1117
 35,4,983,0x159F5,73,"Then I, Guan Yu, do agree, to accept this duty that you have laid on me.","Maka aku, Guan Yu, setuju terima tugas yang kau berikan ini.",YES,Batch8 pool idx 968-1117
 35,4,984,0x15A3E,116,"For the peace and prosperity of my brother's land, I will do all I can to show the people the true meaning of duty!","Demi damai sejahtera negeri saudaraku, kubuat rakyat paham arti tugas sejati!",YES,Batch8 pool idx 968-1117
@@ -23,7 +23,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,989,0x15C12,97,But things have sure changed in this crazy world. A man can't go out and drink in peace anymore.,Tapi dunia gila ini berubah. Tak bisa minum tenang lagi di luar.,YES,Batch8 pool idx 968-1117
 35,4,990,0x15C73,97,Hah! We must stop the rebels and their uprising. It spreads like a sickness throughout the land.,Hah! Hentikan pemberontak. Menyebar seperti penyakit se-negeri.,YES,Batch8 pool idx 968-1117
 35,4,991,0x15CD4,63,Well those rebels will be plenty sick when I'm done with them.,Para pemberontak itu akan sakit parah setelah kutangani.,YES,Batch8 pool idx 968-1117
-35,4,992,0x15D13,87,Those Yellow Turbans made a mistake when they got me angry... I'll teach 'em a lesson!,Turban Kuning salah karena buatku marah... Kuberi pelajaran!,YES,Batch8 pool idx 968-1117
+35,4,992,0x15D13,87,Those Yellow Turbans made a mistake when they got me angry... I'll teach 'em a lesson!,Serban Kuning salah karena buatku marah... Kuberi pelajaran!,YES,Batch8 pool idx 968-1117
 35,4,993,0x15D6A,8,Yaaahh!,Yaaahh!,YES,Batch8 pool idx 968-1117
 35,4,994,0x15D72,29,Ha! This is almost too easy!,Ha! Terlalu mudah ini!,YES,Batch8 pool idx 968-1117
 35,4,995,0x15D8F,52,"Excellent! You and your spear, ensured our victory!",Hebat! Kau dan tombakmu pastikan kemenangan!,YES,Batch8 pool idx 968-1117

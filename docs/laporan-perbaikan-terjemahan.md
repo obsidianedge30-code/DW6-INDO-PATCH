@@ -246,3 +246,35 @@ Perbaikan lain di lapis ini:
 Catatan yang sengaja **tidak** diubah: 182 label tombol SLUS (`Back`, `Next`, `Done`,
 `Enter`, `Force`, `Zoom`) — slotnya hanya 4 karakter setelah kode tombol, sehingga
 `Kembali`/`Lanjut`/`Selesai` tidak mungkin muat tanpa singkatan yang lebih membingungkan.
+
+## Pemindaian sisa bahasa Inggris (lapis kelima)
+
+Pemindaian memakai kombinasi daftar kata Inggris, pola ejaan Inggris (`th`, `wh`, `ck`,
+`igh`, `tion`, dst.), dan pembuangan nama tokoh/tempat, lalu setiap temuan diperiksa
+manual terhadap teks aslinya.
+
+Temuan & perbaikan (total **188 baris**):
+
+| Istilah Inggris | Baris | Diganti |
+|---|---|---|
+| `Turban Kuning` | 88 | `Serban Kuning` (istilah baku Indonesia) |
+| `... Castle` (`Fan`, `Luo`, `Wan`, `He Fei`, `Mai`, `Guan Du`, `Bai Di`) | 34 | `Kastel ...` |
+| `... Gate` (`Hu Lao`, `Tong`, `Jia Meng`, `Fu Shui`, `Si Shui`, `Bai Shui`) | 17 | `Gerbang ...` |
+| `Tiger` / `Tiger of Jiang Dong` / `Five Tiger Generals` | 12 | `Macan` / `Macan Jiang Dong` / `Lima Jenderal Macan` |
+| `Sleeping Dragon`, `Blue Dragon`, `dragon` | 8 | `Naga Tidur`, `Naga Biru`, `naga` |
+| `Grand General` | 5 | `Jenderal Besar` |
+| `Lady ...` | 6 | `Nyonya ...` |
+| `Whoa`, `Wha?!`, `Whaddaya` | 7 | `Wah`, `Apa?!`, `Apa maumu` |
+| `Wu Camp`, `Wei Camp` | 2 | `Markas Wu`, `Markas Wei` |
+| `White Riders`, `White Wave Bandits`, `Shooting Star` | 4 | `Pasukan Berkuda Putih`, `Bandit Ombak Putih`, `Bintang Jatuh` |
+| `skill`, `showdown`, `take ... after decimating`, `Attack` (stat) | 8 | `kemampuan`, `benturan`, `rebut ... setelah menghancurkan`, `Serangan` |
+| `Three Visits`, `Thirty-Six Strategies`, `Pecks of Rice` | 4 | `Kunjungan`, `Tiga Puluh Enam Strategi`, `Gantang Beras` |
+| judul buku (`Romance of the Three Kingdoms`, `Records of Three Kingdoms`, `A New Account of Tales of the World`, `Way of Peace`) | 6 | `Kisah Tiga Kerajaan`, `Catatan Tiga Kerajaan`, `Catatan Baru Kisah Dunia`, `Jalan Damai` |
+| `Hero of Chaos` / `Pahlawan Chaos` / `Hero Kekacauan` (3 varian) | 5 | `Pahlawan Kekacauan` (seragam) |
+| `Install`, `error` (SLUS) | 5 | `Pasang`, `pemasangan` |
+
+Sisa yang **sengaja** dipertahankan: nama tokoh & tempat (`Xu You`, `Xun You`, `You`,
+`Fu Shiren`, `Ju Shou`, `Bai Di`), nama mode/permainan (`Musou Mode`, `Free Mode`,
+`Challenge Mode`, `Dynasty Warriors 6`, `MobileJOY`), istilah pinjaman (`Interim Save`,
+`True Speed`, `Memory Card`), serta dua label 5 karakter (81#83, 81#97) yang slotnya
+tidak cukup untuk kata Indonesia apa pun.

@@ -125,7 +125,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,123,0x4112,90,Hmm... The enemy forces are well-prepared... This battle may prove to be difficult.@00123,Hmm... Pasukan musuh sudah siap... Pertempuran ini mungkin sulit.@00123,YES,Entry10 s3 awal idx0-149
 10,3,124,0x416C,60,Ugh... Is there nobody out there that can assist me?!@00124,Ugh... Tak ada satu pun yang bisa membantuku?!@00124,YES,Entry10 s3 awal idx0-149
 10,3,125,0x41A8,65,Perhaps I have overestimated our chances in this battle...@00125,Aku terlalu menganggap remeh peluang kita dalam tempur.@00125,YES,Entry10 s3 awal idx0-149
-10,3,126,0x41E9,55,Now you see why I am known as the Hero of Chaos!@00126,Kau tahu kenapa aku dikenal Pahlawan Chaos! @00126,YES,Entry10 s3 awal idx0-149
+10,3,126,0x41E9,55,Now you see why I am known as the Hero of Chaos!@00126,Kau tahu kenapa aku dikenal Pahlawan Kekacauan!@00126,YES,Entry10 s3 awal idx0-149
 10,3,127,0x4220,66,"I am willing to concede this one battle, but not the war...@00127","Aku bersedia mengakui satu tempur ini, tapi tak perang...@00127",YES,Entry10 s3 awal idx0-149
 10,3,128,0x4262,62,It appears that ambition... can only take you so far...@00128,Tampaknya ambisi itu... Hanya bisa membawamu sejauh.@00128,YES,Entry10 s3 awal idx0-149
 10,3,129,0x42A0,64,Run them through! I don't want a single enemy left alive!@00129,Tembus mereka! Tak boleh ada musuh yang hidup!@00129,YES,Entry10 s3 awal idx0-149

@@ -117,7 +117,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1845,0x2226F,51,You? Let's destroy these weaklings together!@01845,Kau? Ayo hancurkan yang lemah ini bersama!@01845,YES,Entry10 s4 batch B idx1730-2049
 10,4,1846,0x222A2,84,"Oh... You fight well. Even if it's a poor impression of me, it's not too bad.@01846","Oh... Kau bertarung baik. Walau tiruanku payah, lumayan juga.@01846",YES,Entry10 s4 batch B idx1730-2049
 10,4,1847,0x222F6,66,You brought more for me? Good! I'll smash them all at once!@01847,Kau bawa lebih banyak? Bagus! Kuhancurkan sekaligus!@01847,YES,Entry10 s4 batch B idx1730-2049
-10,4,1848,0x22338,62,Whoa... You must be pretty good if you kept up with me.@01848,Whoa... Kau pasti cukup hebat jika kau terus bersamaku.@01848,YES,Entry10 s4 batch B idx1730-2049
+10,4,1848,0x22338,62,Whoa... You must be pretty good if you kept up with me.@01848,Wah... Kau pasti cukup hebat jika bisa mengimbangiku.@01848,YES,Entry10 s4 batch B idx1730-2049
 10,4,1849,0x22376,36,Good! Keep going! Don't stop!@01849,Bagus! Terus! Jangan stop!@01849,YES,Entry10 s4 batch B idx1730-2049
 10,4,1850,0x2239A,50,Let's go. I can trust you to guard my back!@01850,Ayo. Aku percaya kau jaga punggungku!@01850,YES,Entry10 s4 batch B idx1730-2049
 10,4,1851,0x223CC,46,"Oh, you're good! But I'm better! Watch!@01851","Oh, kau hebat! Tapi aku baik! Lihat!@01851",YES,Entry10 s4 batch B idx1730-2049
@@ -125,7 +125,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1853,0x2244D,65,Hmm... You're a much better fighter than you appear to be.@01853,Hmm... Kau petarung yang jauh baik dari yang terlihat.@01853,YES,Entry10 s4 batch B idx1730-2049
 10,4,1854,0x2248E,58,Hmph! Harried by the enemy? Good. Leave them to me!@01854,Hmph! Dikejar musuh? Bagus. Serahkan padaku!@01854,YES,Entry10 s4 batch B idx1730-2049
 10,4,1855,0x224C8,64,"Hmph, you must be pretty good if you can keep up with me.@01855","Hmph, kau pasti cukup hebat kau bisa bersaing denganku. @01855",YES,Entry10 s4 batch B idx1730-2049
-10,4,1856,0x22508,54,Whoa... That's how it's done! Press the attack!@01856,Whoa... Begitulah seharusnya! Tekan serangan!@01856,YES,Entry10 s4 batch B idx1730-2049
+10,4,1856,0x22508,54,Whoa... That's how it's done! Press the attack!@01856,Wah... Begitulah caranya! Tekan serangan!@01856,YES,Entry10 s4 batch B idx1730-2049
 10,4,1857,0x2253E,57,"Let's go. Quit standing around, you're coming too!@01857","Ayo pergi. Stop berdiri di sekitar, kau datang!@01857",YES,Entry10 s4 batch B idx1730-2049
 10,4,1858,0x22577,63,"Well done, <ESC>C1Zhang Liao<ESC>R! But I won't fall behind you!@01858","Bagus, <ESC>C1Zhang Liao<ESC>R! Tapi aku tak mau tertinggal!@01858",YES,Entry10 s4 batch B idx1730-2049
 10,4,1859,0x225B6,90,"<ESC>C1Zhang Liao<ESC>R? Don't worry about me. The stronger the enemy, the more fun I have.@01859","<ESC>C1Zhang Liao<ESC>R? Jangan khawatir. Makin kuat musuh, makin seru.@01859",YES,Entry10 s4 batch B idx1730-2049
@@ -246,7 +246,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1974,0x24505,67,That was brilliant teamwork! No... I was just following you.@01974,Itu kerja sama tim yang brilian! Tak... Aku mengikutimu.@01974,YES,Entry10 s4 batch B idx1730-2049
 10,4,1975,0x24548,63,What a magnificent fight! I am glad you're not my enemy.@01975,Pertarungan luar biasa! Syukurlah kau bukan musuhku.@01975,YES,Entry10 s4 batch B idx1730-2049
 10,4,1976,0x24587,81,Let us go together. We will break the enemy with both offense and defense.@01976,Ayo pergi bersama. Kita hancurkan musuh dengan serang dan bertahan.@01976,YES,Entry10 s4 batch B idx1730-2049
-10,4,1977,0x245F4,67,Whoa... Good work! Keeping up with you will be a lot of fun.@01977,Whoa... Kerja bagus! Mengikutimu akan sangat menyenangkan.@01977,YES,Entry10 s4 batch B idx1730-2049
+10,4,1977,0x245F4,67,Whoa... Good work! Keeping up with you will be a lot of fun.@01977,Wah... Kerja bagus! Mengikutimu akan sangat menyenangkan.@01977,YES,Entry10 s4 batch B idx1730-2049
 10,4,1978,0x24637,52,Hmm... I have troubled you more than enough. @01978,Hmm... Aku menyusahkanmu lebih dari cukup.@01978,YES,Entry10 s4 batch B idx1730-2049
 10,4,1979,0x2466B,102,Charging in alone... Interesting. I will lend you a hand before you run yourself out of breath.@01979,Mengisi sendiri... Menarik. Aku akan membantumu sebelum kau kehabisan napas.@01979,YES,Entry10 s4 batch B idx1730-2049
 10,4,1980,0x246D1,91,"You led the enemy back here, didn't you. You pretty much do whatever you want I see.@01980","Kau yang memimpin musuh kemari, bukan? Kau melakukan apapun yang kau inginkan.@01980",YES,Entry10 s4 batch B idx1730-2049

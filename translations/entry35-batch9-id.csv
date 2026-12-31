@@ -19,7 +19,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1451,0x1D431,23,Aaah... How beautiful!,Aaah... Indah sekali!,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1452,0x1D448,103,"Seeing you in battle, was most impressive. The tactics you displayed were a thing of exquisite beauty!",Melihatmu berperang sangat mengesankan. Taktikmu keindahan luar biasa!,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1453,0x1D4AF,77,"Hey there, let's not get carried away now. Let's save it for the next fight.","Hei, jangan terbawa sekarang. Simpan untuk perang berikutnya.",YES,Batch9 sec4 lanjutan idx 1434-1583
-35,4,1454,0x1D4FC,53,Yes! The combination of my skill and your tactics...,Ya! Kombinasi skillku dan taktikmu...,YES,Batch9 sec4 lanjutan idx 1434-1583
+35,4,1454,0x1D4FC,53,Yes! The combination of my skill and your tactics...,Ya! Kombinasi kemampuanku dan taktikmu...,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1455,0x1D531,54,"Together, we shall make this battle one of... beauty!",Bersama buat perang ini... Keindahan!,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1456,0x1D567,71,"We shall glide like a butterfly, and dance a beautiful dance of death!","Meluncur seperti kupu, menari tarian maut indah!",YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1457,0x1D5AE,54,Huh?! I ain't no butterfly! I knew you were a weirdo.,Huh?! Aku bukan kupu! Sudah kuduga kau aneh.,YES,Batch9 sec4 lanjutan idx 1434-1583
@@ -39,7 +39,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1471,0x1D809,8,Yeah...,Ya...,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1472,0x1D811,71,"Everyone! With such low spirits, how do you expect to shine in battle?","Semua! Semangat rendah begitu, bagaimana bersinar di perang?",YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1473,0x1D858,59,"The soldiers of Wei fight with pride, boldness and beauty!","Prajurit Wei bertarung bangga, berani dan indah!",YES,Batch9 sec4 lanjutan idx 1434-1583
-35,4,1474,0x1D893,75,Use the skills you have trained so hard for to blossom on the battlefield!,Pakai skill yang kaulatih keras mekar di medan perang!,YES,Batch9 sec4 lanjutan idx 1434-1583
+35,4,1474,0x1D893,75,Use the skills you have trained so hard for to blossom on the battlefield!,Pakai kemampuan yang kaulatih keras mekar di medan perang!,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1475,0x1D8DE,8,Yeah!!!,Ya!!!,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1476,0x1D8E6,8,Yeah!!!,Ya!!!,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1477,0x1D8EE,8,Yeah!!!,Ya!!!,YES,Batch9 sec4 lanjutan idx 1434-1583
@@ -411,7 +411,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1843,0x21AFC,58,Indeed I am truly blessed... to have such a beloved wife.,Sungguh terberkati... Punya istri tercinta begitu.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1844,0x21B36,49,"As am I... Well then, let us ride for Han Zhong.",Aku juga... Ayo ke Han Zhong.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1845,0x21B69,9,My lord!,Tuanku!,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
-35,4,1846,0x21B72,21,"Ah, Lady Yue Ying...","Ah, Lady Yue Ying...",YES,Batch9 sec4 lanjutan akhir idx 1734-1869
+35,4,1846,0x21B72,21,"Ah, Lady Yue Ying...","Ah, Nyonya Yue Ying.",YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1847,0x21B87,51,"My beloved, are you not feeling well this morning?","Sayangku, pagi ini kurang sehat ya?",YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1848,0x21BBA,45,"No, there is nothing for you to worry about.","Tidak, tak ada yang perlu khawatir.",YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1849,0x21BE7,41,"But, you do not sound like you are well.",Tapi suaramu tak sehat.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
