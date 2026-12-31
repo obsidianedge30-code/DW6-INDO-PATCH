@@ -407,3 +407,27 @@ untuk `Peringkat` (butuh 23).
 
 Catatan: 78 baris lain juga lebih pendek dari aslinya, tetapi itu pemadatan wajar
 untuk dialog lisan 1 baris (mis. `My lord!` → `Tuanku!`), bukan kehilangan makna.
+
+## Lapis kesebelas: penyeragaman istilah (konsistensi terjemahan)
+
+Pemindaian konsistensi: satu istilah Inggris yang sama diterjemahkan dengan
+beberapa kata berbeda. Yang paling menonjol dan mengganggu rasa bahasa:
+
+| Istilah asli | Sebelum (tidak konsisten) | Sesudah | Baris |
+|---|---|---|---:|
+| `officer` | `perwira` 241 vs **`petugas` 37** | `perwira` semua | 37 |
+| `castle` | `kastel` 67 vs **`istana` 9, `puri` 1** | `kastel` semua | 10 |
+| `general` | `jenderal` 127 vs **`jend` 48** | `jenderal` 7 + `jend.` 33 (singkatan baku bila slot sempit) | 40 |
+
+Contoh:
+- `10#150` `Petugas musuh!` → `Perwira musuh!`
+- `1450#789` `mundur ke Istana Mai` → `mundur ke Kastel Mai`
+- `1450#919` `dipimpin oleh jend besar` → `dipimpin oleh jenderal besar`
+
+Hasil pemindaian ulang: `petugas` dan `istana/puri` untuk konteks castle **0**;
+`jend` tanpa titik tinggal 6 baris (slot 4-6 karakter, tidak cukup untuk `jend.`).
+
+Istilah lain sudah konsisten: `lord`→`tuan/tuanku` (191/200), `emperor`→`kaisar`
+(127/129), `army`→`pasukan` (296/399), `attack`→`serang` (275/337),
+`strategy`→`strategi` (64/68), `battle`→`perang/tempur` (pilihan sadar mengikuti
+irama kalimat, bukan sinonim acak).

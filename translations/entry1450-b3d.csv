@@ -78,7 +78,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3397,0x24D13,13,|Wang Shuang,Wang Shuang,YES,Entry1450 ensik cepat
 1450,0,3398,0x24D21,201,"An officer of Wei. As giant as a bear, it was said that his face was black and his eyes were yellow. He fought with enormous strength and wielded a sixty-pound pole axe and a shooting star. He gained ","Seorang perwira Wei. Seperti raksasa sebagai beruang, dikatakan bahwa wajahnya hitam dan matanya kuning. Dia berjuang dengan kekuatan besar dan memegang kapak ringan dan bintang jatuh. Dia memperoleh",YES,Entry1450 ensik cepat
 1450,0,3399,0x24DEA,10,C1Cao Rui,C1Cao Rui,YES,Entry1450 ensik cepat
-1450,0,3400,0x24DF4,57,R's trust and was appointed a Tiger General. Ordered by ,R kepercayaan dan ditunjuk sebagai jend Macan. Dipesan,YES,Entry1450 ensik cepat
+1450,0,3400,0x24DF4,57,R's trust and was appointed a Tiger General. Ordered by ,R kepercayaan dan ditunjuk sebagai jend. Macan. Dipesan,YES,Entry1450 ensik cepat
 1450,0,3401,0x24E2D,11,C1Cao Zhen,C1Cao Zhen,YES,Entry1450 ensik cepat
 1450,0,3402,0x24E38,54,"R to fight Shu forces at Qi Shan , but was caught in ","R melawan pasukan Shu di Qi Shan, tapi tertangkap",YES,Entry1450 ensik cepat
 1450,0,3403,0x24E6E,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
@@ -367,7 +367,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3686,0x274DB,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,3687,0x274E5,41,"R as an envoy, he was invited to become ","R sebagai utusan, ia diundang buat jadi",YES,Entry1450 ensik cepat
 1450,0,3688,0x2750E,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,3689,0x27518,36,"R's officer, but he firmly refused.","Petugas R, tapi dia menolak.",YES,Entry1450 ensik cepat
+1450,0,3689,0x27518,36,"R's officer, but he firmly refused.","Perwira R, tapi dia menolak.",YES,Entry1450 ensik cepat
 1450,0,3690,0x27594,8,Xu Gong,Xu Gong,YES,Entry1450 ensik cepat
 1450,0,3691,0x2759D,89,Prefect of Wu Territory during the Later Han. He tried to send a secret message warning ,Prefek dari Wilayah Wu selama Han lalu. Dia mencoba buat kirim pesan rahasia peringatan,YES,Entry1450 ensik cepat
 1450,0,3692,0x275F6,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -422,7 +422,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3741,0x27B5A,19,C1Battle of Chi Bi,C1Perang Chi Bi,YES,Entry1450 ensik cepat
 1450,0,3742,0x27B6D,48,"R, and in the attacks on He Fei and Jing. When ","R, dan serangan pada He Fei dan Jing. Kapan",YES,Entry1450 ensik cepat
 1450,0,3743,0x27B9D,9,C1Cao Pi,C1Cao Pi,YES,Entry1450 ensik cepat
-1450,0,3744,0x27BA6,122,"R attacked Wu, he took a group of troops and built a phony castle, which deceived the Wei forces, allowing him to escape.","R serang Wu, ia ambil sekelompok pasukan dan membangun istana palsu, menipu pasukan Wei, memungkinkan dia melarikan diri.",YES,Entry1450 ensik cepat
+1450,0,3744,0x27BA6,122,"R attacked Wu, he took a group of troops and built a phony castle, which deceived the Wei forces, allowing him to escape.","R serang Wu, ia ambil sekelompok pasukan dan membangun kastel palsu, menipu pasukan Wei, memungkinkan dia melarikan diri.",YES,Entry1450 ensik cepat
 1450,0,3745,0x27C78,7,Xu Shu,Xu Shu,YES,Entry1450 ensik cepat
 1450,0,3746,0x27C80,82,"A disciple of Sima Hui. An expert swordsman, he first served as a strategist for ","Murid Sima Hui. Ahli pedang, mula-mula ia jadi penasihat bagi",YES,Entry1450 ensik cepat
 1450,0,3747,0x27CD2,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
@@ -673,7 +673,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3992,0x29EED,35,"R attacked, he fled together with ","R diserang, ia kabur bersama",YES,Entry1450 ensik cepat
 1450,0,3993,0x29F10,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
 1450,0,3994,0x29F78,10,Yang Huai,Yang Huai,YES,Entry1450 ensik cepat
-1450,0,3995,0x29F83,12,Officer of ,Petugas,YES,Entry1450 ensik cepat
+1450,0,3995,0x29F83,12,Officer of ,Perwira,YES,Entry1450 ensik cepat
 1450,0,3996,0x29F8F,12,C1Liu Zhang,C1Liu Zhang,YES,Entry1450 ensik cepat
 1450,0,3997,0x29F9B,18,R. Together with ,R Bersama dengan,YES,Entry1450 ensik cepat
 1450,0,3998,0x29FAD,10,C1Gao Pei,C1Gao Pei,YES,Entry1450 ensik cepat
@@ -892,9 +892,9 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4211,0x2BCB6,35,R was taken from him and given to ,R diambil dari dia dan diberikan,YES,Entry1450 ensik cepat
 1450,0,4212,0x2BCD9,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,4213,0x2BD40,8,Yue Jin,Yue Jin,YES,Entry1450 ensik cepat
-1450,0,4214,0x2BD49,17,A general under ,Jend bawah,YES,Entry1450 ensik cepat
+1450,0,4214,0x2BD49,17,A general under ,Jenderal bawah,YES,Entry1450 ensik cepat
 1450,0,4215,0x2BD5A,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,4216,0x2BD64,128,"R. He showed tremendous skill during his many battles and was revered as one of Wei's Five Generals, who included the likes of ","R. Dia tunjuk keterampilan luar biasa selama banyak tempur dan dihormati sebagai salah satu dari Lima jend Wei, termasuk",YES,Entry1450 ensik cepat
+1450,0,4216,0x2BD64,128,"R. He showed tremendous skill during his many battles and was revered as one of Wei's Five Generals, who included the likes of ","R. Dia tunjuk keterampilan luar biasa selama banyak tempur dan dihormati sebagai salah satu dari Lima jenderal Wei, termasuk",YES,Entry1450 ensik cepat
 1450,0,4217,0x2BDE4,13,C1Zhang Liao,C1Zhang Liao,YES,Entry1450 ensik cepat
 1450,0,4218,0x2BDF1,4,"R, ",R,YES,Entry1450 ensik cepat
 1450,0,4219,0x2BDF5,9,C1Yu Jin,C1Yu Jin,YES,Entry1450 ensik cepat

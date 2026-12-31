@@ -1,5 +1,5 @@
 Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
-10,3,150,0x48DB,30,Enemy officer defeated!@00150,Petugas musuh!@00150,YES,Entry10 s3 batch A idx150-464
+10,3,150,0x48DB,30,Enemy officer defeated!@00150,Perwira musuh!@00150,YES,Entry10 s3 batch A idx150-464
 10,3,151,0x48F9,67,Okay! The enemy will be at a disadvantage without this base!@00151,Bagus! Tanpa markas ini musuh akan terdesak!@00151,YES,Entry10 s3 batch A idx150-464
 10,3,152,0x493C,61,"Everybody, follow me! We can still turn things around!@00152","Semuanya, ikuti aku! Kita bisa membalikkan keadaan!@00152",YES,Entry10 s3 batch A idx150-464
 10,3,153,0x4979,62,The enemy army appears determined to win this battle...@00153,Tentara musuh bertekad buat memenangkan tempur.@00153,YES,Entry10 s3 batch A idx150-464

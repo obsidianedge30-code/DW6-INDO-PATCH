@@ -95,7 +95,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1414,0x128D3,18,R triumphed over ,R menang atas,YES,Entry1450 ensik cepat
 1450,0,1415,0x128E5,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
 1450,0,1416,0x12948,10,Chen Heng,Chen Heng,YES,Entry1450 ensik cepat
-1450,0,1417,0x12953,12,Officer of ,Petugas,YES,Entry1450 ensik cepat
+1450,0,1417,0x12953,12,Officer of ,Perwira,YES,Entry1450 ensik cepat
 1450,0,1418,0x1295F,11,C1Liu Yong,C1Liu Yong,YES,Entry1450 ensik cepat
 1450,0,1419,0x1296A,29,R. He defended Mo Ling with ,R. Dia membela Mo Ling,YES,Entry1450 ensik cepat
 1450,0,1420,0x12987,9,C1Xue Li,C1Xue Li,YES,Entry1450 ensik cepat
@@ -103,14 +103,14 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1422,0x12997,13,C1Zhang Ying,C1Zhang Ying,YES,Entry1450 ensik cepat
 1450,0,1423,0x129A4,54,"R. During an enemy ambush, he was shot and killed by ","R. Selama penyergapan musuh, ia ditembak dan dibunuh",YES,Entry1450 ensik cepat
 1450,0,1424,0x129DA,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
-1450,0,1425,0x129E3,14,"R's officer, ","Petugas R,",YES,Entry1450 ensik cepat
+1450,0,1425,0x129E3,14,"R's officer, ","Perwira R,",YES,Entry1450 ensik cepat
 1450,0,1426,0x129F1,12,C1Jiang Qin,C1Jiang Qin,YES,Entry1450 ensik cepat
 1450,0,1427,0x12A58,8,Chen Ji,Chen Ji,YES,Entry1450 ensik cepat
-1450,0,1428,0x12A61,15,Officer under ,Petugas bawah,YES,Entry1450 ensik cepat
+1450,0,1428,0x12A61,15,Officer under ,Perwira bawah,YES,Entry1450 ensik cepat
 1450,0,1429,0x12A70,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
 1450,0,1430,0x12A7B,35,R. He joined the campaign against ,R. Dia bergabung kampanye melawan,YES,Entry1450 ensik cepat
 1450,0,1431,0x12A9E,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
-1450,0,1432,0x12AA6,102,"R that ultimately ended in failure. Later, he took refuge within Shou Chun Castle, but was killed by ","R akhirnya berakhir dengan kegagalan. Kemudian, ia berlindung di Istana Shou Chun, tapi dibunuh oleh",YES,Entry1450 ensik cepat
+1450,0,1432,0x12AA6,102,"R that ultimately ended in failure. Later, he took refuge within Shou Chun Castle, but was killed by ","R akhirnya berakhir dengan kegagalan. Kemudian, ia berlindung di Kastel Shou Chun, tapi dibunuh oleh",YES,Entry1450 ensik cepat
 1450,0,1433,0x12B0C,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1434,0x12B74,10,Chen Jiao,Chen Jiao,YES,Entry1450 ensik cepat
 1450,0,1435,0x12B7F,43,Minister of Wei. Defended Jiang Ling with ,Menteri Wei. Mempertahankan Jiang Ling,YES,Entry1450 ensik cepat
@@ -286,7 +286,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1605,0x144D9,12,C1Zhang Fei,C1Zhang Fei,YES,Entry1450 ensik cepat
 1450,0,1606,0x144E5,49,"R, becoming the first victim of his Cobra Blade.","R, jadi korban pertama dari pedang kobra nya.",YES,Entry1450 ensik cepat
 1450,0,1607,0x14570,10,Deng Xian,Deng Xian,YES,Entry1450 ensik cepat
-1450,0,1608,0x1457B,12,Officer of ,Petugas,YES,Entry1450 ensik cepat
+1450,0,1608,0x1457B,12,Officer of ,Perwira,YES,Entry1450 ensik cepat
 1450,0,1609,0x14587,12,C1Liu Zhang,C1Liu Zhang,YES,Entry1450 ensik cepat
 1450,0,1610,0x14593,14,R. He warned ,R.,YES,Entry1450 ensik cepat
 1450,0,1611,0x145A1,12,C1Liu Zhang,C1Liu Zhang,YES,Entry1450 ensik cepat
@@ -479,7 +479,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1798,0x162E5,12,C1Liu Zhang,C1Liu Zhang,YES,Entry1450 ensik cepat
 1450,0,1799,0x162F1,10,R. After ,R,YES,Entry1450 ensik cepat
 1450,0,1800,0x162FB,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,1801,0x16305,71,"R took Luo Castle, Fei Guan lied in wait for him at Mian Zhu. He sent ","R ambil Puri Luo, Fei Guan berbohong menunggunya di Mian Zhu.",YES,Entry1450 ensik cepat
+1450,0,1801,0x16305,71,"R took Luo Castle, Fei Guan lied in wait for him at Mian Zhu. He sent ","R ambil Kastel Luo, Fei Guan berbohong menunggunya di Mian Zhu.",YES,Entry1450 ensik cepat
 1450,0,1802,0x1634C,9,C1Li Yan,C1Li Yan,YES,Entry1450 ensik cepat
 1450,0,1803,0x16355,13,R to engage ,R terlibat,YES,Entry1450 ensik cepat
 1450,0,1804,0x16362,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
@@ -506,7 +506,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1825,0x1666E,12,C1Jiang Wan,C1Jiang Wan,YES,Entry1450 ensik cepat
 1450,0,1826,0x1667A,103,"R, and after that, Fei Yi."" Historically, he was killed by a defecting Wei general while at a banquet.","R, dan setelah itu, Fei Yi "". Secara historis, dia dibunuh oleh Jenderal Wei membelot saat perjamuan.",YES,Entry1450 ensik cepat
 1450,0,1827,0x1673C,8,Feng Ji,Feng Ji,YES,Entry1450 ensik cepat
-1450,0,1828,0x16745,15,Officer under ,Petugas bawah,YES,Entry1450 ensik cepat
+1450,0,1828,0x16745,15,Officer under ,Perwira bawah,YES,Entry1450 ensik cepat
 1450,0,1829,0x16754,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
 1450,0,1830,0x16760,4,R. ,R.,YES,Entry1450 ensik cepat
 1450,0,1831,0x16764,9,C1Xun Yu,C1Xun Yu,YES,Entry1450 ensik cepat
@@ -517,7 +517,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1836,0x16830,18,R as the heir to ,R pewaris,YES,Entry1450 ensik cepat
 1450,0,1837,0x16842,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
 1450,0,1838,0x168AB,11,jFu Shiren,JFu Shiren,YES,Entry1450 ensik cepat
-1450,0,1839,0x168B7,15,Officer under ,Petugas bawah,YES,Entry1450 ensik cepat
+1450,0,1839,0x168B7,15,Officer under ,Perwira bawah,YES,Entry1450 ensik cepat
 1450,0,1840,0x168C6,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
 1450,0,1841,0x168D0,23,R. Fu Shiren defended ,R. Fu Shiren membela,YES,Entry1450 ensik cepat
 1450,0,1842,0x168E7,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
@@ -548,7 +548,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1867,0x16DD3,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1868,0x16DDD,46,R at Hu Guan. He put up a good fight against ,R di Hu Guan. Ia bertarung sengit melawan,YES,Entry1450 ensik cepat
 1450,0,1869,0x16E0B,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,1870,0x16E15,23,R's renowned generals ,R 's jend terkenal,YES,Entry1450 ensik cepat
+1450,0,1870,0x16E15,23,R's renowned generals ,R 's jend. Terkenal,YES,Entry1450 ensik cepat
 1450,0,1871,0x16E2C,10,C1Li Dian,C1Li Dian,YES,Entry1450 ensik cepat
 1450,0,1872,0x16E36,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,1873,0x16E3D,10,C1Yue Jin,C1Yue Jin,YES,Entry1450 ensik cepat
@@ -571,7 +571,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1890,0x16F9C,22,"R at Ru Nan, killing ","R di Ru Nan, bunuh",YES,Entry1450 ensik cepat
 1450,0,1891,0x16FB2,9,C1Liu Pi,C1Liu Pi,YES,Entry1450 ensik cepat
 1450,0,1892,0x17018,8,Gao Pei,Gao Pei,YES,Entry1450 ensik cepat
-1450,0,1893,0x17021,12,Officer of ,Petugas,YES,Entry1450 ensik cepat
+1450,0,1893,0x17021,12,Officer of ,Perwira,YES,Entry1450 ensik cepat
 1450,0,1894,0x1702D,12,C1Liu Zhang,C1Liu Zhang,YES,Entry1450 ensik cepat
 1450,0,1895,0x17039,65,R. Gao Pei was entrusted with the defense of Bai Shui Gate with ,R. Gao Pei dipercayakan dengan pertahanan Bai Shui Gerb. Dengan,YES,Entry1450 ensik cepat
 1450,0,1896,0x1707A,12,C1Yang Huai,C1Yang Huai,YES,Entry1450 ensik cepat
@@ -579,7 +579,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1898,0x170AB,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,1899,0x170B5,28,R was discovered by one of ,R ditemukan oleh salah,YES,Entry1450 ensik cepat
 1450,0,1900,0x170D1,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,1901,0x170DB,65,"R's officers, and he was lured into a trap himself and executed.","Petugas R, dan ia terpikat ke perangkap sendiri dan dieksekusi.",YES,Entry1450 ensik cepat
+1450,0,1901,0x170DB,65,"R's officers, and he was lured into a trap himself and executed.","Perwira R, dan ia terpikat ke perangkap sendiri dan dieksekusi.",YES,Entry1450 ensik cepat
 1450,0,1902,0x17174,10,Gao Sheng,Gao Sheng,YES,Entry1450 ensik cepat
 1450,0,1903,0x1717F,41,A Yellow Turban rebel and general under ,Pemberontak Serban Kuning jend di bawah,YES,Entry1450 ensik cepat
 1450,0,1904,0x171A8,12,C1Zhang Bao,C1Zhang Bao,YES,Entry1450 ensik cepat
@@ -692,7 +692,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2011,0x185D8,9,C1Li Jue,C1Li Jue,YES,Entry1450 ensik cepat
 1450,0,2012,0x185E1,67,"R. He later became a bandit, and was killed by his servant, Wu Xi.","R. Dia lalu jadi bandit, dan dibunuh oleh pelayannya, Wu Xi.",YES,Entry1450 ensik cepat
 1450,0,2013,0x1867C,7,Guo Tu,Guo Tu,YES,Entry1450 ensik cepat
-1450,0,2014,0x18684,26,Officer who served under ,Petugas bertugas bawah,YES,Entry1450 ensik cepat
+1450,0,2014,0x18684,26,Officer who served under ,Perwira bertugas bawah,YES,Entry1450 ensik cepat
 1450,0,2015,0x1869E,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
 1450,0,2016,0x186AA,25,R. His advice to attack ,R. Nasihatnya serang,YES,Entry1450 ensik cepat
 1450,0,2017,0x186C3,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -780,7 +780,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2099,0x1915F,60,"R, he was sent to Xu Chang still in chains and executed by ","R, dia dikirim ke Xu Chang masih dirantai dan dieksekusi",YES,Entry1450 ensik cepat
 1450,0,2100,0x1919B,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,2101,0x19200,10,Han Zhong,Han Zhong,YES,Entry1450 ensik cepat
-1450,0,2102,0x1920B,66,Yellow turban officer. He takes control of Wan Castle along with ,Petugas Serban Kuning. Dia ambil kendali Kastel Wan bersama,YES,Entry1450 ensik cepat
+1450,0,2102,0x1920B,66,Yellow turban officer. He takes control of Wan Castle along with ,Perwira Serban Kuning. Dia ambil kendali Kastel Wan bersama,YES,Entry1450 ensik cepat
 1450,0,2103,0x1924D,12,C1Sun Zhong,C1Sun Zhong,YES,Entry1450 ensik cepat
 1450,0,2104,0x19259,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,2105,0x19260,12,C1Zhao Hong,C1Zhao Hong,YES,Entry1450 ensik cepat
@@ -796,7 +796,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2115,0x193AF,10,C1Zhu Jun,C1Zhu Jun,YES,Entry1450 ensik cepat
 1450,0,2116,0x193B9,60,"R. He is then killed by Qin Xie, the Protector of Nan Yang.","R. Dia lalu dibunuh oleh Qin Xie, Pelindung Nan Yang.",YES,Entry1450 ensik cepat
 1450,0,2117,0x19450,9,Hao Meng,Hao Meng,YES,Entry1450 ensik cepat
-1450,0,2118,0x1945A,15,Officer under ,Petugas bawah,YES,Entry1450 ensik cepat
+1450,0,2118,0x1945A,15,Officer under ,Perwira bawah,YES,Entry1450 ensik cepat
 1450,0,2119,0x19469,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
 1450,0,2120,0x19471,63,"R. At the battle of Pu Yang, was lured into Pu Yang Castle by ","R. Pada tempur Pu Yang, terpikat ke Pu Kastel oleh",YES,Entry1450 ensik cepat
 1450,0,2121,0x194B0,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -834,7 +834,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2153,0x199AA,23,"R, he was executed by ","R, ia dieksekusi oleh",YES,Entry1450 ensik cepat
 1450,0,2154,0x199C1,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,2155,0x19A28,10,Hou Cheng,Hou Cheng,YES,Entry1450 ensik cepat
-1450,0,2156,0x19A33,12,Officer of ,Petugas,YES,Entry1450 ensik cepat
+1450,0,2156,0x19A33,12,Officer of ,Perwira,YES,Entry1450 ensik cepat
 1450,0,2157,0x19A3F,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
 1450,0,2158,0x19A47,110,R. Hou Cheng was flogged for breaking the rule against drinking while garrisoned in the castle. He abandoned ,R. Hou Cheng dicambuk karena melanggar aturan minuman keras saat di penjara di kastil. Dia ditinggalkan,YES,Entry1450 ensik cepat
 1450,0,2159,0x19AB5,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
@@ -891,11 +891,11 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2210,0x1A0DD,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
 1450,0,2211,0x1A0E9,30,R and the colalition against ,R dan kolalisasi terhadap,YES,Entry1450 ensik cepat
 1450,0,2212,0x1A107,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik cepat
-1450,0,2213,0x1A113,44,R Si Shui Gate. Serving as a general under ,R Gerbang Si Shui. Sebagai jend bawahan,YES,Entry1450 ensik cepat
+1450,0,2213,0x1A113,44,R Si Shui Gate. Serving as a general under ,R Gerbang Si Shui. Sebagai jend. Bawahan,YES,Entry1450 ensik cepat
 1450,0,2214,0x1A13F,12,C1Hua Xiong,C1Hua Xiong,YES,Entry1450 ensik cepat
 1450,0,2215,0x1A14B,57,"R, he took 5,000 troops into battle but was defeated by ","R, ia ambil 5.000 pasukan ke tempur tapi dikalahkan",YES,Entry1450 ensik cepat
 1450,0,2216,0x1A184,11,C1Sun Jian,C1Sun Jian,YES,Entry1450 ensik cepat
-1450,0,2217,0x1A18F,14,"R's officer, ","Petugas R,",YES,Entry1450 ensik cepat
+1450,0,2217,0x1A18F,14,"R's officer, ","Perwira R,",YES,Entry1450 ensik cepat
 1450,0,2218,0x1A19D,11,C1Cheng Pu,C1Cheng Pu,YES,Entry1450 ensik cepat
 1450,0,2219,0x1A204,8,Hua Xin,Hua Xin,YES,Entry1450 ensik cepat
 1450,0,2220,0x1A20D,47,Former prefect of Yu Zhang who surrendered to ,Mantan Kepala Asrama Yu Zhang menyerah,YES,Entry1450 ensik cepat
@@ -904,7 +904,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2223,0x1A25B,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,2224,0x1A265,181,"R. Although said to be highly intelligent, Hua Xin was also a cruel and devious individual who once dragged the Han Empress by her hair, and threatened the Han Emperor to abdicate.","R. Meskipun dikatakan cerdas, Hua Xin individu kejam dan licik pernah menyeret Ratu Han oleh rambutnya, dan mengancam Kaisar Han untuk melepaskan.",YES,Entry1450 ensik cepat
 1450,0,2225,0x1A374,10,Hua Xiong,Hua Xiong,YES,Entry1450 ensik cepat
-1450,0,2226,0x1A37F,17,A general under ,Jend bawah,YES,Entry1450 ensik cepat
+1450,0,2226,0x1A37F,17,A general under ,Jenderal bawah,YES,Entry1450 ensik cepat
 1450,0,2227,0x1A390,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik cepat
 1450,0,2228,0x1A39C,34,R. He served as the vanguard for ,R. Ia jadi barisan depan bagi,YES,Entry1450 ensik cepat
 1450,0,2229,0x1A3BE,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik cepat
@@ -956,7 +956,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2275,0x1AA8C,84,"R during his ascension to the throne of Han Zhong, and was appointed as one of the ","R selama kenaikan tahta Han Zhong, dan ditunjuk sebagai salah satu",YES,Entry1450 ensik cepat
 1450,0,2276,0x1AAE0,22,C1Five Tiger Generals,C1Lima Jenderal Macan,YES,Entry1450 ensik cepat
 1450,0,2277,0x1AB54,9,Huang Zu,Huang Zu,YES,Entry1450 ensik cepat
-1450,0,2278,0x1AB5E,12,Officer of ,Petugas,YES,Entry1450 ensik cepat
+1450,0,2278,0x1AB5E,12,Officer of ,Perwira,YES,Entry1450 ensik cepat
 1450,0,2279,0x1AB6A,11,C1Liu Biao,C1Liu Biao,YES,Entry1450 ensik cepat
 1450,0,2280,0x1AB75,23,R. He was defeated by ,R. Dia dikalahkan,YES,Entry1450 ensik cepat
 1450,0,2281,0x1AB8C,11,C1Sun Jian,C1Sun Jian,YES,Entry1450 ensik cepat
@@ -994,7 +994,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2313,0x1AF72,10,C1Yan Yan,C1Yan Yan,YES,Entry1450 ensik cepat
 1450,0,2314,0x1AF7C,31,R arrived with reinforcements.,R tiba dengan bala bantuan.,YES,Entry1450 ensik cepat
 1450,0,2315,0x1AFF4,8,Ji Ling,Ji Ling,YES,Entry1450 ensik cepat
-1450,0,2316,0x1AFFD,12,Officer of ,Petugas,YES,Entry1450 ensik cepat
+1450,0,2316,0x1AFFD,12,Officer of ,Perwira,YES,Entry1450 ensik cepat
 1450,0,2317,0x1B009,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
 1450,0,2318,0x1B014,44,R and an expert with his War Trident. When ,R dan ahli dalam Trisula Perang. Kapan,YES,Entry1450 ensik cepat
 1450,0,2319,0x1B040,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat

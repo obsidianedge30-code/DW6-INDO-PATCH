@@ -228,7 +228,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1956,0x23FFE,87,"Just what I would expect from you, General. Oh, allow me a slice of your beauty.@01956","Seperti yang kuharapkan darimu, Jenderal. Oh, izinkan aku sepotong kecantikanmu.@01956",YES,Entry10 s4 batch B idx1730-2049
 10,4,1957,0x24055,70,"General! Have you come to help, or are you just being dramatic?@01957","Jenderal! Kau datang membantu, atau cuma berlagak?@01957",YES,Entry10 s4 batch B idx1730-2049
 10,4,1958,0x2409B,82,Ah! Surprising beauty. The general fights alone. A carnation in full bloom.@01958,Ah! Keindahan mengejutkan. Jenderal sendiri. Bunga anyelir mekar.@01958,YES,Entry10 s4 batch B idx1730-2049
-10,4,1959,0x240ED,79,"General, those men! Something is amiss... I shall wipe them out for you!@01959","Jend, orang itu! Ada yang salah... Aku akan memusnahkan mereka untukmu!@01959",YES,Entry10 s4 batch B idx1730-2049
+10,4,1959,0x240ED,79,"General, those men! Something is amiss... I shall wipe them out for you!@01959","Jend., orang itu! Ada yang salah... Aku akan memusnahkan mereka untukmu!@01959",YES,Entry10 s4 batch B idx1730-2049
 10,4,1960,0x2413C,71,Ahh! That was very pleasing. Together we can create such beauty.@01960,Ahh! Itu sangat memuaskan. Bersama kita ciptakan keindahan.@01960,YES,Entry10 s4 batch B idx1730-2049
 10,4,1961,0x24183,45,Spectacular! Your bravery is alluring.@01961,Spektakuler! Keberanianmu memikat.@01961,YES,Entry10 s4 batch B idx1730-2049
 10,4,1962,0x241B0,71,"Let us go, shall we? Our beauty shall decorate the battle's end.@01962",Ayo pergi. Keindahan kita akan hiasi akhir pertempuran.@01962,YES,Entry10 s4 batch B idx1730-2049

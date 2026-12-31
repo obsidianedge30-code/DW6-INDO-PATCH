@@ -1,5 +1,5 @@
 Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
-10,3,780,0xF2F3,30,Enemy officer defeated.@00780,Petugas musuh.@00780,YES,Entry10 s3 batch C idx780-1094
+10,3,780,0xF2F3,30,Enemy officer defeated.@00780,Perwira musuh.@00780,YES,Entry10 s3 batch C idx780-1094
 10,3,781,0xF311,64,I have occupied this territory in the name of our master.@00781,Aku telah menempati wilayah ini atas nama Tuan kita.@00781,YES,Entry10 s3 batch C idx780-1094
 10,3,782,0xF351,52,The tide of battle is turning in our favor...@00782,Gelombang tempur berbalik mendukung kita...@00782,YES,Entry10 s3 batch C idx780-1094
 10,3,783,0xF385,51,The enemy is putting up a fierce resistance.@00783,Musuh adalah memasang perlawanan sengit.@00783,YES,Entry10 s3 batch C idx780-1094
@@ -89,7 +89,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,867,0x10742,47,Halt! You have yet to face me in battle!@00867,Berhenti! Kau belum melawanku!@00867,YES,Entry10 s3 batch C idx780-1094
 10,3,868,0x10771,64,Let's go and give the enemy a fight they'll never forget!@00868,Ayo beri musuh perkelahian yang tak akan mereka lupa!@00868,YES,Entry10 s3 batch C idx780-1094
 10,3,869,0x107B1,86,Hey! Quit trying to do it all by yourself! Have a little faith in your friends!@00869,Hei! Stop mencoba buat melakukan semuanya sendiri! Percayalah di teman-temanmu!@00869,YES,Entry10 s3 batch C idx780-1094
-10,3,870,0x10807,60,This officer bows before the might of the Sun family!@00870,Petugas membungkuk kekuatan keluarga Matahari! @00870,YES,Entry10 s3 batch C idx780-1094
+10,3,870,0x10807,60,This officer bows before the might of the Sun family!@00870,Perwira membungkuk kekuatan keluarga Matahari!@00870,YES,Entry10 s3 batch C idx780-1094
 10,3,871,0x10843,43,I have assumed command of this base!@00871,Aku telah ambil alih komando markas!@00871,YES,Entry10 s3 batch C idx780-1094
 10,3,872,0x1086E,68,Excellent! Now is our time to strike back! Don't let me down!@00872,Bagus! Waktu kita buat serang kembali! Jangan kecewakan aku!@00872,YES,Entry10 s3 batch C idx780-1094
 10,3,873,0x108B2,56,The enemy is fierce... but that will not stop us!@00873,Musuh garang... Tapi itu tak menghentikan kita!@00873,YES,Entry10 s3 batch C idx780-1094

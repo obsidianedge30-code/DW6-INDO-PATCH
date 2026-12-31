@@ -2844,3 +2844,89 @@ SLUS|0|96|0x2B82A0|Batalkan pemasangan?
 SLUS|0|49|0x2B1E08|Pilih Berkas
 SLUS|0|78|0x2B7E60|Berkas disimpan. Lanjut?
 SLUS|0|79|0x2B7EA0|Berkas kosong. Batalkan pilihan?
+# --- lapis kesebelas: penyeragaman istilah (officer->perwira, castle->kastel, jend->jenderal) ---
+1450|0|711|0x7DFC|R, lindungi kastel ". Pasukan Fei bernomor 7000, dan melalui banyak perdebatan,
+1450|0|789|0x8B62|R dipaksa untuk mundur ke Kastel Mai, di mana ia akhirnya ditangkap.
+1450|0|849|0x9576|R melarikan diri ke Kastel Bai Di, dan setelah meninggalkan nasib Shu di tangan
+1450|0|878|0x9C77|Perwira R mengkhianati Meng Huo dan menyerahkannya di pasukan Shu. Tetap, Meng Huo tak menyerah.
+1450|0|919|0xA98E|Tentara Shu, dipimpin oleh jenderal besar
+10|3|150|0x48DB|Perwira musuh!@00150
+10|3|90|0x3895|Perwira musuh!@00090
+10|3|780|0xF2F3|Perwira musuh.@00780
+10|3|870|0x10807|Perwira membungkuk kekuatan keluarga Matahari! @00870
+1450|0|1417|0x12953|Perwira
+1450|0|1425|0x129E3|Perwira R,
+1450|0|1428|0x12A61|Perwira bawah
+1450|0|1432|0x12AA6|R akhirnya berakhir dengan kegagalan. Kemudian, ia berlindung di Kastel Shou Chun, tapi dibunuh oleh
+1450|0|1608|0x1457B|Perwira
+1450|0|1801|0x16305|R ambil Kastel Luo, Fei Guan berbohong menunggunya di Mian Zhu.
+1450|0|1828|0x16745|Perwira bawah
+1450|0|1839|0x168B7|Perwira bawah
+1450|0|1893|0x17021|Perwira
+1450|0|1901|0x170DB|Perwira R, dan ia terpikat ke perangkap sendiri dan dieksekusi.
+1450|0|2014|0x18684|Perwira bertugas bawah
+1450|0|2102|0x1920B|Perwira Serban Kuning. Dia ambil kendali Kastel Wan bersama
+1450|0|2118|0x1945A|Perwira bawah
+1450|0|2156|0x19A33|Perwira
+1450|0|2217|0x1A18F|Perwira R,
+1450|0|2226|0x1A37F|Jenderal bawah
+1450|0|2278|0x1AB5E|Perwira
+1450|0|2316|0x1AFFD|Perwira
+1450|0|2435|0x1C0F4|Perwira
+1450|0|2439|0x1C11A|R bergabung serangan terhadap Xu jenderal Kedua.
+1450|0|2457|0x1C421|Perwira R
+1450|0|2711|0x1E8B0|Perwira R,
+1450|0|2937|0x20964|Perwira Serban Kuning. Di
+1450|0|2962|0x20CA8|Perwira R,
+1450|0|3106|0x21FD6|Perwira
+1450|0|3165|0x22958|Perwira
+1450|0|3281|0x23CC3|Perwira Serban Kuning. Dia ambil kendali Kastel Wan bersama
+1450|0|3689|0x27518|Perwira R, tapi dia menolak.
+1450|0|3744|0x27BA6|R serang Wu, ia ambil sekelompok pasukan dan membangun kastel palsu, menipu pasukan Wei, memungkinkan dia melarikan diri.
+1450|0|3995|0x29F83|Perwira
+1450|0|4214|0x2BD49|Jenderal bawah
+1450|0|4216|0x2BD64|R. Dia tunjuk keterampilan luar biasa selama banyak tempur dan dihormati sebagai salah satu dari Lima jenderal Wei, termasuk
+1450|0|4386|0x2DA76|Perwira R
+1450|0|4394|0x2DB96|R sebagai jenderal.
+1450|0|4417|0x2DE09|R menunjuknya jenderal Utara ke-2 dan memerintahkan dia mengamankan posisi utara nya.
+1450|0|4419|0x2DEC4|Perwira
+1450|0|4425|0x2DF76|Perwira R,
+1450|0|4464|0x2E647|Perwira Serban Kuning. Dia ambil kendali Kastel Wan bersama
+1450|0|4547|0x2F2FF|R, tapi dipukul dari belakang dan dipaksa mundur ke kastel. Dia bergabung
+1450|0|4645|0x304D6|Perwira R.
+1450|0|4708|0x30EAC|Pengacara R, meninggalkan dirinya di anggur dan wanita. Ketika ia akhirnya sadar, ia dilarang minum di kastel, tapi kehilangan kepercayaan anak buahnya. Dia ditangkap setelah dikhianati oleh
+1450|0|5117|0x33A72|Strategi kastel C1empty
+1461|0|189|0xCFA6|Cao Cao sapu negeri pakai prestise Kastel Kekaisaran sebagai tameng. Tahu ini, Diao Chan tahu Cao Cao pengkhianat manfaatkan Kaisar, putuskan hentikan. Ia dan pasukan isyarat mulai serangan balasan dari Kastel Fan.# --- jend -> jend. (singkatan baku) ---
+1450|0|349|0x3F89|R, jend. hebat lainnya di bawah
+10|4|1959|0x240ED|Jend., orang itu! Ada yang salah... Aku akan memusnahkan mereka untukmu!@01959
+1450|0|1870|0x16E15|R 's jend. terkenal
+1450|0|2213|0x1A113|R Gerbang Si Shui. Sebagai jend. bawahan
+1450|0|2584|0x1D50F|Seorang jend. Wu dan anak
+1450|0|3400|0x24DF4|R kepercayaan dan ditunjuk sebagai jend. Macan. Dipesan
+1450|0|4333|0x2CED8|Seorang mantan pejabat pemerintah dari wilayah Ju Lu. Dia menyebarkan ajaran-ajarannya sebagai pendiri sekte agama dikenal sebagai Jalan Perdamaian. Dia membuat kekacauan di negeri ini mengumpulkan dukungan rakyat. Dengan pendukung ini, dia membentuk kelompok dikenal sebagai Serban Kuning. Menyatakan dirinya "jend. Surga", ia berbalik melawan Dinasti Han, memimpin Pemberontakan Serban Kuning.
+1450|0|4520|0x2EEA7|Mantan jend. Serban Kuning. Sebagai bandit Gunung Wo Niu, ia bertemu
+1450|0|5042|0x331BA|Jend. Shu
+1450|0|5046|0x331F5|R di Gunung Tian Dang, ia hadapi jend. Wei tersohor
+1450|0|5665|0x3AA20|Nama panggilan jend. Wu.
+35|5|4|0x2228D|Jend. Sayap Kanan Wei
+35|5|5|0x222A5|Jend. Barat Wei
+35|5|12|0x2232E|Jend. Depan Wei
+35|5|14|0x2234F|Jend. Selatan Wei
+35|5|16|0x22372|Jend. Kereta Barat Wei
+35|5|21|0x223C1|Jend. Sergap
+35|5|25|0x2240D|Jend. Depan Wei
+35|5|32|0x224B6|Jend. Agung Wei
+35|5|37|0x22527|Jend. Medan Wu
+35|5|44|0x225D5|Jend. Kuda ke-1 Wu
+35|5|46|0x225F5|Jend. Medan Wu
+35|5|73|0x227F9|Jend. Kavaleri Shu
+35|5|81|0x228AE|Lt. Jend. Kohort Shu
+35|5|105|0x22A8A|Jend. Agung
+35|5|115|0x22B3F|Jend. Agung
+35|5|118|0x22B6C|Jend. Barat
+35|5|122|0x22BAB|Jend. Medan Wei
+35|5|125|0x22BD6|Jend. Sergap
+35|5|137|0x22CD1|Jend. Medan Wu
+35|5|138|0x22CE2|Jend. Wu
+36|5|9|0xF24|Jend. Timur Wei
+36|5|11|0xF4D|Jend. Medan Wei
