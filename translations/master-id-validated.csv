@@ -3607,7 +3607,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,533,0xDEB7,54,Our future is found ahead. We must put the past away.,Masa depan di depan. Buang masa lalu.,YES,
 35,4,534,0xDEED,69,"I see. Zhou Fang, I have decided. We'll use your plan in the battle.","Kupaham. Zhou Fang, kuputus. Kita pakai rencanamu di perang.",YES,
 35,4,535,0xDF32,83,"You do realize that it is you who will be in the most danger. Please, be careful. ","Tau paling berbahaya dirimu. Hati-hati, ya.",YES,
-35,4,536,0xDF85,93,"Ling Tong, the battle will be fought near Wan Castle. Will you go there and prepare for it? ","Ling Tong, perang di dekat Kastil Wan. Pergi siapkan?",YES,
+35,4,536,0xDF85,93,"Ling Tong, the battle will be fought near Wan Castle. Will you go there and prepare for it? ","Ling Tong, perang di dekat Kastel Wan. Pergi siapkan?",YES,koreksi-manual
 35,4,537,0xDFE2,100,"I will. We're being very cunning this time, aren't we? Imagine the faces on those idiots from Wei. ","Akan. Licik sekali kita kali ini, bukan? Bayangkan wajah idiot Wei.",YES,
 35,4,538,0xE046,29,"Is something wrong, my lord?","Ada masalah, Tuanku?",YES,
 35,4,539,0xE063,45,No.  It just struck me that you had changed.,Tidak. Kusadari kau berubah.,YES,
@@ -3859,7 +3859,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,785,0x11FED,89,They know we have the Imperial Seal and that they must take it from me. Be sure of this.,Mereka tau Imperial Seal padaku dan harus rebut dariku. Yakinlah.,YES,
 35,4,786,0x12046,81,"They will attack. We must be prepared to meet them in battle, close to Xu Chang.",Mereka serang. Kita siap hadapi dekat Xu Chang.,YES,
 35,4,787,0x12097,97,"I believe that they are merely using Liu Bei as a decoy,  to see whether I will take any action.","Kurasa mereka pakai Liu Bei umpan, lihat reaksiku.",YES,
-35,4,788,0x120F8,90,My lord! The armies of Cao Cao have departed Xin Ye and are on the march for Fan Castle. ,Tuanku! Pasukan Cao Cao dari Xin Ye menuju Kastil Fan.,YES,
+35,4,788,0x120F8,90,My lord! The armies of Cao Cao have departed Xin Ye and are on the march for Fan Castle. ,Tuanku! Pasukan Cao Cao dari Xin Ye menuju Kastel Fan.,YES,koreksi-manual
 35,4,789,0x12152,29,Hmm. They are on their way..,Hmm. Mereka di jalan..,YES,
 35,4,790,0x1216F,69,"Now, my tigers. We will meet the enemy! The time has come to fight!!","Kini, harimauku. Hadapi musuh! Saatnya bertarung!!",YES,
 35,4,791,0x121B4,74,We have beaten Lu Bu and Liu Bei. The only one not destroyed is Cao Cao. ,Kita kalahkan Lu Bu dan Liu Bei. Hanya Cao Cao tersisa.,YES,
@@ -4021,10 +4021,10 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,947,0x1503C,94,My lord! I wish you success in capturing Yi! May we have the privilege of guarding your back!,Tuanku! Sukses rebut Yi! Kehormatan jaga belakangmu!,YES,
 35,4,948,0x1509A,49,"Brother, you have just made your way back to us.","Kakak, baru saja pulang ke kami.",YES,
 35,4,949,0x150CB,62,Come now! It is not as if this is the last day we will meet. ,Ayolah! Ini bukan terakhir kita jumpa.,YES,
-35,4,950,0x15109,87,Father. Are you sure our lord won't be angry? We weren't ordered to attack Fan Castle.,Ayah. Tuan tak marah? Kita tak diperintah serang Kastil Fan.,YES,
+35,4,950,0x15109,87,Father. Are you sure our lord won't be angry? We weren't ordered to attack Fan Castle.,Ayah. Tuan tak marah? Kita tak diperintah serang Kastel Fan.,YES,koreksi-manual
 35,4,951,0x15160,67,I have no time for that. This situation must be taken care of now.,Tak ada waktu. Keadaan ini harus ditangani sekarang.,YES,
 35,4,952,0x151A3,98,"Brother must move to capture Han Zhong soon. Before you reap the harvest, you must cut the weeds!","Kakak harus segera rebut Han Zhong. Sebelum panen, cabut gulma!",YES,
-35,4,953,0x15205,103,"Makes sense. We must keep Fan Castle from being a threat, or we'd need Cheng Du to give us their help.","Masuk akal. Kastil Fan jangan jadi ancaman, atau Cheng Du harus bantu kita.",YES,
+35,4,953,0x15205,103,"Makes sense. We must keep Fan Castle from being a threat, or we'd need Cheng Du to give us their help.","Masuk akal. Kastel Fan jangan jadi ancaman, atau Cheng Du harus bantu kita.",YES,koreksi-manual
 35,4,954,0x1526C,98,So our lord couldn't move on Han Zhong. That means we'll have to spend more time on our conquest.,Jadi tuan tak bisa ke Han Zhong. Berarti penaklukan lebih lama.,YES,
 35,4,955,0x152CE,51,Hm. Sometimes the best way to defend is to attack.,Hm. Kadang bertahan terbaik adalah menyerang.,YES,
 35,4,956,0x15301,41,Oh! The enemy has moved quicker than us!,Oh! Musuh bergerak lebih cepat!,YES,
@@ -5252,18 +5252,18 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 36,4,11,0x4E4,28,Nothing but child's play...,Cuma mainan anak kecil...,YES,
 36,4,12,0x500,71,As if mere water could stop me! Do you think I'm that easy to destroy!,Masa cuma air bisa menghentikanku! Aku tak mudah dihancurkan!,YES,
 36,4,13,0x547,46,Master Sun Ce! We have come here to help you!,Tuan Sun Ce! Kami datang untuk membantumu!,YES,
-36,4,14,0x575,37,"You traitor, Yuan Shu! You will pay!",Yuan Shu! Pembelot! Bayar ini!,YES,
+36,4,14,0x575,37,"You traitor, Yuan Shu! You will pay!","Pembelot, Yuan Shu! Kau bayar!",YES,koreksi-manual
 36,4,15,0x59A,78,"I, Liu Bei, descendant of Liu Sheng, King of Zhongshan, will end your infamy!","Aku, Liu Bei, keturunan Raja Zhongshan Liu Sheng, akan akhiri kejahatanmu!",YES,
 36,4,16,0x5E8,88,"What was that?! You say that every bit of our supplies are gone, all put to the torch?!","Apa?! Kau bilang semua perbekalan kita habis, dibakar semua?!",YES,
 36,4,17,0x640,70,Haha... Hmph! I praise Cao Cao's strategy. It was very clever of him.,Haha... Hmph! Aku akui strategi Cao Cao hebat. Cerdik sekali dia.,YES,
 36,4,18,0x686,63,"However, Cao Cao has underestimated the Yuan family fortitude!",Tapi Cao Cao meremehkan kegigihan keluarga Yuan!,YES,
 36,4,19,0x6C5,14,Look there...,Lihat sana...,YES,
-36,4,20,0x6D3,54,"So... This is what you foresaw? Well done, my cousin!","Jadi... Ini ramalanmu? Hebat, sepupuku!",YES,
+36,4,20,0x6D3,54,"So... This is what you foresaw? Well done, my cousin!","Jadi... Ini yang kau ramalkan? Hebat, sepupuku!",YES,koreksi-manual
 36,4,21,0x709,76,"Well, with you and I fighting together, this will be an easy battle to win!","Kalau kita bertarung bersama, perang ini mudah dimenangkan!",YES,
 36,4,22,0x755,37,"Well, forgive me then, my fair city!","Maafkan aku, kotaku yang indah!",YES,
 36,4,23,0x77A,106,"This must be done to vanquish the chaos! For that greater purpose, let these flames raze your fair walls.","Ini harus kulakukan untuk mengakhiri kekacauan! Demi tujuan besar, api akan melalap tembok indahmu.",YES,
 36,4,24,0x7E4,50,Come on! If you're in a hurry to meet your death.,Ayo! Kalau kau buru-buru mau mati.,YES,
-36,4,25,0x816,51,"Zhang Fei of Yan, welcomes you to taste his blade!","Zhang Fei dari Yan, silakan rasakan pedangku!",YES,
+36,4,25,0x816,51,"Zhang Fei of Yan, welcomes you to taste his blade!","Zhang Fei dari Yan, silakan rasakan pedangnya!",YES,koreksi-manual
 36,4,26,0x849,49,"For the realization of my lord's dream, I fight!","Demi mewujudkan mimpi tuanku, aku bertarung!",YES,
 36,4,27,0x87A,60,I battle for Justice! The spear of Zhao Yun shows no mercy!,Demi Keadilan aku bertarung! Tombak Zhao Yun takkan ampun!,YES,
 36,4,28,0x8B6,75,You think that just having a lot of boats is going to save you! Take this!,Kau kira banyak kapal saja bisa menyelamatkanmu? Rasakan ini!,YES,
@@ -5280,8 +5280,8 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 36,4,39,0xB03,25,It has come time. Do it!,Sudah waktunya. Lakukan!,YES,
 36,4,40,0xB1C,45,"A trap! Pull back! No, go forward... Yaaahh!","Jebakan! Mundur! Tidak, maju... Yaaahh!",YES,
 36,4,41,0xB49,9,Yaaahhh!,Yaaahhh!,YES,
-36,4,42,0xB52,90,Did you see?! It will draw you in and devour you! This is the enchanted castle of He Fei!,Lihat?! Ini menarikmu masuk lalu menelanmu! Ini kastil sihir He Fei!,YES,
-36,4,43,0xBAC,116,"Release! For the glory of Shu and the plans of our Prime Minister, let our arrows pierce Wei and all who follow it!","Lepaskan! Demi kejayaan Shu dan rencana Perdana Menteri kita, biarkan panah kita menembus Wei dan pengikutnya!",YES,
+36,4,42,0xB52,90,Did you see?! It will draw you in and devour you! This is the enchanted castle of He Fei!,Lihat?! Ini menarikmu masuk lalu menelanmu! Ini kastel sihir He Fei!,YES,koreksi-manual
+36,4,43,0xBAC,116,"Release! For the glory of Shu and the plans of our Prime Minister, let our arrows pierce Wei and all who follow it!","Lepaskan! Demi kejayaan Shu dan rencana Menteri Utama kita, biarkan panah kita menembus Wei dan pengikutnya!",YES,koreksi-manual
 36,4,44,0xC20,69,Hmph. Split up the men! We'll hit the enemy archers from both sides!,Hmph. Bagi pasukan! Kita serang pemanah musuh dari dua sisi!,YES,
 36,4,45,0xC65,45,Ugh! They seem to be reading our every move!,Ugh! Mereka seolah tahu semua gerak kita!,YES,
 36,4,46,0xC92,26,"Forgive me, my fair city!","Ampuni aku, kota indahku!",YES,
@@ -5299,12 +5299,13 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 36,5,1,0xE8D,11,King of Wu,Raja Wu,YES,
 36,5,2,0xE98,18,King of Han Zhong,Raja Han Zhong,YES,
 36,5,3,0xEAA,12,King of Wei,Raja Wei,YES,
-36,5,4,0xEB6,28,Cao Cao's Lt. Lance General,Jenderal Tombak Cao Cao,YES,
+36,5,4,0xEB6,28,Cao Cao's Lt. Lance General,Jend. Tombak Cao Cao,YES,koreksi-manual
 36,5,5,0xED2,29,"Cao Cao's
-Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
+Lieutenant Colonel","Cao Cao
+Letnan Kolonel",YES,koreksi-manual
 36,5,6,0xEEF,12,King of Wei,Raja Wei,YES,
 36,5,7,0xEFB,20,Liu Zhang's Officer,Perwira Liu Zhang,YES,
-36,5,8,0xF0F,21,Wu Lt. Tiger General,Jenderal Harimau Wu,YES,
+36,5,8,0xF0F,21,Wu Lt. Tiger General,Jend. Harimau Wu,YES,koreksi-manual
 36,5,9,0xF24,17,Wei East General,Jend. Timur Wei,YES,koreksi-manual
 36,5,10,0xF35,24,Shu 3rd Assault General,Jenderal Serbu ke-3 Shu,YES,
 36,5,11,0xF4D,18,Wei Field General,Jend. Medan Wei,YES,koreksi-manual
@@ -6234,7 +6235,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,689,0x7B4B,27,R holding the middle with ,R memegang tengah dengan,YES,
 1450,0,690,0x7B66,11,C1Zhou Tai,C1Zhou Tai,YES,
 1450,0,691,0x7B71,72,"R. Through the efforts of the advance force, Wu easily took Wan Castle.","R. Melalui upaya kekuatan muka, Wu mudah ambil Kastel Wan.",YES,koreksi-manual
-1450,0,692,0x7C12,27,The Siege of He Fei Castle,Pengepungan Kastil He Fei,YES,koreksi-manual
+1450,0,692,0x7C12,27,The Siege of He Fei Castle,Pengepungan Kastel He Fei,YES,koreksi-manual
 1450,0,693,0x7C2D,48,He Fei Castle was protected by three officers: ,Kastel He Fei dilindungi tiga perwira:,YES,koreksi-manual
 1450,0,694,0x7C5D,10,C1Li Dian,C1Li Dian,YES,
 1450,0,695,0x7C67,4,"R, ",R,YES,
@@ -6916,7 +6917,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,1371,0x12456,11,C1Tao Qian,C1Tao Qian,YES,
 1450,0,1372,0x12461,10,R. After ,R,YES,
 1450,0,1373,0x1246B,8,C1Lu Bu,C1Lu Bu,YES,
-1450,0,1374,0x12473,25,R stole the castle from ,R mencuri kastil dari,YES,
+1450,0,1374,0x12473,25,R stole the castle from ,R mencuri kastel dari,YES,koreksi-manual
 1450,0,1375,0x1248C,10,C1Liu Bei,C1Liu Bei,YES,
 1450,0,1376,0x12496,33,"R, he devised a plan to restore ","R, ia merancang rencana",YES,
 1450,0,1377,0x124B7,10,C1Liu Bei,C1Liu Bei,YES,
@@ -6987,7 +6988,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,1442,0x12C0A,10,C1Zhou Yu,C1Zhou Yu,YES,
 1450,0,1443,0x12C14,103,"R's death, advanced leaving the defense of the castle to Chen Qiao. Chen Qiao was forced to flee when ","Kematian R, lanjutan meninggalkan pertahanan benteng Chen Qiao. Chen Qiao dipaksa kabur ketika",YES,
 1450,0,1444,0x12C7B,11,C1Zhao Yun,C1Zhao Yun,YES,
-1450,0,1445,0x12C86,25,R took the castle under ,R ambil kastil di bawah,YES,
+1450,0,1445,0x12C86,25,R took the castle under ,R ambil kastel di bawah,YES,koreksi-manual
 1450,0,1446,0x12C9F,14,C1Zhuge Liang,C1Zhuge Liang,YES,
 1450,0,1447,0x12CAD,65,R's orders. Later became minister of letters and contributed to ,Perintah R. Kemudian jadi menteri surat dan berkontribusi,YES,
 1450,0,1448,0x12CEE,9,C1Cao Pi,C1Cao Pi,YES,
@@ -7700,7 +7701,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,2155,0x19A28,10,Hou Cheng,Hou Cheng,YES,
 1450,0,2156,0x19A33,12,Officer of ,Perwira,YES,koreksi-manual
 1450,0,2157,0x19A3F,8,C1Lu Bu,C1Lu Bu,YES,
-1450,0,2158,0x19A47,110,R. Hou Cheng was flogged for breaking the rule against drinking while garrisoned in the castle. He abandoned ,R. Hou Cheng dicambuk karena melanggar aturan minuman keras saat di penjara di kastil. Dia ditinggalkan,YES,
+1450,0,2158,0x19A47,110,R. Hou Cheng was flogged for breaking the rule against drinking while garrisoned in the castle. He abandoned ,R. Hou Cheng dicambuk karena melanggar aturan minuman keras saat di penjara di kastel. Dia ditinggalkan,YES,koreksi-manual
 1450,0,2159,0x19AB5,8,C1Lu Bu,C1Lu Bu,YES,
 1450,0,2160,0x19ABD,50,R for this violent act and decided to leave with ,R tindakan kekerasan ini dan putuskan pergi,YES,
 1450,0,2161,0x19AEF,9,C1Wei Xu,C1Wei Xu,YES,
@@ -8042,7 +8043,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,2497,0x1CA42,12,C1Dong Zhuo,C1Dong Zhuo,YES,
 1450,0,2498,0x1CA4E,10,R. After ,R,YES,
 1450,0,2499,0x1CA58,12,C1Dong Zhuo,C1Dong Zhuo,YES,
-1450,0,2500,0x1CA64,52,"R's death, he opened the castle gate together with ","Kematian R, dia membuka gerbang kastil",YES,
+1450,0,2500,0x1CA64,52,"R's death, he opened the castle gate together with ","Kematian R, dia membuka gerbang kastel",YES,koreksi-manual
 1450,0,2501,0x1CA98,12,C1Wang Fang,C1Wang Fang,YES,
 1450,0,2502,0x1CAA4,50,"R, allowing the bandits into the city. Caught by ","R, memungkinkan bandit masuk ke kota. Tertangkap",YES,
 1450,0,2503,0x1CAD6,10,C1Ma Chao,C1Ma Chao,YES,
@@ -8208,7 +8209,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,2663,0x1E057,12,C1Liu Zhang,C1Liu Zhang,YES,
 1450,0,2664,0x1E063,19,R. He stood up to ,R.,YES,
 1450,0,2665,0x1E076,10,C1Liu Bei,C1Liu Bei,YES,
-1450,0,2666,0x1E080,54,R's invasion of Cheng Du. He held the castle against ,Invasi R ke Cheng Du. Ia mempertahankan kastil,YES,koreksi-manual
+1450,0,2666,0x1E080,54,R's invasion of Cheng Du. He held the castle against ,Invasi R ke Cheng Du. Ia mempertahankan kastel,YES,koreksi-manual
 1450,0,2667,0x1E0B6,10,C1Liu Bei,C1Liu Bei,YES,
 1450,0,2668,0x1E0C0,57,"R, but was betrayed by his side and the castle was lost.","R, tapi dikhianati oleh sisinya dan benteng hilang.",YES,
 1450,0,2669,0x1E154,7,Liu Pi,Liu Pi,YES,
@@ -8563,7 +8564,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,3018,0x213C6,10,C1Zhou Yu,C1Zhou Yu,YES,
 1450,0,3019,0x213D0,50,"R and the Wu Army. In one battle, Niu Jin defied ","R dan Pasukan Wu. Dalam tempur, Niu Jin",YES,koreksi-manual
 1450,0,3020,0x21402,10,C1Cao Ren,C1Cao Ren,YES,
-1450,0,3021,0x2140C,122,"R's orders and struck out of the castle, whereupon he was immediately surrounded by the Wu Army. He was later rescued by ","Perintah R dan keluar dari kastil, dimana dia segera dikelilingi oleh pasukan Wu. Dia lalu diselamatkan oleh",YES,
+1450,0,3021,0x2140C,122,"R's orders and struck out of the castle, whereupon he was immediately surrounded by the Wu Army. He was later rescued by ","Perintah R dan keluar dari kastel, dimana dia segera dikelilingi oleh pasukan Wu. Dia lalu diselamatkan oleh",YES,koreksi-manual
 1450,0,3022,0x21486,10,C1Cao Ren,C1Cao Ren,YES,
 1450,0,3023,0x21490,67,"R, but Wei would lose the battle. Nan Jun was eventually taken by ","R, tapi Wei akan kalah dalam tempur. Nan Jun akhirnya diambil",YES,
 1450,0,3024,0x214D3,11,C1Zhao Yun,C1Zhao Yun,YES,
@@ -9280,7 +9281,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,3735,0x27A96,10,C1Guan Yu,C1Guan Yu,YES,
 1450,0,3736,0x27AA0,17,R together with ,R bersama,YES,
 1450,0,3737,0x27AB1,10,C1Lu Jian,C1Lu Jian,YES,
-1450,0,3738,0x27ABB,29,R and surrounded Fan castle.,R dan mengepung kastil Fan.,YES,koreksi-manual
+1450,0,3738,0x27ABB,29,R and surrounded Fan castle.,R dan mengepung kastel Fan.,YES,koreksi-manual
 1450,0,3739,0x27B30,9,Xu Sheng,Xu Sheng,YES,
 1450,0,3740,0x27B3A,32,A Wu officer. He served in the ,Perwira Wu. Ia bertugas dalam,YES,koreksi-manual
 1450,0,3741,0x27B5A,19,C1Battle of Chi Bi,C1Perang Chi Bi,YES,
@@ -9489,7 +9490,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,3944,0x29918,10,C1Zhu Jun,C1Zhu Jun,YES,
 1450,0,3945,0x29922,28,R of the Imperial Army and ,R dari Tentara Imperial,YES,
 1450,0,3946,0x2993E,10,C1Liu Bei,C1Liu Bei,YES,
-1450,0,3947,0x29948,144,"R, being forced to fight from the castle in Yang Cheng. Seeing that the fall of the castle was inevitable, he killed Zhang Bao and surrendered.","R, dipaksa untuk bertarung dari kastil di Cheng. Melihat kejatuhan kastil tak terelakkan, dia membunuh Zhang Bao dan menyerah.",YES,
+1450,0,3947,0x29948,144,"R, being forced to fight from the castle in Yang Cheng. Seeing that the fall of the castle was inevitable, he killed Zhang Bao and surrendered.","R, dipaksa untuk bertarung dari kastel di Cheng. Melihat kejatuhan kastel tak terelakkan, dia membunuh Zhang Bao dan menyerah.",YES,koreksi-manual
 1450,0,3948,0x29A30,8,Yang Bo,Yang Bo,YES,koreksi-manual
 1450,0,3949,0x29A39,15,An officer of ,Perwira,YES,
 1450,0,3950,0x29A48,11,C1Zhang Lu,C1Zhang Lu,YES,
@@ -10889,7 +10890,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5344,0x368EA,17,R believed that ,R percaya bahwa,YES,
 1450,0,5345,0x368FB,12,C1Huang Gai,C1Huang Gai,YES,
 1450,0,5346,0x36907,22,R would switch sides.,R akan beralih sisi.,YES,
-1450,0,5347,0x36972,22,Empty castle strategy,Strategi kastil,YES,
+1450,0,5347,0x36972,22,Empty castle strategy,Strategi kastel,YES,koreksi-manual
 1450,0,5348,0x36989,64,"A strategy used in the ""Romance of the Three Kingdoms."" At the ","Strategi dalam ""Kisah Tiga Kerajaan"". Pada",YES,koreksi-manual
 1450,0,5349,0x369C9,22,C1Battle of Han Zhong,C1Perang Han Zhong,YES,
 1450,0,5350,0x369DF,4,"R, ",R,YES,

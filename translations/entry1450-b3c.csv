@@ -178,7 +178,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2497,0x1CA42,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik cepat
 1450,0,2498,0x1CA4E,10,R. After ,R,YES,Entry1450 ensik cepat
 1450,0,2499,0x1CA58,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik cepat
-1450,0,2500,0x1CA64,52,"R's death, he opened the castle gate together with ","Kematian R, dia membuka gerbang kastil",YES,Entry1450 ensik cepat
+1450,0,2500,0x1CA64,52,"R's death, he opened the castle gate together with ","Kematian R, dia membuka gerbang kastel",YES,Entry1450 ensik cepat
 1450,0,2501,0x1CA98,12,C1Wang Fang,C1Wang Fang,YES,Entry1450 ensik cepat
 1450,0,2502,0x1CAA4,50,"R, allowing the bandits into the city. Caught by ","R, memungkinkan bandit masuk ke kota. Tertangkap",YES,Entry1450 ensik cepat
 1450,0,2503,0x1CAD6,10,C1Ma Chao,C1Ma Chao,YES,Entry1450 ensik cepat
@@ -344,7 +344,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2663,0x1E057,12,C1Liu Zhang,C1Liu Zhang,YES,Entry1450 ensik cepat
 1450,0,2664,0x1E063,19,R. He stood up to ,R.,YES,Entry1450 ensik cepat
 1450,0,2665,0x1E076,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,2666,0x1E080,54,R's invasion of Cheng Du. He held the castle against ,Invasi R ke Cheng Du. Ia mempertahankan kastil,YES,Entry1450 ensik cepat
+1450,0,2666,0x1E080,54,R's invasion of Cheng Du. He held the castle against ,Invasi R ke Cheng Du. Ia mempertahankan kastel,YES,Entry1450 ensik cepat
 1450,0,2667,0x1E0B6,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,2668,0x1E0C0,57,"R, but was betrayed by his side and the castle was lost.","R, tapi dikhianati oleh sisinya dan benteng hilang.",YES,Entry1450 ensik cepat
 1450,0,2669,0x1E154,7,Liu Pi,Liu Pi,YES,Entry1450 ensik cepat
@@ -699,7 +699,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3018,0x213C6,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
 1450,0,3019,0x213D0,50,"R and the Wu Army. In one battle, Niu Jin defied ","R dan Pasukan Wu. Dalam tempur, Niu Jin",YES,Entry1450 ensik cepat
 1450,0,3020,0x21402,10,C1Cao Ren,C1Cao Ren,YES,Entry1450 ensik cepat
-1450,0,3021,0x2140C,122,"R's orders and struck out of the castle, whereupon he was immediately surrounded by the Wu Army. He was later rescued by ","Perintah R dan keluar dari kastil, dimana dia segera dikelilingi oleh pasukan Wu. Dia lalu diselamatkan oleh",YES,Entry1450 ensik cepat
+1450,0,3021,0x2140C,122,"R's orders and struck out of the castle, whereupon he was immediately surrounded by the Wu Army. He was later rescued by ","Perintah R dan keluar dari kastel, dimana dia segera dikelilingi oleh pasukan Wu. Dia lalu diselamatkan oleh",YES,Entry1450 ensik cepat
 1450,0,3022,0x21486,10,C1Cao Ren,C1Cao Ren,YES,Entry1450 ensik cepat
 1450,0,3023,0x21490,67,"R, but Wei would lose the battle. Nan Jun was eventually taken by ","R, tapi Wei akan kalah dalam tempur. Nan Jun akhirnya diambil",YES,Entry1450 ensik cepat
 1450,0,3024,0x214D3,11,C1Zhao Yun,C1Zhao Yun,YES,Entry1450 ensik cepat

@@ -370,7 +370,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,689,0x7B4B,27,R holding the middle with ,R memegang tengah dengan,YES,Entry1450 ensik cepat
 1450,0,690,0x7B66,11,C1Zhou Tai,C1Zhou Tai,YES,Entry1450 ensik cepat
 1450,0,691,0x7B71,72,"R. Through the efforts of the advance force, Wu easily took Wan Castle.","R. Melalui upaya kekuatan muka, Wu mudah ambil Kastel Wan.",YES,Entry1450 ensik cepat
-1450,0,692,0x7C12,27,The Siege of He Fei Castle,Pengepungan Kastil He Fei,YES,Entry1450 ensik cepat
+1450,0,692,0x7C12,27,The Siege of He Fei Castle,Pengepungan Kastel He Fei,YES,Entry1450 ensik cepat
 1450,0,693,0x7C2D,48,He Fei Castle was protected by three officers: ,Kastel He Fei dilindungi tiga perwira:,YES,Entry1450 ensik cepat
 1450,0,694,0x7C5D,10,C1Li Dian,C1Li Dian,YES,Entry1450 ensik cepat
 1450,0,695,0x7C67,4,"R, ",R,YES,Entry1450 ensik cepat
@@ -1052,7 +1052,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1371,0x12456,11,C1Tao Qian,C1Tao Qian,YES,Entry1450 ensik cepat
 1450,0,1372,0x12461,10,R. After ,R,YES,Entry1450 ensik cepat
 1450,0,1373,0x1246B,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
-1450,0,1374,0x12473,25,R stole the castle from ,R mencuri kastil dari,YES,Entry1450 ensik cepat
+1450,0,1374,0x12473,25,R stole the castle from ,R mencuri kastel dari,YES,Entry1450 ensik cepat
 1450,0,1375,0x1248C,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,1376,0x12496,33,"R, he devised a plan to restore ","R, ia merancang rencana",YES,Entry1450 ensik cepat
 1450,0,1377,0x124B7,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
@@ -1123,7 +1123,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1442,0x12C0A,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
 1450,0,1443,0x12C14,103,"R's death, advanced leaving the defense of the castle to Chen Qiao. Chen Qiao was forced to flee when ","Kematian R, lanjutan meninggalkan pertahanan benteng Chen Qiao. Chen Qiao dipaksa kabur ketika",YES,Entry1450 ensik cepat
 1450,0,1444,0x12C7B,11,C1Zhao Yun,C1Zhao Yun,YES,Entry1450 ensik cepat
-1450,0,1445,0x12C86,25,R took the castle under ,R ambil kastil di bawah,YES,Entry1450 ensik cepat
+1450,0,1445,0x12C86,25,R took the castle under ,R ambil kastel di bawah,YES,Entry1450 ensik cepat
 1450,0,1446,0x12C9F,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,1447,0x12CAD,65,R's orders. Later became minister of letters and contributed to ,Perintah R. Kemudian jadi menteri surat dan berkontribusi,YES,Entry1450 ensik cepat
 1450,0,1448,0x12CEE,9,C1Cao Pi,C1Cao Pi,YES,Entry1450 ensik cepat
@@ -1836,7 +1836,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2155,0x19A28,10,Hou Cheng,Hou Cheng,YES,Entry1450 ensik cepat
 1450,0,2156,0x19A33,12,Officer of ,Perwira,YES,Entry1450 ensik cepat
 1450,0,2157,0x19A3F,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
-1450,0,2158,0x19A47,110,R. Hou Cheng was flogged for breaking the rule against drinking while garrisoned in the castle. He abandoned ,R. Hou Cheng dicambuk karena melanggar aturan minuman keras saat di penjara di kastil. Dia ditinggalkan,YES,Entry1450 ensik cepat
+1450,0,2158,0x19A47,110,R. Hou Cheng was flogged for breaking the rule against drinking while garrisoned in the castle. He abandoned ,R. Hou Cheng dicambuk karena melanggar aturan minuman keras saat di penjara di kastel. Dia ditinggalkan,YES,Entry1450 ensik cepat
 1450,0,2159,0x19AB5,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
 1450,0,2160,0x19ABD,50,R for this violent act and decided to leave with ,R tindakan kekerasan ini dan putuskan pergi,YES,Entry1450 ensik cepat
 1450,0,2161,0x19AEF,9,C1Wei Xu,C1Wei Xu,YES,Entry1450 ensik cepat
@@ -2178,7 +2178,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2497,0x1CA42,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik cepat
 1450,0,2498,0x1CA4E,10,R. After ,R,YES,Entry1450 ensik cepat
 1450,0,2499,0x1CA58,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik cepat
-1450,0,2500,0x1CA64,52,"R's death, he opened the castle gate together with ","Kematian R, dia membuka gerbang kastil",YES,Entry1450 ensik cepat
+1450,0,2500,0x1CA64,52,"R's death, he opened the castle gate together with ","Kematian R, dia membuka gerbang kastel",YES,Entry1450 ensik cepat
 1450,0,2501,0x1CA98,12,C1Wang Fang,C1Wang Fang,YES,Entry1450 ensik cepat
 1450,0,2502,0x1CAA4,50,"R, allowing the bandits into the city. Caught by ","R, memungkinkan bandit masuk ke kota. Tertangkap",YES,Entry1450 ensik cepat
 1450,0,2503,0x1CAD6,10,C1Ma Chao,C1Ma Chao,YES,Entry1450 ensik cepat
@@ -2344,7 +2344,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2663,0x1E057,12,C1Liu Zhang,C1Liu Zhang,YES,Entry1450 ensik cepat
 1450,0,2664,0x1E063,19,R. He stood up to ,R.,YES,Entry1450 ensik cepat
 1450,0,2665,0x1E076,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,2666,0x1E080,54,R's invasion of Cheng Du. He held the castle against ,Invasi R ke Cheng Du. Ia mempertahankan kastil,YES,Entry1450 ensik cepat
+1450,0,2666,0x1E080,54,R's invasion of Cheng Du. He held the castle against ,Invasi R ke Cheng Du. Ia mempertahankan kastel,YES,Entry1450 ensik cepat
 1450,0,2667,0x1E0B6,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,2668,0x1E0C0,57,"R, but was betrayed by his side and the castle was lost.","R, tapi dikhianati oleh sisinya dan benteng hilang.",YES,Entry1450 ensik cepat
 1450,0,2669,0x1E154,7,Liu Pi,Liu Pi,YES,Entry1450 ensik cepat
@@ -2699,7 +2699,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3018,0x213C6,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
 1450,0,3019,0x213D0,50,"R and the Wu Army. In one battle, Niu Jin defied ","R dan Pasukan Wu. Dalam tempur, Niu Jin",YES,Entry1450 ensik cepat
 1450,0,3020,0x21402,10,C1Cao Ren,C1Cao Ren,YES,Entry1450 ensik cepat
-1450,0,3021,0x2140C,122,"R's orders and struck out of the castle, whereupon he was immediately surrounded by the Wu Army. He was later rescued by ","Perintah R dan keluar dari kastil, dimana dia segera dikelilingi oleh pasukan Wu. Dia lalu diselamatkan oleh",YES,Entry1450 ensik cepat
+1450,0,3021,0x2140C,122,"R's orders and struck out of the castle, whereupon he was immediately surrounded by the Wu Army. He was later rescued by ","Perintah R dan keluar dari kastel, dimana dia segera dikelilingi oleh pasukan Wu. Dia lalu diselamatkan oleh",YES,Entry1450 ensik cepat
 1450,0,3022,0x21486,10,C1Cao Ren,C1Cao Ren,YES,Entry1450 ensik cepat
 1450,0,3023,0x21490,67,"R, but Wei would lose the battle. Nan Jun was eventually taken by ","R, tapi Wei akan kalah dalam tempur. Nan Jun akhirnya diambil",YES,Entry1450 ensik cepat
 1450,0,3024,0x214D3,11,C1Zhao Yun,C1Zhao Yun,YES,Entry1450 ensik cepat
@@ -3416,7 +3416,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3735,0x27A96,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
 1450,0,3736,0x27AA0,17,R together with ,R bersama,YES,Entry1450 ensik cepat
 1450,0,3737,0x27AB1,10,C1Lu Jian,C1Lu Jian,YES,Entry1450 ensik cepat
-1450,0,3738,0x27ABB,29,R and surrounded Fan castle.,R dan mengepung kastil Fan.,YES,Entry1450 ensik cepat
+1450,0,3738,0x27ABB,29,R and surrounded Fan castle.,R dan mengepung kastel Fan.,YES,Entry1450 ensik cepat
 1450,0,3739,0x27B30,9,Xu Sheng,Xu Sheng,YES,Entry1450 ensik cepat
 1450,0,3740,0x27B3A,32,A Wu officer. He served in the ,Perwira Wu. Ia bertugas dalam,YES,Entry1450 ensik cepat
 1450,0,3741,0x27B5A,19,C1Battle of Chi Bi,C1Perang Chi Bi,YES,Entry1450 ensik cepat
@@ -3625,7 +3625,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3944,0x29918,10,C1Zhu Jun,C1Zhu Jun,YES,Entry1450 ensik cepat
 1450,0,3945,0x29922,28,R of the Imperial Army and ,R dari Tentara Imperial,YES,Entry1450 ensik cepat
 1450,0,3946,0x2993E,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,3947,0x29948,144,"R, being forced to fight from the castle in Yang Cheng. Seeing that the fall of the castle was inevitable, he killed Zhang Bao and surrendered.","R, dipaksa untuk bertarung dari kastil di Cheng. Melihat kejatuhan kastil tak terelakkan, dia membunuh Zhang Bao dan menyerah.",YES,Entry1450 ensik cepat
+1450,0,3947,0x29948,144,"R, being forced to fight from the castle in Yang Cheng. Seeing that the fall of the castle was inevitable, he killed Zhang Bao and surrendered.","R, dipaksa untuk bertarung dari kastel di Cheng. Melihat kejatuhan kastel tak terelakkan, dia membunuh Zhang Bao dan menyerah.",YES,Entry1450 ensik cepat
 1450,0,3948,0x29A30,8,Yang Bo,Yang Bo,YES,Entry1450 ensik cepat
 1450,0,3949,0x29A39,15,An officer of ,Perwira,YES,Entry1450 ensik cepat
 1450,0,3950,0x29A48,11,C1Zhang Lu,C1Zhang Lu,YES,Entry1450 ensik cepat
@@ -5025,7 +5025,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5344,0x368EA,17,R believed that ,R percaya bahwa,YES,Entry1450 ensik cepat
 1450,0,5345,0x368FB,12,C1Huang Gai,C1Huang Gai,YES,Entry1450 ensik cepat
 1450,0,5346,0x36907,22,R would switch sides.,R akan beralih sisi.,YES,Entry1450 ensik cepat
-1450,0,5347,0x36972,22,Empty castle strategy,Strategi kastil,YES,Entry1450 ensik cepat
+1450,0,5347,0x36972,22,Empty castle strategy,Strategi kastel,YES,Entry1450 ensik cepat
 1450,0,5348,0x36989,64,"A strategy used in the ""Romance of the Three Kingdoms."" At the ","Strategi dalam ""Kisah Tiga Kerajaan"". Pada",YES,Entry1450 ensik cepat
 1450,0,5349,0x369C9,22,C1Battle of Han Zhong,C1Perang Han Zhong,YES,Entry1450 ensik cepat
 1450,0,5350,0x369DF,4,"R, ",R,YES,Entry1450 ensik cepat

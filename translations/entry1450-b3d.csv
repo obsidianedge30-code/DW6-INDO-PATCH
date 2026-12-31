@@ -416,7 +416,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3735,0x27A96,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
 1450,0,3736,0x27AA0,17,R together with ,R bersama,YES,Entry1450 ensik cepat
 1450,0,3737,0x27AB1,10,C1Lu Jian,C1Lu Jian,YES,Entry1450 ensik cepat
-1450,0,3738,0x27ABB,29,R and surrounded Fan castle.,R dan mengepung kastil Fan.,YES,Entry1450 ensik cepat
+1450,0,3738,0x27ABB,29,R and surrounded Fan castle.,R dan mengepung kastel Fan.,YES,Entry1450 ensik cepat
 1450,0,3739,0x27B30,9,Xu Sheng,Xu Sheng,YES,Entry1450 ensik cepat
 1450,0,3740,0x27B3A,32,A Wu officer. He served in the ,Perwira Wu. Ia bertugas dalam,YES,Entry1450 ensik cepat
 1450,0,3741,0x27B5A,19,C1Battle of Chi Bi,C1Perang Chi Bi,YES,Entry1450 ensik cepat
@@ -625,7 +625,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3944,0x29918,10,C1Zhu Jun,C1Zhu Jun,YES,Entry1450 ensik cepat
 1450,0,3945,0x29922,28,R of the Imperial Army and ,R dari Tentara Imperial,YES,Entry1450 ensik cepat
 1450,0,3946,0x2993E,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,3947,0x29948,144,"R, being forced to fight from the castle in Yang Cheng. Seeing that the fall of the castle was inevitable, he killed Zhang Bao and surrendered.","R, dipaksa untuk bertarung dari kastil di Cheng. Melihat kejatuhan kastil tak terelakkan, dia membunuh Zhang Bao dan menyerah.",YES,Entry1450 ensik cepat
+1450,0,3947,0x29948,144,"R, being forced to fight from the castle in Yang Cheng. Seeing that the fall of the castle was inevitable, he killed Zhang Bao and surrendered.","R, dipaksa untuk bertarung dari kastel di Cheng. Melihat kejatuhan kastel tak terelakkan, dia membunuh Zhang Bao dan menyerah.",YES,Entry1450 ensik cepat
 1450,0,3948,0x29A30,8,Yang Bo,Yang Bo,YES,Entry1450 ensik cepat
 1450,0,3949,0x29A39,15,An officer of ,Perwira,YES,Entry1450 ensik cepat
 1450,0,3950,0x29A48,11,C1Zhang Lu,C1Zhang Lu,YES,Entry1450 ensik cepat

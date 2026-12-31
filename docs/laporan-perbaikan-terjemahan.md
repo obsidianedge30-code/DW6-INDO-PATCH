@@ -488,3 +488,26 @@ python tools/cek-overrides.py     # memeriksa format, baris tergabung, kunci gan
 
 Skrip keluar dengan kode 1 bila ada baris tidak valid, jadi masalah ini tidak bisa
 terulang tanpa ketahuan.
+
+## Lapis keempat belas: dialog entri 36, ejaan `kastil`, dan label dua baris
+
+Entri `36` (83 baris: dialog pertempuran + nama jenis perwira + nama tokoh) diperiksa
+satu per satu. Yang diperbaiki:
+
+| Baris | Sebelum | Sesudah |
+|---|---|---|
+| `36#14` (`0x575`) | `Yuan Shu! Pembelot! Bayar ini!` | `Pembelot, Yuan Shu! Kau bayar!` |
+| `36#20` (`0x6D3`) | `Ini ramalanmu?` | `Ini yang kau ramalkan?` |
+| `36#25` (`0x816`) | `silakan rasakan pedangku!` (subjek campur: "dia" → "ku") | `silakan rasakan pedangnya!` |
+| `36#43` (`0xBAC`) | `rencana Perdana Menteri kita` | `rencana Menteri Utama kita` (samakan dengan istilah lapis kesembilan) |
+| `36#5|4` (`0xEB6`) | `Jenderal Tombak Cao Cao` (pangkat `Lt.` hilang) | `Jend. Tombak Cao Cao` |
+| `36#5|8` (`0xF0F`) | `Jenderal Harimau Wu` | `Jend. Harimau Wu` |
+| `36#42` (`0xB49… 0xB52`) | `kastil sihir He Fei` | `kastel sihir He Fei` |
+
+Ejaan: `kastil` (14 baris, campuran Indonesia-Inggris) diseragamkan menjadi
+`kastel` (bentuk baku, sudah dipakai 67 baris) — sisa `kastil` = **0**.
+
+Label dua baris: `36#5|5` aslinya `Cao Cao's\nLieutenant Colonel` (benar-benar
+memakai newline). Pipeline sebelumnya memadatkan semua spasi sehingga jadi satu
+baris. Kini `normalize()` melindungi newline bila aslinya juga memakai newline,
+dan `tools/overrides.tsv` menerima penulisan `\n`. Hasil: `Cao Cao\nLetnan Kolonel`.

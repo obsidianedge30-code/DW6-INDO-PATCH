@@ -119,7 +119,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,785,0x11FED,89,They know we have the Imperial Seal and that they must take it from me. Be sure of this.,Mereka tau Imperial Seal padaku dan harus rebut dariku. Yakinlah.,YES,Batch6 pool idx 668-817 run2
 35,4,786,0x12046,81,"They will attack. We must be prepared to meet them in battle, close to Xu Chang.",Mereka serang. Kita siap hadapi dekat Xu Chang.,YES,Batch6 pool idx 668-817 run2
 35,4,787,0x12097,97,"I believe that they are merely using Liu Bei as a decoy,  to see whether I will take any action.","Kurasa mereka pakai Liu Bei umpan, lihat reaksiku.",YES,Batch6 pool idx 668-817 run2
-35,4,788,0x120F8,90,My lord! The armies of Cao Cao have departed Xin Ye and are on the march for Fan Castle. ,Tuanku! Pasukan Cao Cao dari Xin Ye menuju Kastil Fan.,YES,Batch6 pool idx 668-817 run2
+35,4,788,0x120F8,90,My lord! The armies of Cao Cao have departed Xin Ye and are on the march for Fan Castle. ,Tuanku! Pasukan Cao Cao dari Xin Ye menuju Kastel Fan.,YES,Batch6 pool idx 668-817 run2
 35,4,789,0x12152,29,Hmm. They are on their way..,Hmm. Mereka di jalan..,YES,Batch6 pool idx 668-817 run2
 35,4,790,0x1216F,69,"Now, my tigers. We will meet the enemy! The time has come to fight!!","Kini, harimauku. Hadapi musuh! Saatnya bertarung!!",YES,Batch6 pool idx 668-817 run2
 35,4,791,0x121B4,74,We have beaten Lu Bu and Liu Bei. The only one not destroyed is Cao Cao. ,Kita kalahkan Lu Bu dan Liu Bei. Hanya Cao Cao tersisa.,YES,Batch6 pool idx 668-817 run2

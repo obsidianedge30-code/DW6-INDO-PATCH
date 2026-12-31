@@ -19,7 +19,7 @@ for line in open('tools/overrides.tsv', encoding='utf-8'):
     if not line.strip() or line.startswith('#'):
         continue
     e, s, i, h, t = line.rstrip('\n').split('|', 4)
-    OVERRIDES[(e, s, i, h)] = t
+    OVERRIDES[(e, s, i, h)] = t.replace('\\n', '\n')
 
 MT = json.load(open('tools/mt_cache.json', encoding='utf-8')) if os.path.exists('tools/mt_cache.json') else {}
 
@@ -135,6 +135,11 @@ def glossary(t, is_dialog=False):
 def normalize(o, t, is_dialog=False):
     t = glossary(t, is_dialog)
     t = to_ascii(t)
+    # Baris yang di aslinya memakai newline (mis. label dua baris) harus tetap
+    # dua baris: lindungi newline dari pemadatan spasi di bawah.
+    NL = '\x01' if '\n' in o and '\n' in t else None
+    if NL:
+        t = t.replace('\n', NL)
     t = re.sub(r'\s+', ' ', t).strip()
     t = re.sub(r'\s+([,.!?;:])', r'\1', t)
     t = re.sub(r'(?<=[.!?])(?=[A-Z][a-z])', r' ', t)
@@ -158,6 +163,8 @@ def normalize(o, t, is_dialog=False):
     t = re.sub(r'(<ESC>[A-Z0-9]{2}[^<]*<ESC>R)(?=[A-Za-z])', r'\1 ', t)
     if o_tag:
         t = t + o_tag
+    if NL:
+        t = t.replace(NL, '\n')
     if ESC_TOK.findall(o) != ESC_TOK.findall(t):
         if sorted(ESC_TOK.findall(o)) == sorted(ESC_TOK.findall(t)):
             it = iter(ESC_TOK.findall(o))

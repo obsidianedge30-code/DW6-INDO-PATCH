@@ -2968,3 +2968,28 @@ SLUS|0|79|0x2B7EA0|Berkas kosong. Batalkan pilihan?
 1459|0|13|0x8E0|Ahli taktik paling berbakat di zamannya. Ia juga dikenal sebagai Naga Tidur. Ia ingin membantu Liu Bei wujudkan cita-citanya dan akhiri zaman kacau.
 1459|0|18|0xC99|Kesatria anggun yang menilai keindahan pertempuran di atas segalanya. Gerakan lembut seperti balet menyembunyikan kematiannya.
 1459|0|12|0x83F|Pria berhati terbuka yang lahir jadi prajurit; tak ada yang lebih suka perang dan minum darinya. Ia jelajahi negeri kacau ini dengan keberanian 10.000 orang.
+# --- lapis keempat belas: kastil->kastel & perbaikan dialog entry 36 ---
+1450|0|692|0x7C12|Pengepungan Kastel He Fei
+1450|0|1374|0x12473|R mencuri kastel dari
+1450|0|1445|0x12C86|R ambil kastel di bawah
+1450|0|2158|0x19A47|R. Hou Cheng dicambuk karena melanggar aturan minuman keras saat di penjara di kastel. Dia ditinggalkan
+1450|0|2500|0x1CA64|Kematian R, dia membuka gerbang kastel
+1450|0|2666|0x1E080|Invasi R ke Cheng Du. Ia mempertahankan kastel
+1450|0|3021|0x2140C|Perintah R dan keluar dari kastel, dimana dia segera dikelilingi oleh pasukan Wu. Dia lalu diselamatkan oleh
+1450|0|3738|0x27ABB|R dan mengepung kastel Fan.
+1450|0|3947|0x29948|R, dipaksa untuk bertarung dari kastel di Cheng. Melihat kejatuhan kastel tak terelakkan, dia membunuh Zhang Bao dan menyerah.
+1450|0|5347|0x36972|Strategi kastel
+35|4|536|0xDF85|Ling Tong, perang di dekat Kastel Wan. Pergi siapkan?
+35|4|788|0x120F8|Tuanku! Pasukan Cao Cao dari Xin Ye menuju Kastel Fan.
+35|4|950|0x15109|Ayah. Tuan tak marah? Kita tak diperintah serang Kastel Fan.
+35|4|953|0x15205|Masuk akal. Kastel Fan jangan jadi ancaman, atau Cheng Du harus bantu kita.
+36|4|42|0xB52|Lihat?! Ini menarikmu masuk lalu menelanmu! Ini kastel sihir He Fei!
+SLUS|0|13|0x2B1B80|Perang Kastel Fan
+SLUS|0|17|0x2B1C00|Perang Kastel He Fei
+36|4|14|0x575|Pengkhianat, Yuan Shu! Kau bayar!
+36|4|20|0x6D3|Jadi... Ini yang kau ramalkan? Hebat, sepupuku!
+36|4|25|0x816|Zhang Fei dari Yan, silakan rasakan pedangnya!
+36|4|43|0xBAC|Lepaskan! Demi kejayaan Shu dan rencana Menteri Utama kita, biarkan panah kita menembus Wei dan pengikutnya!
+36|5|4|0xEB6|Jend. Tombak Cao Cao
+36|5|5|0xED2|Cao Cao\nLetnan Kolonel
+36|5|8|0xF0F|Jend. Harimau Wu

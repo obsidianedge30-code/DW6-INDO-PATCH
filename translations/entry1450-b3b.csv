@@ -52,7 +52,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1371,0x12456,11,C1Tao Qian,C1Tao Qian,YES,Entry1450 ensik cepat
 1450,0,1372,0x12461,10,R. After ,R,YES,Entry1450 ensik cepat
 1450,0,1373,0x1246B,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
-1450,0,1374,0x12473,25,R stole the castle from ,R mencuri kastil dari,YES,Entry1450 ensik cepat
+1450,0,1374,0x12473,25,R stole the castle from ,R mencuri kastel dari,YES,Entry1450 ensik cepat
 1450,0,1375,0x1248C,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,1376,0x12496,33,"R, he devised a plan to restore ","R, ia merancang rencana",YES,Entry1450 ensik cepat
 1450,0,1377,0x124B7,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
@@ -123,7 +123,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1442,0x12C0A,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
 1450,0,1443,0x12C14,103,"R's death, advanced leaving the defense of the castle to Chen Qiao. Chen Qiao was forced to flee when ","Kematian R, lanjutan meninggalkan pertahanan benteng Chen Qiao. Chen Qiao dipaksa kabur ketika",YES,Entry1450 ensik cepat
 1450,0,1444,0x12C7B,11,C1Zhao Yun,C1Zhao Yun,YES,Entry1450 ensik cepat
-1450,0,1445,0x12C86,25,R took the castle under ,R ambil kastil di bawah,YES,Entry1450 ensik cepat
+1450,0,1445,0x12C86,25,R took the castle under ,R ambil kastel di bawah,YES,Entry1450 ensik cepat
 1450,0,1446,0x12C9F,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,1447,0x12CAD,65,R's orders. Later became minister of letters and contributed to ,Perintah R. Kemudian jadi menteri surat dan berkontribusi,YES,Entry1450 ensik cepat
 1450,0,1448,0x12CEE,9,C1Cao Pi,C1Cao Pi,YES,Entry1450 ensik cepat
@@ -836,7 +836,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2155,0x19A28,10,Hou Cheng,Hou Cheng,YES,Entry1450 ensik cepat
 1450,0,2156,0x19A33,12,Officer of ,Perwira,YES,Entry1450 ensik cepat
 1450,0,2157,0x19A3F,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
-1450,0,2158,0x19A47,110,R. Hou Cheng was flogged for breaking the rule against drinking while garrisoned in the castle. He abandoned ,R. Hou Cheng dicambuk karena melanggar aturan minuman keras saat di penjara di kastil. Dia ditinggalkan,YES,Entry1450 ensik cepat
+1450,0,2158,0x19A47,110,R. Hou Cheng was flogged for breaking the rule against drinking while garrisoned in the castle. He abandoned ,R. Hou Cheng dicambuk karena melanggar aturan minuman keras saat di penjara di kastel. Dia ditinggalkan,YES,Entry1450 ensik cepat
 1450,0,2159,0x19AB5,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
 1450,0,2160,0x19ABD,50,R for this violent act and decided to leave with ,R tindakan kekerasan ini dan putuskan pergi,YES,Entry1450 ensik cepat
 1450,0,2161,0x19AEF,9,C1Wei Xu,C1Wei Xu,YES,Entry1450 ensik cepat
