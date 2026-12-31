@@ -2139,7 +2139,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,4,2078,0x26178,24,23,22,muat-slot,ya,koreksi-manual,Leave them to me.@02078,Serahkan mereka.@02078
 10,4,2079,0x26190,17,16,16,muat-slot,ya,koreksi-manual,Nice work.@02079,Kerja baik@02079
 10,4,2080,0x261A1,18,17,12,muat-slot,ya,koreksi-manual,Impressive.@02080,Keren!@02080
-10,4,2081,0x261B3,27,26,17,muat-slot,ya,koreksi-manual,Let's go. Follow me.@02081,Ayo pergi. @02081
+10,4,2081,0x261B3,27,26,21,muat-slot,ya,koreksi-manual,Let's go. Follow me.@02081,Ayo! Ikuti aku.@02081
 10,4,2082,0x261CE,46,45,45,muat-slot,ya,terjemahan-ulang-model,I am impressed. I must not fall behind.@02082,Aku terkesan. Aku tak boleh tertinggal.@02082
 10,4,2083,0x261FC,37,36,34,muat-slot,ya,terjemahan-ulang-model,Thank you for your assistance.@02083,Terima kasih atas bantuanmu.@02083
 10,4,2084,0x26221,26,25,24,muat-slot,ya,koreksi-manual,I'll help out here.@02084,Aku akan membantu.@02084
