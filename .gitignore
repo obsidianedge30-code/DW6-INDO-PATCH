@@ -18,3 +18,10 @@ Desktop.ini
 # Python cache
 __pycache__/
 *.pyc
+
+# Berkas kerja lokal
+tools/__pycache__/
+*.bak
+*.orig
+hasil-04/entri/
+.venv/

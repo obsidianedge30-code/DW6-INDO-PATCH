@@ -11,12 +11,18 @@ Yang perlu dicek (kirim screenshot bila ada yang aneh):
 4. Hasil perang: label EXP, K.O., Waktu, Evaluasi, rank "TANPA RANK".
 5. Layar Game Over: "PERMAINAN SELESAI".
 
-Sengaja tetap Inggris (bukan kesalahan patch):
-- "MUSOU MODE" = nama mode resmi, tidak diterjemahkan.
-- Copyright © KOEI di layar judul.
-- Sekitar 2.130 fragmen teks sangat pendek di menu/dialog:
-  slot aslinya terlalu pendek untuk terjemahan Indonesia,
-  jadi dibiarkan Inggris agar ISO tidak rusak.
+Yang sengaja tetap asli (bukan kesalahan patch):
+- Nama produk: "Dynasty Warriors 6", "MobileJOY".
+- Stat khas game: "Musou".
+- Nama tokoh dan tempat: "Cao Cao", "He Fei", "Chi Bi", dll.
+- Copyright (C) KOEI di layar judul.
+- Sebagian label sangat pendek (4-6 karakter) yang slot aslinya tidak cukup
+  untuk kata Indonesia; ini hanya peringatan "slot-sempit", bukan teks Inggris
+  yang terlewat.
+
+Yang belum diterjemahkan:
+- Entri 1460 (deskripsi misi/stage) dan 1462 - belum ada CSV-nya.
+  Jalankan scripts/04-ambil-teks-entri.ps1 di ISO bila ingin menuntaskan.
 
 Bila semua aman, patch selesai. Bila ada teks bertumpuk/terpotong
 di layar tertentu, catat layarnya lalu kirim screenshot ke chat.

@@ -8,21 +8,22 @@ Repositori ini berisi skrip dan data kerja untuk membuat patch lokalisasi
 
 ## Status patch
 
-Sudah dikerjakan:
+Sudah dikerjakan (per commit terakhir):
 
-- Menu utama, dialog, ensiklopedi, briefing, dan bio.
-- Layar judul: `PRESS START BUTTON` dan pilihan `NEW GAME/LOAD GAME`.
-- Label entry grafis 1436, 1444, 1451, 1452, 1453, 1455, 1456, dan 1458.
+- Menu sistem (`SLUS`): simpan/muat, opsi, layar hasil, kunci MobileJOY — 100% Indonesia.
+- Dialog cerita (`35`), dialog pertempuran (`10`), ensiklopedi (`1450`),
+  briefing (`1461`), bio (`36`, `1459`), event Chibi (`81`).
+- Ejaan/label entry grafis 1435, 1436, 1444, 1451, 1452, 1453, 1455, 1456, 1458.
 - Pembuatan salinan ISO, patch entry, pembaruan indeks, dan verifikasi hasil.
 
-Masih terbatas:
+Belum selesai:
 
-- Label persiapan seperti `PREPARATION` belum teridentifikasi.
-- Menu `OPTIONS`, `ENCYCLOPEDIA`, `CAMP`, `SELECT STORY`, `SELECT SCENARIO`,
-  dan `SELECT CHALLENGE` masih memerlukan penyelesaian.
-- Sekitar 2.130 fragmen pendek belum diterjemahkan karena slotnya terlalu kecil
-  (nama tokoh/jabatan dan fragmen UI sengaja dibiarkan apa adanya).
-- Beberapa layout dan teks perlu dicek visual di PCSX2.
+- **Entri `1460` (deskripsi misi/stage, 4.983 byte) dan `1462` (3.857 byte) belum
+  punya CSV terjemahan** — isinya belum pernah diekstrak ke repo. Jalankan
+  `scripts/04-ambil-teks-entri.ps1` lalu kirim `hasil-04/teks-entri.txt`.
+- Sekitar 440 baris masih berstatus *peringatan slot-sempit* (`warn_slotlen`);
+  semuanya sudah muat slot, hanya ruangnya mepet.
+- Beberapa layout perlu dicek visual di PCSX2 (`docs/cek-akhir.txt`).
 
 ## Status terjemahan
 
@@ -103,8 +104,10 @@ skrip tersebut.
 - `peta-iso.csv` — pemetaan file hasil ekstraksi ISO.
 - `docs/catatan-analisis-awal.md` — catatan format LINKDATA, SLUS, dan hasil analisis.
 - `docs/cek-akhir.txt` — daftar pemeriksaan visual di PCSX2.
-- `docs/laporan-perbaikan-terjemahan.md` — laporan perbaikan terjemahan (sebelum/sesudah).
-- `tools/` — skrip bantu Python (terjemahan ulang, perapian token, validasi) + `overrides.tsv`.
+- `docs/laporan-perbaikan-terjemahan.md` — laporan perbaikan terjemahan (sebelum/sesudah), 22 lapis pemeriksaan.
+- `docs/status-terkini.md` — snapshot angka audit terkini + cara memverifikasi sendiri.
+- `tools/README.md` — penjelasan tiap skrip bantu dan aturan menambah override.
+- `tools/` — skrip bantu Python (`perbaiki-terjemahan.py`, `validasi-terjemahan.py`, `cek-overrides.py`) + `overrides.tsv`.
 - `CONTRIBUTING.md` — aturan kontribusi, data, dan pemeriksaan sebelum commit.
 - `.gitignore` — mengabaikan ISO, biner, arsip, hasil kerja, dan file sampah.
 
