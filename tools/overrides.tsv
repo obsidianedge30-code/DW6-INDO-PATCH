@@ -2686,3 +2686,57 @@ SLUS|0|99|0x2B6B10|Tubuh membelah banyak saat True Speed, kerusakan masif.
 1450|0|46|0x143A|Pahlawan Kacau
 1450|0|5421|0x37781|Diukir dari giok, Kaisar Qin pertama ditunjuk sebagai segel kaisar. Segel memiliki lima naga berbentuk pegangan dan terukir dengan frase oleh Li Si, dapat diterjemahkan sebagai "Mandat diterima dari Surga. Mei Dia memiliki umur panjang dan kemakmuran". Setelah Qin jatuh, diberikan ke Han, di mana dinyatakan jadi bukti kaisar sah. Dikatakan bahwa
 SLUS|0|66|0x2B63D0|Darah/Musou/Serang/Bela +5
+
+# --- terjemahan penuh istilah SLUS ---
+SLUS|0|1|0x2ACB30|Kartu memori (PS2) slot 1 telah dilepas.
+SLUS|0|6|0x2ACCA0|Kartu memori (PS2) slot 1 belum diformat.
+SLUS|0|59|0x2B7980|Semua data Simpan Sementara hilang setelah tahap selesai. Lanjut Mode Musou?
+SLUS|0|60|0x2B79E0|Semua data Simpan Sementara hilang setelah tahap selesai. Lanjut Mode Bebas?
+SLUS|0|63|0x2B7AD0|Simpanan tersisa:
+SLUS|0|66|0x2B7B80|Tanpa Simpan Sementara semua data hilang. Keluar ke Menu Judul?
+SLUS|0|73|0x2B7CBF|R kini tersedia di Mode Musou, Mode Bebas, dan Mode Tantangan.
+SLUS|0|74|0x2B7D17|R kini tersedia di Mode Bebas dan Mode Tantangan.
+SLUS|0|76|0x2B7DA4|R Tuan kini tersedia di Pengaturan Kesulitan Mode Musou dan Mode Bebas.
+SLUS|0|77|0x2B7E04|R Kekacauan kini tersedia di Pengaturan Kesulitan Mode Musou dan Mode Bebas.
+SLUS|0|93|0x2B81F0|Pasang data game?
+SLUS|0|94|0x2B820D|(Saat pemasangan lampu HDD berkedip. Jangan matikan daya.)
+SLUS|0|95|0x2B69B0|Sentuh musuh lemah dengan Kecepatan Sejati = kerusakan besar.
+SLUS|0|96|0x2B6A00|Kalahkan musuh lemah dengan sentuhan Kecepatan Sejati.
+SLUS|0|97|0x2B6A40|Kecepatan Sejati beri sekutu dash, K.O. Masuk hitunganmu.
+SLUS|0|98|0x2B6AB0|Tubuh membelah saat Kecepatan Sejati, kerusakan besar.
+SLUS|0|99|0x2B6B10|Tubuh membelah banyak saat Kecepatan Sejati, kerusakan masif.
+SLUS|0|100|0x2B8370|Game sudah terpemasangan.
+SLUS|0|101|0x2B8390|Simpan hadiah promosi akan hilangkan Simpan Sementara. Lanjut ke MobileJOY?
+SLUS|0|103|0x2B84B6|R sudah tersedia di Mode Bebas dan Mode Tantangan.
+81|0|83|0x9BB2|23Itu
+81|0|97|0x9CE1|11Itu
+
+# --- memory card / stage / data game ---
+SLUS|0|0|0x2ACAF0|Periksa kartu memori (PS2) di slot 1.
+SLUS|0|2|0x2ACB70|Tidak ada kartu memori (PS2) di slot 1.
+SLUS|0|3|0x2ACBB0|Ruang kosong kartu memori (PS2) slot 1 tidak cukup.
+SLUS|0|4|0x2ACC10|Ruang kosong kartu memori (PS2) slot 1 tidak cukup.
+SLUS|0|7|0x2ACCE0|Ada data tersimpan di kartu memori (PS2) slot 1.
+SLUS|0|8|0x2ACD30|Tidak ada data tersimpan di kartu memori slot 1.
+SLUS|0|12|0x2ACDC0|Memformat kartu memori (PS2) slot 1.
+SLUS|0|13|0x2ACE00|Menyimpan ke kartu memori (PS2).
+SLUS|0|14|0x2ACE30|Memuat dari kartu memori (PS2).
+SLUS|0|15|0x2ACE60|Tak bisa format kartu memori (PS2) slot 1.
+SLUS|0|18|0x2ACEC0|Data tersimpan ke kartu memori (PS2) slot 1.
+SLUS|0|19|0x2ACF00|Data dimuat dari kartu memori (PS2) slot 1.
+SLUS|0|20|0x2ACF40|Data tersimpan kartu memori (PS2) slot 1 rusak.
+SLUS|0|22|0x2ACFA0|Data tersimpan kartu memori (PS2) slot 1 rusak.
+SLUS|0|26|0x2AD041|Timpa data permainan lama?
+SLUS|0|29|0x2AD0B1|Jangan lepas kartu memori (PS2), reset, atau matikan daya.
+SLUS|0|30|0x2AD101|Masukkan kartu memori (PS2) di slot 1.
+SLUS|0|31|0x2AD140|Akhiri pemeriksaan kartu memori (PS2) slot 1 dan mulai game?
+SLUS|0|89|0x2B6870|Mulai tahap bawa 1 Tome.
+SLUS|0|93|0x2B81F0|Pasang data permainan?
+SLUS|0|95|0x2B8280|Menginstall data permainan.
+SLUS|0|99|0x2B8310|Data game berhasil terinstall. Main butuh cakram permainan.
+SLUS|0|25|0x2AD021|Buat data baru?
+SLUS|0|27|0x2AD061|Muat permainan?
+SLUS|0|31|0x2AD140|Akhiri pemeriksaan kartu memori (PS2) slot 1 dan mulai main?
+SLUS|0|225|0x2BC9E1|PHGanti Tahap
+SLUS|0|62|0x2B6350|Darah +5
+SLUS|0|67|0x2B6410|Darah +20

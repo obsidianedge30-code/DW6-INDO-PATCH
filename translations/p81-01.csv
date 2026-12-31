@@ -82,7 +82,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 81,0,80,0x9B7D,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,65-127
 81,0,81,0x9B90,17,R know about the ,R tahu tentang,YES,65-127
 81,0,82,0x9BA2,13,C4fire ships,C4kapal api,YES,65-127
-81,0,83,0x9BB2,6,23The ,23The,YES,65-127
+81,0,83,0x9BB2,6,23The ,23Itu,YES,65-127
 81,0,84,0x9BB9,16,C1Allied Forces,C1Sekutu,YES,65-127
 81,0,85,0x9BC9,34,R have abandoned the fire attack!,R meninggalkan serangan api!,YES,65-127
 81,0,86,0x9BEE,12,C1Huang Gai,C1Huang Gai,YES,65-127
@@ -96,7 +96,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 81,0,94,0x9C65,59,"11The fire is spreading, fanned by the southeastern winds!","11Api menyebar, ditiup angin tenggara!",YES,65-127
 81,0,95,0x9CA3,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,65-127
 81,0,96,0x9CB6,43,R have suffered heavy losses in the blaze!,R alami kerugian besar dalam kobaran api!,YES,65-127
-81,0,97,0x9CE1,6,11The ,11The,YES,65-127
+81,0,97,0x9CE1,6,11The ,11Itu,YES,65-127
 81,0,98,0x9CE8,16,C1Allied Forces,C1Sekutu,YES,65-127
 81,0,99,0x9CF8,35,R have launched an all-out attack!,R lancar serangan besar!,YES,65-127
 81,0,100,0x9D1E,11,C2Zhang He,C2Zhang He,YES,65-127

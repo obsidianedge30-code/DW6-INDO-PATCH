@@ -278,3 +278,27 @@ Sisa yang **sengaja** dipertahankan: nama tokoh & tempat (`Xu You`, `Xun You`, `
 `Challenge Mode`, `Dynasty Warriors 6`, `MobileJOY`), istilah pinjaman (`Interim Save`,
 `True Speed`, `Memory Card`), serta dua label 5 karakter (81#83, 81#97) yang slotnya
 tidak cukup untuk kata Indonesia apa pun.
+
+## Terjemahan penuh istilah yang sebelumnya dibiarkan (lapis keenam)
+
+Atas permintaan "terjemahkan semuanya", istilah yang tadinya dipertahankan dalam
+bahasa Inggris kini diterjemahkan seluruhnya — **53 baris**:
+
+| Sebelum | Sesudah |
+|---|---|
+| `Interim Save` | `Simpan Sementara` (dan `Simpanan` bila slot sempit) |
+| `Musou Mode`, `Free Mode`, `Challenge Mode` | `Mode Musou`, `Mode Bebas`, `Mode Tantangan` |
+| `Pengaturan Kesulitan ... Chaos` | `Pengaturan Kesulitan ... Kekacauan` |
+| `True Speed` | `Kecepatan Sejati` |
+| `memory card (PS2)` | `kartu memori (PS2)` |
+| `stage clear` / `stage` | `tahap selesai` / `tahap` |
+| `data game`, `disk game` | `data permainan`, `cakram permainan` |
+| `install`, `terinstall`, `Install data game?` | `pemasangan`, `terpasang`, `Pasang data permainan?` |
+| `Health +5`, `Health +20` | `Darah +5`, `Darah +20` |
+| `Attack` (stat) | `Serangan` |
+| `23The` / `11The` (label 5 karakter) | `23Itu` / `11Itu` |
+| `Buat data game baru?`, `Muat data game?` | `Buat data baru?`, `Muat permainan?` |
+
+Yang **tetap** dalam bahasa aslinya hanya: nama merek dan judul produk
+(`Dynasty Warriors 6`, `MobileJOY`), nama stat khas seri (`Musou`), serta nama
+tokoh dan tempat (mis. `Xu You`, `Fu Shiren`, `Ju Shou`, `Bai Di`).

@@ -224,7 +224,7 @@ SLUS,0,221,0x2BC9B1,16,PHSelect Mode  ,PHPilih Mode,YES,Menu SLUS batch2 kode-pr
 SLUS,0,222,0x2BC9C1,11,PISelect  ,PIPilih,YES,Menu SLUS batch2 kode-prefix
 SLUS,0,223,0x2BC9CC,13,PAShow All  ,PATampil,YES,Menu SLUS batch2 kode-prefix
 SLUS,0,224,0x2BC9D9,7,PRBack,PRBack,YES,Menu SLUS batch2 kode-prefix
-SLUS,0,225,0x2BC9E1,17,PHChange Stage  ,PHGanti Stage,YES,Menu SLUS batch2 kode-prefix
+SLUS,0,225,0x2BC9E1,17,PHChange Stage  ,PHGanti Tahap,YES,Menu SLUS batch2 kode-prefix
 SLUS,0,226,0x2BC9F2,7,PQDone,PQDone,YES,Menu SLUS batch2 kode-prefix
 SLUS,0,227,0x2BCA01,11,PPRotate  ,PPPutar,YES,Menu SLUS batch2 kode-prefix
 SLUS,0,228,0x2BCA0C,11,PISelect  ,PIPilih,YES,Menu SLUS batch2 kode-prefix

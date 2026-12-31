@@ -1,29 +1,29 @@
 Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
-SLUS,0,0,0x2ACAF0,54,Checking the memory card (PS2) in MEMORY CARD slot 1.,Periksa memory card (PS2) di slot 1.,YES,
+SLUS,0,0,0x2ACAF0,54,Checking the memory card (PS2) in MEMORY CARD slot 1.,Periksa kartu memori (PS2) di slot 1.,YES,koreksi-manual
 SLUS,0,0,0x2B19F0,28,The Yellow Turban Rebellion,Pemberontakan Turban Kuning,YES,
 SLUS,0,0,0x2BBDC1,7,PRBack,PRBack,YES,
-SLUS,0,1,0x2ACB30,62,The memory card (PS2) in MEMORY CARD slot 1 has been removed.,Memory card (PS2) slot 1 telah dilepas.,YES,
+SLUS,0,1,0x2ACB30,62,The memory card (PS2) in MEMORY CARD slot 1 has been removed.,Kartu memori (PS2) slot 1 telah dilepas.,YES,koreksi-manual
 SLUS,0,1,0x2B1A10,22,Battle of Hu Lao Gate,Perang Hu Lao Gate,YES,
 SLUS,0,1,0x2BBDC9,7,PQNext,PQNext,YES,
-SLUS,0,2,0x2ACB70,53,There is no memory card (PS2) in MEMORY CARD slot 1.,Tidak ada memory card (PS2) di slot 1.,YES,
+SLUS,0,2,0x2ACB70,53,There is no memory card (PS2) in MEMORY CARD slot 1.,Tidak ada kartu memori (PS2) di slot 1.,YES,koreksi-manual
 SLUS,0,2,0x2B1A30,17,Battle of Xia Pi,Perang Xia Pi,YES,
 SLUS,0,2,0x2BBDD1,7,PQDone,PQDone,YES,
-SLUS,0,3,0x2ACBB0,81,There is insufficient free space on the memory card (PS2) in MEMORY CARD slot 1.,Ruang kosong memory card (PS2) slot 1 tidak cukup.,YES,
+SLUS,0,3,0x2ACBB0,81,There is insufficient free space on the memory card (PS2) in MEMORY CARD slot 1.,Ruang kosong kartu memori (PS2) slot 1 tidak cukup.,YES,koreksi-manual
 SLUS,0,3,0x2B1A48,15,Conquest of Wu,Penaklukan Wu,YES,
 SLUS,0,3,0x2BBDE1,11,PISelect  ,PIPilih,YES,
-SLUS,0,4,0x2ACC10,81,There is insufficient free space on the memory card (PS2) in MEMORY CARD slot 1.,Ruang kosong memory card (PS2) slot 1 tidak cukup.,YES,
+SLUS,0,4,0x2ACC10,81,There is insufficient free space on the memory card (PS2) in MEMORY CARD slot 1.,Ruang kosong kartu memori (PS2) slot 1 tidak cukup.,YES,koreksi-manual
 SLUS,0,4,0x2B1A60,26,Campaign against Yuan Shu,Kampanye lawan Yuan Shu,YES,
 SLUS,0,4,0x2BBDEC,8,PQEnter,PQEnter,YES,
 SLUS,0,5,0x2ACC61,60,At least 287KB is required to save Dynasty Warriors 6 data.,Minimal 287KB untuk simpan data Dynasty Warriors 6.,YES,
 SLUS,0,5,0x2B1A80,18,Battle of Guan Du,Perang Guan Du,YES,
 SLUS,0,5,0x2BBE01,11,PISelect  ,PIPilih,YES,
-SLUS,0,6,0x2ACCA0,60,The memory card (PS2) in MEMORY CARD slot 1 is unformatted.,Memory card (PS2) slot 1 belum diformat.,YES,
+SLUS,0,6,0x2ACCA0,60,The memory card (PS2) in MEMORY CARD slot 1 is unformatted.,Kartu memori (PS2) slot 1 belum diformat.,YES,koreksi-manual
 SLUS,0,6,0x2B1AA0,21,Invasion of Xu Chang,Invasi Xu Chang,YES,
 SLUS,0,6,0x2BBE0C,10,PQEnter  ,PQEnter,YES,
-SLUS,0,7,0x2ACCE0,68,There is saved data on the memory card (PS2) in MEMORY CARD slot 1.,Ada data tersimpan di memory card (PS2) slot 1.,YES,
+SLUS,0,7,0x2ACCE0,68,There is saved data on the memory card (PS2) in MEMORY CARD slot 1.,Ada data tersimpan di kartu memori (PS2) slot 1.,YES,koreksi-manual
 SLUS,0,7,0x2B1AC0,20,Battle of Chang Ban,Perang Chang Ban,YES,
 SLUS,0,7,0x2BBE16,7,PRBack,PRBack,YES,
-SLUS,0,8,0x2ACD30,71,There is no saved data on the memory card (PS2) in MEMORY CARD slot 1.,Tidak ada data tersimpan di memory card slot 1.,YES,
+SLUS,0,8,0x2ACD30,71,There is no saved data on the memory card (PS2) in MEMORY CARD slot 1.,Tidak ada data tersimpan di kartu memori slot 1.,YES,koreksi-manual
 SLUS,0,8,0x2B1AE0,17,Battle of Chi Bi,Perang Chi Bi,YES,
 SLUS,0,8,0x2BBE21,11,PGSelect  ,PGPilih,YES,
 SLUS,0,9,0x2ACD80,18,Format cancelled.,Format batal.,YES,
@@ -35,16 +35,16 @@ SLUS,0,10,0x2BBE36,7,PRDone,PRDone,YES,
 SLUS,0,11,0x2ACDB0,16,Load cancelled.,Muat batal.,YES,
 SLUS,0,11,0x2B1B40,17,Battle of He Fei,Perang He Fei,YES,
 SLUS,0,11,0x2BBE41,11,PISelect  ,PIPilih,YES,
-SLUS,0,12,0x2ACDC0,56,Formatting the memory card (PS2) in MEMORY CARD slot 1.,Memformat memory card (PS2) slot 1.,YES,
+SLUS,0,12,0x2ACDC0,56,Formatting the memory card (PS2) in MEMORY CARD slot 1.,Memformat kartu memori (PS2) slot 1.,YES,koreksi-manual
 SLUS,0,12,0x2B1B60,23,Battle of Mt. Ding Jun,Perang Mt. Ding Jun,YES,
 SLUS,0,12,0x2BBE4C,7,PRBack,PRBack,YES,
-SLUS,0,13,0x2ACE00,33,Saving to the memory card (PS2).,Menyimpan ke memory card (PS2).,YES,
+SLUS,0,13,0x2ACE00,33,Saving to the memory card (PS2).,Menyimpan ke kartu memori (PS2).,YES,koreksi-manual
 SLUS,0,13,0x2B1B80,21,Battle of Fan Castle,Perang Kastil Fan,YES,
 SLUS,0,13,0x2BBE61,11,PHSelect  ,PHPilih,YES,
-SLUS,0,14,0x2ACE30,36,Loading from the memory card (PS2).,Memuat dari memory card (PS2).,YES,
+SLUS,0,14,0x2ACE30,36,Loading from the memory card (PS2).,Memuat dari kartu memori (PS2).,YES,koreksi-manual
 SLUS,0,14,0x2B1BA0,18,Battle of Yi Ling,Perang Yi Ling,YES,
 SLUS,0,14,0x2BBE6C,10,PQEnter  ,PQEnter,YES,
-SLUS,0,15,0x2ACE60,62,Unable to format the memory card (PS2) in MEMORY CARD slot 1.,Tak bisa format memory card (PS2) slot 1.,YES,
+SLUS,0,15,0x2ACE60,62,Unable to format the memory card (PS2) in MEMORY CARD slot 1.,Tak bisa format kartu memori (PS2) slot 1.,YES,koreksi-manual
 SLUS,0,15,0x2B1BC0,20,Battle of Han Zhong,Perang Han Zhong,YES,
 SLUS,0,15,0x2BBE76,7,PRBack,PRBack,YES,
 SLUS,0,16,0x2ACEA0,16,Unable to save.,Gagal simpan.,YES,
@@ -53,19 +53,19 @@ SLUS,0,16,0x2BBE81,9,PQNext  ,PQNext,YES,
 SLUS,0,17,0x2ACEB0,16,Unable to load.,Gagal muat.,YES,
 SLUS,0,17,0x2B1C00,24,Battle of He Fei Castle,Perang Kastil He Fei,YES,
 SLUS,0,17,0x2BBE8A,7,PRDone,PRDone,YES,
-SLUS,0,18,0x2ACEC0,59,Data saved to the memory card (PS2) in MEMORY CARD slot 1.,Data tersimpan ke memory card (PS2) slot 1.,YES,
+SLUS,0,18,0x2ACEC0,59,Data saved to the memory card (PS2) in MEMORY CARD slot 1.,Data tersimpan ke kartu memori (PS2) slot 1.,YES,koreksi-manual
 SLUS,0,18,0x2B1C20,26,Battle of Wu Zhang Plains,Perang Dataran Wu Zhang,YES,
 SLUS,0,18,0x2BBEA1,10,PQEnter  ,PQEnter,YES,
-SLUS,0,19,0x2ACF00,62,Data loaded from the memory card (PS2) in MEMORY CARD slot 1.,Data dimuat dari memory card (PS2) slot 1.,YES,
+SLUS,0,19,0x2ACF00,62,Data loaded from the memory card (PS2) in MEMORY CARD slot 1.,Data dimuat dari kartu memori (PS2) slot 1.,YES,koreksi-manual
 SLUS,0,19,0x2B1C80,21,Battle of Jiang Dong,Perang Jiang Dong,YES,
 SLUS,0,19,0x2BBEAB,7,PRBack,PRBack,YES,
-SLUS,0,20,0x2ACF40,74,The saved data on the memory card (PS2) in MEMORY CARD slot 1 is damaged.,Data tersimpan memory card (PS2) slot 1 rusak.,YES,
+SLUS,0,20,0x2ACF40,74,The saved data on the memory card (PS2) in MEMORY CARD slot 1 is damaged.,Data tersimpan kartu memori (PS2) slot 1 rusak.,YES,koreksi-manual
 SLUS,0,20,0x2B1CA0,19,Struggle at He Bei,Pertarungan He Bei,YES,
 SLUS,0,20,0x2BBEC1,10,PIForce  ,PIForce,YES,
 SLUS,0,21,0x2ACF8A,16,Unable to load.,Gagal muat.,YES,
 SLUS,0,21,0x2B1CC0,20,Battle of Tong Gate,Perang Tong Gate,YES,
 SLUS,0,21,0x2BBECB,12,PHOfficer  ,PHPerwira,YES,
-SLUS,0,22,0x2ACFA0,74,The saved data on the memory card (PS2) in MEMORY CARD slot 1 is damaged.,Data tersimpan memory card (PS2) slot 1 rusak.,YES,
+SLUS,0,22,0x2ACFA0,74,The saved data on the memory card (PS2) in MEMORY CARD slot 1 is damaged.,Data tersimpan kartu memori (PS2) slot 1 rusak.,YES,koreksi-manual
 SLUS,0,22,0x2B1CE0,20,Battle of Ru Xu Kou,Perang Ru Xu Kou,YES,
 SLUS,0,22,0x2BBED7,10,PQEnter  ,PQEnter,YES,
 SLUS,0,23,0x2ACFEA,16,Unable to save.,Gagal simpan.,YES,
@@ -74,25 +74,25 @@ SLUS,0,23,0x2BBEE1,7,PRBack,PRBack,YES,
 SLUS,0,24,0x2AD001,23,Do you wish to format?,Mau format?,YES,
 SLUS,0,24,0x2B3AB8,13,Attack: Weak,Serang Lemah,YES,
 SLUS,0,24,0x2BBEF1,10,PIForce  ,PIForce,YES,
-SLUS,0,25,0x2AD021,22,Create new game data?,Buat data game baru?,YES,
+SLUS,0,25,0x2AD021,22,Create new game data?,Buat data baru?,YES,koreksi-manual
 SLUS,0,25,0x2B3AC8,15,Attack: Normal,Serang Normal,YES,
 SLUS,0,25,0x2BBEFB,12,PHOfficer  ,PHPerwira,YES,
-SLUS,0,26,0x2AD041,30,Overwrite previous game data?,Timpa data game lama?,YES,
+SLUS,0,26,0x2AD041,30,Overwrite previous game data?,Timpa data permainan lama?,YES,koreksi-manual
 SLUS,0,26,0x2B3AE0,17,Attack: Strong 1,Serang Kuat 1,YES,
 SLUS,0,26,0x2BBF07,15,PFShow Model  ,PFLihat,YES,
-SLUS,0,27,0x2AD061,16,Load game data?,Muat data game?,YES,
+SLUS,0,27,0x2AD061,16,Load game data?,Muat permainan?,YES,koreksi-manual
 SLUS,0,27,0x2B3B00,17,Attack: Strong 2,Serang Kuat 2,YES,
 SLUS,0,27,0x2BBF16,11,PAOutfit  ,PAPakaia,YES,
 SLUS,0,28,0x2AD081,44,You are currently unable to save. Continue?,Tak bisa simpan kini. Lanjut?,YES,
 SLUS,0,28,0x2B3B50,13,Musou Attack,Serang Musou,YES,
 SLUS,0,28,0x2BBF21,11,PQSelect  ,PQPilih,YES,
-SLUS,0,29,0x2AD0B1,67,"Do not remove the memory card (PS2), reset, or turn off the power.","Jangan lepas memory card (PS2), reset, atau matikan daya.",YES,
+SLUS,0,29,0x2AD0B1,67,"Do not remove the memory card (PS2), reset, or turn off the power.","Jangan lepas kartu memori (PS2), reset, atau matikan daya.",YES,koreksi-manual
 SLUS,0,29,0x2B3B98,11,Duel Start,Duel Mulai,YES,
 SLUS,0,29,0x2BBF2C,7,PRBack,PRBack,YES,
-SLUS,0,30,0x2AD101,57,Please insert a memory card (PS2) in MEMORY CARD slot 1.,Masukkan memory card (PS2) di slot 1.,YES,
+SLUS,0,30,0x2AD101,57,Please insert a memory card (PS2) in MEMORY CARD slot 1.,Masukkan kartu memori (PS2) di slot 1.,YES,koreksi-manual
 SLUS,0,30,0x2B3BA8,13,Duel Victory,Menang Duel,YES,
 SLUS,0,30,0x2BBF41,10,PIForce  ,PIForce,YES,
-SLUS,0,31,0x2AD140,97,"Do you wish to end the check of the memory card (PS2) in MEMORY CARD slot 1, and begin the game?",Akhiri pemeriksaan memory card (PS2) slot 1 dan mulai game?,YES,
+SLUS,0,31,0x2AD140,97,"Do you wish to end the check of the memory card (PS2) in MEMORY CARD slot 1, and begin the game?",Akhiri pemeriksaan kartu memori (PS2) slot 1 dan mulai main?,YES,koreksi-manual
 SLUS,0,31,0x2B3BB8,9,Deadlock,Buntu,YES,
 SLUS,0,31,0x2BBF4B,12,PHOfficer  ,PHPerwira,YES,
 SLUS,0,32,0x2AD370,15,2P PRESS START,2P TEKAN START,YES,
@@ -177,19 +177,19 @@ SLUS,0,58,0x2B1EB0,7,Ending,Akhir,YES,
 SLUS,0,58,0x2B3DD0,26,Assisting - (subordinate),Membantu - (bawahan),YES,
 SLUS,0,58,0x2BC0B7,10,PQEnter  ,PQEnter,YES,
 SLUS,0,59,0x2B3DF0,23,Aiding - (subordinate),Membantu - (bawahan),YES,
-SLUS,0,59,0x2B7980,92,All Interim Save data will be lost when the saved stage is cleared. Continue to Musou Mode?,Semua data Interim Save hilang setelah stage clear. Lanjut Musou Mode?,YES,
+SLUS,0,59,0x2B7980,92,All Interim Save data will be lost when the saved stage is cleared. Continue to Musou Mode?,Semua data Simpan Sementara hilang setelah tahap selesai. Lanjut Mode Musou?,YES,koreksi-manual
 SLUS,0,59,0x2BC0C1,7,PRBack,PRBack,YES,
 SLUS,0,60,0x2B3E10,28,Cooperation - (subordinate),Kerja Sama - (bawahan),YES,
-SLUS,0,60,0x2B79E0,91,All Interim Save data will be lost when the saved stage is cleared. Continue to Free Mode?,Semua data Interim Save hilang setelah stage clear. Lanjut Free Mode?,YES,
+SLUS,0,60,0x2B79E0,91,All Interim Save data will be lost when the saved stage is cleared. Continue to Free Mode?,Semua data Simpan Sementara hilang setelah tahap selesai. Lanjut Mode Bebas?,YES,koreksi-manual
 SLUS,0,60,0x2BC0D1,11,PGSelect  ,PGPilih,YES,
 SLUS,0,61,0x2B3E30,23,Praise - (subordinate),Pujian - (bawahan),YES,
 SLUS,0,61,0x2B7A40,33,Player 2 has entered the battle.,Pemain 2 masuk perang.,YES,
 SLUS,0,61,0x2BC0DC,9,POZoom  ,POZoom,YES,
-SLUS,0,62,0x2B6350,27,Max Health increased by 5.,Health +5,YES,
+SLUS,0,62,0x2B6350,27,Max Health increased by 5.,Darah +5,YES,koreksi-manual
 SLUS,0,62,0x2B7A70,91,"Player 2 will leave, and the battle will switch to 1 player mode. Do you wish to continue?","Pemain 2 keluar, perang jadi 1 pemain. Lanjut?",YES,
 SLUS,0,62,0x2BC0E5,7,PRBack,PRBack,YES,
 SLUS,0,63,0x2B6370,26,Max Musou increased by 5.,Musou +5,YES,
-SLUS,0,63,0x2B7AD0,26,Interim Saves remaining: ,Interim Save tersisa:,YES,
+SLUS,0,63,0x2B7AD0,26,Interim Saves remaining: ,Simpanan tersisa:,YES,koreksi-manual
 SLUS,0,63,0x2BC0F1,16,PMExplanation  ,PMPenjelasan,YES,
 SLUS,0,64,0x2B6390,23,Attack increased by 5.,Serangan +5,YES,koreksi-manual
 SLUS,0,64,0x2B7B00,65,The battle will be saved at this point. Do you wish to continue?,Perang disimpan di sini. Lanjut?,YES,
@@ -198,9 +198,9 @@ SLUS,0,65,0x2B63B0,24,Defense increased by 5.,Defense +5,YES,
 SLUS,0,65,0x2B7B50,47,Leave the battle and return to the Title Menu?,Tinggalkan perang ke Menu Judul?,YES,
 SLUS,0,65,0x2BC111,23,PHSelect Force/Bases  ,PHPilih,YES,
 SLUS,0,66,0x2B63D0,54,"Max Health, Musou, Attack and Defense increased by 5.",Darah/Musou/Serang/Bela +5,YES,koreksi-manual
-SLUS,0,66,0x2B7B80,97,All data will be lost if there is no Interim Save. Quit the battle and return to the Title Menu?,Tanpa Interim Save semua data hilang. Keluar ke Menu Judul?,YES,
+SLUS,0,66,0x2B7B80,97,All data will be lost if there is no Interim Save. Quit the battle and return to the Title Menu?,Tanpa Simpan Sementara semua data hilang. Keluar ke Menu Judul?,YES,koreksi-manual
 SLUS,0,66,0x2BC128,11,PISelect  ,PIPilih,YES,
-SLUS,0,67,0x2B6410,28,Max Health increased by 20.,Health +20,YES,
+SLUS,0,67,0x2B6410,28,Max Health increased by 20.,Darah +20,YES,koreksi-manual
 SLUS,0,67,0x2B7BE8,6,Bases,Marka,YES,
 SLUS,0,67,0x2BC133,7,PRBack,PRBack,YES,
 SLUS,0,68,0x2B6430,27,Max Musou increased by 20.,Musou +20,YES,
@@ -219,19 +219,19 @@ SLUS,0,72,0x2B64D0,24,Musou increases faster.,Musou naik lebih cepat.,YES,
 SLUS,0,72,0x2B7CA5,21,R is now available. ,R kini tersedia.,YES,
 SLUS,0,72,0x2BC183,11,PRContinue,PRLanjut,YES,
 SLUS,0,73,0x2B64F0,59,Defense doubled when near death and knocked down (30 sec).,Defense 2x saat sekarat & roboh (30 dtk).,YES,
-SLUS,0,73,0x2B7CBF,72,"R is now available to play in Musou Mode, Free Mode and Challenge Mode.","R kini tersedia di Musou Mode, Free Mode, dan Challenge Mode.",YES,
+SLUS,0,73,0x2B7CBF,72,"R is now available to play in Musou Mode, Free Mode and Challenge Mode.","R kini tersedia di Mode Musou, Mode Bebas, dan Mode Tantangan.",YES,koreksi-manual
 SLUS,0,73,0x2BC191,11,PGSelect  ,PGPilih,YES,
 SLUS,0,74,0x2B6530,34,Nullifies fire elemental attacks.,Kebal serangan api.,YES,
-SLUS,0,74,0x2B7D17,60,R is now available to play in Free Mode and Challenge Mode.,R kini tersedia di Free Mode dan Challenge Mode.,YES,
+SLUS,0,74,0x2B7D17,60,R is now available to play in Free Mode and Challenge Mode.,R kini tersedia di Mode Bebas dan Mode Tantangan.,YES,koreksi-manual
 SLUS,0,74,0x2BC19C,9,POZoom  ,POZoom,YES,
 SLUS,0,75,0x2B6560,33,Nullifies ice elemental attacks.,Kebal serangan es.,YES,
 SLUS,0,75,0x2B7D66,54,R has been unlocked in the Voice Gallery in the Camp.,R terbuka di Galeri Suara dalam Kemah.,YES,
 SLUS,0,75,0x2BC1A5,17,PMOfficer Data  ,PMData Perwira,YES,
 SLUS,0,76,0x2B6590,29,Nullifies lightning attacks.,Kebal serangan petir.,YES,
-SLUS,0,76,0x2B7DA4,83,R Master is now available in the Difficulty Settings for Musou Mode and Free Mode.,R Tuan kini tersedia di Pengaturan Kesulitan Musou Mode dan Free Mode.,YES,
+SLUS,0,76,0x2B7DA4,83,R Master is now available in the Difficulty Settings for Musou Mode and Free Mode.,R Tuan kini tersedia di Pengaturan Kesulitan Mode Musou dan Mode Bebas.,YES,koreksi-manual
 SLUS,0,76,0x2BC1B6,8,PQLearn,PQLearn,YES,
 SLUS,0,77,0x2B65B0,36,Arrow damage taken reduced by half.,Kerusakan panah separuh.,YES,koreksi-manual
-SLUS,0,77,0x2B7E04,82,R Chaos is now available in the Difficulty Settings for Musou Mode and Free Mode.,R Chaos kini tersedia di Pengaturan Kesulitan Musou Mode dan Free Mode.,YES,
+SLUS,0,77,0x2B7E04,82,R Chaos is now available in the Difficulty Settings for Musou Mode and Free Mode.,R Kekacauan kini tersedia di Pengaturan Kesulitan Mode Musou dan Mode Bebas.,YES,koreksi-manual
 SLUS,0,77,0x2BC1C1,11,PGSelect  ,PGPilih,YES,
 SLUS,0,78,0x2B65E0,26,Swimming speed increased.,Kecepatan renang naik.,YES,
 SLUS,0,78,0x2B7E60,49,The file will be saved. Do you wish to continue?,File disimpan. Lanjut?,YES,
@@ -266,7 +266,7 @@ SLUS,0,87,0x2BC241,16,PMExplanation  ,PMPenjelasan,YES,
 SLUS,0,88,0x2B6830,57,Improves your chance to acquire good weapons and horses.,Peluang senjata & kuda bagus naik.,YES,
 SLUS,0,88,0x2B8148,15,Downloading...,Mengunduh...,YES,
 SLUS,0,88,0x2BC251,7,PQNext,PQNext,YES,
-SLUS,0,89,0x2B6870,46,Allows you to begin each stage with one Tome.,Mulai stage bawa 1 Tome.,YES,
+SLUS,0,89,0x2B6870,46,Allows you to begin each stage with one Tome.,Mulai tahap bawa 1 Tome.,YES,koreksi-manual
 SLUS,0,89,0x2B8160,30,You may only carry 8 weapons.,Maksimal bawa 8 senjata.,YES,
 SLUS,0,89,0x2BC261,16,PMExplanation  ,PMPenjelasan,YES,
 SLUS,0,90,0x2B68A0,37,Receive one Tome for every 300 K.O.s,Dapat 1 Tome tiap 300 K.O.,YES,
@@ -279,35 +279,35 @@ SLUS,0,92,0x2B6920,73,Allows you to carry up to 3 Tomes and they will appear qui
 SLUS,0,92,0x2B81CB,34,Please choose a horse to release.,Pilih kuda untuk dilepas.,YES,
 SLUS,0,92,0x2BC28C,16,PMExplanation  ,PMPenjelasan,YES,
 SLUS,0,93,0x2B6970,22,Unlocks Renbu Rank 3.,Buka Renbu Rank 3.,YES,
-SLUS,0,93,0x2B81F0,29,Begin installing game data? ,Install data game?,YES,
+SLUS,0,93,0x2B81F0,29,Begin installing game data? ,Pasang data permainan?,YES,koreksi-manual
 SLUS,0,93,0x2BC29C,10,PQDiscard,PQBuang,YES,
 SLUS,0,94,0x2B6990,32,Unlocks the highest Renbu rank.,Buka Rank Renbu tertinggi.,YES,
-SLUS,0,94,0x2B820D,103, (During installation the HDD light will flash. Please do not turn the power off during installation.),(Saat install lampu HDD berkedip. Jangan matikan daya.),YES,
+SLUS,0,94,0x2B820D,103, (During installation the HDD light will flash. Please do not turn the power off during installation.),(Saat pemasangan lampu HDD berkedip. Jangan matikan daya.),YES,koreksi-manual
 SLUS,0,94,0x2BC2B1,11,PISelect  ,PIPilih,YES,
-SLUS,0,95,0x2B69B0,79,Inflicts heavy damage on weak enemies by touching them while using True Speed.,Sentuh musuh lemah dengan True Speed = kerusakan besar.,YES,koreksi-manual
-SLUS,0,95,0x2B8280,30,Game data is being installed.,Menginstall data game.,YES,
+SLUS,0,95,0x2B69B0,79,Inflicts heavy damage on weak enemies by touching them while using True Speed.,Sentuh musuh lemah dengan Kecepatan Sejati = kerusakan besar.,YES,koreksi-manual
+SLUS,0,95,0x2B8280,30,Game data is being installed.,Menginstall data permainan.,YES,koreksi-manual
 SLUS,0,95,0x2BC2BC,16,PMExplanation  ,PMPenjelasan,YES,
-SLUS,0,96,0x2B6A00,62,Defeats weak enemies by touching them while using True Speed.,Kalahkan musuh lemah dengan sentuhan True Speed.,YES,
+SLUS,0,96,0x2B6A00,62,Defeats weak enemies by touching them while using True Speed.,Kalahkan musuh lemah dengan sentuhan Kecepatan Sejati.,YES,koreksi-manual
 SLUS,0,96,0x2B82A0,39,Do you wish to abort the installation?,Batalkan install?,YES,
 SLUS,0,96,0x2BC2CC,9,PAUndo  ,PABata,YES,
-SLUS,0,97,0x2B6A40,109,Using True Speed gives your allies the ability to dash and the resulting K.O.s are added to your K.O. count.,"True Speed beri sekutu dash, K.O. Masuk hitunganmu.",YES,
+SLUS,0,97,0x2B6A40,109,Using True Speed gives your allies the ability to dash and the resulting K.O.s are added to your K.O. count.,"Kecepatan Sejati beri sekutu dash, K.O. Masuk hitunganmu.",YES,koreksi-manual
 SLUS,0,97,0x2B82D0,22,Installation stopped.,Install berhenti.,YES,
 SLUS,0,97,0x2BC2D5,10,PQDiscard,PQBuang,YES,
-SLUS,0,98,0x2B6AB0,83,"Your body will split while using True Speed, allowing you to inflict heavy damage.","Tubuh membelah saat True Speed, kerusakan besar.",YES,koreksi-manual
+SLUS,0,98,0x2B6AB0,83,"Your body will split while using True Speed, allowing you to inflict heavy damage.","Tubuh membelah saat Kecepatan Sejati, kerusakan besar.",YES,koreksi-manual
 SLUS,0,98,0x2B82F0,22,Installation aborted.,Install dibatalkan.,YES,
 SLUS,0,98,0x2BC2E1,11,PISelect  ,PIPilih,YES,
-SLUS,0,99,0x2B6B10,108,"Your body will split into multiple bodies while using True Speed, resulting in massive damage to the enemy.","Tubuh membelah banyak saat True Speed, kerusakan masif.",YES,koreksi-manual
-SLUS,0,99,0x2B8310,92,The game data has been successfully installed. Playing the game will require the game disk.,Data game berhasil terinstall. Main butuh disk game.,YES,
+SLUS,0,99,0x2B6B10,108,"Your body will split into multiple bodies while using True Speed, resulting in massive damage to the enemy.","Tubuh membelah banyak saat Kecepatan Sejati, kerusakan masif.",YES,koreksi-manual
+SLUS,0,99,0x2B8310,92,The game data has been successfully installed. Playing the game will require the game disk.,Data game berhasil terinstall. Main butuh cakram permainan.,YES,koreksi-manual
 SLUS,0,99,0x2BC2EC,16,PMExplanation  ,PMPenjelasan,YES,
 SLUS,0,100,0x2B6B80,82,Increases damage from Swift Attack and makes it harder to interrupt your attacks.,"Kerusakan Serangan Cepat naik, serangan sulit diputus.",YES,koreksi-manual
-SLUS,0,100,0x2B8370,32,This game is already installed.,Game sudah terinstall.,YES,
+SLUS,0,100,0x2B8370,32,This game is already installed.,Game sudah terpemasangan.,YES,koreksi-manual
 SLUS,0,100,0x2BC2FC,10,PQRelease,PQLepas,YES,
 SLUS,0,101,0x2B6BE0,90,Greatly increases damage from Swift Attack and makes it harder to interrupt your attacks.,"Kerusakan Serangan Cepat naik besar, sulit diputus.",YES,koreksi-manual
-SLUS,0,101,0x2B8390,101,"When saving promotional gifts, Interim Save data will be lost. Do you wish to continue to MobileJOY?",Simpan hadiah promosi akan hilangkan Interim Save. Lanjut ke MobileJOY?,YES,
+SLUS,0,101,0x2B8390,101,"When saving promotional gifts, Interim Save data will be lost. Do you wish to continue to MobileJOY?",Simpan hadiah promosi akan hilangkan Simpan Sementara. Lanjut ke MobileJOY?,YES,koreksi-manual
 SLUS,0,101,0x2BC311,11,PISelect  ,PIPilih,YES,
 SLUS,0,102,0x2B8400,173,Please input your MobileJOY key at the DYNASTY WARRIORS 6 mobile site. You will receive a MobileJOY password. You can receive a promotional gift by inputting your password.,Masukkan kunci MobileJOY di situs mobile DYNASTY WARRIORS 6. Kamu dapat sandi MobileJOY. Hadiah promosi dengan sandi itu.,YES,
 SLUS,0,102,0x2BC31C,16,PMExplanation  ,PMPenjelasan,YES,
-SLUS,0,103,0x2B84B6,64,R is already available to play in Free Mode and Challenge Mode.,R sudah tersedia di Free Mode dan Challenge Mode.,YES,
+SLUS,0,103,0x2B84B6,64,R is already available to play in Free Mode and Challenge Mode.,R sudah tersedia di Mode Bebas dan Mode Tantangan.,YES,koreksi-manual
 SLUS,0,103,0x2BC32C,9,PAUndo  ,PABata,YES,
 SLUS,0,104,0x2B8500,32,You have acquired a weapon for ,Kamu dapat senjata untuk,YES,
 SLUS,0,104,0x2BC335,10,PQRelease,PQLepas,YES,
@@ -436,7 +436,7 @@ SLUS,0,221,0x2BC9B1,16,PHSelect Mode  ,PHPilih Mode,YES,
 SLUS,0,222,0x2BC9C1,11,PISelect  ,PIPilih,YES,
 SLUS,0,223,0x2BC9CC,13,PAShow All  ,PATampil,YES,
 SLUS,0,224,0x2BC9D9,7,PRBack,PRBack,YES,
-SLUS,0,225,0x2BC9E1,17,PHChange Stage  ,PHGanti Stage,YES,
+SLUS,0,225,0x2BC9E1,17,PHChange Stage  ,PHGanti Tahap,YES,koreksi-manual
 SLUS,0,226,0x2BC9F2,7,PQDone,PQDone,YES,
 SLUS,0,227,0x2BCA01,11,PPRotate  ,PPPutar,YES,
 SLUS,0,228,0x2BCA0C,11,PISelect  ,PIPilih,YES,

@@ -61,12 +61,12 @@ SLUS,0,58,0x2B3DD0,26,Assisting - (subordinate),Membantu - (bawahan),YES,Menu SL
 SLUS,0,59,0x2B3DF0,23,Aiding - (subordinate),Membantu - (bawahan),YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,60,0x2B3E10,28,Cooperation - (subordinate),Kerja Sama - (bawahan),YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,61,0x2B3E30,23,Praise - (subordinate),Pujian - (bawahan),YES,Menu SLUS batch3 stage/kontrol/efek
-SLUS,0,62,0x2B6350,27,Max Health increased by 5.,Health +5,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,62,0x2B6350,27,Max Health increased by 5.,Darah +5,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,63,0x2B6370,26,Max Musou increased by 5.,Musou +5,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,64,0x2B6390,23,Attack increased by 5.,Serangan +5,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,65,0x2B63B0,24,Defense increased by 5.,Defense +5,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,66,0x2B63D0,54,"Max Health, Musou, Attack and Defense increased by 5.",Darah/Musou/Serang/Bela +5,YES,Menu SLUS batch3 stage/kontrol/efek
-SLUS,0,67,0x2B6410,28,Max Health increased by 20.,Health +20,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,67,0x2B6410,28,Max Health increased by 20.,Darah +20,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,68,0x2B6430,27,Max Musou increased by 20.,Musou +20,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,69,0x2B6450,24,Attack increased by 20.,Serangan +20,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,70,0x2B6470,25,Defense increased by 20.,Defense +20,YES,Menu SLUS batch3 stage/kontrol/efek
@@ -88,16 +88,16 @@ SLUS,0,85,0x2B67A0,54,Allows you to temporarily befriend tigers and wolves.,Bisa
 SLUS,0,86,0x2B67E0,26,Movement speed increased.,Kecepatan gerak naik.,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,87,0x2B6800,48,Raises your horses' abilities to their fullest.,Kemampuan kuda jadi maksimal.,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,88,0x2B6830,57,Improves your chance to acquire good weapons and horses.,Peluang senjata & kuda bagus naik.,YES,Menu SLUS batch3 stage/kontrol/efek
-SLUS,0,89,0x2B6870,46,Allows you to begin each stage with one Tome.,Mulai stage bawa 1 Tome.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,89,0x2B6870,46,Allows you to begin each stage with one Tome.,Mulai tahap bawa 1 Tome.,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,90,0x2B68A0,37,Receive one Tome for every 300 K.O.s,Dapat 1 Tome tiap 300 K.O.,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,91,0x2B68D0,72,Allows you to carry up to 2 Tomes and they will appear more frequently.,"Bawa sampai 2 Tome, lebih sering muncul.",YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,92,0x2B6920,73,Allows you to carry up to 3 Tomes and they will appear quite frequently.,"Bawa sampai 3 Tome, sangat sering muncul.",YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,93,0x2B6970,22,Unlocks Renbu Rank 3.,Buka Renbu Rank 3.,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,94,0x2B6990,32,Unlocks the highest Renbu rank.,Buka Rank Renbu tertinggi.,YES,Menu SLUS batch3 stage/kontrol/efek
-SLUS,0,95,0x2B69B0,79,Inflicts heavy damage on weak enemies by touching them while using True Speed.,Sentuh musuh lemah dengan True Speed = kerusakan besar.,YES,Menu SLUS batch3 stage/kontrol/efek
-SLUS,0,96,0x2B6A00,62,Defeats weak enemies by touching them while using True Speed.,Kalahkan musuh lemah dengan sentuhan True Speed.,YES,Menu SLUS batch3 stage/kontrol/efek
-SLUS,0,97,0x2B6A40,109,Using True Speed gives your allies the ability to dash and the resulting K.O.s are added to your K.O. count.,"True Speed beri sekutu dash, K.O. Masuk hitunganmu.",YES,Menu SLUS batch3 stage/kontrol/efek
-SLUS,0,98,0x2B6AB0,83,"Your body will split while using True Speed, allowing you to inflict heavy damage.","Tubuh membelah saat True Speed, kerusakan besar.",YES,Menu SLUS batch3 stage/kontrol/efek
-SLUS,0,99,0x2B6B10,108,"Your body will split into multiple bodies while using True Speed, resulting in massive damage to the enemy.","Tubuh membelah banyak saat True Speed, kerusakan masif.",YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,95,0x2B69B0,79,Inflicts heavy damage on weak enemies by touching them while using True Speed.,Sentuh musuh lemah dengan Kecepatan Sejati = kerusakan besar.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,96,0x2B6A00,62,Defeats weak enemies by touching them while using True Speed.,Kalahkan musuh lemah dengan sentuhan Kecepatan Sejati.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,97,0x2B6A40,109,Using True Speed gives your allies the ability to dash and the resulting K.O.s are added to your K.O. count.,"Kecepatan Sejati beri sekutu dash, K.O. Masuk hitunganmu.",YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,98,0x2B6AB0,83,"Your body will split while using True Speed, allowing you to inflict heavy damage.","Tubuh membelah saat Kecepatan Sejati, kerusakan besar.",YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,99,0x2B6B10,108,"Your body will split into multiple bodies while using True Speed, resulting in massive damage to the enemy.","Tubuh membelah banyak saat Kecepatan Sejati, kerusakan masif.",YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,100,0x2B6B80,82,Increases damage from Swift Attack and makes it harder to interrupt your attacks.,"Kerusakan Serangan Cepat naik, serangan sulit diputus.",YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,101,0x2B6BE0,90,Greatly increases damage from Swift Attack and makes it harder to interrupt your attacks.,"Kerusakan Serangan Cepat naik besar, sulit diputus.",YES,Menu SLUS batch3 stage/kontrol/efek
