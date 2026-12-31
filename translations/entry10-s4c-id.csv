@@ -199,11 +199,11 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,2247,0x28CC4,24,Team... Finish...@02247,Tim... Selesai...@02247,YES,Entry10 s4 batch C idx2050-2369
 10,4,2248,0x28CDC,14,Strong!@02248,Kuat!@02248,YES,Entry10 s4 batch C idx2050-2369
 10,4,2249,0x28CEA,26,I go... You follow.@02249,Aku pergi... @02249,YES,Entry10 s4 batch C idx2050-2369
-10,4,2250,0x28D04,43,<ESC>C1Liu Bei<ESC>R... fights. I fight too.@02250,<ESC>C1Liu Bei<ESC>R...bertengkar. @02250,YES,Entry10 s4 batch C idx2050-2369
+10,4,2250,0x28D04,43,<ESC>C1Liu Bei<ESC>R... fights. I fight too.@02250,<ESC>C1Liu Bei<ESC>R... Lawan. Aku lawan.@02250,YES,Entry10 s4 batch C idx2050-2369
 10,4,2251,0x28D2F,31,<ESC>C1Liu Bei<ESC>R... save me.@02251,<ESC>C1Liu Bei<ESC>R Selamatkan @02251,YES,Entry10 s4 batch C idx2050-2369
 10,4,2252,0x28D4E,29,<ESC>C1Liu Bei<ESC>R... brave.@02252,<ESC>C1Liu Bei<ESC>R Berani.@02252,YES,Entry10 s4 batch C idx2050-2369
 10,4,2253,0x28D6B,51,<ESC>C1Liu Bei<ESC>R... danger... I stop... enemy...@02253,<ESC>C1Liu Bei<ESC>R... Bahaya... Aku cegah...@02253,YES,Entry10 s4 batch C idx2050-2369
-10,4,2254,0x28D9E,53,<ESC>C1Liu Bei<ESC>R... fight together... Me... happy.@02254,<ESC>C1Liu Bei<ESC>R...berjuang bersama... Aku... @02254,YES,Entry10 s4 batch C idx2050-2369
+10,4,2254,0x28D9E,53,<ESC>C1Liu Bei<ESC>R... fight together... Me... happy.@02254,<ESC>C1Liu Bei<ESC>R... Lawan bersama... Senang...@02254,YES,Entry10 s4 batch C idx2050-2369
 10,4,2255,0x28DD3,34,<ESC>C1Liu Bei<ESC>R... impressive.@02255,<ESC>C1Liu Bei<ESC>R Mengesankan.@02255,YES,Entry10 s4 batch C idx2050-2369
 10,4,2256,0x28DF5,28,<ESC>C1Liu Bei<ESC>R... come.@02256,<ESC>C1Liu Bei<ESC>R... @02256,YES,Entry10 s4 batch C idx2050-2369
 10,4,2257,0x28E26,53,Not bad! I'm going to keep up with you though!@02257,Tidak buruk! Aku akan tetap bersamamu!@02257,YES,Entry10 s4 batch C idx2050-2369
@@ -264,7 +264,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,2312,0x29D63,72,There is nothing to fear when you and I fight together. Let's go!@02312,tak ada perlu ditakutkan saat kau dan aku bertarung bersama. @02312,YES,Entry10 s4 batch C idx2050-2369
 10,4,2313,0x29DC7,108,And that is why you are my officer! Indeed I must do some great deeds if I am to surpass you in arms.@02313,Itulah alasan kau perwiraku! Aku harus berbuat besar bila ingin melampauimu.@02313,YES,Entry10 s4 batch C idx2050-2369
 10,4,2314,0x29E33,89,"I... I'm in no trouble at all. Whatever, are you going to annihilate them or not?!@02314",Aku... Aku tak dalam masalah sama. Apa kau bakal memusnahkan mereka atau tak?!@02314,YES,Entry10 s4 batch C idx2050-2369
-10,4,2315,0x29E8C,53,"Oh! Such valor! Now, go and fight even harder!@02315",Oh! @02315,YES,Entry10 s4 batch C idx2050-2369
+10,4,2315,0x29E8C,53,"Oh! Such valor! Now, go and fight even harder!@02315",Oh! Berani! Bertarunglah lebih gigih!@02315,YES,Entry10 s4 batch C idx2050-2369
 10,4,2316,0x29EC1,94,"You imbecile! What were you thinking leading them back here? Well, what's done is done.@02316","Dasar bodoh! Kenapa kau bawa mereka ke sini? Sudah terjadi, tak apa.@02316",YES,Entry10 s4 batch C idx2050-2369
 10,4,2317,0x29F1F,73,You fit into my fight quite well! I shan't praise you any further.@02317,Kau cocok dengan pertarunganku! Aku tidak akan memujimu lagi.@02317,YES,Entry10 s4 batch C idx2050-2369
 10,4,2318,0x29F68,22,Ohhh! Splendid!@02318,Ohhh! Splendid!@02318,YES,Entry10 s4 batch C idx2050-2369
