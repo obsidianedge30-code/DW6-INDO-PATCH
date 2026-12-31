@@ -714,7 +714,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,653,0xD350,83,82,65,muat-slot,ya,koreksi-manual,"We will go forth! Smother the enemy, until they lose the will to fight back.@00653",Kita maju! Himpit musuh sampai kehilangan semangat melawan.@00653
 10,3,654,0xD3A3,66,65,62,muat-slot,ya,terjemahan-ulang-model,"We shall act as your shields, and assist you in your quest.@00654","Kami bakal bertindak perisaimu, membantumu pencarianmu. @00654"
 10,3,655,0xD3E5,54,53,43,muat-slot,ya,terjemahan-ulang-model,This land will not be lost while I stand guard!@00655,Tanah tak bakal hilang sementara aku @00655
-10,3,656,0xD41B,83,82,33,muat-slot,ya,terjemahan-ulang-model,Retreat to the nearest base. We must regroup if we are to fight effectively.@00656,Mundur ke markas terdekat. @00656
+10,3,656,0xD41B,83,82,74,muat-slot,ya,koreksi-manual,Retreat to the nearest base. We must regroup if we are to fight effectively.@00656,Mundur ke markas terdekat. Kita harus berkumpul agar bisa bertempur.@00656
 10,3,657,0xD46E,74,73,55,muat-slot,ya,terjemahan-ulang-model,Your fate was sealed the moment you turned your back on your enemy.@00657,Takdirmu disegel saat kau berpaling dari musuhmu.@00657
 10,3,658,0xD4B8,79,78,77,muat-slot,ya,terjemahan-ulang-model,The element of surprise is needed to break the enemy's defenses. Attack!@00658,Elemen kejutan diperlukan untuk menghancurkan pertahanan musuh. Serang!@00658
 10,3,659,0xD507,56,55,52,muat-slot,ya,terjemahan-ulang-model,"Do not be foolish! Stay alive, and wait for help!@00659","Jangan bodoh! Tetap hidup, dan tunggu bantuan!@00659"
@@ -729,8 +729,8 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,668,0xD6B3,36,35,34,muat-slot,ya,terjemahan-ulang-model,How could this be the end...?@00668,Bagaimana menjadi akhir...? @00668
 10,3,669,0xD6D7,53,52,49,muat-slot,ya,terjemahan-ulang-model,Subtlety is wasted on these fools. Crush them.@00669,Ketundukan ini sia-sia di orang bodoh ini. @00669
 10,3,670,0xD70C,72,71,65,muat-slot,ya,terjemahan-ulang-model,Show the enemy that such weaklings will never break our defenses.@00670,Tunjukkan musuh anak-anak lemah tak bakal pernah hancurkan @00670
-10,3,671,0xD754,81,80,45,muat-slot,ya,terjemahan-ulang-model,It seems someone is getting overexcited. I will soon make them see reason.@00671,seseorang semakin terlalu bersemangat. @00671
-10,3,672,0xD7A5,69,68,21,muat-slot,ya,terjemahan-ulang-model,Send reinforcements. Only a fool would leave a base unguarded.@00672,Kirim bantuan. @00672
+10,3,671,0xD754,81,80,67,muat-slot,ya,koreksi-manual,It seems someone is getting overexcited. I will soon make them see reason.@00671,Sepertinya ada yang terlalu bersemangat. Akan kusadarkan dia.@00671
+10,3,672,0xD7A5,69,68,64,muat-slot,ya,koreksi-manual,Send reinforcements. Only a fool would leave a base unguarded.@00672,Kirim bala bantuan. Bodoh membiarkan markas tanpa penjaga.@00672
 10,3,673,0xD7EA,78,77,73,muat-slot,ya,terjemahan-ulang-model,"This is no time for indecision. All forces, strike the enemy main camp.@00673","Ini bukan waktu buat ragu-ragu. Pasukan, serang markas utama musuh.@00673"
 10,3,674,0xD838,44,43,35,muat-slot,ya,terjemahan-ulang-model,"Leave the thinking to me, and defend.@00674","Tinggalkan pemikiran padaku, @00674"
 10,3,675,0xD864,46,45,40,muat-slot,ya,terjemahan-ulang-model,"Ha... Devious, aren't they? Impressive.@00675","Ha... Devious, bukan? Mengesankan.@00675"
@@ -738,21 +738,21 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,677,0xD8C0,88,87,85,muat-slot,ya,terjemahan-ulang-model,Maintain your equilibrium. Only a fool would be rattled by such juvenile tactics.@00677,Jaga keseimbanganmu. Hanya orang bodoh yang bakal bingung dengan taktik remaja @00677
 10,3,678,0xD918,53,52,38,muat-slot,ya,terjemahan-ulang-model,"Hmm, their timing is remarkably inconvenient. @00678",Waktu mereka sangat tidak tepat.@00678
 10,3,679,0xD94D,75,74,71,muat-slot,ya,terjemahan-ulang-model,Curses! I have overstepped my mark. I must find a way out of this...@00679,Kutukan! Aku melampaui tkau saya. Aku harus mencari jalan keluar @00679
-10,3,680,0xD998,89,88,32,muat-slot,ya,terjemahan-ulang-model,"Gone a little too far, have we? I am only glad a fool like you is not in my ranks.@00680","Kita terlalu jauh, bukan? @00680"
+10,3,680,0xD998,89,88,78,muat-slot,ya,koreksi-manual,"Gone a little too far, have we? I am only glad a fool like you is not in my ranks.@00680","Sudah terlalu jauh, ya? Syukurlah orang bodoh sepertimu bukan pasukanku.@00680"
 10,3,681,0xD9F1,34,33,12,muat-slot,ya,terjemahan-ulang-model,Stop. We will wait for aid.@00681,stop. @00681
-10,3,682,0xDA13,55,54,42,muat-slot,ya,terjemahan-ulang-model,That enemy base shall be ours. Claim it at once.@00682,Musuh itu bakal menjadi musuh kita. @00682
+10,3,682,0xDA13,55,54,50,muat-slot,ya,koreksi-manual,That enemy base shall be ours. Claim it at once.@00682,Markas musuh itu milik kita. Rebut sekarang.@00682
 10,3,683,0xDA4A,45,44,41,muat-slot,ya,terjemahan-ulang-model,"Move swiftly, before our prey escapes.@00683","Bergerak cepat, mangsa kita kabur. @00683"
-10,3,684,0xDA77,90,89,67,muat-slot,ya,terjemahan-ulang-model,They will be insufferable if they get all the credit. I must claim some for myself.@00684,Mereka bakal tak tertahankan jika mereka mendapatkan kredit. @00684
-10,3,685,0xDAD1,57,56,25,muat-slot,ya,terjemahan-ulang-model,Stand your ground. We will solidify our base here.@00685,Berdiri tanah kau. @00685
-10,3,686,0xDB0A,78,77,58,muat-slot,ya,terjemahan-ulang-model,Stubborn resistance will not achieve anything. Let us withdraw for now.@00686,Perlawanan keras kepala tak bakal mencapai apa-apa. @00686
+10,3,684,0xDA77,90,89,78,muat-slot,ya,koreksi-manual,They will be insufferable if they get all the credit. I must claim some for myself.@00684,Mereka akan menyebalkan bila dapat semua pujian. Aku harus ambil bagian.@00684
+10,3,685,0xDAD1,57,56,47,muat-slot,ya,koreksi-manual,Stand your ground. We will solidify our base here.@00685,Bertahanlah. Kita perkuat markas di sini.@00685
+10,3,686,0xDB0A,78,77,51,muat-slot,ya,koreksi-manual,Stubborn resistance will not achieve anything. Let us withdraw for now.@00686,Bertahan keras tak berguna. Kita mundur dulu.@00686
 10,3,687,0xDB58,61,60,56,muat-slot,ya,terjemahan-ulang-model,That fool's very existence is offensive to me. End it.@00687,Keberadaan si bodoh itu menyinggungku. Akhiri itu.@00687
 10,3,688,0xDB95,88,87,83,muat-slot,ya,terjemahan-ulang-model,"I do not wish to proclaim my own virtues, but this attack will be worth watching.@00688","Aku tak ingin menyatakan kebajikanku sendiri, tapi serangan bakal layak buat @00688"
-10,3,689,0xDBED,98,97,96,muat-slot,ya,terjemahan-ulang-model,"Return, unless you desire death. If you keep acting like a drone, I will treat you as one. @00689","Kembalilah, kecuali kamu ingin mati, kau terus bertindak drone, aku bakal memperlakukanmu @00689"
+10,3,689,0xDBED,98,97,91,muat-slot,ya,koreksi-manual,"Return, unless you desire death. If you keep acting like a drone, I will treat you as one. @00689","Kembali, kalau tak ingin mati. Terus bertindak seperti pesuruh, akan kuanggap begitu.@00689"
 10,3,690,0xDC4F,31,30,30,muat-slot,ya,terjemahan-ulang-model,Pounded into submission!@00690,Dipukuli ke penyerahan! @00690
 10,3,691,0xDC6E,46,45,45,muat-slot,ya,terjemahan-ulang-model,Another fortress falls before my might!@00691,Benteng lain jatuh di depan kekuatanku!@00691
 10,3,692,0xDC9C,44,43,41,muat-slot,ya,terjemahan-ulang-model,Now! Strike while the moment is ripe!@00692,! Strike sementara saat ini matang!@00692
 10,3,693,0xDCC8,68,67,66,muat-slot,ya,terjemahan-ulang-model,I'm only interested in battles that will provide a challenge.@00693,Aku hanya tertarik di pertempuran yang bakal beri tantangan.@00693
-10,3,694,0xDD0C,55,54,42,muat-slot,ya,terjemahan-ulang-model,You have it in you to fight on! Never surrender!@00694,Kau punya keberanian buat berjuang! @00694
+10,3,694,0xDD0C,55,54,49,muat-slot,ya,koreksi-manual,You have it in you to fight on! Never surrender!@00694,Kau mampu terus bertarung! Jangan menyerah!@00694
 10,3,695,0xDD43,75,74,73,muat-slot,ya,terjemahan-ulang-model,"If my life is to end, then it will end in glory, one way or another!@00695","Jika hidupku berakhir, maka bakal berakhir kemuliaan, cara apapun! @00695"
 10,3,696,0xDD8E,45,44,43,muat-slot,ya,terjemahan-ulang-model,None are left standing after I'm done!@00696,Tak ada tersisa berdiri aku selesai! @00696
 10,3,697,0xDDBB,50,49,45,muat-slot,ya,terjemahan-ulang-model,The enemy is formidable... We must retreat.@00697,Musuh itu tangguh... Kita harus mundur.@00697
@@ -760,10 +760,10 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,699,0xDE16,26,25,23,muat-slot,ya,terjemahan-ulang-model,Follow me to glory!@00699,Ikuti aku menuju @00699
 10,3,700,0xDE30,47,46,44,muat-slot,ya,terjemahan-ulang-model,The only way through here is through me!@00700,-satunya cara lewat sini melalui aku! @00700
 10,3,701,0xDE5F,83,82,79,muat-slot,ya,terjemahan-ulang-model,I will follow you to the ends of the earth if need be. You shall not escape!@00701,Aku akan mengikutimu ke ujung bumi jika perlu. Kalian tidak akan selamat!@00701
-10,3,702,0xDEB2,74,73,44,muat-slot,ya,terjemahan-ulang-model,Hm?! That base is dangerously undermanned. We must not let it fall!@00702,Hm?! Markas itu berbahaya kekurangan. @00702
-10,3,703,0xDEFC,78,77,49,muat-slot,ya,terjemahan-ulang-model,The enemy main camp is our only target. We must seize it or die trying!@00703,Musuh utama kamp satu-satunya target kami. @00703
+10,3,702,0xDEB2,74,73,58,muat-slot,ya,koreksi-manual,Hm?! That base is dangerously undermanned. We must not let it fall!@00702,Hm?! Markas itu kurang penjaga. Jangan sampai jatuh!@00702
+10,3,703,0xDEFC,78,77,62,muat-slot,ya,koreksi-manual,The enemy main camp is our only target. We must seize it or die trying!@00703,Markas utama musuh satu-satunya target. Rebut atau mati!@00703
 10,3,704,0xDF4A,73,72,70,muat-slot,ya,terjemahan-ulang-model,"Forget everything else - if our main camp is lost, then so are we.@00704","Lupakan yang lainnya jika kamp utama kita kalah, maka kita juga.@00704"
-10,3,705,0xDF93,38,37,24,muat-slot,ya,terjemahan-ulang-model,A trap! I loathe such trickery!@00705,Sebuah perangkap! @00705
+10,3,705,0xDF93,38,37,35,muat-slot,ya,koreksi-manual,A trap! I loathe such trickery!@00705,Jebakan! Aku benci tipu daya!@00705
 10,3,706,0xDFB9,37,36,33,muat-slot,tidak,terjemahan-ulang-model,You call that a surprise?! Ha!@00706,Kau sebut itu kejutan?! Ha!@00706
 10,3,707,0xDFDE,78,77,75,muat-slot,ya,terjemahan-ulang-model,"A real warrior fights with honor - man against man, and without deceit.@00707","pejuang sejati bertarung kehormatan - manusia melawan manusia, tanpa @00707"
 10,3,708,0xE02C,64,63,60,muat-slot,ya,terjemahan-ulang-model,Bring it on - I will tackle anything you can throw at me!@00708,"Ayo, aku bakal menangani apapun kau lemparkan padaku! @00708"
@@ -771,9 +771,9 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,710,0xE0B4,87,86,85,muat-slot,ya,terjemahan-ulang-model,"There is a difference between courage and recklessness, as you shall soon learn!@00710","Ada perbedaan antara keberanian kecerobohan, seperti bakal cepat kau pelajari! @00710"
 10,3,711,0xE10B,50,49,46,muat-slot,ya,terjemahan-ulang-model,"Wait for aid, but make sure you stay alert.@00711","Tunggu bantuan, tapi pastikan kau tetap @00711"
 10,3,712,0xE13D,58,57,51,muat-slot,ya,terjemahan-ulang-model,I will lead the way - that enemy base will be ours!@00712,Aku bakal memimpin jalan - basis musuh bakal @00712
-10,3,713,0xE177,53,52,51,muat-slot,ya,terjemahan-ulang-model,We will destroy their base! Don't fall behind!@00713,Kami membinasakan mereka sehancur-hancurnya. @00713
-10,3,714,0xE1AC,65,64,53,muat-slot,ya,terjemahan-ulang-model,We cannot sit and watch an ally fall. We must provide aid!@00714,Kita tak bisa duduk dan menonton sekutu jatuh. @00714
-10,3,715,0xE1ED,88,87,52,muat-slot,ya,terjemahan-ulang-model,This shall be where we draw the line. Make preparations to defend this territory.@00715,Ini bakal menjadi di mana kita menarik garis. @00715
+10,3,713,0xE177,53,52,49,muat-slot,ya,koreksi-manual,We will destroy their base! Don't fall behind!@00713,Hancurkan markas mereka! Jangan tertinggal!@00713
+10,3,714,0xE1AC,65,64,61,muat-slot,ya,koreksi-manual,We cannot sit and watch an ally fall. We must provide aid!@00714,Kita tak bisa diam saat sekutu jatuh. Kita harus bantu!@00714
+10,3,715,0xE1ED,88,87,62,muat-slot,ya,koreksi-manual,This shall be where we draw the line. Make preparations to defend this territory.@00715,Di sinilah batasnya. Bersiap mempertahankan wilayah ini.@00715
 10,3,716,0xE245,68,67,67,muat-slot,ya,terjemahan-ulang-model,"We will return as soon as we can. For now, we must fall back.@00716","Kami bakal kembali secepat. Buat saat ini, kita harus mundur.@00716"
 10,3,717,0xE289,51,50,49,muat-slot,ya,terjemahan-ulang-model,That coward - stand and fight until the end!@00717,Pengecut - berjuang berjuang sampai akhir! @00717
 10,3,718,0xE2BC,58,57,54,muat-slot,ya,terjemahan-ulang-model,"I dislike using trickery, but I will do as need be.@00718","Aku tak suka menggunakan tipuan, tapi aku bakal @00718"
@@ -781,12 +781,12 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,720,0xE33D,36,35,35,muat-slot,ya,terjemahan-ulang-model,One more for the glory of Wu!@00720,Satu lagi untuk kemuliaan Wu!@00720
 10,3,721,0xE361,30,29,28,muat-slot,ya,terjemahan-ulang-model,A victory for strategy!@00721,menang buat strategi! @00721
 10,3,722,0xE37F,80,79,79,muat-slot,ya,terjemahan-ulang-model,This is a golden opportunity - we can all make a name for ourselves here!@00722,kesempatan emas - kita bisa membuat nama bagi diri kita sendiri di sini! @00722
-10,3,723,0xE3CF,63,62,43,muat-slot,ya,terjemahan-ulang-model,The enemy is a finely tuned unit. This will not be easy.@00723,Musuh unit yang disetel dengan baik. @00723
+10,3,723,0xE3CF,63,62,51,muat-slot,ya,koreksi-manual,The enemy is a finely tuned unit. This will not be easy.@00723,Musuh ini unit yang rapi. Ini tak akan mudah.@00723
 10,3,724,0xE40E,57,56,48,muat-slot,ya,terjemahan-ulang-model,"Come on, I know you are capable of more than this!@00724","Ayolah, aku tahu kau mampu lebih dari ini!@00724"
 10,3,725,0xE447,74,73,63,muat-slot,ya,terjemahan-ulang-model,"Think of your family, your country, and fight until the bitter end!@00725","Pikirkan keluargamu, negaramu, dan berjuang sampai akhir!@00725"
 10,3,726,0xE491,60,59,55,muat-slot,ya,terjemahan-ulang-model,Observe - I am the greatest this land will ever know!@00726,- Aku adalah terbesar tanah ini akan pernah tahu!@00726
 10,3,727,0xE4CD,68,67,67,muat-slot,ya,terjemahan-ulang-model,It seems there is still more for me to learn. I must retreat.@00727,Sepertinya masih ada yang harus kupelajari. Aku harus mundur.@00727
-10,3,728,0xE511,58,57,42,muat-slot,ya,terjemahan-ulang-model,You must unite our people... For the glory of Wu...@00728,Kau harus menyatukan rakyat kita... @00728
+10,3,728,0xE511,58,57,48,muat-slot,ya,koreksi-manual,You must unite our people... For the glory of Wu...@00728,Satukan rakyat kita... Demi kejayaan Wu...@00728
 10,3,729,0xE54B,61,60,59,muat-slot,ya,terjemahan-ulang-model,It is time to show the fruits of our training. Charge!@00729,waktunya buat menunjukkan hasil dari pelatihan kita. @00729
 10,3,730,0xE588,49,48,45,muat-slot,ya,terjemahan-ulang-model,Defend this territory with your very life!@00730,Pertahankan wilayah ini dengan nyawamu!@00730
 10,3,731,0xE5B9,76,75,70,muat-slot,ya,terjemahan-ulang-model,Do not let that coward escape - victory in this battle depends on it!@00731,Jangan biarkan pengecut lolos - menang tempur bergantung di hal @00731
@@ -797,16 +797,16 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,736,0xE725,77,76,76,muat-slot,ya,terjemahan-ulang-model,I saw this coming long ago. Your hotheadedness has dug your own grave.@00736,Aku sudah lama melihatnya. Kekeraskepalaanmu telah menggali kuburanmu @00736
 10,3,737,0xE772,59,58,44,muat-slot,ya,terjemahan-ulang-model,"An ambush?! Stay calm, everyone. Turn and face them!@00737","Penyergapan?! Tetap tenang, semuanya. @00737"
 10,3,738,0xE7AD,68,67,62,muat-slot,ya,terjemahan-ulang-model,"There are still more of them?! No matter, they will all fall!@00738","Ada banyak dari mereka?! Tak peduli, mereka bakal jatuh!@00738"
-10,3,739,0xE7F1,51,50,27,muat-slot,ya,terjemahan-ulang-model,What am I doing?! I've let them draw me out!@00739,Apa yang kulakukan?! @00739
+10,3,739,0xE7F1,51,50,49,muat-slot,ya,koreksi-manual,What am I doing?! I've let them draw me out!@00739,Apa yang kulakukan?! Aku terpancing mereka!@00739
 10,3,740,0xE824,79,78,75,muat-slot,ya,terjemahan-ulang-model,Only a barbarian fights like you do - you should learn to use your head.@00740,barbar perkelahian kau lakukan - kau belajar buat menggunakan kepala @00740
-10,3,741,0xE873,58,57,22,muat-slot,ya,terjemahan-ulang-model,"Wait for back-up. Stay alert, it will be here soon!@00741",Tunggu bantuan. @00741
-10,3,742,0xE8AD,92,91,50,muat-slot,ya,terjemahan-ulang-model,"This is our chance to make a difference! Follow me, and we will take down their base!@00742",Ini kesempatan kita buat membuat perbedaan! @00742
+10,3,741,0xE873,58,57,52,muat-slot,ya,koreksi-manual,"Wait for back-up. Stay alert, it will be here soon!@00741","Tunggu bantuan. Waspada, sebentar lagi datang!@00741"
+10,3,742,0xE8AD,92,91,66,muat-slot,ya,koreksi-manual,"This is our chance to make a difference! Follow me, and we will take down their base!@00742","Inilah peluang kita! Ikuti aku, markas mereka kita jatuhkan!@00742"
 10,3,743,0xE909,63,62,57,muat-slot,ya,terjemahan-ulang-model,Advance! Every step forward is a step closer to victory!@00743,Maju! Langkah maju langkah lebih dekat buat menang!@00743
-10,3,744,0xE948,91,90,39,muat-slot,ya,terjemahan-ulang-model,"Our allies are already in battle. For the glorious reign of Wu, we must provide aid!@00744",Sekutu kita berada dalam tempur. @00744
+10,3,744,0xE948,91,90,68,muat-slot,ya,koreksi-manual,"Our allies are already in battle. For the glorious reign of Wu, we must provide aid!@00744","Sekutu sudah bertempur. Demi kejayaan Wu, kita harus membantu!@00744"
 10,3,745,0xE9A3,99,98,96,muat-slot,ya,terjemahan-ulang-model,Territorial protection is the cornerstone of any battle. This land must remain in our hands.@00745,Perlindungan Territorial lkausan dari setiap tempur. Tanah ini harus tetap di tangan kita.@00745
 10,3,746,0xEA06,63,62,60,muat-slot,ya,terjemahan-ulang-model,Fatigue is our greatest enemy. We must withdraw for now.@00746,Kelelahan musuh terbesar kita. Kita harus mundur buat @00746
-10,3,747,0xEA45,48,47,24,muat-slot,ya,terjemahan-ulang-model,"Wait, coward! You won't get away from me!@00747","Tunggu, pengecut! @00747"
-10,3,748,0xEA75,107,106,69,muat-slot,ya,terjemahan-ulang-model,"Be ready, men. We will launch a surprise attack. Now is our chance to show all that we have learned!@00748","Bersiaplah, kawan-kawan. Kita bakal lakukan serangan mendadak. @00748"
+10,3,747,0xEA45,48,47,41,muat-slot,ya,koreksi-manual,"Wait, coward! You won't get away from me!@00747","Tunggu, pengecut! Kau takkan lolos!@00747"
+10,3,748,0xEA75,107,106,88,muat-slot,ya,koreksi-manual,"Be ready, men. We will launch a surprise attack. Now is our chance to show all that we have learned!@00748",Bersiap. Kita akan serang mendadak. Sekarang saatnya tunjukkan hasil latihan kita!@00748
 10,3,749,0xEAE0,75,74,72,muat-slot,ya,terjemahan-ulang-model,Do not charge recklessly ahead. There is always strength in numbers!@00749,Jangan menyerang dengan gegabah. Selalu ada kekuatan dalam jumlah!@00749
 10,3,750,0xEB2B,61,60,55,muat-slot,ya,terjemahan-ulang-model,They just don't make enemy officers like they used to!@00750,Mereka tak membuat perwira musuh mereka gunakan! @00750
 10,3,751,0xEB68,55,54,51,muat-slot,ya,terjemahan-ulang-model,Alright! This is another one that belongs to us!@00751,Baiklah! Ini salah satu yang lain milik kita!@00751
@@ -816,28 +816,28 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,755,0xEC30,75,74,71,muat-slot,ya,terjemahan-ulang-model,I must be getting old... My body doesn't keep up with my thoughts...@00755,Aku pasti semakin tua... Tubuhku tidak sesuai dengan pikiranku...@00755
 10,3,756,0xEC7B,49,48,44,muat-slot,ya,terjemahan-ulang-model,I am a True Warrior of the Three Kingdoms!@00756,Aku Pejuang sejati dari Tiga Kerajaan!@00756
 10,3,757,0xECAC,57,56,53,muat-slot,ya,terjemahan-ulang-model,I still have much to teach the younger generation!@00757,banyak harus saya pelajari dari generasi muda! @00757
-10,3,758,0xECE5,73,72,43,muat-slot,ya,terjemahan-ulang-model,We must all fall someday... At least mine came in service of Wu...@00758,Kita harus jatuh suatu hari nanti... @00758
-10,3,759,0xED2E,56,55,27,muat-slot,ya,terjemahan-ulang-model,Charge the enemy camp! I want it ours by sundown!@00759,Serang markas musuh! @00759
+10,3,758,0xECE5,73,72,68,muat-slot,ya,koreksi-manual,We must all fall someday... At least mine came in service of Wu...@00758,Semua akan gugur suatu hari... Setidaknya aku gugur demi Wu...@00758
+10,3,759,0xED2E,56,55,47,muat-slot,ya,koreksi-manual,Charge the enemy camp! I want it ours by sundown!@00759,Serbu markas musuh! Rebut sebelum petang!@00759
 10,3,760,0xED66,72,71,69,muat-slot,ya,terjemahan-ulang-model,This is where heroes are made! We must not let the enemy through!@00760,Di sinilah pahlawan dibuat! Kita tak boleh biarkan musuh lewat!@00760
 10,3,761,0xEDAE,52,51,45,muat-slot,ya,terjemahan-ulang-model,Looks like I've finally got some competition!@00761,Sepertinya aku akhirnya punya beberapa @00761
 10,3,762,0xEDE2,103,102,98,muat-slot,ya,terjemahan-ulang-model,We can't afford to lose any of our bases. I want all available units in charge of their defense!@00762,Kita tak bisa kehilangan basis kita. Aku ingin unit yang ada buat menjaga pertahanan mereka!@00762
 10,3,763,0xEE49,70,69,68,muat-slot,ya,terjemahan-ulang-model,Shall we make our move then? Our target is the enemy main camp!@00763,Haruskah kita bergerak? Target kita adalah markas utama musuh!@00763
-10,3,764,0xEE8F,70,69,38,muat-slot,ya,terjemahan-ulang-model,"All units, tighten our defenses! We must protect the main camp!@00764","unit, perketat pertahanan kita! @00764"
+10,3,764,0xEE8F,70,69,68,muat-slot,ya,koreksi-manual,"All units, tighten our defenses! We must protect the main camp!@00764","Semua unit, rapatkan pertahanan! Kita harus jaga markas utama!@00764"
 10,3,765,0xEED5,56,55,48,muat-slot,ya,terjemahan-ulang-model,"Indeed, a most impressive location to set a trap.@00765",", lokasi paling mengesankan buat memasang @00765"
 10,3,766,0xEF0D,75,74,73,muat-slot,ya,terjemahan-ulang-model,My many years on the battlefield have prepared me for such trickery!@00766,Bertahun-tahun aku medan perang mempersiapkanku buat tipu muslihat @00766
 10,3,767,0xEF58,69,68,63,muat-slot,ya,terjemahan-ulang-model,I must be losing my touch if you can sneak up on me like that!@00767,Aku pasti kehilangan sentuhanku jika kau bisa menyelinap @00767
 10,3,768,0xEF9D,68,67,66,muat-slot,ya,terjemahan-ulang-model,Where are all these guys coming from?! Don't they ever stop?!@00768,Darimana orang ini datang?! Apa mereka tak pernah berhenti?!@00768
-10,3,769,0xEFE1,68,67,41,muat-slot,ya,terjemahan-ulang-model,I can't go it alone! One of my experience should know better!@00769,Aku tak bisa melakukannya sendiri! @00769
-10,3,770,0xF025,97,96,52,muat-slot,ya,terjemahan-ulang-model,"Weren't watching where you were going, huh? Hahaha! No matter, for your journey ends here!@00770","Kita tak lihat kemana kau pergi, huh? Hahaha! @00770"
+10,3,769,0xEFE1,68,67,64,muat-slot,ya,koreksi-manual,I can't go it alone! One of my experience should know better!@00769,Aku tak bisa sendiri! Yang sepengalaman aku harusnya tahu!@00769
+10,3,770,0xF025,97,96,76,muat-slot,ya,koreksi-manual,"Weren't watching where you were going, huh? Hahaha! No matter, for your journey ends here!@00770","Tak melihat jalan, ya? Hahaha! Tak apa, perjalananmu berakhir di sini!@00770"
 10,3,771,0xF086,70,69,68,muat-slot,ya,terjemahan-ulang-model,"We have to meet up with our allies, so let's stop here for now.@00771","Kita harus bertemu sekutu kita, jadi mari kita stop sini buat @00771"
 10,3,772,0xF0CC,60,59,59,muat-slot,ya,terjemahan-ulang-model,There's nothing like smashing up enemy bases for fun!@00772,tak ada hancurkan basis musuh buat bersenang-senang! @00772
-10,3,773,0xF108,72,71,46,muat-slot,ya,terjemahan-ulang-model,We don't have time to rest! We have more enemies we need to beat!@00773,Kita tak punya waktu buat beristirahat! @00773
-10,3,774,0xF150,71,70,68,muat-slot,ya,terjemahan-ulang-model,I refuse to sit back while my friends need me! Prepare to march!@00774,Aku menolak buat duduk sementara teman-temanku membutuhkanku! @00774
-10,3,775,0xF197,69,68,47,muat-slot,ya,terjemahan-ulang-model,There's no need for us to begin marching. Let them come to us.@00775,tak perlu bagi kita buat mulai berbaris. @00775
+10,3,773,0xF108,72,71,67,muat-slot,ya,koreksi-manual,We don't have time to rest! We have more enemies we need to beat!@00773,Tak ada waktu istirahat! Masih banyak musuh harus dikalahkan!@00773
+10,3,774,0xF150,71,70,58,muat-slot,ya,koreksi-manual,I refuse to sit back while my friends need me! Prepare to march!@00774,Aku tak mau diam saat kawan butuh aku! Bersiap maju!@00774
+10,3,775,0xF197,69,68,60,muat-slot,ya,koreksi-manual,There's no need for us to begin marching. Let them come to us.@00775,Tak perlu kita bergerak dulu. Biar mereka yang datang.@00775
 10,3,776,0xF1DC,88,87,83,muat-slot,ya,terjemahan-ulang-model,All this fighting isn't good for my bones... Let's fall back to the base for now.@00776,Tempur ini tak baik buat tulang-tulangku... Mari kita kembali ke markas buat @00776
 10,3,777,0xF234,54,53,49,muat-slot,ya,terjemahan-ulang-model,Look at the enemy run in fear before our might!@00777,Lihatlah musuh berjalan ketakutan kekuatan @00777
 10,3,778,0xF26A,56,55,48,muat-slot,ya,terjemahan-ulang-model,"Okay, let's hit the enemy in their exposed flank!@00778","Oke, mari kita memukul musuh sisi terbuka @00778"
-10,3,779,0xF2A2,81,80,60,muat-slot,ya,terjemahan-ulang-model,"What's the matter? You can't do this by yourself! You're not me, you know!@00779",Apa yang terjadi? Kau tak bisa lakukan ini sendirian! @00779
+10,3,779,0xF2A2,81,80,58,muat-slot,ya,koreksi-manual,"What's the matter? You can't do this by yourself! You're not me, you know!@00779","Kenapa? Kau tak bisa sendirian! Kau bukan aku, tahu!@00779"
 10,3,780,0xF2F3,30,29,20,muat-slot,ya,terjemahan-ulang-model,Enemy officer defeated.@00780,Petugas musuh @00780
 10,3,781,0xF311,64,63,58,muat-slot,ya,terjemahan-ulang-model,I have occupied this territory in the name of our master.@00781,Aku telah menempati wilayah ini atas nama Tuan kita.@00781
 10,3,782,0xF351,52,51,49,muat-slot,ya,terjemahan-ulang-model,The tide of battle is turning in our favor...@00782,Gelombang tempur berbalik mendukung kita...@00782
@@ -870,154 +870,154 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,809,0xF810,50,49,42,muat-slot,ya,terjemahan-ulang-model,You are too far out. Come back immediately.@00809,Kau terlalu jauh. Kembalilah segera.@00809
 10,3,810,0xF842,43,42,40,muat-slot,ya,terjemahan-ulang-model,"Wow, somebody even lazier than I am.@00810","Wow, seseorang bahkan malas saya. @00810"
 10,3,811,0xF86D,67,66,66,muat-slot,ya,terjemahan-ulang-model,"Now that it belongs to us, who's gonna look after this base?@00811","Sekarang itu milik kita, siapa yang akan menjaga markas ini?@00811"
-10,3,812,0xF8B0,89,88,48,muat-slot,ya,terjemahan-ulang-model,The tide seems to be turning in our favor. I suppose I should go and do something.@00812,Air pasang bakal berbalik mendukung kita. @00812
+10,3,812,0xF8B0,89,88,72,muat-slot,ya,koreksi-manual,The tide seems to be turning in our favor. I suppose I should go and do something.@00812,Keadaan tampak berpihak pada kita. Sepertinya aku harus bertindak.@00812
 10,3,813,0xF909,62,61,60,muat-slot,ya,terjemahan-ulang-model,Here I was hoping they'd just roll over and let us win.@00813,sini aku berharap mereka bakal berguling biarkan kita @00813
 10,3,814,0xF947,54,53,48,muat-slot,ya,terjemahan-ulang-model,Hey! I might have to actually work this time...@00814,Hei! Aku mungkin harus bekerja kali ini...@00814
 10,3,815,0xF97D,35,34,34,muat-slot,ya,terjemahan-ulang-model,This isn't so fun anymore...@00815,Ini tak menyenangkan lagi...@00815
-10,3,816,0xF9A0,63,62,54,muat-slot,ya,terjemahan-ulang-model,"Me, a True Warrior of the Three Kingdoms. Sure, why not.@00816","Aku, seorang Pejuang sejati dari Tiga Kerajaan. @00816"
-10,3,817,0xF9DF,65,64,44,muat-slot,ya,terjemahan-ulang-model,I'm of no use to anybody dead. I better fall back for now.@00817,Aku tak berguna bagi orang yang mati. @00817
+10,3,816,0xF9A0,63,62,52,muat-slot,ya,koreksi-manual,"Me, a True Warrior of the Three Kingdoms. Sure, why not.@00816","Aku, Pejuang Sejati Tiga Kerajaan. Boleh juga.@00816"
+10,3,817,0xF9DF,65,64,55,muat-slot,ya,koreksi-manual,I'm of no use to anybody dead. I better fall back for now.@00817,Aku tak berguna bila mati. Sebaiknya mundur dulu.@00817
 10,3,818,0xFA20,55,54,50,muat-slot,ya,terjemahan-ulang-model,I'm sure everybody'll do just fine without me...@00818,Aku yakin orang bakal baik-baik tanpa aku...@00818
 10,3,819,0xFA57,76,75,75,muat-slot,ya,terjemahan-ulang-model,Looks like everybody here is ready to go... I guess we should attack.@00819,Sepertinya orang di sini siap buat pergi... Kurasa kita harus serang.@00819
 10,3,820,0xFAA3,85,84,83,muat-slot,ya,terjemahan-ulang-model,"Unfortunately, we must stick to our post. So we might as well give it our all!@00820","Sayangnya, kita harus tetap di posisi kita. Jadi kita mungkin juga beri kita @00820"
 10,3,821,0xFAF8,61,60,57,muat-slot,ya,terjemahan-ulang-model,Isn't there somebody else here who can deal with this?@00821,Apa tak ada orang lain di sini yang bisa menangani @00821
-10,3,822,0xFB35,86,85,41,muat-slot,ya,terjemahan-ulang-model,The enemy is sure to target our bases. I suppose we should go and protect them.@00822,Musuh pasti mengincar markas kita. @00822
+10,3,822,0xFB35,86,85,66,muat-slot,ya,koreksi-manual,The enemy is sure to target our bases. I suppose we should go and protect them.@00822,Musuh pasti menyasar markas kita. Sebaiknya kita menjaganya.@00822
 10,3,823,0xFB8B,79,78,78,muat-slot,ya,terjemahan-ulang-model,Why should we exert ourselves as individuals when we can work as a team?@00823,Mengapa kita hendaknya mengerahkan diri perorangan sewaktu kita bekerja @00823
 10,3,824,0xFBDA,98,97,97,muat-slot,ya,terjemahan-ulang-model,"If we're not very good at offense, then we should try and focus on defending the main camp.@00824","Jika kita tidak pkaui menyerang, maka kita harus mencoba dan fokus pada membela kamp utama.@00824"
 10,3,825,0xFC3C,72,71,71,muat-slot,ya,terjemahan-ulang-model,"I saw the trap coming, I was just too lazy to get out of the way.@00825","Aku lihat perangkap datang, aku terlalu malas buat keluar jalan. @00825"
 10,3,826,0xFC84,82,81,72,muat-slot,ya,terjemahan-ulang-model,What took you so long? I've been waiting for this surprise attack of yours.@00826,Kenapa kau lama sekali? Aku sudah menunggu serangan kejutanmu ini.@00826
 10,3,827,0xFCD6,51,50,50,muat-slot,ya,terjemahan-ulang-model,What?! A surprise attack?! I hate surprises.@00827,Apa?! Serangan mendadak?! Aku benci kejutan.@00827
-10,3,828,0xFD09,60,59,32,muat-slot,ya,terjemahan-ulang-model,They just keep coming. Don't these guys ever give up?@00828,Mereka terus berdatangan. @00828
-10,3,829,0xFD45,60,59,40,muat-slot,ya,terjemahan-ulang-model,"Wow, I got a little carried away. That's not like me.@00829","Wow, aku sedikit terbawa suasana. @00829"
-10,3,830,0xFD81,71,70,26,muat-slot,ya,terjemahan-ulang-model,Okay... Nice work. Not that it'll do any good against all of us.@00830,Oke... Kerja bagus. @00830
+10,3,828,0xFD09,60,59,49,muat-slot,ya,koreksi-manual,They just keep coming. Don't these guys ever give up?@00828,Mereka terus datang. Kapan mereka menyerah?@00828
+10,3,829,0xFD45,60,59,56,muat-slot,ya,koreksi-manual,"Wow, I got a little carried away. That's not like me.@00829","Wah, aku terbawa suasana. Tak biasanya aku begini.@00829"
+10,3,830,0xFD81,71,70,66,muat-slot,ya,koreksi-manual,Okay... Nice work. Not that it'll do any good against all of us.@00830,Bagus... Kerja bagus. Tapi itu tak berguna lawan kita semua.@00830
 10,3,831,0xFDC8,95,94,90,muat-slot,ya,terjemahan-ulang-model,"What good can we do alone? If we wait for our allies, we'll be that much more effective.@00831","Apa gunanya kita sendirian? Jika kita menunggu sekutu kita, kita bakal jauh efektif.@00831"
 10,3,832,0xFE27,95,94,92,muat-slot,ya,terjemahan-ulang-model,"Well, unfortunately I can't just sit around forever. How about we attack the enemy base?@00832",Sayangnya aku tak bisa duduk diam selamanya. Bagaimana kalau kita serang markas musuh?@00832
 10,3,833,0xFE86,72,71,61,muat-slot,ya,terjemahan-ulang-model,Let's hurry up and get this attack over with. I get bored easily.@00833,Ayo cepat dan selesaikan serangan ini. Aku mudah bosan.@00833
-10,3,834,0xFECE,86,85,46,muat-slot,ya,terjemahan-ulang-model,I hate it when they start without us. It usually means we have to bail 'em out.@00834,Aku benci saat mereka mulai tanpa kita. @00834
+10,3,834,0xFECE,86,85,82,muat-slot,ya,koreksi-manual,I hate it when they start without us. It usually means we have to bail 'em out.@00834,Aku benci mereka mulai tanpa kita. Biasanya kita harus menyelamatkan mereka.@00834
 10,3,835,0xFF24,87,86,85,muat-slot,ya,terjemahan-ulang-model,"Even I'm worried about our defenses here, so we better set up camp just in case.@00835","Bahkan aku khawatir pertahanan kita sini, jadi sebaiknya kita mendirikan kemah @00835"
-10,3,836,0xFF7B,93,92,63,muat-slot,ya,terjemahan-ulang-model,Pushing ourselves too hard won't do anybody any good. Let's fall back to base for now.@00836,Mendorong diri kita terlalu keras tak bakal ada gunanya. @00836
-10,3,837,0xFFD8,39,38,12,muat-slot,ya,terjemahan-ulang-model,Halt! I cannot let you get away!@00837,stop! @00837
+10,3,836,0xFF7B,93,92,62,muat-slot,ya,koreksi-manual,Pushing ourselves too hard won't do anybody any good. Let's fall back to base for now.@00836,Memaksakan diri tak berguna. Kita mundur ke markas dulu.@00836
+10,3,837,0xFFD8,39,38,36,muat-slot,ya,koreksi-manual,Halt! I cannot let you get away!@00837,Berhenti! Kau tak boleh lolos!@00837
 10,3,838,0xFFFF,75,74,73,muat-slot,ya,terjemahan-ulang-model,This is our chance to show off. Let's finish the enemy here and now!@00838,Ini kesempatan kita buat pamer. Mari kita selesaikan musuh di sini @00838
 10,3,839,0x1004A,81,80,75,muat-slot,ya,terjemahan-ulang-model,The only thing you'll accomplish by yourself is getting killed. Fall back!@00839,Satu-satunya hal yang akan kau capai sendiri adalah terbunuh. Mundur!@00839
 10,3,840,0x1009B,33,32,31,muat-slot,ya,terjemahan-ulang-model,"One down, many more to go!@00840","Satu jatuh, masih banyak @00840"
 10,3,841,0x100BC,43,50,47,muat-slot,ya,terjemahan-ulang-model,That's another base for <ESC>A0Sun Ce<ESC>R!@00841,Itu dasar lain untuk <ESC>A0Sun Ce<ESC>R!@00841
 10,3,842,0x100E7,69,68,67,muat-slot,ya,terjemahan-ulang-model,"Hey, it looks like we have a chance to turn this thing around!@00842","Hei, sepertinya kita punya kesempatan untuk mengubah hal ini!@00842"
-10,3,843,0x1012C,33,32,16,muat-slot,ya,terjemahan-ulang-model,Finally! A real challenge!@00843,Akhirnya! @00843
+10,3,843,0x1012C,33,32,29,muat-slot,ya,koreksi-manual,Finally! A real challenge!@00843,Akhirnya! Lawan sejati!@00843
 10,3,844,0x1014D,76,75,75,muat-slot,ya,terjemahan-ulang-model,"The enemy's driving us back?! C'mon, you all can do better than that!@00844","Musuh bakal membawa kita kembali?! Ayo, kalian semua bisa lebih baik @00844"
 10,3,845,0x10199,48,47,42,muat-slot,ya,terjemahan-ulang-model,Ugh... I can't fall in a place like this!@00845,Ugh... Aku tak bisa jatuh di tempat @00845
-10,3,846,0x101C9,45,44,29,muat-slot,ya,terjemahan-ulang-model,"Did you see that?! Am I good, or what?@00846",Apakah kau lihat itu?! @00846
+10,3,846,0x101C9,45,44,33,muat-slot,ya,koreksi-manual,"Did you see that?! Am I good, or what?@00846","Kau lihat itu?! Hebat, kan?@00846"
 10,3,847,0x101F6,61,60,58,muat-slot,ya,terjemahan-ulang-model,I suppose I bit off a little more than I could chew...@00847,Kurasa aku menggigit sedikit dari bisa ku kunyah... @00847
 10,3,848,0x10233,67,66,66,muat-slot,ya,terjemahan-ulang-model,This wasn't supposed to happen... I leave the rest to you...@00848,Ini seharusnya tidak terjadi... Sisanya kuserahkan padamu...@00848
 10,3,849,0x10276,52,51,48,muat-slot,ya,terjemahan-ulang-model,"Okay, begin the charge! Everybody, follow me!@00849","Oke, mulai muatannya! Semuanya, ikuti aku!@00849"
-10,3,850,0x102AA,82,81,46,muat-slot,ya,terjemahan-ulang-model,"We must not let the enemy by us! Everybody, get ready for the battle ahead!@00850",Kita tak boleh biarkan musuh oleh kita! @00850
+10,3,850,0x102AA,82,81,62,muat-slot,ya,koreksi-manual,"We must not let the enemy by us! Everybody, get ready for the battle ahead!@00850","Musuh tak boleh lewat! Semua, bersiap untuk pertempuran!@00850"
 10,3,851,0x102FC,70,69,67,muat-slot,ya,terjemahan-ulang-model,I love it when there's somebody worth facing on the other side.@00851,Aku suka saat ada seseorang yang layak dihadapi di sisi lain.@00851
 10,3,852,0x10342,115,114,112,muat-slot,ya,terjemahan-ulang-model,"Without bases, we won't have the foundation to lay our strategies upon. So we must defend them at all costs!@00852","Tanpa basa, kita tak bakal punya dasar buat menyusun strategi. Jadi kita harus membela mereka dengan cara!@00852"
-10,3,853,0x103B5,116,115,82,muat-slot,ya,terjemahan-ulang-model,"The only way to decide a battle is to ram it down the enemy's throats! Everybody, attack the enemy main camp!@00853",Satu-satunya cara buat memutuskan tempur buat ram itu ke tenggorokan musuh! @00853
-10,3,854,0x10429,68,67,49,muat-slot,ya,terjemahan-ulang-model,"We must concentrate on defense... Everybody, halt the attack!@00854",Kita harus berkonsentrasi di pertahanan... @00854
+10,3,853,0x103B5,116,115,96,muat-slot,ya,koreksi-manual,"The only way to decide a battle is to ram it down the enemy's throats! Everybody, attack the enemy main camp!@00853","Satu-satunya cara menang: serbu langsung ke tenggorokan musuh! Semua, serang markas utama!@00853"
+10,3,854,0x10429,68,67,60,muat-slot,ya,koreksi-manual,"We must concentrate on defense... Everybody, halt the attack!@00854","Kita harus fokus bertahan... Semua, hentikan serangan!@00854"
 10,3,855,0x1046D,52,51,48,muat-slot,ya,terjemahan-ulang-model,"What?! There was a trap here, of all places?!@00855","Apa?! Ada perangkap di sini, dari tempat?!@00855"
-10,3,856,0x104A1,47,46,28,muat-slot,ya,terjemahan-ulang-model,What are you doing? Trying to be sneaky?@00856,Apa yang kau lakukan? @00856
+10,3,856,0x104A1,47,46,44,muat-slot,ya,koreksi-manual,What are you doing? Trying to be sneaky?@00856,Apa yang kau lakukan? Mau main curang?@00856
 10,3,857,0x104D0,37,36,33,muat-slot,ya,terjemahan-ulang-model,Hey! Where did you come from?!@00857,Hei! Dari mana kau datang?!@00857
 10,3,858,0x104F5,56,55,52,muat-slot,ya,terjemahan-ulang-model,"If they keep coming, I'll keep knocking 'em down!@00858","mereka terus datang, aku bakal terus mengetuk @00858"
 10,3,859,0x1052D,36,35,33,muat-slot,ya,terjemahan-ulang-model,What am I doing way out here?@00859,Apa yang kulakukan di sini?@00859
 10,3,860,0x10551,45,44,22,muat-slot,ya,terjemahan-ulang-model,Welcome! Come and face me if you dare!@00860,Selamat datang! @00860
 10,3,861,0x1057E,73,72,69,muat-slot,ya,terjemahan-ulang-model,"I'd love to keep on going, but we need to wait up for our friends.@00861","Aku ingin terus berjalan, tapi kita menunggu teman-teman kita. @00861"
-10,3,862,0x105C7,72,71,11,muat-slot,ya,terjemahan-ulang-model,Let's go! We'll take the enemy base if it's the last thing we do!@00862,Ayo! @00862
-10,3,863,0x1060F,82,81,32,muat-slot,ya,terjemahan-ulang-model,"Prepare to march! Everybody, show the enemy the strength of the Sun family!@00863",Bersiaplah buat berbaris! @00863
-10,3,864,0x10661,73,72,42,muat-slot,ya,terjemahan-ulang-model,Looks like they got started without us! So let's join 'em already!@00864,Sepertinya mereka mulai tanpa kita! @00864
-10,3,865,0x106AA,72,71,24,muat-slot,ya,terjemahan-ulang-model,"Company, halt! Everyone, we are in charge of defending this area!@00865","Perusahaan, stop! @00865"
+10,3,862,0x105C7,72,71,60,muat-slot,ya,koreksi-manual,Let's go! We'll take the enemy base if it's the last thing we do!@00862,"Ayo! Markas musuh kita rebut, walau itu yang terakhir!@00862"
+10,3,863,0x1060F,82,81,59,muat-slot,ya,koreksi-manual,"Prepare to march! Everybody, show the enemy the strength of the Sun family!@00863","Bersiap maju! Semua, tunjukkan kekuatan keluarga Sun!@00863"
+10,3,864,0x10661,73,72,48,muat-slot,ya,koreksi-manual,Looks like they got started without us! So let's join 'em already!@00864,Mereka mulai tanpa kita! Ayo cepat gabung!@00864
+10,3,865,0x106AA,72,71,61,muat-slot,ya,koreksi-manual,"Company, halt! Everyone, we are in charge of defending this area!@00865","Kompi, berhenti! Kita yang bertugas menjaga daerah ini!@00865"
 10,3,866,0x106F2,80,79,75,muat-slot,ya,terjemahan-ulang-model,It's no use attacking if we're too tired to do so effectively. Fall back!@00866,tak ada gunanya serang kita terlalu lelah buat melakukannya efektif. @00866
-10,3,867,0x10742,47,46,12,muat-slot,ya,terjemahan-ulang-model,Halt! You have yet to face me in battle!@00867,stop! @00867
+10,3,867,0x10742,47,46,36,muat-slot,ya,koreksi-manual,Halt! You have yet to face me in battle!@00867,Berhenti! Kau belum melawanku!@00867
 10,3,868,0x10771,64,63,62,muat-slot,ya,terjemahan-ulang-model,Let's go and give the enemy a fight they'll never forget!@00868,Mari kita pergi beri musuh perkelahian mereka tak bakal @00868
 10,3,869,0x107B1,86,85,85,muat-slot,ya,terjemahan-ulang-model,Hey! Quit trying to do it all by yourself! Have a little faith in your friends!@00869,Hei! stop mencoba buat melakukan semuanya sendiri! Percayalah di teman-temanmu!@00869
 10,3,870,0x10807,60,59,53,muat-slot,ya,terjemahan-ulang-model,This officer bows before the might of the Sun family!@00870,Petugas membungkuk kekuatan keluarga Matahari! @00870
 10,3,871,0x10843,43,42,42,muat-slot,ya,terjemahan-ulang-model,I have assumed command of this base!@00871,Aku telah ambil alih komando markas @00871
 10,3,872,0x1086E,68,67,66,muat-slot,ya,terjemahan-ulang-model,Excellent! Now is our time to strike back! Don't let me down!@00872,Bagus! Waktu kita buat serang kembali! Jangan kecewakan aku!@00872
-10,3,873,0x108B2,56,55,25,muat-slot,ya,terjemahan-ulang-model,The enemy is fierce... but that will not stop us!@00873,Musuh itu kejam... @00873
+10,3,873,0x108B2,56,55,53,muat-slot,ya,koreksi-manual,The enemy is fierce... but that will not stop us!@00873,Musuh garang... Tapi itu tak menghentikan kita!@00873
 10,3,874,0x108EA,40,39,28,muat-slot,ya,terjemahan-ulang-model,We cannot keep this up forever...@00874,Kita tak terus begini @00874
 10,3,875,0x10912,54,53,44,muat-slot,ya,terjemahan-ulang-model,The men of the Sun family refuse to go quietly!@00875,Orang keluarga Sun menolak buat pergi @00875
 10,3,876,0x10948,57,56,51,muat-slot,ya,terjemahan-ulang-model,Behold! I am a True Warrior of the Three Kingdoms!@00876,Lihat! Aku Pejuang sejati dari Tiga Kerajaan!@00876
-10,3,877,0x10981,59,58,43,muat-slot,ya,terjemahan-ulang-model,"We cannot afford to fall here... Everybody, retreat!@00877",Kita tak mampu buat jatuh di sini... @00877
+10,3,877,0x10981,59,58,52,muat-slot,ya,koreksi-manual,"We cannot afford to fall here... Everybody, retreat!@00877","Kita tak boleh gugur di sini... Semua, mundur!@00877"
 10,3,878,0x109BC,57,56,52,muat-slot,ya,terjemahan-ulang-model,I had hoped to forge a new era with these hands...@00878,Aku berharap buat membentuk era dengan tangan @00878
-10,3,879,0x109F5,66,65,26,muat-slot,ya,terjemahan-ulang-model,Press the attack! We'll teach them to cross blades with us!@00879,Tekan serangan itu! @00879
+10,3,879,0x109F5,66,65,56,muat-slot,ya,koreksi-manual,Press the attack! We'll teach them to cross blades with us!@00879,Terus serang! Kita ajari mereka arti melawan kita!@00879
 10,3,880,0x10A37,86,85,78,muat-slot,ya,terjemahan-ulang-model,We must find a way to hold out! Our determination must be as resolute as stone!@00880,Kita harus menemukan cara untuk bertahan! Tekad kita harus setegas batu!@00880
-10,3,881,0x10A8D,85,84,83,muat-slot,ya,terjemahan-ulang-model,"If we don't deal with that one, this battle will never end... Okay, follow me!@00881","Jika kita tak berurusan dengan satu itu, tempur tak bakal pernah berakhir... @00881"
-10,3,882,0x10AE2,108,107,94,muat-slot,ya,terjemahan-ulang-model,We cannot achieve victory if we lose strategic pieces such as our bases! Move to defend them at once!@00882,Kita tak bisa mencapai menang jika kita kehilangan bagian strategis seperti dasar kita! @00882
+10,3,881,0x10A8D,85,84,71,muat-slot,ya,koreksi-manual,"If we don't deal with that one, this battle will never end... Okay, follow me!@00881","Bila yang itu tak dihabisi, perang ini tak berakhir... Ikuti aku!@00881"
+10,3,882,0x10AE2,108,107,97,muat-slot,ya,koreksi-manual,We cannot achieve victory if we lose strategic pieces such as our bases! Move to defend them at once!@00882,Kita tak bisa menang bila markas sebagai titik strategis jatuh! Segera bergerak menjaganya!@00882
 10,3,883,0x10B4E,86,85,81,muat-slot,ya,terjemahan-ulang-model,"It is time to put an end to this battle! Everybody, charge the enemy main camp!@00883","Waktunya buat mengakhiri tempur ini! Semua orang, serbu markas utama musuh!@00883"
 10,3,884,0x10BA4,87,86,86,muat-slot,ya,terjemahan-ulang-model,"We must resist the enemy's attack! All units, focus on protecting the main camp!@00884","Kita harus melawan serangan musuh! Semua unit, fokus di perlindungan kamp utama!@00884"
 10,3,885,0x10BFB,62,61,61,muat-slot,ya,terjemahan-ulang-model,You would dare incur my wrath with such cheap tactics?!@00885,Kau berani mendatangkan murkaku dengan taktik murahan?!@00885
 10,3,886,0x10C39,63,62,50,muat-slot,ya,terjemahan-ulang-model,Hahahaha! What's this supposed to be? A surprise attack?@00886,Hahahaha! Apa ini? Sebuah serangan mendadak?@00886
-10,3,887,0x10C78,58,57,38,muat-slot,ya,terjemahan-ulang-model,"What's the enemy doing here? Everyone, remain calm!@00887",Apa yang musuh lakukan di sini? @00887
+10,3,887,0x10C78,58,57,41,muat-slot,ya,koreksi-manual,"What's the enemy doing here? Everyone, remain calm!@00887","Musuh di sini? Semua, tetap tenang!@00887"
 10,3,888,0x10CB2,77,76,72,muat-slot,ya,terjemahan-ulang-model,What?! There's more of them? I had no idea their ranks were so deep...@00888,Apa?! Ada lebih dari mereka? Aku tidak tahu mereka begitu dalam...@00888
-10,3,889,0x10CFF,71,70,53,muat-slot,ya,terjemahan-ulang-model,How did I let myself get so far out?! I need to be more careful.@00889,Bagaimana aku bisa biarkan diriku sejauh ini?! @00889
-10,3,890,0x10D46,72,71,42,muat-slot,ya,terjemahan-ulang-model,Hahaha! I can understand your passion. I often do the same thing.@00890,Hahaha! Aku bisa memahami gairahmu. @00890
-10,3,891,0x10D8E,76,75,12,muat-slot,ya,terjemahan-ulang-model,"Company, halt! Let us wait here until we can join up with our allies.@00891",stop! @00891
-10,3,892,0x10DDA,60,59,36,muat-slot,ya,terjemahan-ulang-model,The enemy base is ours! Let's go! Show them no mercy!@00892,Markas musuh milik kita! Ayo! @00892
+10,3,889,0x10CFF,71,70,61,muat-slot,ya,koreksi-manual,How did I let myself get so far out?! I need to be more careful.@00889,Kenapa aku bisa sejauh ini?! Aku harus lebih hati-hati.@00889
+10,3,890,0x10D46,72,71,58,muat-slot,ya,koreksi-manual,Hahaha! I can understand your passion. I often do the same thing.@00890,Hahaha! Aku paham semangatmu. Aku pun sering begitu.@00890
+10,3,891,0x10D8E,76,75,69,muat-slot,ya,koreksi-manual,"Company, halt! Let us wait here until we can join up with our allies.@00891","Kompi, berhenti! Kita tunggu di sini sampai bisa gabung sekutu.@00891"
+10,3,892,0x10DDA,60,59,48,muat-slot,ya,koreksi-manual,The enemy base is ours! Let's go! Show them no mercy!@00892,Markas musuh milik kita! Ayo! Tanpa ampun!@00892
 10,3,893,0x10E16,68,67,57,muat-slot,ya,terjemahan-ulang-model,Let's go! Carve up the enemy camp and show them our strength!@00893,Ayo! Ukir markas musuh dan tunjukkan kekuatan kita!@00893
 10,3,894,0x10E5A,81,80,77,muat-slot,ya,terjemahan-ulang-model,It seems some units have already engaged the enemy... So let us join them!@00894,Beberapa unit terlibat musuh... Jadi mari kita bergabung dengan mereka!@00894
-10,3,895,0x10EAB,93,92,57,muat-slot,ya,terjemahan-ulang-model,Okay! We will defend this area here! Be prepared to keep the enemy from this location!@00895,Oke! Kami bakal mempertahankan daerah ini di sini! @00895
-10,3,896,0x10F08,71,70,29,muat-slot,ya,terjemahan-ulang-model,The men grow weary... We must return to base and rest for a bit.@00896,Orang menjadi lelah... @00896
-10,3,897,0x10F4F,75,74,53,muat-slot,ya,terjemahan-ulang-model,"Do you really think you can get away from me?! Everybody, after 'em!@00897",Apakah kau berpikir kau bisa pergi dari saya?! @00897
+10,3,895,0x10EAB,93,92,68,muat-slot,ya,koreksi-manual,Okay! We will defend this area here! Be prepared to keep the enemy from this location!@00895,Baik! Kita jaga daerah ini! Bersiap menghalau musuh dari sini!@00895
+10,3,896,0x10F08,71,70,69,muat-slot,ya,koreksi-manual,The men grow weary... We must return to base and rest for a bit.@00896,Pasukan mulai lelah... Kita kembali ke markas dan beristirahat.@00896
+10,3,897,0x10F4F,75,74,55,muat-slot,ya,koreksi-manual,"Do you really think you can get away from me?! Everybody, after 'em!@00897","Kau kira bisa lolos dariku?! Semua, kejar mereka!@00897"
 10,3,898,0x10F9A,75,74,73,muat-slot,ya,terjemahan-ulang-model,"We must move swiftly and silently, attacking the enemy like a tiger!@00898","Kita harus bergerak cepat diam-diam, serang musuh seperti harimau! @00898"
 10,3,899,0x10FE5,79,78,75,muat-slot,ya,terjemahan-ulang-model,What do you hope to accomplish out there by yourself? Fall back at once!@00899,Apa yang kau harapkan untuk kau capai di luar sana sendirian? Mundur!@00899
 10,3,900,0x11034,38,37,30,muat-slot,ya,terjemahan-ulang-model,I fight in the name of Justice!@00900,Aku bertarung atas nama @00900
 10,3,901,0x1105A,48,47,41,muat-slot,ya,terjemahan-ulang-model,Another one falls in the name of justice!@00901,Satu lagi jatuh atas nama keadilan!@00901
 10,3,902,0x1108A,66,65,64,muat-slot,ya,terjemahan-ulang-model,It's about time! Let's make something of this opportunity! @00902,Sudah waktunya! Mari kita membuat sesuatu dari kesempatan @00902
 10,3,903,0x110CC,58,57,54,muat-slot,ya,terjemahan-ulang-model,The enemy's strength matters not! We shall prevail!@00903,Kekuatan musuh tidak penting! Kami pasti menang!@00903
-10,3,904,0x11106,68,67,33,muat-slot,ya,terjemahan-ulang-model,"These guys are tough! At this rate, we'll be in trouble soon.@00904",Mereka orang yang tangguh! @00904
-10,3,905,0x1114A,53,52,32,muat-slot,ya,terjemahan-ulang-model,The situation is dire... But I will not break!@00905,Situasi ini mengerikan... @00905
+10,3,904,0x11106,68,67,52,muat-slot,ya,koreksi-manual,"These guys are tough! At this rate, we'll be in trouble soon.@00904","Mereka tangguh! Kalau begini, kita akan kalah.@00904"
+10,3,905,0x1114A,53,52,47,muat-slot,ya,koreksi-manual,The situation is dire... But I will not break!@00905,Keadaan gawat... Tapi aku tak akan patah!@00905
 10,3,906,0x1117F,36,35,33,muat-slot,ya,terjemahan-ulang-model,The Ma family is unstoppable!@00906,Keluarga Ma tak terbendung!@00906
 10,3,907,0x111A3,63,62,60,muat-slot,ya,terjemahan-ulang-model,"Although an insult to my honor, I must withdraw for now.@00907","Meskipun menghina kehormatanku, aku harus mundur buat @00907"
-10,3,908,0x111E2,62,61,18,muat-slot,ya,terjemahan-ulang-model,Impossible... I cannot afford to fall in battle here...@00908,Mustahil... @00908
+10,3,908,0x111E2,62,61,48,muat-slot,ya,koreksi-manual,Impossible... I cannot afford to fall in battle here...@00908,Mustahil... Aku tak boleh gugur di sini...@00908
 10,3,909,0x11220,60,59,51,muat-slot,ya,terjemahan-ulang-model,We'll break through the enemy lines by force of will!@00909,Kita akan menerobos garis musuh dengan paksa!@00909
 10,3,910,0x1125C,61,60,59,muat-slot,ya,terjemahan-ulang-model,"As long I am here, we shall not surrender this ground!@00910","Selama aku di sini, kita tak akan menyerah tanah ini!@00910"
 10,3,911,0x11299,64,63,54,muat-slot,ya,terjemahan-ulang-model,"That's the one we must attack! Everybody, follow my lead!@00911","Itu yang harus kita serang! Semuanya, ikuti aku!@00911"
-10,3,912,0x112D9,73,72,31,muat-slot,ya,terjemahan-ulang-model,Send relief to the base! We mustn't let them capture our supplies!@00912,Kirim bantuan ke markas! @00912
-10,3,913,0x11322,75,74,41,muat-slot,ya,terjemahan-ulang-model,"We must seize the moment! All forces, push into the enemy main camp!@00913",Kita harus memanfaatkan momen ini! @00913
-10,3,914,0x1136D,83,82,50,muat-slot,ya,terjemahan-ulang-model,"Ugh... We must wait for our opportunity. For now, let's set up the defenses.@00914",Ugh... Kita harus menunggu kesempatan kita. @00914
-10,3,915,0x113C0,64,63,35,muat-slot,ya,terjemahan-ulang-model,Ugh... Such underhanded tactics! Come out and fight fair!@00915,Ugh... Seperti taktik licik! @00915
-10,3,916,0x11400,64,63,56,muat-slot,ya,terjemahan-ulang-model,As if I'd flinch at that pitiful trick! Now it's my turn!@00916,Seolah-olah aku bakal gentar di trik menyedihkan! @00916
-10,3,917,0x11440,49,48,32,muat-slot,ya,terjemahan-ulang-model,"A surprise attack? Everybody, remain calm!@00917",Sebuah serangan mendadak? @00917
-10,3,918,0x11471,72,71,49,muat-slot,ya,terjemahan-ulang-model,What?! More of them are on their way? We will need help for this.@00918,Apa?! dari mereka sedang dalam perjalanan? @00918
+10,3,912,0x112D9,73,72,67,muat-slot,ya,koreksi-manual,Send relief to the base! We mustn't let them capture our supplies!@00912,Kirim bantuan ke markas! Jangan sampai logistik kita direbut!@00912
+10,3,913,0x11322,75,74,68,muat-slot,ya,koreksi-manual,"We must seize the moment! All forces, push into the enemy main camp!@00913","Rebut kesempatan ini! Semua pasukan, serbu markas utama musuh!@00913"
+10,3,914,0x1136D,83,82,68,muat-slot,ya,koreksi-manual,"Ugh... We must wait for our opportunity. For now, let's set up the defenses.@00914","Ugh... Kita tunggu peluang. Sementara ini, siapkan pertahanan.@00914"
+10,3,915,0x113C0,64,63,57,muat-slot,ya,koreksi-manual,Ugh... Such underhanded tactics! Come out and fight fair!@00915,Ugh... Taktik curang! Keluar dan lawan secara adil!@00915
+10,3,916,0x11400,64,63,56,muat-slot,ya,koreksi-manual,As if I'd flinch at that pitiful trick! Now it's my turn!@00916,Tak goyah oleh tipuan murahan! Sekarang giliranku!@00916
+10,3,917,0x11440,49,48,39,muat-slot,ya,koreksi-manual,"A surprise attack? Everybody, remain calm!@00917","Serangan mendadak? Semua, tenang!@00917"
+10,3,918,0x11471,72,71,54,muat-slot,ya,koreksi-manual,What?! More of them are on their way? We will need help for this.@00918,Apa?! Musuh tambahan datang? Kita butuh bantuan.@00918
 10,3,919,0x114B9,85,84,83,muat-slot,ya,terjemahan-ulang-model,I've gone too far behind their line! How foolish of me to be baited like that!@00919,Aku terlalu jauh di belakang garis mereka! Betapa bodohnya aku menjadi umpan @00919
-10,3,920,0x1150E,77,76,49,muat-slot,ya,terjemahan-ulang-model,You think you can just stroll in here? There is no escape for you now!@00920,Kau pikir kau bisa berjalan-jalan di sini? @00920
+10,3,920,0x1150E,77,76,67,muat-slot,ya,koreksi-manual,You think you can just stroll in here? There is no escape for you now!@00920,Kau kira bisa masuk begitu saja? Tak ada jalan keluar bagimu!@00920
 10,3,921,0x1155B,61,60,59,muat-slot,ya,terjemahan-ulang-model,We must halt here and wait for the others to catch up.@00921,Kita stop sini menunggu lain buat kejar ketinggalan. @00921
-10,3,922,0x11598,62,61,11,muat-slot,ya,terjemahan-ulang-model,Let's go! We will take the enemy base by force of arms!@00922,Ayo! @00922
+10,3,922,0x11598,62,61,50,muat-slot,ya,koreksi-manual,Let's go! We will take the enemy base by force of arms!@00922,Ayo! Markas musuh kita rebut dengan senjata!@00922
 10,3,923,0x115D6,53,52,40,muat-slot,ya,terjemahan-ulang-model,Surge up and strike the enemy down! Follow me!@00923,Surge dan serang musuh! Ikuti aku!@00923
 10,3,924,0x1160B,48,47,47,muat-slot,ya,terjemahan-ulang-model,We mustn't let our allies fall in battle!@00924,Kita tak boleh biarkan sekutu kita jatuh @00924
 10,3,925,0x1163B,102,101,96,muat-slot,ya,terjemahan-ulang-model,We must defend this place. Keep your emotions under control and maintain a stable constitution!@00925,Kita harus mempertahankan tempat ini. Kendalikan emosimu dan tahan konstitusi yang stabil!@00925
-10,3,926,0x116A1,101,100,56,muat-slot,ya,terjemahan-ulang-model,We cannot continue to fight in this condition... We will make a temporary retreat to the base!@00926,Kita tak bisa terus berjuang dalam kondisi ini... @00926
-10,3,927,0x11706,59,58,12,muat-slot,ya,terjemahan-ulang-model,Halt! A true warrior does not flee from his enemies!@00927,stop! @00927
+10,3,926,0x116A1,101,100,89,muat-slot,ya,koreksi-manual,We cannot continue to fight in this condition... We will make a temporary retreat to the base!@00926,Kita tak bisa terus bertempur dalam kondisi ini... Kita mundur sementara ke markas!@00926
+10,3,927,0x11706,59,58,54,muat-slot,ya,koreksi-manual,Halt! A true warrior does not flee from his enemies!@00927,Berhenti! Pejuang sejati tak lari dari musuhnya!@00927
 10,3,928,0x11741,71,70,67,muat-slot,ya,terjemahan-ulang-model,"Men, unleash your rage! Attack the enemy camp and run them down!@00928",Lepaskan amarah kalian! Serang markas musuh dan kejar mereka!@00928
-10,3,929,0x11788,89,88,46,muat-slot,ya,terjemahan-ulang-model,Do not think that you fight alone! Have faith in your peers and advance with them!@00929,Jangan berpikir kau berjuang sendirian! @00929
+10,3,929,0x11788,89,88,75,muat-slot,ya,koreksi-manual,Do not think that you fight alone! Have faith in your peers and advance with them!@00929,Jangan kira kau bertarung sendiri! Percayai kawanmu dan maju bersama!@00929
 10,3,930,0x117E1,49,48,43,muat-slot,ya,terjemahan-ulang-model,I have defeated yet another enemy officer!@00930,Aku kalahkan perwira musuh yang lain @00930
 10,3,931,0x11812,35,34,34,muat-slot,ya,terjemahan-ulang-model,I have taken the enemy base!@00931,Aku telah ambil basis musuh!@00931
 10,3,932,0x11835,65,64,64,muat-slot,ya,terjemahan-ulang-model,Rouse the troops! There's lots of fighting yet to be done!@00932,Usir pasukan! Ada banyak pertempuran yang belum dilakukan!@00932
 10,3,933,0x11876,79,78,72,muat-slot,ya,terjemahan-ulang-model,"You don't hold back on an old man, do you? Well that's how it should be!@00933","Kau tidak menahan orang tua, kan? Nah itulah bagaimana seharusnya!@00933"
-10,3,934,0x118C5,69,68,64,muat-slot,ya,terjemahan-ulang-model,Don't let them pin us down! They're just kids! Push them back!@00934,Jangan biarkan mereka menjatuhkan kita! Mereka anak-anak! @00934
+10,3,934,0x118C5,69,68,58,muat-slot,ya,koreksi-manual,Don't let them pin us down! They're just kids! Push them back!@00934,Jangan sampai ditekan! Mereka cuma anak-anak! Balas!@00934
 10,3,935,0x1190A,77,76,71,muat-slot,ya,terjemahan-ulang-model,"I may look old, but I'm tenacious! I will struggle through to the end!@00935","Aku terlihat tua, tapi aku ulet! Aku bakal berjuang sampai akhir!@00935"
 10,3,936,0x11957,45,44,42,muat-slot,ya,terjemahan-ulang-model,I've lost count of these guys already!@00936,Aku sudah lupa menghitung orang ini!@00936
-10,3,937,0x11984,53,52,38,muat-slot,ya,terjemahan-ulang-model,I must withdraw... does that make me a coward?@00937,Apa itu membuatku jadi pengecut?@00937
-10,3,938,0x119B9,42,41,19,muat-slot,ya,terjemahan-ulang-model,Forgive me. The light beckons me...@00938,Maafkan aku. @00938
+10,3,937,0x11984,53,52,43,muat-slot,ya,koreksi-manual,I must withdraw... does that make me a coward?@00937,Aku harus mundur... Apa aku pengecut?@00937
+10,3,938,0x119B9,42,41,40,muat-slot,ya,koreksi-manual,Forgive me. The light beckons me...@00938,Maafkan aku. Cahaya memanggilku...@00938
 10,3,939,0x119E3,54,53,52,muat-slot,ya,terjemahan-ulang-model,We must prove our courage to the enemy! Charge!@00939,Kita harus membuktikan keberanian kita musuh! @00939
-10,3,940,0x11A19,69,68,26,muat-slot,ya,terjemahan-ulang-model,Strengthen the defenses! Hold them back even if by will alone!@00940,Perkuat pertahanan! @00940
+10,3,940,0x11A19,69,68,64,muat-slot,ya,koreksi-manual,Strengthen the defenses! Hold them back even if by will alone!@00940,Perkuat pertahanan! Tahan mereka walau hanya dengan tekad!@00940
 10,3,941,0x11A5E,91,90,86,muat-slot,ya,terjemahan-ulang-model,It seems there is a worthy opponent over there... Perhaps I should introduce myself!@00941,Tampaknya ada lawan yang layak di sana... Mungkin aku harus memperkenalkan diri!@00941
 10,3,942,0x11AB9,55,54,52,muat-slot,ya,terjemahan-ulang-model,The base is in danger! Quickly! Mount a defense!@00942,Markas dalam bahaya! Cepat! Gunung pertahanan!@00942
-10,3,943,0x11AF0,84,83,53,muat-slot,ya,terjemahan-ulang-model,"We'll make no progress like this... Everybody, strike at the enemy main camp!@00943",Kita tak bakal membuat kemajuan seperti ini... @00943
-10,3,944,0x11B44,75,74,29,muat-slot,ya,terjemahan-ulang-model,Tighten the defenses! We can't let the enemy get into the main camp!@00944,Kencangkan pertahanan! @00944
+10,3,943,0x11AF0,84,83,68,muat-slot,ya,koreksi-manual,"We'll make no progress like this... Everybody, strike at the enemy main camp!@00943","Kita tak akan maju begini... Semua, serang markas utama musuh!@00943"
+10,3,944,0x11B44,75,74,62,muat-slot,ya,koreksi-manual,Tighten the defenses! We can't let the enemy get into the main camp!@00944,Rapatkan pertahanan! Musuh tak boleh masuk markas utama!@00944
 10,3,945,0x11B8F,46,45,44,muat-slot,ya,terjemahan-ulang-model,"A trap, here?! Drat! This one is savvy.@00945",Ini perangkap?! Sial! Yang ini cerdas.@00945
-10,3,946,0x11BBD,90,89,16,muat-slot,ya,terjemahan-ulang-model,"Hahahaha! You might fool a little kid with your tricks, but not an old dog like me!@00946",Hahahaha! @00946
-10,3,947,0x11C17,42,41,26,muat-slot,ya,terjemahan-ulang-model,Argh! An ambush?! You troublemaker!@00947,Argh! Penyergapan?! @00947
+10,3,946,0x11BBD,90,89,68,muat-slot,ya,koreksi-manual,"Hahahaha! You might fool a little kid with your tricks, but not an old dog like me!@00946","Hahahaha! Tipuanmu mungkin kena anak kecil, tapi tidak padaku!@00946"
+10,3,947,0x11C17,42,41,37,muat-slot,ya,koreksi-manual,Argh! An ambush?! You troublemaker!@00947,Argh! Penyergapan?! Dasar onar!@00947
 10,3,948,0x11C41,79,78,78,muat-slot,ya,terjemahan-ulang-model,Again and again they come! Give an old man a chance to catch his breath!@00948,Mereka datang dan! Berikan seorang pria tua kesempatan buat ambil napas!@00948
-10,3,949,0x11C90,68,67,49,muat-slot,ya,terjemahan-ulang-model,Oh no! How did I get way out here? I guess I got too excited!@00949,Oh tak! Bagaimana aku bisa sampai di sini? @00949
+10,3,949,0x11C90,68,67,66,muat-slot,ya,koreksi-manual,Oh no! How did I get way out here? I guess I got too excited!@00949,Aduh! Kenapa aku bisa jauh ke sini? Aku terlalu bersemangat!@00949
 10,3,950,0x11CD4,72,71,55,muat-slot,ya,terjemahan-ulang-model,Look at the little one waddling along. Going for a stroll are we?@00950,"Lihatlah si kecil itu. Kita mau jalan-jalan, kan?@00950"
-10,3,951,0x11D1C,68,67,35,muat-slot,ya,terjemahan-ulang-model,Let's take a break here. We'll wait for the rest to catch up.@00951,Mari kita istirahat di sini. @00951
-10,3,952,0x11D60,68,67,43,muat-slot,ya,terjemahan-ulang-model,Those bases are an eyesore. What do you say we take them out?@00952,Dasar-markas itu merusak pemkaungan. @00952
-10,3,953,0x11DA4,57,56,35,muat-slot,ya,terjemahan-ulang-model,"It's our turn, boys! Form up and mount an assault!@00953","Ini giliran kita, anak-anak! @00953"
+10,3,951,0x11D1C,68,67,56,muat-slot,ya,koreksi-manual,Let's take a break here. We'll wait for the rest to catch up.@00951,Kita istirahat di sini. Tunggu yang lain menyusul.@00951
+10,3,952,0x11D60,68,67,60,muat-slot,ya,koreksi-manual,Those bases are an eyesore. What do you say we take them out?@00952,Markas itu mengganggu. Bagaimana kalau kita hancurkan?@00952
+10,3,953,0x11DA4,57,56,48,muat-slot,ya,koreksi-manual,"It's our turn, boys! Form up and mount an assault!@00953",Giliran kita! Rapatkan barisan dan serang!@00953
 10,3,954,0x11DDD,50,49,43,muat-slot,ya,terjemahan-ulang-model,Hey! Are you starting already? Wait for me!@00954,Hei! Apa kau sudah mulai? Tunggu aku!@00954
 10,3,955,0x11E0F,66,65,58,muat-slot,ya,terjemahan-ulang-model,The enemy will come through here soon. Set up the defenses!@00955,Musuh akan segera datang kemari. Siapkan pertahanan!@00955
 10,3,956,0x11E51,68,67,29,muat-slot,ya,terjemahan-ulang-model,It's too hot here. We need to go back to the base to regroup.@00956,Terlalu panas di sini. @00956
 10,3,957,0x11E95,69,68,67,muat-slot,ya,terjemahan-ulang-model,Don't run away little one! Why do you deny an old man his fun?@00957,"Jangan lari, nak! Kenapa kau menyangkal kesenangan orang tua?@00957"
 10,3,958,0x11EDA,46,45,44,muat-slot,ya,terjemahan-ulang-model,"Let's give them a fright, boys! Attack!@00958","Mari kita beri mereka ketakutan, anak @00958"
-10,3,959,0x11F08,72,71,48,muat-slot,ya,terjemahan-ulang-model,"Don't go running off ahead, youngin! Get in step with your peers!@00959","Jangan pergi berjalan off depan, Youngin! @00959"
+10,3,959,0x11F08,72,71,57,muat-slot,ya,koreksi-manual,"Don't go running off ahead, youngin! Get in step with your peers!@00959","Jangan lari ke depan, Bocah! Ikuti langkah kawanmu!@00959"
 10,3,960,0x11F50,35,34,27,muat-slot,ya,terjemahan-ulang-model,Enemy officer... defeated...@00960,"""Musuh Dikalahkan...""@00960"
 10,3,961,0x11F73,25,24,17,muat-slot,ya,terjemahan-ulang-model,Capture... base...@00961,Tangkap... @00961
 10,3,962,0x11F8C,46,45,42,muat-slot,ya,terjemahan-ulang-model,Difficult... battle... Fight... back...@00962,Sulit... tempur... Lawan... Lawan...@00962
