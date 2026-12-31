@@ -3475,10 +3475,10 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,401,0xBA22,87,"And after its death, a young shoot will grow up from the remains. This too is nature. ","Dan setelah matinya, tunas muda tumbuh dari sisa-sisanya. Ini pun alam.",YES,
 35,4,402,0xBA79,117,"Hmm... So we are to throw away the shackles of the past? Under Master Sun Ce, we will give birth to a new land. Hah!","Hmm... Jadi kita buang belenggu masa lalu? Di bawah Tuan Sun Ce, kita lahirkan negeri baru. Hah!",YES,
 35,4,403,0xBAEE,82,"Now I get it. I think Father might even be happy with that. Alright, let's do it!","Kini aku paham. Kurasa Ayah pun mungkin senang dengan itu. Baik, ayo lakukan!",YES,
-35,4,404,0xBB40,106,It would seem that the first step is to use this Imperial Seal to borrow soldiers and arms from Yuan Shu.,Tampaknya langkah pertama memakai Imperial Seal ini meminjam prajurit dan senjata dari Yuan Shu.,YES,
-35,4,405,0xBBAA,72,Ohh! The Imperial Seal... Father picked that up from the Imperial City!,Ohh! Imperial Seal... Ayah menemukannya dari Ibu Kota Kekaisaran!,YES,
+35,4,404,0xBB40,106,It would seem that the first step is to use this Imperial Seal to borrow soldiers and arms from Yuan Shu.,Tampaknya langkah pertama memakai Segel Kaisar ini meminjam prajurit dan senjata dari Yuan Shu.,YES,koreksi-manual
+35,4,405,0xBBAA,72,Ohh! The Imperial Seal... Father picked that up from the Imperial City!,Ohh! Segel Kaisar... Ayah menemukannya dari Ibu Kota Kekaisaran!,YES,koreksi-manual
 35,4,406,0xBBF2,64,Hmm... Our late lord left behind him a truly wonderful legacy. ,Hmm... Tuan kita wafat meninggalkan warisan luar biasa.,YES,
-35,4,407,0xBC32,94,The sparkle of this Seal will blind Yuan Shu's eyes. And help to put the land in our control.,Kilau Imperial Seal ini membutakan mata Yuan Shu. Dan membantu kita menguasai negeri.,YES,
+35,4,407,0xBC32,94,The sparkle of this Seal will blind Yuan Shu's eyes. And help to put the land in our control.,Kilau Segel Kaisar ini membutakan mata Yuan Shu. Dan membantu kita menguasai negeri.,YES,koreksi-manual
 35,4,408,0xBC90,66,Yes! Now the region of Wu is back in the hands of the Sun family!,Ya! Kini wilayah Wu kembali ke tangan keluarga Sun!,YES,
 35,4,409,0xBCD2,84,"Thanks for your aid, Liu Bei! We would not have had this victory without your help!","Terima kasih bantuanmu, Liu Bei! Tanpa bantuanmu kemenangan ini takkan ada!",YES,
 35,4,410,0xBD26,75,"No, the thanks are mine. Together we pulled down the treasonous Yuan Shu. ","Tidak, aku berterima kasih. Bersama kita robohkan Yuan Shu pengkhianat.",YES,
@@ -3634,7 +3634,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,560,0xE6CC,75,"Shang Xiang, I know you said you wanted to fight so I brought you with me.","Shang Xiang, kau bilang ingin bertarung, kubawa bersamaku.",YES,
 35,4,561,0xE717,64,"But hey, you're my sister. There's a chance you could get hurt.",Tapi kau adikku. Bisa saja terluka.,YES,
 35,4,562,0xE757,64,"I don't believe you! I thought if anyone understood, you would!",Tak percaya! Kukira kau yang paling paham!,YES,
-35,4,563,0xE797,115,"I am a daughter of the Sun family, sister to the Little Conqueror. I want to be a warrior, not a little housewife!","Aku putri keluarga Sun, adik Little Conqueror. Aku mau jadi kesatria, bukan ibu rumah tangga!",YES,
+35,4,563,0xE797,115,"I am a daughter of the Sun family, sister to the Little Conqueror. I want to be a warrior, not a little housewife!","Aku putri keluarga Sun, adik Penakluk Muda. Aku mau jadi kesatria, bukan ibu rumah tangga!",YES,koreksi-manual
 35,4,564,0xE80A,76,"Hey, I never said you couldn't fight, and I'm glad to have you by my side. ","Hei, tak kubilang tak boleh bertarung. Senang kau di sisiku.",YES,
 35,4,565,0xE856,68,"Alright then! Hurry up, will you? We have to retake the land of Wu.",Baiklah! Cepat! Kita rebut kembali negeri Wu.,YES,
 35,4,566,0xE89A,76,"After we have defeated Wei, we'll be closer to taking control of the land. ","Setelah kalahkan Wei, kita lebih dekat kuasai negeri.",YES,
@@ -3672,7 +3672,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,598,0xF033,65,"You must show me that I have not been mistaken, my Lord Liu Bei!","Tunjukkan aku tak keliru, Tuan Liu Bei!",YES,
 35,4,599,0xF074,92,Lady Shang Xiang. I'm sparing Yi. I have blood ties with too many of them. I cannot attack.,Nyonya Shang Xiang. Kubiarkan Yi. Terlalu banyak darahku di sana. Tak bisa serang.,YES,koreksi-manual
 35,4,600,0xF0D0,102,"Even when you don't like doing things, you have to do them. How else will you build your land, silly?","Kadang harus lakukan yang tak suka. Kalau tidak, bagaimana bangun negerimu, bodoh?",YES,
-35,4,601,0xF136,94,My brother had to use the Imperial Seal to gain the troops needed to recover the land of Wu. ,Kakakku pakai Imperial Seal dapat pasukan rebut Wu.,YES,
+35,4,601,0xF136,94,My brother had to use the Imperial Seal to gain the troops needed to recover the land of Wu. ,Kakakku pakai Segel Kaisar dapat pasukan rebut Wu.,YES,koreksi-manual
 35,4,602,0xF194,96,"So, if you really want to build a dream, then you've gotta be a lot more flexible! Whatdya say?","Kalau mau bangun mimpi, harus lebih luwes! Bagaimana?",YES,
 35,4,603,0xF1F4,22,More flexible? Right.,Lebih luwes? Baik.,YES,
 35,4,604,0xF20A,100,Ugh... When we go into battle I hope you don't plan on leading your men with such a sad expression.,Ugh... Di perang kuharap tak pimpin pasukan bermuka sedih.,YES,
@@ -3821,16 +3821,16 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,747,0x115C5,51,"I'm off! To aid the son of the Tiger, as I am bid!","Berangkat! Bantu putra Harimau, seperti perintah!",YES,
 35,4,748,0x115F8,48,"The confidence of youth. Ah, to be young again.","Percaya diri muda. Ah, muda lagi.",YES,
 35,4,749,0x11628,71,Father! I found this lying on the ground next to the enemy strategist!,Ayah! Kutemukan ini dekat ahli strategi musuh!,YES,
-35,4,750,0x1166F,65,Oooh! Is that not the great Seal of the ancient Imperial House? ,Oooh! Bukankah itu Imperial Seal Kuno yang agung?,YES,
+35,4,750,0x1166F,65,Oooh! Is that not the great Seal of the ancient Imperial House? ,Oooh! Bukankah itu Segel Kaisar Kuno yang agung?,YES,koreksi-manual
 35,4,751,0x116B0,91,"It is said the one holding the seal, is destined one day be seated on the Imperial throne.",Katanya pemegang segel ditakdirkan duduk di takhta kekaisaran.,YES,
 35,4,752,0x1170B,47,Foolishness! That's merely an old wives' tale.,Omong kosong! Cuma dongeng nenek tua.,YES,
 35,4,753,0x1173A,83,It's superstition. Do you think the fate of a country depends on who finds a seal?,Itu takhayul. Kau kira nasib negeri tergantung siapa yang menemukan segel?,YES,koreksi-manual
 35,4,754,0x1178D,107,"And yet, my lord, if I may speak? Although it is superstition, people believe it possesses power, my lord.","Namun Tuan, boleh kubilang? Walau takhayul, orang percaya segel berkuasa.",YES,
 35,4,755,0x117F8,32,"Yes, I see. It might be useful.","Ya, kupaham. Mungkin berguna.",YES,
-35,4,756,0x11818,119,Spread the news to all the men! The Imperial Seal is here! It has come into the hands of the Tiger of Jiang Dong!     ,Sebarkan ke pasukan! Imperial Seal di sini! Di tangan Harimau Jiang Dong!,YES,
+35,4,756,0x11818,119,Spread the news to all the men! The Imperial Seal is here! It has come into the hands of the Tiger of Jiang Dong!     ,Sebarkan ke pasukan! Segel Kaisar di sini! Di tangan Harimau Jiang Dong!,YES,koreksi-manual
 35,4,757,0x1188F,54,Ooh... I told you it would happen. Xia Pi has fallen.,Ooh... Kubilang pasti. Xia Pi jatuh.,YES,
 35,4,758,0x118C5,71,"Lu Bu will no doubt come south, once he's gathered a sufficient force.",Lu Bu pasti ke selatan setelah kumpulkan pasukan cukup.,YES,
-35,4,759,0x1190C,86,Hahahaha... A simple fellow.  It would appear that the Imperial Seal has been useful.,Hahahaha... Bodoh sederhana. Imperial Seal ternyata berguna.,YES,
+35,4,759,0x1190C,86,Hahahaha... A simple fellow.  It would appear that the Imperial Seal has been useful.,Hahahaha... Bodoh sederhana. Segel Kaisar ternyata berguna.,YES,koreksi-manual
 35,4,760,0x11962,62,Father! I say we should attack! Boldness is what's required! ,Ayah! Serang! Keberanian yang dibutuhkan!,YES,
 35,4,761,0x119A0,53,"Should we act like old men, or show him real power?!","Bertindak tua, atau tunjukkan kuasa nyata?!",YES,
 35,4,762,0x119D5,89,"And abandon our defense? You'd rather go and attack... You are a courageous man, my son.","Lalu tinggalkan pertahanan? Kau mau serang... Berani kau, anakku.",YES,
@@ -3846,7 +3846,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,772,0x11C82,28,"See, I feel quite content. ","Kulihat, aku cukup puas.",YES,
 35,4,773,0x11C9E,33,Being loyal is enough for me.   ,Setia saja cukup bagiku.,YES,
 35,4,774,0x11CBF,72,Liu Bei! Who does he think he is?! Calls us traitors! Us of all people!,Liu Bei! Siapa dia?! Sebut kami pengkhianat! Kami!,YES,
-35,4,775,0x11D07,85,"There's nothing that can be done. We hold the Imperial Seal, and won't give it back.","Tak bisa apa-apa. Kita pegang Imperial Seal, takkan kembali.",YES,
+35,4,775,0x11D07,85,"There's nothing that can be done. We hold the Imperial Seal, and won't give it back.","Tak bisa apa-apa. Kita pegang Segel Kaisar, takkan kembali.",YES,koreksi-manual
 35,4,776,0x11D5C,82,"What do you expect they'll say? As far as they know, we're betraying the Emperor.",Apa kata mereka? Menurut mereka kita khianati Kaisar.,YES,
 35,4,777,0x11DAE,89,"But still, Father has done everything for the Emperor, to remove those who sow discord! ","Tapi Ayah lakukan segalanya demi Kaisar, cabut penghasut!",YES,
 35,4,778,0x11E07,52,It is not a concern. I have been prepared for that.,Tak masalah. Sudah siap untuk itu.,YES,
@@ -3856,7 +3856,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,782,0x11EFD,63,The coward. What does he hope to gain by locking himself away?,Pengecut. Apa harapannya mengunci diri begitu?,YES,
 35,4,783,0x11F3C,96,"He is waiting for his Master. There is someone supporting him, but we do not know who they are.","Ia tunggu Tuannya. Ada pendukung, tapi tak tahu siapa.",YES,
 35,4,784,0x11F9C,81,"And yet, my lord, I wonder if they will truly come here in time to give him aid?","Namun Tuan, akankah mereka datang tepat waktu membantunya?",YES,
-35,4,785,0x11FED,89,They know we have the Imperial Seal and that they must take it from me. Be sure of this.,Mereka tau Imperial Seal padaku dan harus rebut dariku. Yakinlah.,YES,
+35,4,785,0x11FED,89,They know we have the Imperial Seal and that they must take it from me. Be sure of this.,Mereka tau Segel Kaisar padaku dan harus rebut dariku. Yakinlah.,YES,koreksi-manual
 35,4,786,0x12046,81,"They will attack. We must be prepared to meet them in battle, close to Xu Chang.",Mereka serang. Kita siap hadapi dekat Xu Chang.,YES,
 35,4,787,0x12097,97,"I believe that they are merely using Liu Bei as a decoy,  to see whether I will take any action.","Kurasa mereka cuma pakai Liu Bei sebagai umpan, untuk melihat reaksiku.",YES,koreksi-manual
 35,4,788,0x120F8,90,My lord! The armies of Cao Cao have departed Xin Ye and are on the march for Fan Castle. ,Tuanku! Pasukan Cao Cao dari Xin Ye menuju Kastel Fan.,YES,koreksi-manual
@@ -4084,13 +4084,13 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1010,0x16190,87,Do you think he's alright? Even a guy like Yu will have problems dealing with Cao Cao.,Kau pikir dia baik? Yu pun akan kesulitan hadapi Cao Cao.,YES,
 35,4,1011,0x161E7,86,Cao Cao treasures people of talent. Guan Yu will have no problems while he is there. ,Cao Cao hargai berbakat. Guan Yu baik-baik saja di sana.,YES,
 35,4,1012,0x1623D,46,"If you must worry, then worry about Yuan Shu.",Khawatirlah soal Yuan Shu saja.,YES,
-35,4,1013,0x1626B,111,I hear that he has gotten his hands on the Imperial Seal and that with it he intends to call himself Emperor. ,Kudengar dia pegang Imperial Seal dan mau sebut diri Kaisar.,YES,
+35,4,1013,0x1626B,111,I hear that he has gotten his hands on the Imperial Seal and that with it he intends to call himself Emperor. ,Kudengar dia pegang Segel Kaisar dan mau sebut diri Kaisar.,YES,koreksi-manual
 35,4,1014,0x162DA,91,He has profaned the Imperial Court. He's brought confusion to the land! This cannot stand!,Dia nodai Istana Kekaisaran. Bawa kacau ke negeri! Tak bisa dibiarkan!,YES,
 35,4,1015,0x16335,67,Zhang Fei! It is up to us to crush this ambitious traitor quickly!,Zhang Fei! Kita harus hancurkan pengkhianat ambisius ini cepat!,YES,
 35,4,1016,0x16378,85,You're right! Guan Yu can wait. It's Yuan Shu we need to pay attention to right now.,Benar! Guan Yu nanti saja. Yuan Shu yang kita hadapi sekarang.,YES,
 35,4,1017,0x163CD,86,"Watch out, Yuan Shu! Cao Cao put me in an unhappy mood, and now you're going to pay!!","Awas, Yuan Shu! Cao Cao buat moodku buruk, kau membayar!!",YES,
 35,4,1018,0x16423,73,"It's a shame that the symbol of the land, would cause such loss of life.",Sayang lambang negeri sebabkan banyak nyawa hilang.,YES,
-35,4,1019,0x1646C,68,Liu Bei! And just what do you intend to do with the Imperial Seal?!,Liu Bei! Mau kau apakan Imperial Seal itu?!,YES,
+35,4,1019,0x1646C,68,Liu Bei! And just what do you intend to do with the Imperial Seal?!,Liu Bei! Mau kau apakan Segel Kaisar itu?!,YES,koreksi-manual
 35,4,1020,0x164B0,80,So you plan to succeed Yuan Shu and turn your treacherous ways against the Han!,Jadi kau gantikan Yuan Shu dan berkhianat pada Han!,YES,
 35,4,1021,0x16500,77,Don't be fools! I shall take this Seal and return it to the Imperial family!,Jangan bodoh! Segel ini kubawa kembali ke keluarga kekaisaran!,YES,
 35,4,1022,0x1654D,37,You are a traitor! And you will die!,Pembelot! Mati kau!,YES,
@@ -4349,7 +4349,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1275,0x1AA2E,83,How can they call you a traitor to the Imperial Court? It's shameful... an insult.,Bagaimana mereka sebut pengkhianat Istana? Memalukan... Hinaan.,YES,
 35,4,1276,0x1AA81,57,Hmm... Do you know what can be done about this?! Do you?,Hmm... Tau harus bagaimana?! Tau?,YES,
 35,4,1277,0x1AABA,73,"I suggest, that we find a way to prove your loyalty. I have a thought...",Kusarankan cari cara buktikan kesetiaanmu. Ada ide...,YES,
-35,4,1278,0x1AB03,102,It is rumored that Sun Jian has taken the Imperial Seal. You would be serving the Court to return it.,Rumor Sun Jian ambil Imperial Seal. Kau layani Istana kembalikan itu.,YES,
+35,4,1278,0x1AB03,102,It is rumored that Sun Jian has taken the Imperial Seal. You would be serving the Court to return it.,Rumor Sun Jian ambil Segel Kaisar. Kau layani Istana kembalikan itu.,YES,koreksi-manual
 35,4,1279,0x1AB69,41,I believe such an act would benefit you.,Kurasa itu menguntungkanmu.,YES,
 35,4,1280,0x1AB92,76,"Yes, that's it! Retrieve the seal. Get it back from the hands of Sun Jian. ","Ya, itu! Ambil segelnya. Rebut dari tangan Sun Jian.",YES,
 35,4,1281,0x1ABDE,73,You agree that I should do this. So I'll pay a little visit to Sun Jian.,Kau setuju lakukan ini. Jadi kunjungi Sun Jian sebentar.,YES,
@@ -4663,7 +4663,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1589,0x1EDDD,52,"With our strength, I am sure that we will not fail.","Dengan kekuatan kita, yakin takkan gagal.",YES,
 35,4,1590,0x1EE13,71,I don't intend to stop with just Jiang Dong. Now comes the real fight.,Tak berhenti di Jiang Dong saja. Pertarungan asli mulai.,YES,
 35,4,1591,0x1EE5A,62,"First, Xia Pi. Then, with it as a base we'll target Xu Chang.",Pertama Xia Pi. Lalu jadikan markas serang Xu Chang.,YES,
-35,4,1592,0x1EE98,62,"Yeah, the name of the Little Conqueror, will be known by all.","Ya, nama Little Conqueror dikenal semua.",YES,
+35,4,1592,0x1EE98,62,"Yeah, the name of the Little Conqueror, will be known by all.","Ya, nama Penakluk Muda dikenal semua.",YES,koreksi-manual
 35,4,1593,0x1EED6,31,"Everyone, I'm counting on you!","Semua, andalkan kalian!",YES,
 35,4,1594,0x1EEF5,61,"Thank you. We wouldn't be here today, if it weren't for you.",Terima kasih. Tanpa kau tak ada kami hari ini.,YES,
 35,4,1595,0x1EF32,71,It is due to your passion that we succeed. I only follow your example.,Karena gairahmu kami berhasil. Aku cuma ikut contohmu.,YES,
@@ -4988,7 +4988,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,5,44,0x225D5,21,Wu 1st Horse General,Jend. Kuda ke-1 Wu,YES,koreksi-manual
 35,5,45,0x225EA,11,Wu Officer,Perwira Wu,YES,
 35,5,46,0x225F5,17,Wu Field General,Jend. Medan Wu,YES,koreksi-manual
-35,5,47,0x22606,20,Little Conqueror of,Little Conqueror,YES,
+35,5,47,0x22606,20,Little Conqueror of,Penakluk Muda,YES,koreksi-manual
 35,5,48,0x2261A,11,Jiang Dong,Jiang Dong,YES,
 35,5,49,0x22625,16,Volunteer Force,Sukarelawan,YES,
 35,5,50,0x22635,10,Commander,Komandan,YES,
@@ -7742,7 +7742,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,2196,0x19E92,10,C1Guan Yu,C1Guan Yu,YES,
 1450,0,2197,0x19E9C,57,"R was appointed one of the 5 Tiger Generals, he went in ","R ditunjuk salah satu dari 5 Jenderal Macan, ia masuk",YES,
 1450,0,2198,0x19ED5,10,C1Guan Yu,C1Guan Yu,YES,
-1450,0,2199,0x19EDF,43,R's place to Chengdu to receive the honor.,Tempat R Chengdu menerima kehormatan.,YES,
+1450,0,2199,0x19EDF,43,R's place to Chengdu to receive the honor.,Tempat R di Cheng Du menerima kehormatan.,YES,koreksi-manual
 1450,0,2200,0x19F64,10,Hu Che Er,Hu Che Er,YES,
 1450,0,2201,0x19F6F,107,"Considered the greatest warrior of the Zhang Xiu Army, he was of non-Chinese origin. During the attack on ","Dianggap prajurit terbaik dari Tentara Zhang Xiu, dia bukan berasal dari Cina. Selama serangan",YES,
 1450,0,2202,0x19FDA,10,C1Cao Cao,C1Cao Cao,YES,
@@ -8293,7 +8293,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,2747,0x1EDAA,45,"R to invade Cheng Du, forcing him to resign.","R serang Cheng Du, memaksanya mengundurkan.",YES,koreksi-manual
 1450,0,2748,0x1EE2F,7,uLu Bu,Lu Bu,YES,
 1450,0,2749,0x1EE37,120,"The mighty Lu Bu. He was skilled in all the martial arts, especially archery and horseback riding. It was often said, ""","Lu Bu yang perkasa. Ia mahir segala ilmu bela diri, terutama panah dan berkuda. Sering dikatakan, """,YES,koreksi-manual
-1450,0,2750,0x1EEAF,22,"C1Among men, Lu Bu...","C1Among pria, Lu Bu..",YES,
+1450,0,2750,0x1EEAF,22,"C1Among men, Lu Bu...","C1Antara pria, Lu Bu",YES,koreksi-manual
 1450,0,2751,0x1EEC5,200,"R Among horses, Red Hare..."" Red Hare could gallop 1000 leagues in a single day and Lu Bu burnished his fabled spear. Loyal only to himself, he cut down his own adopted father, Ding Yuan, and joined ","R Di antara kuda, Red Hare..."" Red Hare mampu berlari 1000 liga sehari dan Lu Bu mengkilapkan tombaknya. Setia pada dirinya, ia bunuh ayah angkatnya, Ding Yuan, dan bergabung",YES,koreksi-manual
 1450,0,2752,0x1EF8D,12,C1Dong Zhuo,C1Dong Zhuo,YES,
 1450,0,2753,0x1EF99,37,"R, only to later betray him as well.","R, hanya lalu mengkhianatinya juga.",YES,
@@ -8726,7 +8726,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,3180,0x22B4C,54,"R. Later, borrowing 3,000 troops in exchange for the ","R. Kemudian, meminjam 3.000 pasukan pertukaran untuk",YES,
 1450,0,3181,0x22B82,16,C1Imperial Seal,C1Segel Kaisar,YES,koreksi-manual
 1450,0,3182,0x22B92,134,"R, he went on to raise his own army. In a short while, he had already stabilized the land of Jiang Dong, giving him the nickname of ""","R, dia melanjutkan meningkatkan pasukannya sendiri. Dalam beberapa saat, dia menstabilkan tanah Jiang Dong, memberinya julukan """,YES,
-1450,0,3183,0x22C18,19,C1Little Conqueror,C1Little Conqueror,YES,
+1450,0,3183,0x22C18,19,C1Little Conqueror,C1Penakluk Muda,YES,koreksi-manual
 1450,0,3184,0x22C2B,34,"R."" Starting with his old friend ","R."" Mulai dari teman lamanya",YES,koreksi-manual
 1450,0,3185,0x22C4D,10,C1Zhou Yu,C1Zhou Yu,YES,
 1450,0,3186,0x22C57,90,"R, he went on to gather many talented officers, laying the foundation for the Wu Kingdom.","R, ia pergi mengumpulkan banyak perwira berbakat, meletakkan dasar Kerajaan Wu.",YES,
@@ -8744,7 +8744,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,3198,0x2301A,309,A great hero who is said to be the descendant of the legendary Sun Tzu. He became well known after defeating a band of pirates and further distinguished himself during the battles against the Yellow Turbans. He soon became the Prefect of Chang Sha and served as the vanguard for the coalition forces against ,Seorang pahlawan besar dikatakan keturunan dari legendaris Sun Tzu. Dia jadi terkenal setelah kalahkan sekelompok bajak laut dan lebih jauh membedakan dirinya selama tempur melawan Serbans Kuning. Dia segera jadi Prefek Chang Sha dan menjabat sebagai garda untuk pasukan koalisi melawan,YES,koreksi-manual
 1450,0,3199,0x2314F,12,C1Dong Zhuo,C1Dong Zhuo,YES,
 1450,0,3200,0x2315B,39,"R. Following the battle, he found the ","R. Setelah tempur, ia menemukan",YES,
-1450,0,3201,0x23182,16,C1Imperial Seal,C1Imperial Seal,YES,
+1450,0,3201,0x23182,16,C1Imperial Seal,C1Segel Kaisar,YES,koreksi-manual
 1450,0,3202,0x23192,51,R hidden in a well and took it back home with him.,R tersembunyi sumur membawanya pulang bersamanya.,YES,
 1450,0,3203,0x23220,9,Sun Jing,Sun Jing,YES,
 1450,0,3204,0x2322A,24,The younger brother of ,Adik dari,YES,
@@ -9253,7 +9253,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,3707,0x277AB,73,"R labeled him ""A match for Sun Tzu!"" after his victory over the army of ","R berlabel dia ""Pertandingan Sun Tzu!"" kemenangannya atas tentara",YES,
 1450,0,3708,0x277F4,10,C1Guan Yu,C1Guan Yu,YES,
 1450,0,3709,0x277FE,42,R at Fan Castle. He is counted among the ,R di Kastel Fan. Dia dihitung di antara,YES,koreksi-manual
-1450,0,3710,0x27828,23,C1Five Generals of Wei,C1Five Jenderal Wei,YES,
+1450,0,3710,0x27828,23,C1Five Generals of Wei,C1Lima Jenderal Wei,YES,koreksi-manual
 1450,0,3711,0x2789B,9,iXu Rong,IXu Rong,YES,
 1450,0,3712,0x278A5,18,An officer under ,Perwira bawah,YES,
 1450,0,3713,0x278B7,12,C1Dong Zhuo,C1Dong Zhuo,YES,
@@ -9706,7 +9706,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,4160,0x2B61E,54,The Prefect of Nan Yang during the Later Han period. ,Prefek Nan selama periode Kemudian Han.,YES,
 1450,0,4161,0x2B654,12,C1Yuan Shao,C1Yuan Shao,YES,
 1450,0,4162,0x2B660,35,"R's half-brother, he received the ","Saudara tiri R, ia menerima",YES,koreksi-manual
-1450,0,4163,0x2B683,16,C1Imperial Seal,C1Imperial Seal,YES,
+1450,0,4163,0x2B683,16,C1Imperial Seal,C1Segel Kaisar,YES,koreksi-manual
 1450,0,4164,0x2B693,8,R from ,R dari,YES,
 1450,0,4165,0x2B69B,9,C1Sun Ce,C1Sun Ce,YES,
 1450,0,4166,0x2B6A4,122,"R in exchange for troops and supplies. With this, he declared himself Emperor. However, his despotic rule was soon ended.","R ditukar pasukan dan persediaan. Dengan ini, ia menyatakan dirinya Kaisar. Namun, aturan depotiknya segera berakhir.",YES,
@@ -9753,7 +9753,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,4207,0x2BC17,43,"R's death, Yuan Yin fled to Lu Jiang with ","R mati, Yuan Yin kabur ke Lu Jiang dengan",YES,
 1450,0,4208,0x2BC42,11,C1Yuan Shu,C1Yuan Shu,YES,
 1450,0,4209,0x2BC4D,89,"R's coffin, protecting his wife and children. However, they were caught and killed. The ","Peti mati R, melindungi istri dan anak-anaknya. Namun, mereka tertangkap dan dibunuh.",YES,
-1450,0,4210,0x2BCA6,16,C1Imperial Seal,C1Imperial Seal,YES,
+1450,0,4210,0x2BCA6,16,C1Imperial Seal,C1Segel Kaisar,YES,koreksi-manual
 1450,0,4211,0x2BCB6,35,R was taken from him and given to ,R diambil dari dia dan diberikan,YES,
 1450,0,4212,0x2BCD9,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,4213,0x2BD40,8,Yue Jin,Yue Jin,YES,
@@ -10271,7 +10271,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,4725,0x31085,20,"R, who was serving ","R, melayani",YES,
 1450,0,4726,0x31099,11,C1Yuan Shu,C1Yuan Shu,YES,
 1450,0,4727,0x310A4,39,"R, vowed to take Jiang Dong. With the ","R, bersumpah ambil Jiang Dong. Dengan",YES,
-1450,0,4728,0x310CB,16,C1Imperial Seal,C1Imperial Seal,YES,
+1450,0,4728,0x310CB,16,C1Imperial Seal,C1Segel Kaisar,YES,koreksi-manual
 1450,0,4729,0x310DB,90,"R as collateral, he borrowed soldiers for an army. He was joined by the veteran officers ","R sebagai jaminan, ia meminjam tentara. Dia bergabung dengan perwira veteran",YES,koreksi-manual
 1450,0,4730,0x31135,11,C1Cheng Pu,C1Cheng Pu,YES,
 1450,0,4731,0x31140,7,R and ,R dan,YES,
@@ -10279,7 +10279,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,4733,0x31153,28,"R, along with good friends ","R, bersama teman-teman",YES,
 1450,0,4734,0x3116F,10,C1Zhou Yu,C1Zhou Yu,YES,
 1450,0,4735,0x31179,11,R and the ,R dan,YES,
-1450,0,4736,0x31184,13,C1Two Zhangs,C1Two Zhangs,YES,
+1450,0,4736,0x31184,13,C1Two Zhangs,C1Dua Zhang,YES,koreksi-manual
 1450,0,4737,0x31191,19,R. After crushing ,R.,YES,
 1450,0,4738,0x311A4,11,C1Liu Yong,C1Liu Yong,YES,
 1450,0,4739,0x311AF,26,R at Qu'e and convincing ,R at Qu 'e meyakinkan,YES,
@@ -10292,7 +10292,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,4746,0x312D5,27,WCampaign against Yuan Shu,WCampaign melawan Yuan Shu,YES,
 1450,0,4747,0x312F2,11,C1Yuan Shu,C1Yuan Shu,YES,
 1450,0,4748,0x312FD,17,R had taken the ,R ambil,YES,
-1450,0,4749,0x3130E,16,C1Imperial Seal,C1Imperial Seal,YES,
+1450,0,4749,0x3130E,16,C1Imperial Seal,C1Segel Kaisar,YES,koreksi-manual
 1450,0,4750,0x3131E,50,"R and named himself emperor, but was defeated by ","R dan namanya sendiri kaisar, tapi dikalahkan",YES,
 1450,0,4751,0x31350,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,4752,0x3135A,7,R and ,R dan,YES,
@@ -11223,7 +11223,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,5677,0x3ACFC,63,"R finally saw him on the third try. Admiring his persistence, ","R akhirnya bertemu pada coba ketiga. Kagum kegigihannya,",YES,koreksi-manual
 1450,0,5678,0x3AD3B,14,C1Zhuge Liang,C1Zhuge Liang,YES,
 1450,0,5679,0x3AD49,17,R explained his ,R menjelaskan,YES,
-1450,0,5680,0x3AD5A,17,C1Longzhong Plan,C1Strategi Long,YES,koreksi-manual
+1450,0,5680,0x3AD5A,17,C1Longzhong Plan,C1Longzhong,YES,koreksi-manual
 1450,0,5681,0x3AD6B,20,R and agreed to be ,R dan setuju untuk,YES,
 1450,0,5682,0x3AD7F,10,C1Liu Bei,C1Liu Bei,YES,
 1450,0,5683,0x3AD89,15,R's tactician.,Ahli taktik R.,YES,koreksi-manual
@@ -11447,7 +11447,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,5901,0x3DBA1,65,"R moves the capital to Chang An, burning Luo Yang to the ground.","R memindahkan ibukota ke Chang An, membakar Luo ke tanah.",YES,
 1450,0,5902,0x3DC11,11,C1Sun Jian,C1Sun Jian,YES,
 1450,0,5903,0x3DC1C,33,R enters Luo Yang and takes the ,R memasuki Luo dan ambil,YES,
-1450,0,5904,0x3DC3D,16,C1Imperial Seal,C1Imperial Seal,YES,
+1450,0,5904,0x3DC3D,16,C1Imperial Seal,C1Segel Kaisar,YES,koreksi-manual
 1450,0,5905,0x3DC7C,23,The coalition against ,Koalisi terhadap,YES,
 1450,0,5906,0x3DC93,12,C1Dong Zhuo,C1Dong Zhuo,YES,
 1450,0,5907,0x3DC9F,52,R disbands and the governors return to their homes.,R disband dan gubernur kembali ke rumah mereka.,YES,
@@ -11514,7 +11514,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,5968,0x3E3F2,5,R : ,R:,YES,
 1450,0,5969,0x3E3F7,9,C1Sun Ce,C1Sun Ce,YES,
 1450,0,5970,0x3E400,12,R uses the ,R pakai,YES,
-1450,0,5971,0x3E40C,16,C1Imperial Seal,C1Imperial Seal,YES,
+1450,0,5971,0x3E40C,16,C1Imperial Seal,C1Segel Kaisar,YES,koreksi-manual
 1450,0,5972,0x3E41C,25,R to borrow troops from ,R meminjam pasukan dari,YES,
 1450,0,5973,0x3E435,11,C1Yuan Shu,C1Yuan Shu,YES,
 1450,0,5974,0x3E440,24,R and takes Jiang Dong.,R dan ambil Jiang Dong.,YES,
@@ -12008,7 +12008,7 @@ Letnan Kolonel",YES,koreksi-manual
 1461,0,89,0x6346,302,"Meanwhile, Cao Cao was rapidly increasing his power, and the time came when he marched on Jiang Dong. Public opinion in Wu was split between surrender and resistance. Nevertheless, Sun Quan decided to fight back. Joining forces with the fugitive Liu Bei, he moved to meet Cao Cao in battle at Chi Bi. ","Cao Cao cepat tingkatkan kekuatan, tiba masa ia serbu Jiang Dong. Pendapat publik Wu terbelah menyerah atau lawan. Sun Quan putuskan lawan. Kerja sama Liu Bei kabur, hadapi Cao Cao di Chi Bi.",YES,
 1461,0,90,0x6474,277,"The combined Sun and Liu forces were victorious at Chi Bi and Cao Cao fled back to Xu Chang. At the same time, Liu Bei overwhelmed the independent province of Jing in order to acquire a base of his own. Using that as a foothold, he began to move his forces toward Yi Province.","Pasukan gabungan Sun-Liu menang di Chi Bi, Cao Cao kabur kembali ke Xu Chang. Saat sama Liu Bei kalahkan provinsi Jing merdeka dapat markas sendiri. Pakai tempat itu pijakan, gerakkan pasukan ke Provinsi Yi.",YES,
 1461,0,91,0x6589,263,"Meanwhile, talks of Sun Shang Xiang and Liu Bei's betrothal emerged. Forestalling Sun Quan, who sensed a political meaning behind it, Sun Shang Xiang declared that she was going over to Liu Bei. There was no longer anyone among the heroes of Wu whom she admired.","Sementara itu, kabar pertunangan Sun Shang Xiang dan Liu Bei mulai beredar. Menghalangi Sun Quan, merasakan makna politik di baliknya, Sun Shang Xiang menyatakan bahwa dia akan pergi ke Liu Bei. Tidak ada lagi orang di antara para pahlawan Wu dia kagumi.",YES,
-1461,0,92,0x6690,313,"Liu Bei subjugated Cheng Du, and brought all of Yi Province under his control. The world now entered the period of the three kingdoms of Wu, led by Sun Quan; Wei, led by Cao Cao; and Shu, led by Liu Bei. In such confusing times, Liu Bei's sworn brother, Guan Yu, fell to the enemy at Fan Castle in Jing Province.","Liu Bei taklukkan Chengdu, seluruh Provinsi Yi dalam kendali. Dunia masuk masa Tiga Kerajaan; Wu Sun Quan, Wei Cao Cao, Shu Liu Bei. Di masa kacau itu, saudara angkat Liu Bei Guan Yu kalah dari musuh di Kastel Fan Provinsi Jing.",YES,
+1461,0,92,0x6690,313,"Liu Bei subjugated Cheng Du, and brought all of Yi Province under his control. The world now entered the period of the three kingdoms of Wu, led by Sun Quan; Wei, led by Cao Cao; and Shu, led by Liu Bei. In such confusing times, Liu Bei's sworn brother, Guan Yu, fell to the enemy at Fan Castle in Jing Province.","Liu Bei taklukkan Cheng Du, seluruh Provinsi Yi dalam kendali. Dunia masuk masa Tiga Kerajaan; Wu Sun Quan, Wei Cao Cao, Shu Liu Bei. Di masa kacau itu, saudara angkat Liu Bei Guan Yu kalah dari musuh di Kastel Fan Provinsi Jing.",YES,koreksi-manual
 1461,0,93,0x67C9,213,"Hearing the news of Guan Yu's death, Liu Bei was consumed by rage and marched his army toward Yi Ling. Caught in the middle of this cruel twist of fate, Sun Shang Xiang was forced to choose between her loyalties.","Dengar kabar mati Guan Yu, Liu Bei dikuasai amarah, kerahkan pasukan ke Yi Ling. Terjebak belokan takdir kejam, Sun Shang Xiang terpaksa pilih antara kesetiaannya.",YES,
 1461,0,94,0x689E,271,"Liu Bei beat Sun Quan at Yi Ling and Wu came under the control of Shu. But for the mercy of Liu Bei, Wu's lord and sovereign, Sun Quan, would have been slain. It was the best ending Sun Shang Xiang could have hoped for in this battle between two people she loved dearly.","Liu Bei mengalahkan Sun Quan di Yi Ling dan Wu berada di bawah kendali Shu. Namun, karena belas kasihan Liu Bei, penguasa dan raja Wu, Sun Quan, tidak dibunuh. Itu akhir terbaik bisa diharapkan Sun Shang Xiang dalam pertempuran antara dua orang dia cintai ini.",YES,
 1461,0,95,0x69AD,277,"Only one enemy remained before Liu Bei. Joining forces with Wu, he decided to participate in a joint attack against Cao Cao with Sun Shang Xiang fighting alongside the Wu forces at He Fei Castle. Thinking of her love far off in Han Zhong, she approached her final battlefield.","Hanya satu musuh tersisa hadapi Liu Bei. Kerja sama Wu, ia ikut serangan gabungan lawan Cao Cao, Sun Shang Xiang tempur bersama pasukan Wu di Kastel He Fei. Pikir kekasih jauh di Han Zhong, ia dekati medan perang terakhirnya.",YES,
@@ -12116,7 +12116,7 @@ Letnan Kolonel",YES,koreksi-manual
 1461,0,197,0xD801,218,"Despite the overwhelming weakness of his enemies, Lu Bu was simply happy to be on the battlefield once again. Leaving the defense of Xia Pi to Chen Gong, Lu Bu went to Shi Ting as if lured by the mere smell of battle.","Meskipun musuh-musuhnya lemah, Lu Bu merasa senang bisa berada di medan perang sekali lagi. Menyerahkan pertahanan Xia Pi kepada Chen Gong, Lu Bu pergi ke Shi Ting seolah-olah tergiur oleh aroma pertempuran.",YES,
 1461,0,198,0xD8DB,223,"Lu Bu easily knocked aside the enemy at Shi Ting, but was not satisfied with the quality of his opponents. Embracing a hunger for more difficult fights, Lu Bu returned to the castle of Xia Pi where Chen Gong was defending.","Lu Bu mudah singkirkan musuh Shi Ting, tak puas kualitas lawan. Semangat hadapi tempur sulit, Lu Bu kembali kastel Xia Pi dijaga Chen Gong.",YES,
 1461,0,199,0xD9BA,265,"Meanwhile, Cao Cao had recovered from the setback he was dealt by Lu Bu at Guan Du and pursued Liu Bei south. He was setting up for a battle against the combined forces of Liu Bei and Sun Quan. The smell of such a large-scale battle once again called out to Lu Bu.","Cao Cao pulih kalah akibat Lu Bu di Guan Du, kejar Liu Bei ke selatan. Siapkan tempur lawan gabungan Liu Bei Sun Quan. Aroma tempur besar lagi panggil Lu Bu.",YES,
-1461,0,200,0xDAC3,259,"Lu Bu, having torn through Chi Bi, continued straight on through Jing Province and advanced to Yi, whose ruler, Liu Zhang, fled the moment he heard Lu Bu was coming. Lu Bu easily subdued Yi Province and its capital of Cheng Du, establishing a new base there.","Usai terjang Chi Bi, Lu Bu maju lewati Provinsi Jing ke Yi, penguasa Liu Zhang kabur dengar kedatangan. Lu Bu mudah taklukkan Provinsi Yi ibu kota Chengdu, bangun markas baru.",YES,
+1461,0,200,0xDAC3,259,"Lu Bu, having torn through Chi Bi, continued straight on through Jing Province and advanced to Yi, whose ruler, Liu Zhang, fled the moment he heard Lu Bu was coming. Lu Bu easily subdued Yi Province and its capital of Cheng Du, establishing a new base there.","Usai terjang Chi Bi, Lu Bu maju lewati Provinsi Jing ke Yi, penguasa Liu Zhang kabur dengar kedatangan. Lu Bu mudah taklukkan Provinsi Yi ibu kota Cheng Du, bangun markas baru.",YES,koreksi-manual
 1461,0,201,0xDBC6,311,"Since the beginning of his campaign, Lu Bu had tried to carry the battle to the capital. To this end, he advanced north from Cheng Du to Mt. Ding Jun. However, within the mountains, Zhang Jiao and Dong Zhuo returned from the grave in search of vengeance. Could Lu Bu's might reach even the realm of the undead?","Sejak awal kampanyenya, Lu Bu berusaha membawa pertempuran ke ibu kota. Untuk itu ia maju ke utara dari Cheng Du ke Gunung Ding Jun. Namun di pegunungan, Zhang Jiao dan Dong Zhuo bangkit dari kubur untuk menuntut balas. Mampukah kekuatan Lu Bu menjangkau alam orang mati?",YES,koreksi-manual
 1461,0,202,0xDCFD,225,"Having defeated Zhang Jiao and Dong Zhuo, Lu Bu swept through Luo Yang and came to Hu Lao Gate. Waiting for him there was a massive coalition of all the heroes and generals who had previously suffered at the hands of Lu Bu. ","Setelah mengalahkan Zhang Jiao dan Dong Zhuo, Lu Bu menyapu bersih Luo dan tiba di Gerbang Hu Lao. Di sana, koalisi besar terdiri dari semua pahlawan dan jenderal sebelumnya menjadi korban Lu Bu sedang menunggunya.",YES,
 1461,0,203,0xDDDE,310,"Standing before him was a line of well-known faces: Cao Cao, Liu Bei, and Sun Quan, all brought together into a single massive force by their mutual hatred of Lu Bu. Thrown into trembling rapture at the sight, Lu Bu leapt onto the battlefield in eager anticipation of what would be his greatest challenge yet.","Depan berdiri wajah terkenal: Cao Cao, Liu Bei, Sun Quan, bersatu satu pasukan besar benci sama Lu Bu. Terpukau bergetar lihat pemandangan, Lu Bu lompat ke medan perang semangat nantikan tantangan terbesar sejauh ini.",YES,

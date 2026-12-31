@@ -44,13 +44,13 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1010,0x16190,87,Do you think he's alright? Even a guy like Yu will have problems dealing with Cao Cao.,Kau pikir dia baik? Yu pun akan kesulitan hadapi Cao Cao.,YES,Batch8 pool idx 968-1117
 35,4,1011,0x161E7,86,Cao Cao treasures people of talent. Guan Yu will have no problems while he is there. ,Cao Cao hargai berbakat. Guan Yu baik-baik saja di sana.,YES,Batch8 pool idx 968-1117
 35,4,1012,0x1623D,46,"If you must worry, then worry about Yuan Shu.",Khawatirlah soal Yuan Shu saja.,YES,Batch8 pool idx 968-1117
-35,4,1013,0x1626B,111,I hear that he has gotten his hands on the Imperial Seal and that with it he intends to call himself Emperor. ,Kudengar dia pegang Imperial Seal dan mau sebut diri Kaisar.,YES,Batch8 pool idx 968-1117
+35,4,1013,0x1626B,111,I hear that he has gotten his hands on the Imperial Seal and that with it he intends to call himself Emperor. ,Kudengar dia pegang Segel Kaisar dan mau sebut diri Kaisar.,YES,Batch8 pool idx 968-1117
 35,4,1014,0x162DA,91,He has profaned the Imperial Court. He's brought confusion to the land! This cannot stand!,Dia nodai Istana Kekaisaran. Bawa kacau ke negeri! Tak bisa dibiarkan!,YES,Batch8 pool idx 968-1117
 35,4,1015,0x16335,67,Zhang Fei! It is up to us to crush this ambitious traitor quickly!,Zhang Fei! Kita harus hancurkan pengkhianat ambisius ini cepat!,YES,Batch8 pool idx 968-1117
 35,4,1016,0x16378,85,You're right! Guan Yu can wait. It's Yuan Shu we need to pay attention to right now.,Benar! Guan Yu nanti saja. Yuan Shu yang kita hadapi sekarang.,YES,Batch8 pool idx 968-1117
 35,4,1017,0x163CD,86,"Watch out, Yuan Shu! Cao Cao put me in an unhappy mood, and now you're going to pay!!","Awas, Yuan Shu! Cao Cao buat moodku buruk, kau membayar!!",YES,Batch8 pool idx 968-1117
 35,4,1018,0x16423,73,"It's a shame that the symbol of the land, would cause such loss of life.",Sayang lambang negeri sebabkan banyak nyawa hilang.,YES,Batch8 pool idx 968-1117
-35,4,1019,0x1646C,68,Liu Bei! And just what do you intend to do with the Imperial Seal?!,Liu Bei! Mau kau apakan Imperial Seal itu?!,YES,Batch8 pool idx 968-1117
+35,4,1019,0x1646C,68,Liu Bei! And just what do you intend to do with the Imperial Seal?!,Liu Bei! Mau kau apakan Segel Kaisar itu?!,YES,Batch8 pool idx 968-1117
 35,4,1020,0x164B0,80,So you plan to succeed Yuan Shu and turn your treacherous ways against the Han!,Jadi kau gantikan Yuan Shu dan berkhianat pada Han!,YES,Batch8 pool idx 968-1117
 35,4,1021,0x16500,77,Don't be fools! I shall take this Seal and return it to the Imperial family!,Jangan bodoh! Segel ini kubawa kembali ke keluarga kekaisaran!,YES,Batch8 pool idx 968-1117
 35,4,1022,0x1654D,37,You are a traitor! And you will die!,Pembelot! Mati kau!,YES,Batch8 pool idx 968-1117
@@ -309,7 +309,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1275,0x1AA2E,83,How can they call you a traitor to the Imperial Court? It's shameful... an insult.,Bagaimana mereka sebut pengkhianat Istana? Memalukan... Hinaan.,YES,Batch8 pool idx 1268-1417
 35,4,1276,0x1AA81,57,Hmm... Do you know what can be done about this?! Do you?,Hmm... Tau harus bagaimana?! Tau?,YES,Batch8 pool idx 1268-1417
 35,4,1277,0x1AABA,73,"I suggest, that we find a way to prove your loyalty. I have a thought...",Kusarankan cari cara buktikan kesetiaanmu. Ada ide...,YES,Batch8 pool idx 1268-1417
-35,4,1278,0x1AB03,102,It is rumored that Sun Jian has taken the Imperial Seal. You would be serving the Court to return it.,Rumor Sun Jian ambil Imperial Seal. Kau layani Istana kembalikan itu.,YES,Batch8 pool idx 1268-1417
+35,4,1278,0x1AB03,102,It is rumored that Sun Jian has taken the Imperial Seal. You would be serving the Court to return it.,Rumor Sun Jian ambil Segel Kaisar. Kau layani Istana kembalikan itu.,YES,Batch8 pool idx 1268-1417
 35,4,1279,0x1AB69,41,I believe such an act would benefit you.,Kurasa itu menguntungkanmu.,YES,Batch8 pool idx 1268-1417
 35,4,1280,0x1AB92,76,"Yes, that's it! Retrieve the seal. Get it back from the hands of Sun Jian. ","Ya, itu! Ambil segelnya. Rebut dari tangan Sun Jian.",YES,Batch8 pool idx 1268-1417
 35,4,1281,0x1ABDE,73,You agree that I should do this. So I'll pay a little visit to Sun Jian.,Kau setuju lakukan ini. Jadi kunjungi Sun Jian sebentar.,YES,Batch8 pool idx 1268-1417

@@ -358,7 +358,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5677,0x3ACFC,63,"R finally saw him on the third try. Admiring his persistence, ","R akhirnya bertemu pada coba ketiga. Kagum kegigihannya,",YES,Entry1450 ensik cepat
 1450,0,5678,0x3AD3B,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,5679,0x3AD49,17,R explained his ,R menjelaskan,YES,Entry1450 ensik cepat
-1450,0,5680,0x3AD5A,17,C1Longzhong Plan,C1Strategi Long,YES,Entry1450 ensik cepat
+1450,0,5680,0x3AD5A,17,C1Longzhong Plan,C1Longzhong,YES,Entry1450 ensik cepat
 1450,0,5681,0x3AD6B,20,R and agreed to be ,R dan setuju untuk,YES,Entry1450 ensik cepat
 1450,0,5682,0x3AD7F,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,5683,0x3AD89,15,R's tactician.,Ahli taktik R.,YES,Entry1450 ensik cepat
@@ -582,7 +582,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5901,0x3DBA1,65,"R moves the capital to Chang An, burning Luo Yang to the ground.","R memindahkan ibukota ke Chang An, membakar Luo ke tanah.",YES,Entry1450 ensik cepat
 1450,0,5902,0x3DC11,11,C1Sun Jian,C1Sun Jian,YES,Entry1450 ensik cepat
 1450,0,5903,0x3DC1C,33,R enters Luo Yang and takes the ,R memasuki Luo dan ambil,YES,Entry1450 ensik cepat
-1450,0,5904,0x3DC3D,16,C1Imperial Seal,C1Imperial Seal,YES,Entry1450 ensik cepat
+1450,0,5904,0x3DC3D,16,C1Imperial Seal,C1Segel Kaisar,YES,Entry1450 ensik cepat
 1450,0,5905,0x3DC7C,23,The coalition against ,Koalisi terhadap,YES,Entry1450 ensik cepat
 1450,0,5906,0x3DC93,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik cepat
 1450,0,5907,0x3DC9F,52,R disbands and the governors return to their homes.,R disband dan gubernur kembali ke rumah mereka.,YES,Entry1450 ensik cepat
@@ -649,7 +649,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5968,0x3E3F2,5,R : ,R:,YES,Entry1450 ensik cepat
 1450,0,5969,0x3E3F7,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
 1450,0,5970,0x3E400,12,R uses the ,R pakai,YES,Entry1450 ensik cepat
-1450,0,5971,0x3E40C,16,C1Imperial Seal,C1Imperial Seal,YES,Entry1450 ensik cepat
+1450,0,5971,0x3E40C,16,C1Imperial Seal,C1Segel Kaisar,YES,Entry1450 ensik cepat
 1450,0,5972,0x3E41C,25,R to borrow troops from ,R meminjam pasukan dari,YES,Entry1450 ensik cepat
 1450,0,5973,0x3E435,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
 1450,0,5974,0x3E440,24,R and takes Jiang Dong.,R dan ambil Jiang Dong.,YES,Entry1450 ensik cepat

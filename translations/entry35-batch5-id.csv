@@ -44,7 +44,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,560,0xE6CC,75,"Shang Xiang, I know you said you wanted to fight so I brought you with me.","Shang Xiang, kau bilang ingin bertarung, kubawa bersamaku.",YES,Batch5 pool idx 518-667 run2
 35,4,561,0xE717,64,"But hey, you're my sister. There's a chance you could get hurt.",Tapi kau adikku. Bisa saja terluka.,YES,Batch5 pool idx 518-667 run2
 35,4,562,0xE757,64,"I don't believe you! I thought if anyone understood, you would!",Tak percaya! Kukira kau yang paling paham!,YES,Batch5 pool idx 518-667 run2
-35,4,563,0xE797,115,"I am a daughter of the Sun family, sister to the Little Conqueror. I want to be a warrior, not a little housewife!","Aku putri keluarga Sun, adik Little Conqueror. Aku mau jadi kesatria, bukan ibu rumah tangga!",YES,Batch5 pool idx 518-667 run2
+35,4,563,0xE797,115,"I am a daughter of the Sun family, sister to the Little Conqueror. I want to be a warrior, not a little housewife!","Aku putri keluarga Sun, adik Penakluk Muda. Aku mau jadi kesatria, bukan ibu rumah tangga!",YES,Batch5 pool idx 518-667 run2
 35,4,564,0xE80A,76,"Hey, I never said you couldn't fight, and I'm glad to have you by my side. ","Hei, tak kubilang tak boleh bertarung. Senang kau di sisiku.",YES,Batch5 pool idx 518-667 run2
 35,4,565,0xE856,68,"Alright then! Hurry up, will you? We have to retake the land of Wu.",Baiklah! Cepat! Kita rebut kembali negeri Wu.,YES,Batch5 pool idx 518-667 run2
 35,4,566,0xE89A,76,"After we have defeated Wei, we'll be closer to taking control of the land. ","Setelah kalahkan Wei, kita lebih dekat kuasai negeri.",YES,Batch5 pool idx 518-667 run2
@@ -82,7 +82,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,598,0xF033,65,"You must show me that I have not been mistaken, my Lord Liu Bei!","Tunjukkan aku tak keliru, Tuan Liu Bei!",YES,Batch5 pool idx 518-667 run2
 35,4,599,0xF074,92,Lady Shang Xiang. I'm sparing Yi. I have blood ties with too many of them. I cannot attack.,Nyonya Shang Xiang. Kubiarkan Yi. Terlalu banyak darahku di sana. Tak bisa serang.,YES,Batch5 pool idx 518-667 run2
 35,4,600,0xF0D0,102,"Even when you don't like doing things, you have to do them. How else will you build your land, silly?","Kadang harus lakukan yang tak suka. Kalau tidak, bagaimana bangun negerimu, bodoh?",YES,Batch5 pool idx 518-667 run2
-35,4,601,0xF136,94,My brother had to use the Imperial Seal to gain the troops needed to recover the land of Wu. ,Kakakku pakai Imperial Seal dapat pasukan rebut Wu.,YES,Batch5 pool idx 518-667 run2
+35,4,601,0xF136,94,My brother had to use the Imperial Seal to gain the troops needed to recover the land of Wu. ,Kakakku pakai Segel Kaisar dapat pasukan rebut Wu.,YES,Batch5 pool idx 518-667 run2
 35,4,602,0xF194,96,"So, if you really want to build a dream, then you've gotta be a lot more flexible! Whatdya say?","Kalau mau bangun mimpi, harus lebih luwes! Bagaimana?",YES,Batch5 pool idx 518-667 run2
 35,4,603,0xF1F4,22,More flexible? Right.,Lebih luwes? Baik.,YES,Batch5 pool idx 518-667 run2
 35,4,604,0xF20A,100,Ugh... When we go into battle I hope you don't plan on leading your men with such a sad expression.,Ugh... Di perang kuharap tak pimpin pasukan bermuka sedih.,YES,Batch5 pool idx 518-667 run2

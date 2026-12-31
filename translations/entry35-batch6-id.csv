@@ -81,16 +81,16 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,747,0x115C5,51,"I'm off! To aid the son of the Tiger, as I am bid!","Berangkat! Bantu putra Harimau, seperti perintah!",YES,Batch6 pool idx 668-817 run2
 35,4,748,0x115F8,48,"The confidence of youth. Ah, to be young again.","Percaya diri muda. Ah, muda lagi.",YES,Batch6 pool idx 668-817 run2
 35,4,749,0x11628,71,Father! I found this lying on the ground next to the enemy strategist!,Ayah! Kutemukan ini dekat ahli strategi musuh!,YES,Batch6 pool idx 668-817 run2
-35,4,750,0x1166F,65,Oooh! Is that not the great Seal of the ancient Imperial House? ,Oooh! Bukankah itu Imperial Seal Kuno yang agung?,YES,Batch6 pool idx 668-817 run2
+35,4,750,0x1166F,65,Oooh! Is that not the great Seal of the ancient Imperial House? ,Oooh! Bukankah itu Segel Kaisar Kuno yang agung?,YES,Batch6 pool idx 668-817 run2
 35,4,751,0x116B0,91,"It is said the one holding the seal, is destined one day be seated on the Imperial throne.",Katanya pemegang segel ditakdirkan duduk di takhta kekaisaran.,YES,Batch6 pool idx 668-817 run2
 35,4,752,0x1170B,47,Foolishness! That's merely an old wives' tale.,Omong kosong! Cuma dongeng nenek tua.,YES,Batch6 pool idx 668-817 run2
 35,4,753,0x1173A,83,It's superstition. Do you think the fate of a country depends on who finds a seal?,Itu takhayul. Kau kira nasib negeri tergantung siapa yang menemukan segel?,YES,Batch6 pool idx 668-817 run2
 35,4,754,0x1178D,107,"And yet, my lord, if I may speak? Although it is superstition, people believe it possesses power, my lord.","Namun Tuan, boleh kubilang? Walau takhayul, orang percaya segel berkuasa.",YES,Batch6 pool idx 668-817 run2
 35,4,755,0x117F8,32,"Yes, I see. It might be useful.","Ya, kupaham. Mungkin berguna.",YES,Batch6 pool idx 668-817 run2
-35,4,756,0x11818,119,Spread the news to all the men! The Imperial Seal is here! It has come into the hands of the Tiger of Jiang Dong!     ,Sebarkan ke pasukan! Imperial Seal di sini! Di tangan Harimau Jiang Dong!,YES,Batch6 pool idx 668-817 run2
+35,4,756,0x11818,119,Spread the news to all the men! The Imperial Seal is here! It has come into the hands of the Tiger of Jiang Dong!     ,Sebarkan ke pasukan! Segel Kaisar di sini! Di tangan Harimau Jiang Dong!,YES,Batch6 pool idx 668-817 run2
 35,4,757,0x1188F,54,Ooh... I told you it would happen. Xia Pi has fallen.,Ooh... Kubilang pasti. Xia Pi jatuh.,YES,Batch6 pool idx 668-817 run2
 35,4,758,0x118C5,71,"Lu Bu will no doubt come south, once he's gathered a sufficient force.",Lu Bu pasti ke selatan setelah kumpulkan pasukan cukup.,YES,Batch6 pool idx 668-817 run2
-35,4,759,0x1190C,86,Hahahaha... A simple fellow.  It would appear that the Imperial Seal has been useful.,Hahahaha... Bodoh sederhana. Imperial Seal ternyata berguna.,YES,Batch6 pool idx 668-817 run2
+35,4,759,0x1190C,86,Hahahaha... A simple fellow.  It would appear that the Imperial Seal has been useful.,Hahahaha... Bodoh sederhana. Segel Kaisar ternyata berguna.,YES,Batch6 pool idx 668-817 run2
 35,4,760,0x11962,62,Father! I say we should attack! Boldness is what's required! ,Ayah! Serang! Keberanian yang dibutuhkan!,YES,Batch6 pool idx 668-817 run2
 35,4,761,0x119A0,53,"Should we act like old men, or show him real power?!","Bertindak tua, atau tunjukkan kuasa nyata?!",YES,Batch6 pool idx 668-817 run2
 35,4,762,0x119D5,89,"And abandon our defense? You'd rather go and attack... You are a courageous man, my son.","Lalu tinggalkan pertahanan? Kau mau serang... Berani kau, anakku.",YES,Batch6 pool idx 668-817 run2
@@ -106,7 +106,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,772,0x11C82,28,"See, I feel quite content. ","Kulihat, aku cukup puas.",YES,Batch6 pool idx 668-817 run2
 35,4,773,0x11C9E,33,Being loyal is enough for me.   ,Setia saja cukup bagiku.,YES,Batch6 pool idx 668-817 run2
 35,4,774,0x11CBF,72,Liu Bei! Who does he think he is?! Calls us traitors! Us of all people!,Liu Bei! Siapa dia?! Sebut kami pengkhianat! Kami!,YES,Batch6 pool idx 668-817 run2
-35,4,775,0x11D07,85,"There's nothing that can be done. We hold the Imperial Seal, and won't give it back.","Tak bisa apa-apa. Kita pegang Imperial Seal, takkan kembali.",YES,Batch6 pool idx 668-817 run2
+35,4,775,0x11D07,85,"There's nothing that can be done. We hold the Imperial Seal, and won't give it back.","Tak bisa apa-apa. Kita pegang Segel Kaisar, takkan kembali.",YES,Batch6 pool idx 668-817 run2
 35,4,776,0x11D5C,82,"What do you expect they'll say? As far as they know, we're betraying the Emperor.",Apa kata mereka? Menurut mereka kita khianati Kaisar.,YES,Batch6 pool idx 668-817 run2
 35,4,777,0x11DAE,89,"But still, Father has done everything for the Emperor, to remove those who sow discord! ","Tapi Ayah lakukan segalanya demi Kaisar, cabut penghasut!",YES,Batch6 pool idx 668-817 run2
 35,4,778,0x11E07,52,It is not a concern. I have been prepared for that.,Tak masalah. Sudah siap untuk itu.,YES,Batch6 pool idx 668-817 run2
@@ -116,7 +116,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,782,0x11EFD,63,The coward. What does he hope to gain by locking himself away?,Pengecut. Apa harapannya mengunci diri begitu?,YES,Batch6 pool idx 668-817 run2
 35,4,783,0x11F3C,96,"He is waiting for his Master. There is someone supporting him, but we do not know who they are.","Ia tunggu Tuannya. Ada pendukung, tapi tak tahu siapa.",YES,Batch6 pool idx 668-817 run2
 35,4,784,0x11F9C,81,"And yet, my lord, I wonder if they will truly come here in time to give him aid?","Namun Tuan, akankah mereka datang tepat waktu membantunya?",YES,Batch6 pool idx 668-817 run2
-35,4,785,0x11FED,89,They know we have the Imperial Seal and that they must take it from me. Be sure of this.,Mereka tau Imperial Seal padaku dan harus rebut dariku. Yakinlah.,YES,Batch6 pool idx 668-817 run2
+35,4,785,0x11FED,89,They know we have the Imperial Seal and that they must take it from me. Be sure of this.,Mereka tau Segel Kaisar padaku dan harus rebut dariku. Yakinlah.,YES,Batch6 pool idx 668-817 run2
 35,4,786,0x12046,81,"They will attack. We must be prepared to meet them in battle, close to Xu Chang.",Mereka serang. Kita siap hadapi dekat Xu Chang.,YES,Batch6 pool idx 668-817 run2
 35,4,787,0x12097,97,"I believe that they are merely using Liu Bei as a decoy,  to see whether I will take any action.","Kurasa mereka cuma pakai Liu Bei sebagai umpan, untuk melihat reaksiku.",YES,Batch6 pool idx 668-817 run2
 35,4,788,0x120F8,90,My lord! The armies of Cao Cao have departed Xin Ye and are on the march for Fan Castle. ,Tuanku! Pasukan Cao Cao dari Xin Ye menuju Kastel Fan.,YES,Batch6 pool idx 668-817 run2

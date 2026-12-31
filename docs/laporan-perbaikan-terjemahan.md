@@ -580,3 +580,21 @@ menjadi susunan Indonesia (`X R`), bukan sekadar membuang `'s`:
 Glosarium ditambah: `Eight Riders`→`Delapan Penunggang`, `North Expedition`→
 `Ekspedisi Utara`, `Side`→`Pihak`, `Care`→`Diasuh`, `Half- saudara`→`Saudara tiri`.
 Hasil pemindaian ulang: pola `R '` = **0**, istilah Inggris tersebut = **0**.
+
+## Lapis kedelapan belas: istilah Inggris setelah tag nama & ejaan nama tempat
+
+Pemindaian kata Inggris yang menempel pada tag warna/nama (`C1`, `C2`), plus
+konsistensi ejaan nama tempat:
+
+| Istilah | Baris | Sebelum | Sesudah |
+|---|---:|---|---|
+| `Imperial Seal` | 11 | `C1Imperial Seal`, `memakai Imperial Seal` | `C1Segel Kaisar`, `memakai Segel Kaisar` |
+| `Little Conqueror` | 2 | `adik Little Conqueror` | `adik Penakluk Muda` |
+| `Five Jenderal Wei` | 1 | campur Inggris-Indonesia | `C1Lima Jenderal Wei` |
+| `Two Zhangs` | 1 | `C1Two Zhangs` | `C1Dua Zhang` |
+| `Longzhong Plan` | 1 | `C1Strategi Long` (terpotong) | `C1Longzhong` |
+| `Among pria` | 1 | `C1Among pria, Lu Bu..` | `C1Antara pria, Lu Bu` |
+| `Chengdu` | 3 | `Chengdu` | `Cheng Du` (samakan dengan 34 baris lain) |
+
+Pemindaian ulang: `Imperial Seal`, `Little Conqueror`, `Chengdu`, `Strategi Long`,
+`C1Among` = **0**.

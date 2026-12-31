@@ -428,7 +428,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2747,0x1EDAA,45,"R to invade Cheng Du, forcing him to resign.","R serang Cheng Du, memaksanya mengundurkan.",YES,Entry1450 ensik cepat
 1450,0,2748,0x1EE2F,7,uLu Bu,Lu Bu,YES,Entry1450 ensik cepat
 1450,0,2749,0x1EE37,120,"The mighty Lu Bu. He was skilled in all the martial arts, especially archery and horseback riding. It was often said, ""","Lu Bu yang perkasa. Ia mahir segala ilmu bela diri, terutama panah dan berkuda. Sering dikatakan, """,YES,Entry1450 ensik cepat
-1450,0,2750,0x1EEAF,22,"C1Among men, Lu Bu...","C1Among pria, Lu Bu..",YES,Entry1450 ensik cepat
+1450,0,2750,0x1EEAF,22,"C1Among men, Lu Bu...","C1Antara pria, Lu Bu",YES,Entry1450 ensik cepat
 1450,0,2751,0x1EEC5,200,"R Among horses, Red Hare..."" Red Hare could gallop 1000 leagues in a single day and Lu Bu burnished his fabled spear. Loyal only to himself, he cut down his own adopted father, Ding Yuan, and joined ","R Di antara kuda, Red Hare..."" Red Hare mampu berlari 1000 liga sehari dan Lu Bu mengkilapkan tombaknya. Setia pada dirinya, ia bunuh ayah angkatnya, Ding Yuan, dan bergabung",YES,Entry1450 ensik cepat
 1450,0,2752,0x1EF8D,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik cepat
 1450,0,2753,0x1EF99,37,"R, only to later betray him as well.","R, hanya lalu mengkhianatinya juga.",YES,Entry1450 ensik cepat
@@ -861,7 +861,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3180,0x22B4C,54,"R. Later, borrowing 3,000 troops in exchange for the ","R. Kemudian, meminjam 3.000 pasukan pertukaran untuk",YES,Entry1450 ensik cepat
 1450,0,3181,0x22B82,16,C1Imperial Seal,C1Segel Kaisar,YES,Entry1450 ensik cepat
 1450,0,3182,0x22B92,134,"R, he went on to raise his own army. In a short while, he had already stabilized the land of Jiang Dong, giving him the nickname of ""","R, dia melanjutkan meningkatkan pasukannya sendiri. Dalam beberapa saat, dia menstabilkan tanah Jiang Dong, memberinya julukan """,YES,Entry1450 ensik cepat
-1450,0,3183,0x22C18,19,C1Little Conqueror,C1Little Conqueror,YES,Entry1450 ensik cepat
+1450,0,3183,0x22C18,19,C1Little Conqueror,C1Penakluk Muda,YES,Entry1450 ensik cepat
 1450,0,3184,0x22C2B,34,"R."" Starting with his old friend ","R."" Mulai dari teman lamanya",YES,Entry1450 ensik cepat
 1450,0,3185,0x22C4D,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
 1450,0,3186,0x22C57,90,"R, he went on to gather many talented officers, laying the foundation for the Wu Kingdom.","R, ia pergi mengumpulkan banyak perwira berbakat, meletakkan dasar Kerajaan Wu.",YES,Entry1450 ensik cepat
@@ -879,7 +879,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3198,0x2301A,309,A great hero who is said to be the descendant of the legendary Sun Tzu. He became well known after defeating a band of pirates and further distinguished himself during the battles against the Yellow Turbans. He soon became the Prefect of Chang Sha and served as the vanguard for the coalition forces against ,Seorang pahlawan besar dikatakan keturunan dari legendaris Sun Tzu. Dia jadi terkenal setelah kalahkan sekelompok bajak laut dan lebih jauh membedakan dirinya selama tempur melawan Serbans Kuning. Dia segera jadi Prefek Chang Sha dan menjabat sebagai garda untuk pasukan koalisi melawan,YES,Entry1450 ensik cepat
 1450,0,3199,0x2314F,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik cepat
 1450,0,3200,0x2315B,39,"R. Following the battle, he found the ","R. Setelah tempur, ia menemukan",YES,Entry1450 ensik cepat
-1450,0,3201,0x23182,16,C1Imperial Seal,C1Imperial Seal,YES,Entry1450 ensik cepat
+1450,0,3201,0x23182,16,C1Imperial Seal,C1Segel Kaisar,YES,Entry1450 ensik cepat
 1450,0,3202,0x23192,51,R hidden in a well and took it back home with him.,R tersembunyi sumur membawanya pulang bersamanya.,YES,Entry1450 ensik cepat
 1450,0,3203,0x23220,9,Sun Jing,Sun Jing,YES,Entry1450 ensik cepat
 1450,0,3204,0x2322A,24,The younger brother of ,Adik dari,YES,Entry1450 ensik cepat

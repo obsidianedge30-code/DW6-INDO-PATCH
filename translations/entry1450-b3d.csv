@@ -388,7 +388,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3707,0x277AB,73,"R labeled him ""A match for Sun Tzu!"" after his victory over the army of ","R berlabel dia ""Pertandingan Sun Tzu!"" kemenangannya atas tentara",YES,Entry1450 ensik cepat
 1450,0,3708,0x277F4,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
 1450,0,3709,0x277FE,42,R at Fan Castle. He is counted among the ,R di Kastel Fan. Dia dihitung di antara,YES,Entry1450 ensik cepat
-1450,0,3710,0x27828,23,C1Five Generals of Wei,C1Five Jenderal Wei,YES,Entry1450 ensik cepat
+1450,0,3710,0x27828,23,C1Five Generals of Wei,C1Lima Jenderal Wei,YES,Entry1450 ensik cepat
 1450,0,3711,0x2789B,9,iXu Rong,IXu Rong,YES,Entry1450 ensik cepat
 1450,0,3712,0x278A5,18,An officer under ,Perwira bawah,YES,Entry1450 ensik cepat
 1450,0,3713,0x278B7,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik cepat
@@ -841,7 +841,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4160,0x2B61E,54,The Prefect of Nan Yang during the Later Han period. ,Prefek Nan selama periode Kemudian Han.,YES,Entry1450 ensik cepat
 1450,0,4161,0x2B654,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
 1450,0,4162,0x2B660,35,"R's half-brother, he received the ","Saudara tiri R, ia menerima",YES,Entry1450 ensik cepat
-1450,0,4163,0x2B683,16,C1Imperial Seal,C1Imperial Seal,YES,Entry1450 ensik cepat
+1450,0,4163,0x2B683,16,C1Imperial Seal,C1Segel Kaisar,YES,Entry1450 ensik cepat
 1450,0,4164,0x2B693,8,R from ,R dari,YES,Entry1450 ensik cepat
 1450,0,4165,0x2B69B,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
 1450,0,4166,0x2B6A4,122,"R in exchange for troops and supplies. With this, he declared himself Emperor. However, his despotic rule was soon ended.","R ditukar pasukan dan persediaan. Dengan ini, ia menyatakan dirinya Kaisar. Namun, aturan depotiknya segera berakhir.",YES,Entry1450 ensik cepat
@@ -888,7 +888,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4207,0x2BC17,43,"R's death, Yuan Yin fled to Lu Jiang with ","R mati, Yuan Yin kabur ke Lu Jiang dengan",YES,Entry1450 ensik cepat
 1450,0,4208,0x2BC42,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
 1450,0,4209,0x2BC4D,89,"R's coffin, protecting his wife and children. However, they were caught and killed. The ","Peti mati R, melindungi istri dan anak-anaknya. Namun, mereka tertangkap dan dibunuh.",YES,Entry1450 ensik cepat
-1450,0,4210,0x2BCA6,16,C1Imperial Seal,C1Imperial Seal,YES,Entry1450 ensik cepat
+1450,0,4210,0x2BCA6,16,C1Imperial Seal,C1Segel Kaisar,YES,Entry1450 ensik cepat
 1450,0,4211,0x2BCB6,35,R was taken from him and given to ,R diambil dari dia dan diberikan,YES,Entry1450 ensik cepat
 1450,0,4212,0x2BCD9,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,4213,0x2BD40,8,Yue Jin,Yue Jin,YES,Entry1450 ensik cepat
