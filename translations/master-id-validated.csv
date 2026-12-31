@@ -46,7 +46,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,0,44,0x7E4,34,11Site secured for building rams!,11Lokasi aman bangun ram!,YES,
 10,0,45,0x806,39,11Site secured for building catapults!,11Lokasi aman bangun katapel!,YES,
 10,0,46,0x82D,50,23<ESC>A0%s<ESC>R have captured a site for building rams!,23<ESC>A0%s<ESC>R rebut lokasi bangun ram!,YES,
-10,0,47,0x85F,55,23<ESC>A0%s<ESC>R have captured a site for building catapults!,23<ESC>A0%s<ESC>R rebut lokasi bangun katapel!,YES,
+10,0,47,0x85F,55,23<ESC>A0%s<ESC>R have captured a site for building catapults!,23<ESC>A0%s<ESC>R rebut lokasi bangun katapel!,YES,koreksi-manual
 10,0,48,0x896,48,86Ballista on <ESC>C4%s<ESC>R destroyed! %s more to go!,86Balista di <ESC>C4%s<ESC>R hancur! %s lagi!,YES,
 10,0,49,0x8C6,38,96All ballistas on <ESC>C4%s<ESC>R destroyed!,96Semua balista di <ESC>C4%s<ESC>R hancur!,YES,
 10,0,50,0x8EC,57,02Destroy the ballistas on the wall and assist the rams!,"02Hancurkan balista di tembok, bantu ram!",YES,

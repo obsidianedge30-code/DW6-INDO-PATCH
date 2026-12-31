@@ -140,3 +140,12 @@ python tools/validasi-terjemahan.py   # validasi seluruh CSV (harus 0 pelanggara
 
 `tools/overrides.tsv` menyimpan koreksi manual per baris (`Entry|Section|Index|OffsetHex|Translation`),
 jadi setiap perubahan tangan tetap dapat diaudit dan diterapkan ulang.
+
+## Penulisan ulang padat dialog Entry 10 (batch 1-14)
+
+- 1.307 baris dialog Entry 10 kehilangan >=1 kalimat karena batas byte slot.
+- Ditulis ulang manual & padat lewat `tools/tulis-ulang.py` + `tools/overrides.tsv`
+  (kunci `Section|Index|OffsetHex`, karena `Index` tidak unik antar-section).
+- Hasil: sisa pemangkasan nyata = 0. Baris yang masih ditandai oleh pemeriksa
+  kalimat hanyalah penggabungan kalimat pendek ("Okay!" -> koma), bukan makna hilang.
+- Anggaran aman: `len(teks) <= OrigLen - len("@NNNN")` (token + spasi ikut dihitung).
