@@ -11,7 +11,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1330,0x11D3B,51,R and their son Cao Huan was the last Wei Emperor.,R dan anak mereka Cao Huan Kaisar Wei terakhir.,YES,Entry1450 ensik cepat
 1450,0,1331,0x11DC8,10,Cao Zhang,Cao Zhang,YES,Entry1450 ensik cepat
 1450,0,1332,0x11DD4,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,1333,0x11DDE,152,"R's third son. A brave general said to have killed wild beasts with his bare hands. He was given the nickname, ""The Yellow Beard."" He saved his father ","Anak ketiga R. Seorang jenderal pemberani kata membunuh binatang buas tangan kosong. Dia diberi julukan, """,YES,Entry1450 ensik cepat
+1450,0,1333,0x11DDE,152,"R's third son. A brave general said to have killed wild beasts with his bare hands. He was given the nickname, ""The Yellow Beard."" He saved his father ","Anak ketiga R. Jenderal pemberani yang disebut membunuh binatang buas dengan tangan kosong. Dia dijuluki ""Jenggot Kuning"". Ia menyelamatkan ayahnya",YES,Entry1450 ensik cepat
 1450,0,1334,0x11E76,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1335,0x11E80,53,R from his pursuers during the assault on Han Zhong.,R pengejar selama penyerangan terhadap Han Zhong.,YES,Entry1450 ensik cepat
 1450,0,1336,0x11F10,9,Cao Zhen,Cao Zhen,YES,Entry1450 ensik cepat
@@ -510,7 +510,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1829,0x16754,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
 1450,0,1830,0x16760,4,R. ,R.,YES,Entry1450 ensik cepat
 1450,0,1831,0x16764,9,C1Xun Yu,C1Xun Yu,YES,Entry1450 ensik cepat
-1450,0,1832,0x1676D,122,"R said that Feng Ji ""...has courage but does not listen to other's opinions."" He had a competitive nature, and slandered ","R kata Feng Ji... Punya keberanian tapi tak mendengarkan pendapat orang lain. Dia punya sifat kompetitif, dan difitnah",YES,Entry1450 ensik cepat
+1450,0,1832,0x1676D,122,"R said that Feng Ji ""...has courage but does not listen to other's opinions."" He had a competitive nature, and slandered ","R berkata bahwa Feng Ji ""...punya berani tapi tak dengar pendapat orang lain."" Ia kompetitif, dan memfitnah",YES,Entry1450 ensik cepat
 1450,0,1833,0x167E7,12,C1Tian Feng,C1Tian Feng,YES,Entry1450 ensik cepat
 1450,0,1834,0x167F3,48,"R, causing him to commit suicide. He supported ","R, menyebabkan dia bunuh diri. Dia mendukung",YES,Entry1450 ensik cepat
 1450,0,1835,0x16823,13,C1Yuan Shang,C1Yuan Shang,YES,Entry1450 ensik cepat
@@ -921,7 +921,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2240,0x1A519,19,C1Battle of Chi Bi,C1Perang Chi Bi,YES,Entry1450 ensik cepat
 1450,0,2241,0x1A52C,18,"R, together with ","R, bersama-sama",YES,Entry1450 ensik cepat
 1450,0,2242,0x1A53E,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
-1450,0,2243,0x1A548,62,"R, he executed their special plan: After being ""attacked"" by ","R, ia mengeksekusi rencana khusus mereka:",YES,Entry1450 ensik cepat
+1450,0,2243,0x1A548,62,"R, he executed their special plan: After being ""attacked"" by ","R, ia jalankan rencana khusus mereka: usai ""diserang"" oleh",YES,Entry1450 ensik cepat
 1450,0,2244,0x1A586,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
 1450,0,2245,0x1A590,29,"R, Huang Gai surrendered to ","R, Huang Gai menyerah",YES,Entry1450 ensik cepat
 1450,0,2246,0x1A5AD,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat

@@ -44,7 +44,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2855,0x3434E,54,Halt! You must be stopped for the future of Wu!@02855,Stop! Kau harus dihentikan buat masa depan Wu!@02855,YES,Entry10 s5 batch C idx2813-3012
 10,5,2856,0x34384,77,You have defeated many of my men and leaders. Now I shall avenge them!@02856,Kau kalahkan banyak pasukanku dan perwiraku. Sekarang kubalas!@02856,YES,Entry10 s5 batch C idx2813-3012
 10,5,2857,0x343D1,47,Not yet... My vision is not finished... @02857,Belum... Penglihatanku belum selesai...@02857,YES,Entry10 s5 batch C idx2813-3012
-10,5,2858,0x34400,48,"This is it? Father, brother, forgive me. @02858",Ini dia? Maafkan aku.@02858,YES,Entry10 s5 batch C idx2813-3012
+10,5,2858,0x34400,48,"This is it? Father, brother, forgive me. @02858","Ini dia? Ayah, kakak, maafkan aku.@02858",YES,Entry10 s5 batch C idx2813-3012
 10,5,2859,0x34430,45,"<ESC>C1Cao Cao<ESC>R, are you looking for me? @02859",<ESC>C1Cao Cao<ESC>R Apa kau mencariku?@02859,YES,Entry10 s5 batch C idx2813-3012
 10,5,2860,0x3445D,57,What? You are alone? You dare to underestimate Wu?@02860,Apa? Kau sendirian? Kau berani meremehkan Wu?@02860,YES,Entry10 s5 batch C idx2813-3012
 10,5,2861,0x34496,89,"You have done much on your own, <ESC>C1Cao Cao<ESC>R. It will make a nice epitaph for you!@02861","Kau sudah banyak berbuat sendiri, <ESC>C1Cao Cao<ESC>R. Itu epitaf bagus untukmu!@02861",YES,Entry10 s5 batch C idx2813-3012

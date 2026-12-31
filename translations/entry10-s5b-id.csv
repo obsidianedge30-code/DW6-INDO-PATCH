@@ -21,7 +21,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2667,0x31681,85,"You would challenge me, Master <ESC>C1Xu Huang<ESC>R? Though I am commander, I accept!@02667","Kau akan menantangku, Tuan <ESC>C1Xu Huang<ESC>R? Meskipun aku komandan, aku terima!@02667",YES,Entry10 s5 batch B idx2648-2812
 10,5,2668,0x316D6,80,"Excellently well done, Master <ESC>C1Xu Huang<ESC>R. Let us compare skills again!@02668","Bagus sekali, Tuan <ESC>C1Xu Huang<ESC>R. Mari kita bandingkan keterampilan lagi!@02668",YES,Entry10 s5 batch B idx2648-2812
 10,5,2669,0x31726,81,"This is a fitting end to a warrior's life! Farewell, Master <ESC>C1Xu Huang<ESC>R!@02669","Akhir tepat buat kehidupan prajurit! Selamat tinggal, <ESC>C1Xu Huang<ESC>R! @02669",YES,Entry10 s5 batch B idx2648-2812
-10,5,2670,0x3177E,32,Are you ready to face me?@02670,Apa kau siap?@02670,YES,Entry10 s5 batch B idx2648-2812
+10,5,2670,0x3177E,32,Are you ready to face me?@02670,Kau siap hadapiku?@02670,YES,Entry10 s5 batch B idx2648-2812
 10,5,2671,0x3179E,46,You think you can beat me by yourself?!@02671,Kau pikir kau bisa mengalahkanku!@02671,YES,Entry10 s5 batch B idx2648-2812
 10,5,2672,0x317CC,45,It's time your rampage came to an end!@02672,Sudah waktunya kau mengamuk berakhir!@02672,YES,Entry10 s5 batch B idx2648-2812
 10,5,2673,0x317F9,59,Stay where you are! I'm coming to rip you to pieces!@02673,Jangan bergerak! Aku datang mencabik-cabikmu!@02673,YES,Entry10 s5 batch B idx2648-2812
@@ -49,7 +49,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2695,0x31DDB,71,"If we cannot work together, then one of us must fall! For truth!@02695","Kita tak bisa bekerja sama, maka salah satu kita harus jatuh! @02695",YES,Entry10 s5 batch B idx2648-2812
 10,5,2696,0x31E22,28,I cannot lose to you.@02696,Aku tak kalah.@02696,YES,Entry10 s5 batch B idx2648-2812
 10,5,2697,0x31E3E,63,"Is this the end? <ESC>C1Cao Cao<ESC>R, what do you truly seek...@02697",Apa ini akhirnya? <ESC>C1Cao Cao<ESC>R Apa yang kau cari?@02697,YES,Entry10 s5 batch B idx2648-2812
-10,5,2698,0x31E7D,30,<ESC>C1Sun Quan<ESC>R! Face me!@02698,<ESC>C1Sun Quan<ESC>R! @02698,YES,Entry10 s5 batch B idx2648-2812
+10,5,2698,0x31E7D,30,<ESC>C1Sun Quan<ESC>R! Face me!@02698,<ESC>C1Sun Quan<ESC>R! Hadapi!@02698,YES,Entry10 s5 batch B idx2648-2812
 10,5,2699,0x31E9B,67,"You came alone, <ESC>C1Sun Quan<ESC>R? To talk? No, it appears not. @02699","Kau sendiri, <ESC>C1Sun Quan<ESC>R? Untuk bicara? Rupanya tidak.@02699",YES,Entry10 s5 batch B idx2648-2812
 10,5,2700,0x31EDE,95,"Is it the Sun blood that causes you to be so rash? If so, then it shall be your undoing!@02700",Darah Sun yang membuatmu gegabah? Kalau begitu itu kejatuhanmu!@02700,YES,Entry10 s5 batch B idx2648-2812
 10,5,2701,0x31F3D,62,"I shall not forgive you! Prepare to die, <ESC>C1Sun Quan<ESC>R!@02701","Tak kuberi ampun! Bersiaplah mati, <ESC>C1Sun Quan<ESC>R!@02701",YES,Entry10 s5 batch B idx2648-2812

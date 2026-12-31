@@ -98,7 +98,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,96,0x6115,90,Imagine being on a path that forces you to cut down a friend from your lost childhood... ,Bayangkan jalan yang memaksamu menghabisi teman masa kecilmu...,YES,Batch1 pool idx 0-149
 35,4,97,0x616F,67,Being a great commander must put a heavy weight on your shoulders.,Jadi komandan besar itu beban berat di pundakmu.,YES,Batch1 pool idx 0-149
 35,4,98,0x61B2,72,"My lord. Being forced to destroy an old friend bothered you, didn't it?","Tuanku. Terpaksa menghancurkan teman lama itu mengganggumu, bukan?",YES,Batch1 pool idx 0-149
-35,4,99,0x61FA,65,"Is that how it looked to you, Dian Wei, that it had bothered me?","Menurutmu aku terganggu, Dian Wei?",YES,Batch1 pool idx 0-149
+35,4,99,0x61FA,65,"Is that how it looked to you, Dian Wei, that it had bothered me?","Begitukah tampaknya bagimu, Dian Wei, bahwa itu menggangguku?",YES,Batch1 pool idx 0-149
 35,4,100,0x623B,87,"As a matter of fact, all I was thinking of were the many battles that still lie ahead.","Jujur saja, yang kupikirkan hanya banyaknya perang yang masih menanti di depan.",YES,Batch1 pool idx 0-149
 35,4,101,0x6292,55,"But on another matter. Dian Wei, I give you my thanks.","Tapi hal lain. Dian Wei, terima kasih.",YES,Batch1 pool idx 0-149
 35,4,102,0x62C9,137,"You did all that a commander could've asked of you, and even more. Your ferocity in battle rivals that of the great warriors of legend. ",Kau sudah melakukan lebih dari yang bisa diminta seorang komandan padamu. Keganasamu dalam perang menyaingi kesatria legenda.,YES,Batch1 pool idx 0-149

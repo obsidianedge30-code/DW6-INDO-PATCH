@@ -139,7 +139,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2625,0x30CAB,71,"Face me, <ESC>C1Cao Cao<ESC>R! I shall crush both you and your ambition!@02625","Hadapi aku, <ESC>C1Cao Cao<ESC>R! Aku hancurkan kau dan ambisimu!@02625",YES,Entry10 s5 batch A idx2488-2647
 10,5,2626,0x30CF2,47,The next time we meet will be your last!@02626,"Lain kali kita bertemu, akan menjadi!@02626",YES,Entry10 s5 batch A idx2488-2647
 10,5,2627,0x30D21,64,Unbelievable... Has this age chosen <ESC>C1Cao Cao<ESC>R over me?@02627,Tak bisa dipercaya... Memilih usia <ESC>C1Cao Cao<ESC>R aku? @02627,YES,Entry10 s5 batch A idx2488-2647
-10,5,2628,0x30D7D,24,I will fight you!@02628,Aku akan!@02628,YES,Entry10 s5 batch A idx2488-2647
+10,5,2628,0x30D7D,24,I will fight you!@02628,Aku lawan kau!@02628,YES,Entry10 s5 batch A idx2488-2647
 10,5,2629,0x30D95,42,You thought you could do it alone? @02629,Kau pikir kau bisa melakukannya?@02629,YES,Entry10 s5 batch A idx2488-2647
 10,5,2630,0x30DBF,46,I shall defeat you and end this battle!@02630,Aku akan mengalahkanmu mengakhiri!@02630,YES,Entry10 s5 batch A idx2488-2647
 10,5,2631,0x30DED,42,Stop! I will let you go no further!@02631,Berhenti! Jangan lewat!@02631,YES,Entry10 s5 batch A idx2488-2647

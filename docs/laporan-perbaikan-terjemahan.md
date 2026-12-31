@@ -635,3 +635,28 @@ Akar masalah dua baris pertama: blok override baru ditulis tanpa newline di akhi
 sehingga **komentar blok berikutnya menempel** ke nilai terjemahan terakhir. Dua
 baris itu dibersihkan dan `tools/cek-overrides.py` sekarang menolak nilai yang
 mengandung komentar (`# ---`). Peringatan slot-sempit turun 440 → **438**.
+
+## Lapis kedua puluh satu: klausa hilang & tanda kutip
+
+Rangkuman sisa masalah per akhir lapis ini (12.633 baris unik):
+
+| Pemeriksaan | Sisa |
+|---|---:|
+| Baris yang masih kalimat Inggris utuh | **0** |
+| Pelanggaran token/panjang/ASCII (`validasi-terjemahan.py`) | **0** |
+| Tanda kutip tidak seimbang (selisih >1) | **0** |
+| Tanda kutip selisih 1 (kosmetik, teks terpotong di tengah kalimat asli) | 1 |
+| Kalimat utuh yang dipadatkan <55% panjang asli | 45 (sebagian wajar untuk teriakan perang) |
+| Peringatan slot-sempit (`warn_slotlen`) | 440 (hanya peringatan, bukan pelanggaran) |
+| Entri 1460 & 1462 (deskripsi misi/stage) | belum ada CSV — perlu `LINKDATA.BIN` dari ISO pembuat patch |
+
+17 baris diperbaiki pada lapis ini, contoh:
+
+| Baris | Sebelum | Sesudah |
+|---|---|---|
+| `10#2698` | `Sun Quan!` (klausa "Face me!" hilang) | `Sun Quan! Hadapi aku!` |
+| `10#2858` | `Ini dia? Maafkan aku.` | `Ini dia? Ayah, kakak, maafkan aku.` |
+| `10#2628` | `Aku akan!` (kalimat menggantung) | `Aku lawan kau!` |
+| `35#535` | `Tau paling berbahaya dirimu. Hati-hati, ya.` | `Kau sadar kaulah yang paling berbahaya. Tolong, hati-hati.` |
+| `1450#1333` | `Seorang jenderal pemberani kata membunuh binatang buas tangan kosong.` | `Jenderal pemberani yang disebut membunuh binatang buas dengan tangan kosong. Dia dijuluki "Jenggot Kuning". …` |
+| `1450#5247` | kutip tidak berpasangan | `R bilang dia "bukan lagi A-Meng di bawah Wu". Lu Meng menjawab, "…"` |

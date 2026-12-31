@@ -2139,7 +2139,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,2078,0x26178,24,Leave them to me.@02078,Serahkan mereka.@02078,YES,koreksi-manual
 10,4,2079,0x26190,17,Nice work.@02079,Kerja baik@02079,YES,koreksi-manual
 10,4,2080,0x261A1,18,Impressive.@02080,Keren!@02080,YES,koreksi-manual
-10,4,2081,0x261B3,27,Let's go. Follow me.@02081,Ayo pergi. @02081,YES,terjemahan-ulang-model
+10,4,2081,0x261B3,27,Let's go. Follow me.@02081,Ayo pergi. @02081,YES,koreksi-manual
 10,4,2082,0x261CE,46,I am impressed. I must not fall behind.@02082,Aku terkesan. Aku tak boleh tertinggal.@02082,YES,terjemahan-ulang-model
 10,4,2083,0x261FC,37,Thank you for your assistance.@02083,Terima kasih atas bantuanmu.@02083,YES,terjemahan-ulang-model
 10,4,2084,0x26221,26,I'll help out here.@02084,Aku akan membantu.@02084,YES,koreksi-manual
@@ -2474,7 +2474,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,2413,0x2B8E4,74,You are as good as they say! I won't let your hard work be in vain.@02413,Kau sehebat kata orang! Kerja kerasmu tak akan sia-sia.@02413,YES,koreksi-manual
 10,4,2414,0x2B92E,78,You have drawn them out! Good! Now we shall turn back and destroy them!@02414,Kau pancing mereka keluar! Bagus! Sekarang balik dan hancurkan!@02414,YES,koreksi-manual
 10,4,2415,0x2B97C,61,I am constantly amazed. You even fight well in a team!@02415,Aku terus terkesan. Kau pun jago dalam tim!@02415,YES,koreksi-manual
-10,4,2416,0x2B9B9,66,I'm not sure amazing is a good enough word to describe you.@02416,"Kurasa ""menakjubkan"" belum cukup untuk menggambarkanmu.@02416",YES,koreksi-manual
+10,4,2416,0x2B9B9,66,I'm not sure amazing is a good enough word to describe you.@02416,Kurasa menakjubkan belum cukup untuk menggambarkanmu.@02416,YES,koreksi-manual
 10,4,2417,0x2B9FB,85,"I am ordering an advance. If you please, we would be glad to have you with us.@02417","Aku memesan uang muka. Jika kau berkenan, kami akan senang kau bersama kami.@02417",YES,terjemahan-ulang-model
 10,4,2418,0x2BA6C,49,Well done! We aren't any pushovers either!@02418,Bagus! Kami bukan orang yang suka memaksa!@02418,YES,terjemahan-ulang-model
 10,4,2419,0x2BA9D,83,Ooh! I never expected aid to arrive. It seems you understand the art of war.@02419,Ooh! Tak kusangka bantuan datang. Sepertinya kau paham seni perang.@02419,YES,koreksi-manual
@@ -2686,7 +2686,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2625,0x30CAB,71,"Face me, <ESC>C1Cao Cao<ESC>R! I shall crush both you and your ambition!@02625","Hadapi aku, <ESC>C1Cao Cao<ESC>R! Aku hancurkan kau dan ambisimu!@02625",YES,koreksi-manual
 10,5,2626,0x30CF2,47,The next time we meet will be your last!@02626,"Lain kali kita bertemu, akan menjadi!@02626",YES,koreksi-manual
 10,5,2627,0x30D21,64,Unbelievable... Has this age chosen <ESC>C1Cao Cao<ESC>R over me?@02627,Tak bisa dipercaya... Memilih usia <ESC>C1Cao Cao<ESC>R aku? @02627,YES,terjemahan-ulang-model
-10,5,2628,0x30D7D,24,I will fight you!@02628,Aku akan!@02628,YES,koreksi-manual
+10,5,2628,0x30D7D,24,I will fight you!@02628,Aku lawan kau!@02628,YES,koreksi-manual
 10,5,2629,0x30D95,42,You thought you could do it alone? @02629,Kau pikir kau bisa melakukannya?@02629,YES,koreksi-manual
 10,5,2630,0x30DBF,46,I shall defeat you and end this battle!@02630,Aku akan mengalahkanmu mengakhiri!@02630,YES,koreksi-manual
 10,5,2631,0x30DED,42,Stop! I will let you go no further!@02631,Berhenti! Jangan lewat!@02631,YES,koreksi-manual
@@ -2728,7 +2728,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2667,0x31681,85,"You would challenge me, Master <ESC>C1Xu Huang<ESC>R? Though I am commander, I accept!@02667","Kau akan menantangku, Tuan <ESC>C1Xu Huang<ESC>R? Meskipun aku komandan, aku terima!@02667",YES,terjemahan-ulang-model
 10,5,2668,0x316D6,80,"Excellently well done, Master <ESC>C1Xu Huang<ESC>R. Let us compare skills again!@02668","Bagus sekali, Tuan <ESC>C1Xu Huang<ESC>R. Mari kita bandingkan keterampilan lagi!@02668",YES,terjemahan-ulang-model
 10,5,2669,0x31726,81,"This is a fitting end to a warrior's life! Farewell, Master <ESC>C1Xu Huang<ESC>R!@02669","Akhir tepat buat kehidupan prajurit! Selamat tinggal, <ESC>C1Xu Huang<ESC>R! @02669",YES,terjemahan-ulang-model
-10,5,2670,0x3177E,32,Are you ready to face me?@02670,Apa kau siap?@02670,YES,koreksi-manual
+10,5,2670,0x3177E,32,Are you ready to face me?@02670,Kau siap hadapiku?@02670,YES,koreksi-manual
 10,5,2671,0x3179E,46,You think you can beat me by yourself?!@02671,Kau pikir kau bisa mengalahkanku!@02671,YES,koreksi-manual
 10,5,2672,0x317CC,45,It's time your rampage came to an end!@02672,Sudah waktunya kau mengamuk berakhir!@02672,YES,terjemahan-ulang-model
 10,5,2673,0x317F9,59,Stay where you are! I'm coming to rip you to pieces!@02673,Jangan bergerak! Aku datang mencabik-cabikmu!@02673,YES,koreksi-manual
@@ -2756,7 +2756,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2695,0x31DDB,71,"If we cannot work together, then one of us must fall! For truth!@02695","Kita tak bisa bekerja sama, maka salah satu kita harus jatuh! @02695",YES,terjemahan-ulang-model
 10,5,2696,0x31E22,28,I cannot lose to you.@02696,Aku tak kalah.@02696,YES,koreksi-manual
 10,5,2697,0x31E3E,63,"Is this the end? <ESC>C1Cao Cao<ESC>R, what do you truly seek...@02697",Apa ini akhirnya? <ESC>C1Cao Cao<ESC>R Apa yang kau cari?@02697,YES,terjemahan-ulang-model
-10,5,2698,0x31E7D,30,<ESC>C1Sun Quan<ESC>R! Face me!@02698,<ESC>C1Sun Quan<ESC>R! @02698,YES,terjemahan-ulang-model
+10,5,2698,0x31E7D,30,<ESC>C1Sun Quan<ESC>R! Face me!@02698,<ESC>C1Sun Quan<ESC>R! Hadapi!@02698,YES,koreksi-manual
 10,5,2699,0x31E9B,67,"You came alone, <ESC>C1Sun Quan<ESC>R? To talk? No, it appears not. @02699","Kau sendiri, <ESC>C1Sun Quan<ESC>R? Untuk bicara? Rupanya tidak.@02699",YES,koreksi-manual
 10,5,2700,0x31EDE,95,"Is it the Sun blood that causes you to be so rash? If so, then it shall be your undoing!@02700",Darah Sun yang membuatmu gegabah? Kalau begitu itu kejatuhanmu!@02700,YES,koreksi-manual
 10,5,2701,0x31F3D,62,"I shall not forgive you! Prepare to die, <ESC>C1Sun Quan<ESC>R!@02701","Tak kuberi ampun! Bersiaplah mati, <ESC>C1Sun Quan<ESC>R!@02701",YES,koreksi-manual
@@ -2916,7 +2916,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2855,0x3434E,54,Halt! You must be stopped for the future of Wu!@02855,Stop! Kau harus dihentikan buat masa depan Wu!@02855,YES,terjemahan-ulang-model
 10,5,2856,0x34384,77,You have defeated many of my men and leaders. Now I shall avenge them!@02856,Kau kalahkan banyak pasukanku dan perwiraku. Sekarang kubalas!@02856,YES,koreksi-manual
 10,5,2857,0x343D1,47,Not yet... My vision is not finished... @02857,Belum... Penglihatanku belum selesai...@02857,YES,terjemahan-ulang-model
-10,5,2858,0x34400,48,"This is it? Father, brother, forgive me. @02858",Ini dia? Maafkan aku.@02858,YES,terjemahan-ulang-model
+10,5,2858,0x34400,48,"This is it? Father, brother, forgive me. @02858","Ini dia? Ayah, kakak, maafkan aku.@02858",YES,koreksi-manual
 10,5,2859,0x34430,45,"<ESC>C1Cao Cao<ESC>R, are you looking for me? @02859",<ESC>C1Cao Cao<ESC>R Apa kau mencariku?@02859,YES,terjemahan-ulang-model
 10,5,2860,0x3445D,57,What? You are alone? You dare to underestimate Wu?@02860,Apa? Kau sendirian? Kau berani meremehkan Wu?@02860,YES,terjemahan-ulang-model
 10,5,2861,0x34496,89,"You have done much on your own, <ESC>C1Cao Cao<ESC>R. It will make a nice epitaph for you!@02861","Kau sudah banyak berbuat sendiri, <ESC>C1Cao Cao<ESC>R. Itu epitaf bagus untukmu!@02861",YES,koreksi-manual
@@ -3170,7 +3170,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,96,0x6115,90,Imagine being on a path that forces you to cut down a friend from your lost childhood... ,Bayangkan jalan yang memaksamu menghabisi teman masa kecilmu...,YES,
 35,4,97,0x616F,67,Being a great commander must put a heavy weight on your shoulders.,Jadi komandan besar itu beban berat di pundakmu.,YES,
 35,4,98,0x61B2,72,"My lord. Being forced to destroy an old friend bothered you, didn't it?","Tuanku. Terpaksa menghancurkan teman lama itu mengganggumu, bukan?",YES,
-35,4,99,0x61FA,65,"Is that how it looked to you, Dian Wei, that it had bothered me?","Menurutmu aku terganggu, Dian Wei?",YES,
+35,4,99,0x61FA,65,"Is that how it looked to you, Dian Wei, that it had bothered me?","Begitukah tampaknya bagimu, Dian Wei, bahwa itu menggangguku?",YES,koreksi-manual
 35,4,100,0x623B,87,"As a matter of fact, all I was thinking of were the many battles that still lie ahead.","Jujur saja, yang kupikirkan hanya banyaknya perang yang masih menanti di depan.",YES,
 35,4,101,0x6292,55,"But on another matter. Dian Wei, I give you my thanks.","Tapi hal lain. Dian Wei, terima kasih.",YES,
 35,4,102,0x62C9,137,"You did all that a commander could've asked of you, and even more. Your ferocity in battle rivals that of the great warriors of legend. ",Kau sudah melakukan lebih dari yang bisa diminta seorang komandan padamu. Keganasamu dalam perang menyaingi kesatria legenda.,YES,
@@ -3606,7 +3606,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,532,0xDE76,65,No. I will follow my lord's path. Though I do have some regrets.,Tidak. Kuikuti jalan tuanku. Walau ada penyesalan.,YES,
 35,4,533,0xDEB7,54,Our future is found ahead. We must put the past away.,Masa depan di depan. Buang masa lalu.,YES,
 35,4,534,0xDEED,69,"I see. Zhou Fang, I have decided. We'll use your plan in the battle.","Kupaham. Zhou Fang, kuputus. Kita pakai rencanamu di perang.",YES,
-35,4,535,0xDF32,83,"You do realize that it is you who will be in the most danger. Please, be careful. ","Tau paling berbahaya dirimu. Hati-hati, ya.",YES,
+35,4,535,0xDF32,83,"You do realize that it is you who will be in the most danger. Please, be careful. ","Kau sadar kaulah yang paling berbahaya. Tolong, hati-hati.",YES,koreksi-manual
 35,4,536,0xDF85,93,"Ling Tong, the battle will be fought near Wan Castle. Will you go there and prepare for it? ","Ling Tong, perang di dekat Kastel Wan. Pergi siapkan?",YES,koreksi-manual
 35,4,537,0xDFE2,100,"I will. We're being very cunning this time, aren't we? Imagine the faces on those idiots from Wei. ","Akan. Licik sekali kita kali ini, bukan? Bayangkan wajah idiot Wei.",YES,
 35,4,538,0xE046,29,"Is something wrong, my lord?","Ada masalah, Tuanku?",YES,
@@ -3618,7 +3618,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,544,0xE1E2,107,"In effect, it puts you at the head of all the families in the land. As I said, you must take the position.","Artinya kau kepala semua keluarga di negeri. Seperti kubilang, terima posisinya.",YES,
 35,4,545,0xE24D,95,"At the start, when I embraced my lord's dream, I thought it a necessity that I abandon my own.","Awalnya saat kupegang mimpi tuanku, kupikir mimpiku harus kutinggalkan.",YES,
 35,4,546,0xE2AC,99,"What a revelation! Now I see. When the land's at peace, then everyone of us can pursue his vision.","Wow, pencerahan! Kini kusadari. Saat negeri damai, semua bisa kejar visinya.",YES,
-35,4,547,0xE30F,70,"My brother's vision differed from this. Are you disappointed, Lu Xun?","Visi kakakku berbeda. Kecewa, Lu Xun?",YES,
+35,4,547,0xE30F,70,"My brother's vision differed from this. Are you disappointed, Lu Xun?","Visi kakakku berbeda dari ini. Kau kecewa, Lu Xun?",YES,koreksi-manual
 35,4,548,0xE355,52,No. I am very grateful. This path will be exciting.,Tidak. Aku bersyukur. Jalan ini menarik.,YES,
 35,4,549,0xE389,78,"Alright. Now, let us defeat the final enemy! The one between us and our goal!",Baik. Kini kalahkan musuh terakhir! Penghalang kita dan tujuan!,YES,
 35,4,550,0xE3D7,78,"Today, we have just begun to step into the future that is waiting for us all.",Hari ini kita baru melangkah ke masa depan yang menanti kita.,YES,
@@ -6876,7 +6876,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,1330,0x11D3B,51,R and their son Cao Huan was the last Wei Emperor.,R dan anak mereka Cao Huan Kaisar Wei terakhir.,YES,
 1450,0,1331,0x11DC8,10,Cao Zhang,Cao Zhang,YES,
 1450,0,1332,0x11DD4,10,C1Cao Cao,C1Cao Cao,YES,
-1450,0,1333,0x11DDE,152,"R's third son. A brave general said to have killed wild beasts with his bare hands. He was given the nickname, ""The Yellow Beard."" He saved his father ","Anak ketiga R. Seorang jenderal pemberani kata membunuh binatang buas tangan kosong. Dia diberi julukan, """,YES,koreksi-manual
+1450,0,1333,0x11DDE,152,"R's third son. A brave general said to have killed wild beasts with his bare hands. He was given the nickname, ""The Yellow Beard."" He saved his father ","Anak ketiga R. Jenderal pemberani yang disebut membunuh binatang buas dengan tangan kosong. Dia dijuluki ""Jenggot Kuning"". Ia menyelamatkan ayahnya",YES,koreksi-manual
 1450,0,1334,0x11E76,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,1335,0x11E80,53,R from his pursuers during the assault on Han Zhong.,R pengejar selama penyerangan terhadap Han Zhong.,YES,
 1450,0,1336,0x11F10,9,Cao Zhen,Cao Zhen,YES,
@@ -7375,7 +7375,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,1829,0x16754,12,C1Yuan Shao,C1Yuan Shao,YES,
 1450,0,1830,0x16760,4,R. ,R.,YES,koreksi-manual
 1450,0,1831,0x16764,9,C1Xun Yu,C1Xun Yu,YES,
-1450,0,1832,0x1676D,122,"R said that Feng Ji ""...has courage but does not listen to other's opinions."" He had a competitive nature, and slandered ","R kata Feng Ji... Punya keberanian tapi tak mendengarkan pendapat orang lain. Dia punya sifat kompetitif, dan difitnah",YES,
+1450,0,1832,0x1676D,122,"R said that Feng Ji ""...has courage but does not listen to other's opinions."" He had a competitive nature, and slandered ","R berkata bahwa Feng Ji ""...punya berani tapi tak dengar pendapat orang lain."" Ia kompetitif, dan memfitnah",YES,koreksi-manual
 1450,0,1833,0x167E7,12,C1Tian Feng,C1Tian Feng,YES,
 1450,0,1834,0x167F3,48,"R, causing him to commit suicide. He supported ","R, menyebabkan dia bunuh diri. Dia mendukung",YES,
 1450,0,1835,0x16823,13,C1Yuan Shang,C1Yuan Shang,YES,
@@ -7786,7 +7786,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,2240,0x1A519,19,C1Battle of Chi Bi,C1Perang Chi Bi,YES,
 1450,0,2241,0x1A52C,18,"R, together with ","R, bersama-sama",YES,
 1450,0,2242,0x1A53E,10,C1Zhou Yu,C1Zhou Yu,YES,
-1450,0,2243,0x1A548,62,"R, he executed their special plan: After being ""attacked"" by ","R, ia mengeksekusi rencana khusus mereka:",YES,
+1450,0,2243,0x1A548,62,"R, he executed their special plan: After being ""attacked"" by ","R, ia jalankan rencana khusus mereka: usai ""diserang"" oleh",YES,koreksi-manual
 1450,0,2244,0x1A586,10,C1Zhou Yu,C1Zhou Yu,YES,
 1450,0,2245,0x1A590,29,"R, Huang Gai surrendered to ","R, Huang Gai menyerah",YES,
 1450,0,2246,0x1A5AD,10,C1Cao Cao,C1Cao Cao,YES,
@@ -9119,7 +9119,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,3573,0x26480,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,3574,0x2648A,37,R's close associate. He held two of ,Rekan dekat R. Ia memegang dua dari,YES,koreksi-manual
 1450,0,3575,0x264AF,10,C1Cao Cao,C1Cao Cao,YES,
-1450,0,3576,0x264B9,111,"R's valued swords, the ""Luminous Sword"" and the ""Sword of Trust."" He was killed on the slopes of Chang Ban by ","Pedang berharga R, Pedang Bercahaya dan Pedang Kepercayaan. Dia dibunuh di lereng Chang Ban oleh",YES,koreksi-manual
+1450,0,3576,0x264B9,111,"R's valued swords, the ""Luminous Sword"" and the ""Sword of Trust."" He was killed on the slopes of Chang Ban by ","Pedang berharga R, ""Pedang Bercahaya"" dan ""Pedang Kepercayaan."" Dia dibunuh di lereng Chang Ban oleh",YES,koreksi-manual
 1450,0,3577,0x26528,11,C1Zhao Yun,C1Zhao Yun,YES,
 1450,0,3578,0x26533,43,"R, who made off with the ""Sword of Trust.""","R, membuat off ""Pedang Kepercayaan"".",YES,
 1450,0,3579,0x265B8,10,Xiahou He,Xiahou He,YES,
@@ -10175,7 +10175,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,4629,0x300FC,12,Zhuge Liang,Zhuge Liang,YES,
 1450,0,4630,0x30109,66,"The Shu strategist and advisor. He was often referred to as the ""","Ahli strategi dan penasihat Shu. Dia sering disebut sebagai """,YES,
 1450,0,4631,0x3014B,18,C1Sleeping Dragon,C1Naga Tidur,YES,koreksi-manual
-1450,0,4632,0x3015D,25,"R."" He decided to serve ",R.,YES,
+1450,0,4632,0x3015D,25,"R."" He decided to serve ","R."" Dia mengabdi",YES,koreksi-manual
 1450,0,4633,0x30176,10,C1Liu Bei,C1Liu Bei,YES,
 1450,0,4634,0x30180,321,"R after being honored by three visits from the young Shu leader. A genius of both domestic and foreign affairs, he was a major contributor to the founding of the Shu Kingdom. He attempted to conquer the northern territories on five different occasions, but halfway to realizing his dream, he died at the Wu Zhang Plains.","R setelah dihormati oleh tiga kunjungan dari pemimpin Shu muda. Seorang jenius baik dalam negeri maupun urusan luar negeri, dia kontributor utama mendirikan Kerajaan Shu. Dia berusaha menaklukkan wilayah utara pada lima kesempatan berbeda, tapi setengah mewujudkan mimpinya, ia meninggal di Wu Zhang Plains.",YES,
 1450,0,4635,0x3031C,10,Zhuge Luo,Zhuge Luo,YES,
@@ -10790,7 +10790,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,5244,0x353DA,11,C1Sun Quan,C1Sun Quan,YES,
 1450,0,5245,0x353E5,100,"R sparked his interest by stressing the importance of learning. Surprised at how he had developed, ","R memicu minatnya dengan menekankan pentingnya belajar. Terkejut bagaimana ia dikembangkan,",YES,
 1450,0,5246,0x35449,8,C1Lu Su,C1Lu Su,YES,
-1450,0,5247,0x35451,176,"R said he was ""no longer the A-Meng under Wu."" Lu Meng replied, ""When you meet someone you haven't met for three days, you should see him with a new eye."" From that point on, ","R bilang dia bukan lagi A-Meng di bawah Wu. Lu Meng menjawab, ""Setelah tiga hari berpisah, orang harus dipandang dengan mata baru."" Sejak saat itu,",YES,koreksi-manual
+1450,0,5247,0x35451,176,"R said he was ""no longer the A-Meng under Wu."" Lu Meng replied, ""When you meet someone you haven't met for three days, you should see him with a new eye."" From that point on, ","R bilang dia ""bukan lagi A-Meng di bawah Wu"". Lu Meng menjawab, ""Setelah tiga hari berpisah, orang harus dipandang dengan mata baru."" Sejak saat itu,",YES,koreksi-manual
 1450,0,5248,0x35501,8,C1Lu Su,C1Lu Su,YES,
 1450,0,5249,0x35509,22,R started respecting ,R mulai menghormati,YES,
 1450,0,5250,0x3551F,10,C1Lu Meng,C1Lu Meng,YES,
@@ -11046,7 +11046,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,5500,0x38632,10,C1Zhen Ji,C1Zhen Ji,YES,
 1450,0,5501,0x3863C,88,R because he was lamenting her death at the time and was on bad terms with her husband ,R karena dia meratapi kematiannya saat dan berhubungan buruk dengan suaminya,YES,
 1450,0,5502,0x38694,9,C1Cao Pi,C1Cao Pi,YES,
-1450,0,5503,0x3869D,29,"R, who was also his brother.","R, saudaranya.",YES,
+1450,0,5503,0x3869D,29,"R, who was also his brother.","R, yang juga saudaranya.",YES,koreksi-manual
 1450,0,5504,0x3870E,21,Ma Chao the Splendid,Ma Chao si Hebat,YES,
 1450,0,5505,0x38724,21,A nickname praising ,Julukan memuji,YES,
 1450,0,5506,0x38739,10,C1Ma Chao,C1Ma Chao,YES,
@@ -11068,7 +11068,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,5522,0x38D3A,14,C1Zhuge Liang,C1Zhuge Liang,YES,
 1450,0,5523,0x38D48,21,"R after the famous ""","R setelah terkenal """,YES,
 1450,0,5524,0x38D5D,26,C1The Capture of Meng Huo,C1Penangkapan Meng Huo,YES,koreksi-manual
-1450,0,5525,0x38D77,13,"R"" incident.",Insiden R.,YES,
+1450,0,5525,0x38D77,13,"R"" incident.",Insiden R.,YES,koreksi-manual
 1450,0,5526,0x38DD6,18,Peach Garden Oath,Peach Garden,YES,
 1450,0,5527,0x38DE9,15,Oath sworn by ,Oath,YES,
 1450,0,5528,0x38DF8,10,C1Liu Bei,C1Liu Bei,YES,
@@ -11166,7 +11166,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,5620,0x3A126,30,C1The Yellow Turban Rebellion,C1Pemberontakan Serban Kuning,YES,koreksi-manual
 1450,0,5621,0x3A144,4,R. ,R.,YES,koreksi-manual
 1450,0,5622,0x3A148,21,C1Five Pecks of Rice,C1Lima Gantang Beras,YES,koreksi-manual
-1450,0,5623,0x3A15D,34,R was another early Taoist sect. ,R sekte awal Tao.,YES,
+1450,0,5623,0x3A15D,34,R was another early Taoist sect. ,R adalah sekte Tao awal lainnya.,YES,koreksi-manual
 1450,0,5624,0x3A17F,13,C1Zhang Jiao,C1Zhang Jiao,YES,
 1450,0,5625,0x3A18C,155,"R, who had studied the ""Way of Peace"" by Nan Hua Lao Xian, is said to have cured sick peasants with magic, thereby rapidly gaining followers. Eventually, ","R, mempelajari ""Jalan Damai"" oleh Nan Hua Lao Xian, dikatakan menyembuhkan petani sakit d",YES,koreksi-manual
 1450,0,5626,0x3A227,13,C1Zhang Jiao,C1Zhang Jiao,YES,

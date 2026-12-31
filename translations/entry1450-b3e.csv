@@ -310,7 +310,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4629,0x300FC,12,Zhuge Liang,Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,4630,0x30109,66,"The Shu strategist and advisor. He was often referred to as the ""","Ahli strategi dan penasihat Shu. Dia sering disebut sebagai """,YES,Entry1450 ensik cepat
 1450,0,4631,0x3014B,18,C1Sleeping Dragon,C1Naga Tidur,YES,Entry1450 ensik cepat
-1450,0,4632,0x3015D,25,"R."" He decided to serve ",R.,YES,Entry1450 ensik cepat
+1450,0,4632,0x3015D,25,"R."" He decided to serve ","R."" Dia mengabdi",YES,Entry1450 ensik cepat
 1450,0,4633,0x30176,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,4634,0x30180,321,"R after being honored by three visits from the young Shu leader. A genius of both domestic and foreign affairs, he was a major contributor to the founding of the Shu Kingdom. He attempted to conquer the northern territories on five different occasions, but halfway to realizing his dream, he died at the Wu Zhang Plains.","R setelah dihormati oleh tiga kunjungan dari pemimpin Shu muda. Seorang jenius baik dalam negeri maupun urusan luar negeri, dia kontributor utama mendirikan Kerajaan Shu. Dia berusaha menaklukkan wilayah utara pada lima kesempatan berbeda, tapi setengah mewujudkan mimpinya, ia meninggal di Wu Zhang Plains.",YES,Entry1450 ensik cepat
 1450,0,4635,0x3031C,10,Zhuge Luo,Zhuge Luo,YES,Entry1450 ensik cepat
@@ -925,7 +925,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5244,0x353DA,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,5245,0x353E5,100,"R sparked his interest by stressing the importance of learning. Surprised at how he had developed, ","R memicu minatnya dengan menekankan pentingnya belajar. Terkejut bagaimana ia dikembangkan,",YES,Entry1450 ensik cepat
 1450,0,5246,0x35449,8,C1Lu Su,C1Lu Su,YES,Entry1450 ensik cepat
-1450,0,5247,0x35451,176,"R said he was ""no longer the A-Meng under Wu."" Lu Meng replied, ""When you meet someone you haven't met for three days, you should see him with a new eye."" From that point on, ","R bilang dia bukan lagi A-Meng di bawah Wu. Lu Meng menjawab, ""Setelah tiga hari berpisah, orang harus dipandang dengan mata baru."" Sejak saat itu,",YES,Entry1450 ensik cepat
+1450,0,5247,0x35451,176,"R said he was ""no longer the A-Meng under Wu."" Lu Meng replied, ""When you meet someone you haven't met for three days, you should see him with a new eye."" From that point on, ","R bilang dia ""bukan lagi A-Meng di bawah Wu"". Lu Meng menjawab, ""Setelah tiga hari berpisah, orang harus dipandang dengan mata baru."" Sejak saat itu,",YES,Entry1450 ensik cepat
 1450,0,5248,0x35501,8,C1Lu Su,C1Lu Su,YES,Entry1450 ensik cepat
 1450,0,5249,0x35509,22,R started respecting ,R mulai menghormati,YES,Entry1450 ensik cepat
 1450,0,5250,0x3551F,10,C1Lu Meng,C1Lu Meng,YES,Entry1450 ensik cepat

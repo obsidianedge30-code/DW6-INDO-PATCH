@@ -16,7 +16,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,532,0xDE76,65,No. I will follow my lord's path. Though I do have some regrets.,Tidak. Kuikuti jalan tuanku. Walau ada penyesalan.,YES,Batch5 pool idx 518-667 run2
 35,4,533,0xDEB7,54,Our future is found ahead. We must put the past away.,Masa depan di depan. Buang masa lalu.,YES,Batch5 pool idx 518-667 run2
 35,4,534,0xDEED,69,"I see. Zhou Fang, I have decided. We'll use your plan in the battle.","Kupaham. Zhou Fang, kuputus. Kita pakai rencanamu di perang.",YES,Batch5 pool idx 518-667 run2
-35,4,535,0xDF32,83,"You do realize that it is you who will be in the most danger. Please, be careful. ","Tau paling berbahaya dirimu. Hati-hati, ya.",YES,Batch5 pool idx 518-667 run2
+35,4,535,0xDF32,83,"You do realize that it is you who will be in the most danger. Please, be careful. ","Kau sadar kaulah yang paling berbahaya. Tolong, hati-hati.",YES,Batch5 pool idx 518-667 run2
 35,4,536,0xDF85,93,"Ling Tong, the battle will be fought near Wan Castle. Will you go there and prepare for it? ","Ling Tong, perang di dekat Kastel Wan. Pergi siapkan?",YES,Batch5 pool idx 518-667 run2
 35,4,537,0xDFE2,100,"I will. We're being very cunning this time, aren't we? Imagine the faces on those idiots from Wei. ","Akan. Licik sekali kita kali ini, bukan? Bayangkan wajah idiot Wei.",YES,Batch5 pool idx 518-667 run2
 35,4,538,0xE046,29,"Is something wrong, my lord?","Ada masalah, Tuanku?",YES,Batch5 pool idx 518-667 run2
@@ -28,7 +28,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,544,0xE1E2,107,"In effect, it puts you at the head of all the families in the land. As I said, you must take the position.","Artinya kau kepala semua keluarga di negeri. Seperti kubilang, terima posisinya.",YES,Batch5 pool idx 518-667 run2
 35,4,545,0xE24D,95,"At the start, when I embraced my lord's dream, I thought it a necessity that I abandon my own.","Awalnya saat kupegang mimpi tuanku, kupikir mimpiku harus kutinggalkan.",YES,Batch5 pool idx 518-667 run2
 35,4,546,0xE2AC,99,"What a revelation! Now I see. When the land's at peace, then everyone of us can pursue his vision.","Wow, pencerahan! Kini kusadari. Saat negeri damai, semua bisa kejar visinya.",YES,Batch5 pool idx 518-667 run2
-35,4,547,0xE30F,70,"My brother's vision differed from this. Are you disappointed, Lu Xun?","Visi kakakku berbeda. Kecewa, Lu Xun?",YES,Batch5 pool idx 518-667 run2
+35,4,547,0xE30F,70,"My brother's vision differed from this. Are you disappointed, Lu Xun?","Visi kakakku berbeda dari ini. Kau kecewa, Lu Xun?",YES,Batch5 pool idx 518-667 run2
 35,4,548,0xE355,52,No. I am very grateful. This path will be exciting.,Tidak. Aku bersyukur. Jalan ini menarik.,YES,Batch5 pool idx 518-667 run2
 35,4,549,0xE389,78,"Alright. Now, let us defeat the final enemy! The one between us and our goal!",Baik. Kini kalahkan musuh terakhir! Penghalang kita dan tujuan!,YES,Batch5 pool idx 518-667 run2
 35,4,550,0xE3D7,78,"Today, we have just begun to step into the future that is waiting for us all.",Hari ini kita baru melangkah ke masa depan yang menanti kita.,YES,Batch5 pool idx 518-667 run2
