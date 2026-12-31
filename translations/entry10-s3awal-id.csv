@@ -81,7 +81,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,79,0x3533,62,It takes quite the strategist to lure me out like this.@00079,Butuh strategi yang cukup buat memancingku keluar @00079,YES,Entry10 s3 awal idx0-149
 10,3,80,0x3571,111,"I knew you to be a fool, but I did not think that it would be this easy to isolate you from your army...@00080","Aku tahu kau bodoh, tapi aku tidak berpikir bahwa akan mudah untuk mengisolasi kau dari tentara kau...@00080",YES,Entry10 s3 awal idx0-149
 10,3,81,0x35E0,56,It is time to begin making preparations to march.@00081,Waktunya buat membuat persiapan buat berbaris.@00081,YES,Entry10 s3 awal idx0-149
-10,3,82,0x3618,64,Let us go and remove this eyesore that is the enemy base.@00082,Mari kita pergi dan menghapus pemkaungan markas musuh. @00082,YES,Entry10 s3 awal idx0-149
+10,3,82,0x3618,64,Let us go and remove this eyesore that is the enemy base.@00082,Mari kita pergi dan menghapus pemandangan markas musuh. @00082,YES,Entry10 s3 awal idx0-149
 10,3,83,0x3658,73,The actions we take here will be the key to unlocking this battle.@00083,Tindakan kita ambil sini akan menjadi kunci buat membuka tempur @00083,YES,Entry10 s3 awal idx0-149
 10,3,84,0x36A1,103,We cannot allow our ranks to be depleted any further. We must meet up with them and assist them.@00084,Barisan kita tak boleh menipis lagi. Gabung dan bantu mereka.@00084,YES,Entry10 s3 awal idx0-149
 10,3,85,0x3708,71,"All units, halt! We shall make our stand against the enemy here.@00085","Semua unit, berhenti! Kita akan melawan musuh di sini.@00085",YES,Entry10 s3 awal idx0-149

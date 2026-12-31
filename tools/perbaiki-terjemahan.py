@@ -320,7 +320,7 @@ POST = [('berpkaungan','berpandangan'),('pkaungan','pandangan'),
         ('Basis','Markas'),('basis','markas'),('Reinforce','Perkuat'),
         ('makasih','terima kasih'),('bakal','akan'),
         ('aku , gila','aku benar-benar marah'),('Me... ','Aku... '),
-        ('saya saya','saya'),('komkaunnya','komandan')]
+        ('saya saya','saya'),('komkaunnya','komandan'),('Pemkaungan','Pemandangan'),('pemkaungan','pemandangan'),('Pkaungan','Pandangan'),('pkaungan','pandangan')]
 
 def postfix(t):
     for a, b in POST:

@@ -140,7 +140,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,79,0x3533,62,It takes quite the strategist to lure me out like this.@00079,Butuh strategi yang cukup buat memancingku keluar @00079,YES,terjemahan-ulang-model
 10,3,80,0x3571,111,"I knew you to be a fool, but I did not think that it would be this easy to isolate you from your army...@00080","Aku tahu kau bodoh, tapi aku tidak berpikir bahwa akan mudah untuk mengisolasi kau dari tentara kau...@00080",YES,terjemahan-ulang-model
 10,3,81,0x35E0,56,It is time to begin making preparations to march.@00081,Waktunya buat membuat persiapan buat berbaris.@00081,YES,terjemahan-ulang-model
-10,3,82,0x3618,64,Let us go and remove this eyesore that is the enemy base.@00082,Mari kita pergi dan menghapus pemkaungan markas musuh. @00082,YES,terjemahan-ulang-model
+10,3,82,0x3618,64,Let us go and remove this eyesore that is the enemy base.@00082,Mari kita pergi dan menghapus pemandangan markas musuh. @00082,YES,terjemahan-ulang-model
 10,3,83,0x3658,73,The actions we take here will be the key to unlocking this battle.@00083,Tindakan kita ambil sini akan menjadi kunci buat membuka tempur @00083,YES,terjemahan-ulang-model
 10,3,84,0x36A1,103,We cannot allow our ranks to be depleted any further. We must meet up with them and assist them.@00084,Barisan kita tak boleh menipis lagi. Gabung dan bantu mereka.@00084,YES,koreksi-manual
 10,3,85,0x3708,71,"All units, halt! We shall make our stand against the enemy here.@00085","Semua unit, berhenti! Kita akan melawan musuh di sini.@00085",YES,terjemahan-ulang-model
@@ -680,7 +680,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,619,0xC9F5,72,Perhaps I was too caught up with the beauty of my surroundings...@00619,Mungkin aku terlalu terjebak dengan keindahan lingkungan saya...@00619,YES,terjemahan-ulang-model
 10,3,620,0xCA3D,68,"I have been waiting for you. Now, to finish you off for good!@00620","Aku menunggumu. Sekarang, buat menghabisi kalian selamanya!@00620",YES,terjemahan-ulang-model
 10,3,621,0xCA81,51,Let us wait here for our allies for a spell.@00621,Mari kita tunggu sekutu kita untuk mantra.@00621,YES,terjemahan-ulang-model
-10,3,622,0xCAB4,75,Let us go and capture the enemy base! It shall be a thing of beauty!@00622,Ayo rebut markas musuh! Ini akan jadi pemkaungan indah!@00622,YES,koreksi-manual
+10,3,622,0xCAB4,75,Let us go and capture the enemy base! It shall be a thing of beauty!@00622,Ayo rebut markas musuh! Ini akan jadi pemandangan indah!@00622,YES,koreksi-manual
 10,3,623,0xCAFF,84,We move! Our path to the battlefield shall be paved with the petals of roses!@00623,Kita bergerak! Jalan kita ke medan perang akan diaspal dengan kelopak mawar!@00623,YES,terjemahan-ulang-model
 10,3,624,0xCB53,100,I can hear the sounds of battle nearby... We must join in on this most darkest of symphonies!@00624,Kudengar suara pertempuran di dekat... Kita harus ikut simfoni tergelap ini!@00624,YES,koreksi-manual
 10,3,625,0xCBB7,93,"The defenses here are thin... Everybody, we need to protect this place with diligence!@00625","Pertahanan di sini tipis... Semuanya, kita harus melindungi tempat ini dengan teliti!@00625",YES,terjemahan-ulang-model
@@ -1518,7 +1518,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1457,0x1BB85,26,My lord! Well done!@01457,Tuanku! Bagus!@01457,YES,terjemahan-ulang-model
 10,4,1458,0x1BB9F,49,"Let's go, my lord! I'm right at your side!@01458","Ayo, Tuanku! Aku tepat di sisimu!@01458",YES,terjemahan-ulang-model
 10,4,1459,0x1BBD0,76,"You did good, <ESC>C1Xu Zhu<ESC>R! But you're not going to do better than me!@01459","Kerja bagus, <ESC>C1Xu Zhu<ESC>R! Tapi kau tak bisa mengalahkanku!@01459",YES,koreksi-manual
-10,4,1460,0x1BC1C,40,<ESC>C1Xu Zhu<ESC>R! You've come! Thanks!@01460,<ESC>C1Xu Zhu<ESC>R! Kau datang! Terima kasih!@01460,NO,terjemahan-ulang-model
+10,4,1460,0x1BC1C,40,<ESC>C1Xu Zhu<ESC>R! You've come! Thanks!@01460,<ESC>C1Xu Zhu<ESC>R! Kau datang!@01460,YES,koreksi-manual
 10,4,1461,0x1BC44,72,"Take it easy! Okay, let's see what the two of us can do together!@01461","Tenang! Baiklah, lihat apa yang bisa kita lakukan bersama!@01461",YES,koreksi-manual
 10,4,1462,0x1BC8C,76,You're running away? Come on! Let me show you how to get rid of them!@01462,Kau kabur? Ayo! Biar kutunjukkan padamu cara menyingkirkan mereka!@01462,YES,terjemahan-ulang-model
 10,4,1463,0x1BCD8,64,"Good job! You know, I really like fighting alongside you!@01463","Bagus! Kau tahu, aku sangat suka berjuang bersamamu!@01463",YES,terjemahan-ulang-model
@@ -1568,7 +1568,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1507,0x1C79B,61,Now let us go forward! I assume you will accompany us?@01507,Mari kita maju! Aku berasumsi kau akan menemani kami?@01507,YES,terjemahan-ulang-model
 10,4,1508,0x1C7D8,70,"Well done, <ESC>C1Xiahou Dun<ESC>R! You have brought life to my troops!@01508","Bagus, <ESC>C1Xiahou Dun<ESC>R! Kau membawa kehidupan buat pasukanku!@01508",YES,terjemahan-ulang-model
 10,4,1509,0x1C81E,33,"Well met, <ESC>C1Xiahou Dun<ESC>R!@01509","Halo, <ESC>C1Xiahou Dun<ESC>R!@01509",YES,koreksi-manual
-10,4,1510,0x1C83F,71,<ESC>C1Xiahou Dun<ESC>R! The sight of you fighting was truly impressive!@01510,<ESC>C1Xiahou Dun<ESC>R! Pemkaunganmu bertarung sungguh mengesankan!@01510,YES,terjemahan-ulang-model
+10,4,1510,0x1C83F,71,<ESC>C1Xiahou Dun<ESC>R! The sight of you fighting was truly impressive!@01510,<ESC>C1Xiahou Dun<ESC>R! Pemandanganmu bertarung sungguh mengesankan!@01510,YES,terjemahan-ulang-model
 10,4,1511,0x1C886,64,You lead enemies to me? You should know better than that!@01511,Kau memimpin musuh padaku? Kau seharusnya tahu baik @01511,YES,terjemahan-ulang-model
 10,4,1512,0x1C8C6,58,Who else could work together as well as you and I? @01512,Siapa yang bisa bekerja sama sebaik kau dan aku?@01512,YES,terjemahan-ulang-model
 10,4,1513,0x1C900,34,"Excellent, <ESC>C1Xiahou Dun<ESC>R!@01513","Bagus, <ESC>C1Xiahou Dun<ESC>R!@01513",YES,koreksi-manual
@@ -1608,7 +1608,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1547,0x1D098,51,There is no one who can withstand you and I!@01547,Tak ada orang yang bisa menahan kau dan aku!@01547,YES,terjemahan-ulang-model
 10,4,1548,0x1D0CB,32,"Well fought, <ESC>C1Sun Ce<ESC>R!@01548",Nah <ESC>C1Sun Ce<ESC>R! @01548,YES,terjemahan-ulang-model
 10,4,1549,0x1D0EB,45,Let us go! Our victory lies yet ahead!@01549,Biarkan kami pergi! Menang kita ada!@01549,YES,terjemahan-ulang-model
-10,4,1550,0x1D118,60,"The sight of you always inspires me, <ESC>C1Xiao Qiao<ESC>R. @01550","Pkaunganmu selalu menginspirasiku, <ESC>C1Xiao Qiao<ESC>R.@01550",YES,terjemahan-ulang-model
+10,4,1550,0x1D118,60,"The sight of you always inspires me, <ESC>C1Xiao Qiao<ESC>R. @01550","Pandanganmu selalu menginspirasiku, <ESC>C1Xiao Qiao<ESC>R.@01550",YES,terjemahan-ulang-model
 10,4,1551,0x1D154,60,<ESC>C1Xiao Qiao<ESC>R! I cannot lose while you are watching!@01551,<ESC>C1Xiao Qiao<ESC>R! Aku tak bisa kalah saat kau melihat!@01551,YES,terjemahan-ulang-model
 10,4,1552,0x1D190,92,"I had no idea you could fight so well, <ESC>C1Xiao Qiao<ESC>R! But, I beg you to be careful. @01552","Tak kusangka kau jago bertarung, <ESC>C1Xiao Qiao<ESC>R! Tapi kumohon hati-hati.@01552",YES,koreksi-manual
 10,4,1553,0x1D1EC,52,Vermin! You shall pay for chasing my beloved!@01553,Keparat! Kau menyesal mengejar kekasihku!@01553,YES,koreksi-manual
@@ -1869,13 +1869,13 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1808,0x21777,68,"Let's go, Lady Shang Xiang. I would like you to come with me.@01808","Ayo, Nyonya Shang Xiang. Ikutlah denganku.@01808",YES,koreksi-manual
 10,4,1809,0x217BB,73,Ohh! Never anything less from <ESC>C1Guan Yu<ESC>R! I will try to keep up!@01809,"Ohh! Kau selalu begitu, <ESC>C1Guan Yu<ESC>R! Aku akan mengimbangi!@01809",YES,koreksi-manual
 10,4,1810,0x21804,63,"<ESC>C1Guan Yu<ESC>R, you came? I am relieved that you are here.@01810","<ESC>C1Guan Yu<ESC>R, kau datang? Aku lega kau ada di sini.@01810",YES,terjemahan-ulang-model
-10,4,1811,0x21843,85,"A sight to behold, <ESC>C1Guan Yu<ESC>R! Alone you are indeed the match of 10,000 men!@01811",Pemkaungan yang akan disaksikan <ESC>C1Guan Yu<ESC>R! Kau seorang diri. @01811,YES,terjemahan-ulang-model
+10,4,1811,0x21843,85,"A sight to behold, <ESC>C1Guan Yu<ESC>R! Alone you are indeed the match of 10,000 men!@01811",Pemandangan yang akan disaksikan <ESC>C1Guan Yu<ESC>R! Kau seorang diri. @01811,YES,terjemahan-ulang-model
 10,4,1812,0x21898,94,"Ahh, I see. A strategic retreat, right <ESC>C1Guan Yu<ESC>R? I will lend you my sword, Brother!@01812","Ahh, begitu. Mundur strategis, ya <ESC>C1Guan Yu<ESC>R? Pedangku untukmu, Kakak!@01812",YES,koreksi-manual
 10,4,1813,0x218F6,69,"How was that, <ESC>C1Guan Yu<ESC>R? I'm not such a pushover, now am I?@01813","Bagaimana itu, <ESC>C1Guan Yu<ESC>R? Aku bukan orang lemah, kan?@01813",YES,koreksi-manual
 10,4,1814,0x2193B,46,"You are an example for us all, Brother!@01814","Kau contoh bagi kita semua, Saudaraku!@01814",YES,terjemahan-ulang-model
 10,4,1815,0x21969,74,"Let's go, <ESC>C1Guan Yu<ESC>R. I know I can rely on you above anyone else.@01815","Ayo, <ESC>C1Guan Yu<ESC>R. Aku lebih mengkaulkanmu dari siapa pun.@01815",YES,koreksi-manual
-10,4,1816,0x219B3,83,"A sight to behold, <ESC>C1Zhang Fei<ESC>R! I can feel your ferocity seeping into me!@01816","Pemkaungan indah, <ESC>C1Zhang Fei<ESC>R! Kegarangannya menular padaku!@01816",YES,koreksi-manual
-10,4,1817,0x21A06,96,"You are a sight for sore eyes, <ESC>C1Zhang Fei<ESC>R! I need your help to defeat these villains.@01817",Kau pemkaungan yang menyenangkan. <ESC>C1Zhang Fei<ESC>R! @01817,YES,terjemahan-ulang-model
+10,4,1816,0x219B3,83,"A sight to behold, <ESC>C1Zhang Fei<ESC>R! I can feel your ferocity seeping into me!@01816","Pemandangan indah, <ESC>C1Zhang Fei<ESC>R! Kegarangannya menular padaku!@01816",YES,koreksi-manual
+10,4,1817,0x21A06,96,"You are a sight for sore eyes, <ESC>C1Zhang Fei<ESC>R! I need your help to defeat these villains.@01817",Kau pemandangan yang menyenangkan. <ESC>C1Zhang Fei<ESC>R! @01817,YES,terjemahan-ulang-model
 10,4,1818,0x21A66,103,"Brilliant, <ESC>C1Zhang Fei<ESC>R! I don't think anyone looks as comfortable facing such odds as you do.@01818","Brilian, <ESC>C1Zhang Fei<ESC>R! Tak ada yang setenang kau menghadapi itu.@01818",YES,koreksi-manual
 10,4,1819,0x21ACD,123,"<ESC>C1Zhang Fei<ESC>R... I'd never have expected this from you, but let us discuss it later. Leave the rest to me, Brother!@01819","<ESC>C1Zhang Fei<ESC>R... Tak kusangka ini darimu, tapi kita bahas nanti. Sisanya kuurus, Kakak!@01819",YES,koreksi-manual
 10,4,1820,0x21B48,68,"We did it, <ESC>C1Zhang Fei<ESC>R! I always feel stronger around you.@01820",Kami melakukannya. <ESC>C1Zhang Fei<ESC>R! @01820,YES,terjemahan-ulang-model
@@ -2029,7 +2029,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1968,0x24380,27,Yes. Brilliant work!@01968,Ya. Kerja brilian!@01968,YES,koreksi-manual
 10,4,1969,0x2439B,67,"Will you not come with us? If you can attack, I will defend.@01969","Mau ikut kami? Kau serang, aku bertahan.@01969",YES,koreksi-manual
 10,4,1970,0x243DE,71,You are truly powerful! We must rouse ourselves for this battle.@01970,Kau kuat! Kita harus membangkitkan diri kita buat tempur ini.@01970,YES,terjemahan-ulang-model
-10,4,1971,0x24425,65,You are a sight for sore eyes. May I ask you to assist us?@01971,Kau pemkaungan yang melegakan. Boleh kuminta bantuanmu?@01971,YES,koreksi-manual
+10,4,1971,0x24425,65,You are a sight for sore eyes. May I ask you to assist us?@01971,Kau pemandangan yang melegakan. Boleh kuminta bantuanmu?@01971,YES,koreksi-manual
 10,4,1972,0x24466,96,"I think it is dangerous to fight alone. Though it be presumptuous, I will fight with you!@01972","Berbahaya bertarung sendiri. Walau lancang, aku ikut bertarung!@01972",YES,koreksi-manual
 10,4,1973,0x244C6,63,They are right on your tail. Let me take over from here.@01973,Mereka tepat di belakangmu. Biar kuambil alih.@01973,YES,koreksi-manual
 10,4,1974,0x24505,67,That was brilliant teamwork! No... I was just following you.@01974,Itu kerja sama tim yang brilian! Tak... Aku mengikutimu.@01974,YES,terjemahan-ulang-model
