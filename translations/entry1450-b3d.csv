@@ -3,7 +3,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3322,0x242BB,11,qTian Feng,QTian Feng,YES,Entry1450 ensik cepat
 1450,0,3323,0x242C7,18,A strategist for ,Strategi buat,YES,Entry1450 ensik cepat
 1450,0,3324,0x242D9,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
-1450,0,3325,0x242E5,4,R. ,R,YES,Entry1450 ensik cepat
+1450,0,3325,0x242E5,4,R. ,R.,YES,Entry1450 ensik cepat
 1450,0,3326,0x242E9,9,C1Xun Yu,C1Xun Yu,YES,Entry1450 ensik cepat
 1450,0,3327,0x242F2,99,R described Tian Feng as a lord who had integrity. He was imprisoned for opposing the war against ,R menggambarkan Tian Feng sebagai tuan punya integritas. Dia dipenjara karena menentang perang.,YES,Entry1450 ensik cepat
 1450,0,3328,0x24355,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -100,7 +100,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3419,0x24FC4,11,C1Yuan Tan,C1Yuan Tan,YES,Entry1450 ensik cepat
 1450,0,3420,0x24FCF,33,"R's tomb. Admiring his loyalty, ","Makam R. Mengagumi kesetiaan,",YES,Entry1450 ensik cepat
 1450,0,3421,0x24FF0,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,3422,0x24FFA,29,R made him a Si Jin captain.,R membuatnya jadi Kapten Si,YES,Entry1450 ensik cepat
+1450,0,3422,0x24FFA,29,R made him a Si Jin captain.,R membuatnya jadi Kapten Si.,YES,Entry1450 ensik cepat
 1450,0,3423,0x2506F,10,vWang Yun,VWang Yun,YES,Entry1450 ensik cepat
 1450,0,3424,0x2507A,114,Interior minister of the late Han. A famous warrior who was said could ride a thousand leagues in one day. After ,Menteri Dalam Negeri Han. Seorang pejuang terkenal dikatakan bisa naik seribu liga dalam satu hari. Setelah,YES,Entry1450 ensik cepat
 1450,0,3425,0x250EC,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik cepat
@@ -590,7 +590,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3909,0x29331,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,3910,0x2933B,29,R in his subjugation of the ,R dalam penaklukan nya dari,YES,Entry1450 ensik cepat
 1450,0,3911,0x29358,8,C1Wuwan,C1Wuwan,YES,Entry1450 ensik cepat
-1450,0,3912,0x29360,4,R. ,R,YES,Entry1450 ensik cepat
+1450,0,3912,0x29360,4,R. ,R.,YES,Entry1450 ensik cepat
 1450,0,3913,0x29364,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,3914,0x2936E,37,"R loved him as much as his own son, ",R mencintainya seperti anaknya,YES,Entry1450 ensik cepat
 1450,0,3915,0x29393,9,C1Cao Pi,C1Cao Pi,YES,Entry1450 ensik cepat
@@ -791,11 +791,11 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4110,0x2AE9C,7,Yu Jin,Yu Jin,YES,Entry1450 ensik cepat
 1450,0,4111,0x2AEA4,25,A brave general serving ,Jend pemberani melayani,YES,Entry1450 ensik cepat
 1450,0,4112,0x2AEBD,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,4113,0x2AEC7,35,R since he first raised his army. ,R sejak pertama kali dia angkat,YES,Entry1450 ensik cepat
+1450,0,4113,0x2AEC7,35,R since he first raised his army. ,R sejak pertama kali dia angkat.,YES,Entry1450 ensik cepat
 1450,0,4114,0x2AEEA,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,4115,0x2AEF4,110,R was very impressed with his cool nature. He surrendered while defending Fan Castle after being defeated by ,R terkesan dengan sifat kerennya. Dia menyerah sementara membela Fan Castle setelah dikalahkan oleh,YES,Entry1450 ensik cepat
 1450,0,4116,0x2AF62,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
-1450,0,4117,0x2AF6C,4,R. ,R,YES,Entry1450 ensik cepat
+1450,0,4117,0x2AF6C,4,R. ,R.,YES,Entry1450 ensik cepat
 1450,0,4118,0x2AF70,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,4119,0x2AF7B,71,"R sent him back to Wei. However, he was disgraced and died of illness.",R mengirimnya balik ke Wei. Namun ia dipermalukan dan wafat sakit.,YES,Entry1450 ensik cepat
 1450,0,4120,0x2B01C,6,Yu Mi,Yu Mi,YES,Entry1450 ensik cepat
@@ -975,7 +975,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4294,0x2CA60,8,C1Ma Su,C1Ma Su,YES,Entry1450 ensik cepat
 1450,0,4295,0x2CA68,10,R at the ,R di,YES,Entry1450 ensik cepat
 1450,0,4296,0x2CA72,21,C1Battle of Jie Ting,C1Perang Jie Ting,YES,Entry1450 ensik cepat
-1450,0,4297,0x2CA87,4,R. ,R,YES,Entry1450 ensik cepat
+1450,0,4297,0x2CA87,4,R. ,R.,YES,Entry1450 ensik cepat
 1450,0,4298,0x2CAE4,11,Zhang Heng,Zhang Heng,YES,Entry1450 ensik cepat
 1450,0,4299,0x2CAF0,8,One of ,Salah,YES,Entry1450 ensik cepat
 1450,0,4300,0x2CAF8,10,C1Han Sui,C1Han Sui,YES,Entry1450 ensik cepat

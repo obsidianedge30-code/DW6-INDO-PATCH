@@ -125,7 +125,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,423,0xC109,69,Who cares what he thinks about or what he knows? I just want to win!,Peduli apa pikirnya? Aku cuma ingin menang!,YES,Batch3 pool idx 300-449
 35,4,424,0xC14E,92,"Hmph... To move forward, even in the face of uncertainty. That is where your strength lies.","Hmph... Maju terus, bahkan menghadapi ketidakpastian. Di situlah kekuatanmu.",YES,Batch3 pool idx 300-449
 35,4,425,0xC1AA,80,Sun Ce! We must leave here! Cao Cao triumphed at Guan Du and will arrive soon! ,Sun Ce! Kita harus pergi dari sini! Cao Cao menang di Guan Du dan akan tiba!,YES,Batch3 pool idx 300-449
-35,4,426,0xC1FA,126,"He just finished fighting, but he has too many men! We must pull back now!                                                   ","Ia selesai bertarung, tapi pasukannya terlalu banyak! Kita harus mundur",YES,Batch3 pool idx 300-449
+35,4,426,0xC1FA,126,"He just finished fighting, but he has too many men! We must pull back now!                                                   ","Ia selesai bertarung, tapi pasukannya terlalu banyak! Kita harus mundur!",YES,Batch3 pool idx 300-449
 35,4,427,0xC278,50,What are you saying?! This battle is all but won!,Apa katamu?! Perang ini hampir kita menangkan!,YES,Batch3 pool idx 300-449
 35,4,428,0xC2AA,50,Why should we run away? We should stay and fight!,Kenapa lari? Bertahan dan bertarung saja!,YES,Batch3 pool idx 300-449
 35,4,429,0xC2DC,86,Your blood's running too high! There's a difference between bravery and recklessness!,Darahmu terlalu panas! Beda antara berani dan nekat!,YES,Batch3 pool idx 300-449

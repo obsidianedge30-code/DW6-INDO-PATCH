@@ -1,13 +1,13 @@
 Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
-10,3,150,0x48DB,30,Enemy officer defeated!@00150,Petugas musuh @00150,YES,Entry10 s3 batch A idx150-464
+10,3,150,0x48DB,30,Enemy officer defeated!@00150,Petugas musuh!@00150,YES,Entry10 s3 batch A idx150-464
 10,3,151,0x48F9,67,Okay! The enemy will be at a disadvantage without this base!@00151,Bagus! Tanpa markas ini musuh akan terdesak!@00151,YES,Entry10 s3 batch A idx150-464
 10,3,152,0x493C,61,"Everybody, follow me! We can still turn things around!@00152","Semuanya, ikuti aku! Kita bisa membalikkan keadaan!@00152",YES,Entry10 s3 batch A idx150-464
-10,3,153,0x4979,62,The enemy army appears determined to win this battle...@00153,Tentara musuh bertekad buat memenangkan tempur @00153,YES,Entry10 s3 batch A idx150-464
+10,3,153,0x4979,62,The enemy army appears determined to win this battle...@00153,Tentara musuh bertekad buat memenangkan tempur.@00153,YES,Entry10 s3 batch A idx150-464
 10,3,154,0x49B7,62,Keep up the fight! We must endure this enemy onslaught!@00154,Terus bertarung! Kita harus tahan gempuran musuh ini!@00154,YES,Entry10 s3 batch A idx150-464
 10,3,155,0x49F5,74,It appears that my strength was not enough to deliver us victory...@00155,Tampaknya kekuatanku tak cukup untuk memberikan kita kemenangan...@00155,YES,Entry10 s3 batch A idx150-464
 10,3,156,0x4A3F,49,I am a True Warrior of the Three Kingdoms!@00156,Aku Pejuang sejati dari Tiga Kerajaan!@00156,YES,Entry10 s3 batch A idx150-464
-10,3,157,0x4A70,44,Forgive me... I must retreat for now.@00157,Maafkan aku... Aku harus mundur buat @00157,YES,Entry10 s3 batch A idx150-464
-10,3,158,0x4A9C,79,I so wished to see the land united under the banner of the Sun family...@00158,Aku sangat ingin melihat daratan bersatu dibawah bendera keluarga Sun...@00158,YES,Entry10 s3 batch A idx150-464
+10,3,157,0x4A70,44,Forgive me... I must retreat for now.@00157,Maafkan aku... Aku harus mundur.@00157,YES,Entry10 s3 batch A idx150-464
+10,3,158,0x4A9C,79,I so wished to see the land united under the banner of the Sun family...@00158,Aku sangat ingin melihat daratan bersatu di bawah bendera keluarga Sun.@00158,YES,Entry10 s3 batch A idx150-464
 10,3,159,0x4AEB,56,Let's move! Flood the enemy like a violent storm!@00159,Ayo bergerak! Musuh seperti badai yang hebat!@00159,YES,Entry10 s3 batch A idx150-464
 10,3,160,0x4B23,85,"Our army refuses to flee! Everybody, we must fight as if there is no tomorrow!@00160",Pasukan kita tak akan lari! Bertarunglah seperti tak ada hari esok!@00160,YES,Entry10 s3 batch A idx150-464
 10,3,161,0x4B78,100,Hmm... It would seem that there is one amongst the enemy who can see through my strategies...@00161,Hmm... Tampaknya ada satu musuh yang bisa melihat melalui strategiku...@00161,YES,Entry10 s3 batch A idx150-464
@@ -24,7 +24,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,172,0x4F3D,59,Our orders are to take down the enemy base! Forward!@00172,Perintah kita: jatuhkan markas musuh! Maju!@00172,YES,Entry10 s3 batch A idx150-464
 10,3,173,0x4F78,59,Any enemy that stands in your way is to be cut down!@00173,Musuh apapun yang menghalangi jalanmu buat ditebang!@00173,YES,Entry10 s3 batch A idx150-464
 10,3,174,0x4FB3,95,"Okay, it's time to move! We must meet up with our allies and crush the enemy resistance!@00174",Saatnya bergerak! Gabung dengan sekutu dan hancurkan perlawanan musuh!@00174,YES,Entry10 s3 batch A idx150-464
-10,3,175,0x5012,76,"If we cannot hang on to this position, we will never win this battle!@00175","Kita tak bertahan posisi, kita tak akan pernah memenangkan tempur @00175",YES,Entry10 s3 batch A idx150-464
+10,3,175,0x5012,76,"If we cannot hang on to this position, we will never win this battle!@00175","Kita tak bertahan posisi, kita tak akan pernah memenangkan tempur!@00175",YES,Entry10 s3 batch A idx150-464
 10,3,176,0x505E,84,"Everybody, fall back to the base for now! We must rest if we are to continue.@00176","Semua, mundur ke markas dulu! Kita harus istirahat untuk lanjut.@00176",YES,Entry10 s3 batch A idx150-464
 10,3,177,0x50B2,40,We mustn't let that one get away!@00177,Kita tak boleh biarkan pergi! @00177,YES,Entry10 s3 batch A idx150-464
 10,3,178,0x50DA,76,The time is now! This is our chance to finish off the enemy for good!@00178,Waktunya! Ini kesempatan kita buat menghabisi musuh selamanya!@00178,YES,Entry10 s3 batch A idx150-464
@@ -36,16 +36,16 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,184,0x5281,65,"We are being driven back... However, we mustn't give in...@00184",Kita terdesak... Tapi kita tak boleh menyerah...@00184,YES,Entry10 s3 batch A idx150-464
 10,3,185,0x52C2,47,So this is the extent of my abilities...@00185,Jadi ini adalah sejauh kemampuan aku...@00185,YES,Entry10 s3 batch A idx150-464
 10,3,186,0x52F1,49,I am a True Warrior of the Three Kingdoms!@00186,Aku Pejuang sejati dari Tiga Kerajaan!@00186,YES,Entry10 s3 batch A idx150-464
-10,3,187,0x5322,56,This is not how I envisioned the battle to end...@00187,Bukan bagaimana aku membayangkan tempur buat @00187,YES,Entry10 s3 batch A idx150-464
-10,3,188,0x535A,55,I had so much more to accomplish in this life...@00188,Aku punya banyak hal buat dicapai dalam hidup @00188,YES,Entry10 s3 batch A idx150-464
+10,3,187,0x5322,56,This is not how I envisioned the battle to end...@00187,Bukan begini caraku membayangkan akhir tempur.@00187,YES,Entry10 s3 batch A idx150-464
+10,3,188,0x535A,55,I had so much more to accomplish in this life...@00188,Aku punya banyak hal buat dicapai dalam hidup.@00188,YES,Entry10 s3 batch A idx150-464
 10,3,189,0x5391,62,Let's go! Tear through the enemy ranks like a wildfire!@00189,Ayo! Terobos barisan musuh seperti api!@00189,YES,Entry10 s3 batch A idx150-464
 10,3,190,0x53CF,105,"I refuse to take a single step backwards! If we can hold this position, our victory is guaranteed!@00190","Aku menolak buat melangkah mundur! Jika kita bisa mempertahankan posisi ini, menang kita dijamin!@00190",YES,Entry10 s3 batch A idx150-464
-10,3,191,0x5438,80,Now I understand... Defeating that one is the key to winning this battle.@00191,Aku mengerti... Kalahkan yang satu kunci buat memenangkan tempur @00191,YES,Entry10 s3 batch A idx150-464
+10,3,191,0x5438,80,Now I understand... Defeating that one is the key to winning this battle.@00191,Aku mengerti... Kalahkan yang satu kunci buat memenangkan tempur.@00191,YES,Entry10 s3 batch A idx150-464
 10,3,192,0x5488,88,Send reinforcements to the base at once! We mustn't let it fall into enemy hands!@00192,Kirim bala bantuan ke markas sekarang! Jangan sampai jatuh ke musuh!@00192,YES,Entry10 s3 batch A idx150-464
-10,3,193,0x54E0,70,Now is our chance! Engulf the enemy in a sea of crimson flames!@00193,Sekarang kesempatan kita! Anyamankan musuh di lautan api merah!@00193,YES,Entry10 s3 batch A idx150-464
+10,3,193,0x54E0,70,Now is our chance! Engulf the enemy in a sea of crimson flames!@00193,Sekarang kesempatan kita! Telan musuh dalam lautan api merah!@00193,YES,Entry10 s3 batch A idx150-464
 10,3,194,0x5526,77,"All units, we must focus on defending our position for the time being!@00194","Semua unit, kita harus fokus mempertahankan posisi kita buat saat ini!@00194",YES,Entry10 s3 batch A idx150-464
 10,3,195,0x5573,84,"How careless of me... Although, this is where I would've laid a trap as well.@00195",Aku terlalu ceroboh... Padahal di sini pun aku akan pasang jebakan.@00195,YES,Entry10 s3 batch A idx150-464
-10,3,196,0x55C7,92,Hah! How amusing... Did you really think that you could catch me off-guard like that?@00196,Hah! Bagaimana lucu... Kau pikir bisa menangkapku seperti itu?@00196,YES,Entry10 s3 batch A idx150-464
+10,3,196,0x55C7,92,Hah! How amusing... Did you really think that you could catch me off-guard like that?@00196,Hah! Sungguh lucu... Kau pikir bisa menangkapku seperti itu?@00196,YES,Entry10 s3 batch A idx150-464
 10,3,197,0x5623,76,Impossible... A sneak attack here?! I see I still have much to learn.@00197,Mustahil... Serangan mendadak di sini?! Aku masih harus belajar.@00197,YES,Entry10 s3 batch A idx150-464
 10,3,198,0x566F,66,The enemy is attacking from all sides... Most impressive...@00198,Musuh menyerang dari semua sisi... Paling mengesankan...@00198,YES,Entry10 s3 batch A idx150-464
 10,3,199,0x56B1,55,Where am I... I may have wandered out too far...@00199,Dimana aku... Aku berjalan terlalu jauh...@00199,YES,Entry10 s3 batch A idx150-464
@@ -63,8 +63,8 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,211,0x59E7,29,This base is all mine!@00211,Markas ini milikku!@00211,YES,Entry10 s3 batch A idx150-464
 10,3,212,0x5A04,69,"Now is our chance to strike back! Everybody, give it your all!@00212","Saatnya balas! Semua, keluarkan seluruh tenaga!@00212",YES,Entry10 s3 batch A idx150-464
 10,3,213,0x5A49,64,Hmm... I don't like the looks of our chances in this one.@00213,Hmm... Aku tidak suka melihat peluang kita dalam hal ini.@00213,YES,Entry10 s3 batch A idx150-464
-10,3,214,0x5A89,84,This isn't good... I may not be strong enough to win this battle by myself...@00214,Ini tak baik... Aku mungkin tak cukup kuat buat memenangkan tempur ini @00214,YES,Entry10 s3 batch A idx150-464
-10,3,215,0x5ADD,45,This may prove to be my last battle...@00215,Membuktikan menjadi tempur terakhir @00215,YES,Entry10 s3 batch A idx150-464
+10,3,214,0x5A89,84,This isn't good... I may not be strong enough to win this battle by myself...@00214,Ini tak baik... Aku mungkin tak cukup kuat menangi tempur ini sendirian.@00214,YES,Entry10 s3 batch A idx150-464
+10,3,215,0x5ADD,45,This may prove to be my last battle...@00215,Membuktikan menjadi tempur terakhir.@00215,YES,Entry10 s3 batch A idx150-464
 10,3,216,0x5B0A,58,I did it! I'm a True Warrior of the Three Kingdoms!@00216,Berhasil! Akulah Pejuang Sejati Tiga Kerajaan!@00216,YES,Entry10 s3 batch A idx150-464
 10,3,217,0x5B44,56,"I'm sorry! Everybody, I leave the rest up to you.@00217","Maafkan aku! Semuanya, kuserahkan sisanya padamu.@00217",YES,Entry10 s3 batch A idx150-464
 10,3,218,0x5B7C,44,"I've lost... Forgive me, everybody...@00218","Aku kalah... Maafkan aku, semuanya...@00218",YES,Entry10 s3 batch A idx150-464
@@ -76,11 +76,11 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,224,0x5D10,84,"It is pointless to attack now... Everybody, focus on defending the main camp!@00224","Tak ada gunanya serang... Semuanya, fokus di mempertahankan kamp utama!@00224",YES,Entry10 s3 batch A idx150-464
 10,3,225,0x5D64,59,What?! A trap?! Whatever happened to fighting fair?!@00225,Apa?! Jebakan?! Mana janji bertarung secara adil?!@00225,YES,Entry10 s3 batch A idx150-464
 10,3,226,0x5D9F,71,Is that supposed to scare me? You'd better try harder than that!@00226,Itu mau menakutiku? Coba lagi yang lebih serius!@00226,YES,Entry10 s3 batch A idx150-464
-10,3,227,0x5DE6,55,Hey! You shouldn't sneak up on people like that!@00227,Hei! Kau tak boleh menyelinap di orang seperti @00227,YES,Entry10 s3 batch A idx150-464
-10,3,228,0x5E1D,73,There's more of them?! I'm already having enough trouble as it is!@00228,Ada lebih dari mereka?! Aku sudah cukup mengalami masalah seperti @00228,YES,Entry10 s3 batch A idx150-464
+10,3,227,0x5DE6,55,Hey! You shouldn't sneak up on people like that!@00227,Hei! Kau tak boleh mengendap-endap seperti itu!@00227,YES,Entry10 s3 batch A idx150-464
+10,3,228,0x5E1D,73,There's more of them?! I'm already having enough trouble as it is!@00228,Ada lagi mereka?! Aku sudah cukup kewalahan begini!@00228,YES,Entry10 s3 batch A idx150-464
 10,3,229,0x5E66,67,Look what I got myself into... Now to try and get out of it.@00229,Lihat apa yang kuperbuat... Harus cari jalan keluar.@00229,YES,Entry10 s3 batch A idx150-464
 10,3,230,0x5EA9,81,It looks like somebody wasn't paying attention to where they were going...@00230,Sepertinya seseorang tidak memperhatikan kemana mereka pergi...@00230,YES,Entry10 s3 batch A idx150-464
-10,3,231,0x5EFA,81,"We must join up with our remaining forces... Everybody, wait here for now!@00231","Kita harus bergabung dengan sisa pasukan kita... Semuanya, tunggu di sini @00231",YES,Entry10 s3 batch A idx150-464
+10,3,231,0x5EFA,81,"We must join up with our remaining forces... Everybody, wait here for now!@00231","Kita harus bergabung dengan sisa pasukan kita... Semuanya, tunggu di sini!@00231",YES,Entry10 s3 batch A idx150-464
 10,3,232,0x5F4B,61,"Okay, let's go! The enemy base is ours for the taking!@00232","Oke, mari kita pergi! Markas musuh milik kita!@00232",YES,Entry10 s3 batch A idx150-464
 10,3,233,0x5F88,72,It's time to attack! The enemy doesn't stand a chance against us!@00233,Saatnya menyerang! Musuh tidak punya kesempatan melawan kita!@00233,YES,Entry10 s3 batch A idx150-464
 10,3,234,0x5FD0,79,Some of our friends are in need of our help! We must go to them at once!@00234,Sebagian kawan kita butuh bantuan! Kita harus segera ke sana!@00234,YES,Entry10 s3 batch A idx150-464
@@ -89,28 +89,28 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,237,0x60CB,52,Run all you like! You won't get away from me!@00237,"Lari sejauh apa pun, kau takkan lolos!@00237",YES,Entry10 s3 batch A idx150-464
 10,3,238,0x60FF,54,"Everybody, follow me and attack the enemy camp!@00238","Semuanya, ikuti aku dan serang markas musuh!@00238",YES,Entry10 s3 batch A idx150-464
 10,3,239,0x6135,67,What are you doing?! Get back over here with the rest of us!@00239,Apa yang kamu lakukan?! Kembali ke sini dengan kami semua!@00239,YES,Entry10 s3 batch A idx150-464
-10,3,240,0x6178,39,You've got no chance against me!@00240,Kau tak punya kesempatan @00240,YES,Entry10 s3 batch A idx150-464
+10,3,240,0x6178,39,You've got no chance against me!@00240,Kau tak punya kesempatan!@00240,YES,Entry10 s3 batch A idx150-464
 10,3,241,0x619F,53,Haha! I'll be taking this base off your hands!@00241,Haha! Markas ini kuambil alih darimu!@00241,YES,Entry10 s3 batch A idx150-464
-10,3,242,0x61D4,63,"Alright boys, let's get ready to launch a counterattack!@00242","Baiklah anak-anak, mari kita bersiap-siap buat mulai @00242",YES,Entry10 s3 batch A idx150-464
+10,3,242,0x61D4,63,"Alright boys, let's get ready to launch a counterattack!@00242","Baiklah anak-anak, mari kita bersiap-siap buat mulai!@00242",YES,Entry10 s3 batch A idx150-464
 10,3,243,0x6213,70,"The enemy looks tough... Come on, guys! Put your backs into it!@00243","Musuh kuat... Ayo semua, kerahkan tenaga!@00243",YES,Entry10 s3 batch A idx150-464
 10,3,244,0x6259,39,The enemy's got us on the run...@00244,Musuh membuat kita pelarian... @00244,YES,Entry10 s3 batch A idx150-464
 10,3,245,0x6280,51,Ugh... I never thought it'd end like this...@00245,Ugh... Tak kusangka berakhir begini...@00245,YES,Entry10 s3 batch A idx150-464
 10,3,246,0x62B3,54,Hah! I am a True Warrior of the Three Kingdoms!@00246,Hah! Aku Pejuang sejati dari Tiga Kerajaan!@00246,YES,Entry10 s3 batch A idx150-464
-10,3,247,0x62E9,65,"I hate losing a fight, but this time I've got no choice...@00247","Aku benci kalah pertarungan, tapi kali aku tak punya @00247",YES,Entry10 s3 batch A idx150-464
+10,3,247,0x62E9,65,"I hate losing a fight, but this time I've got no choice...@00247","Aku benci kalah pertarungan, tapi kali aku tak punya.@00247",YES,Entry10 s3 batch A idx150-464
 10,3,248,0x632A,49,To think that my fighting days are over...@00248,Buat berpikir hari tempur aku berakhir...@00248,YES,Entry10 s3 batch A idx150-464
 10,3,249,0x635B,57,Charge them! Just go out there and follow my lead!@00249,Serang mereka! Pergi saja ke sana dan ikuti aku!@00249,YES,Entry10 s3 batch A idx150-464
 10,3,250,0x6394,81,This is where we show that we are made of a sterner stuff than the enemy! @00250,Di sinilah kita menunjukkan kita terbuat dari barang keras dari musuh! @00250,YES,Entry10 s3 batch A idx150-464
 10,3,251,0x63E5,98,"Finally, somebody that can give me a challenge. And you know me, I never turn down a fight!@00251","Akhirnya, ada yang bisa jadi tantangan. Kau tahu aku tak pernah menolak lawan!@00251",YES,Entry10 s3 batch A idx150-464
 10,3,252,0x6447,66,Our base is in trouble... We must go and protect it! Hurry!@00252,Markas kita dalam bahaya... Kita harus jaga! Cepat!@00252,YES,Entry10 s3 batch A idx150-464
 10,3,253,0x6489,96,"If you guys are itching for a fight as much as I am, then let's get it over with already!@00253","Jika kalian sudah gatal untuk berkelahi sebanyak aku, maka mari kita segera selesaikan!@00253",YES,Entry10 s3 batch A idx150-464
-10,3,254,0x64E9,81,"I'm not much for defense, but it looks like we've got no choice this time!@00254","Aku tak bisa bertahan, tapi sepertinya kita tak punya pilihan lain kali @00254",YES,Entry10 s3 batch A idx150-464
+10,3,254,0x64E9,81,"I'm not much for defense, but it looks like we've got no choice this time!@00254","Aku tak bisa bertahan, tapi sepertinya kita tak punya pilihan lain kali!@00254",YES,Entry10 s3 batch A idx150-464
 10,3,255,0x653A,60,A trap? Are you afraid to just come out and fight me?@00255,Jebakan? Takut keluar dan lawan aku langsung?@00255,YES,Entry10 s3 batch A idx150-464
 10,3,256,0x6576,50,Hah! What's that supposed to do? Scare me?!@00256,Hah! Apa yang seharusnya dilakukan? @00256,YES,Entry10 s3 batch A idx150-464
 10,3,257,0x65A8,52,"A surprise attack, huh? Not bad... Not bad...@00257","Sebuah serangan mendadak, ya? Tak buruk... @00257",YES,Entry10 s3 batch A idx150-464
 10,3,258,0x65DC,56,"They just keep coming! Give me a break, will ya?!@00258","Mereka terus saja datang! Yang benar saja, ya?!@00258",YES,Entry10 s3 batch A idx150-464
 10,3,259,0x6614,67,Oops! Looks like I've bitten off a bit more than I can chew.@00259,Ups! Sepertinya aku ambil beban terlalu berat.@00259,YES,Entry10 s3 batch A idx150-464
 10,3,260,0x6657,80,Just as we planned! You should've paid attention to where you were going!@00260,Persis seperti rencana! Kau harusnya perhatikan jalanmu!@00260,YES,Entry10 s3 batch A idx150-464
-10,3,261,0x66A7,77,We should wait here for our friends and get ready for the next battle!@00261,Kita menunggu teman-teman kita sini bersiap-siap buat tempur @00261,YES,Entry10 s3 batch A idx150-464
+10,3,261,0x66A7,77,We should wait here for our friends and get ready for the next battle!@00261,Kita menunggu teman-teman kita sini bersiap-siap buat tempur!@00261,YES,Entry10 s3 batch A idx150-464
 10,3,262,0x66F4,97,We've been tasked with smashing the enemy base! It's about time we get to see some action!@00262,Kita ditugaskan buat hancurkan markas musuh! Waktunya kita bisa lihat beberapa tindakan!@00262,YES,Entry10 s3 batch A idx150-464
 10,3,263,0x6755,66,Let's go! I don't want to see a single enemy left standing!@00263,Ayo! Aku tak mau melihat musuh yang masih hidup!@00263,YES,Entry10 s3 batch A idx150-464
 10,3,264,0x6797,54,"Hey, it looks like they're starting without us!@00264","Hei, sepertinya mereka mulai tanpa kita!@00264",YES,Entry10 s3 batch A idx150-464
@@ -130,7 +130,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,278,0x6B83,66,"Go, my children... I entrust the future of Wu to you all...@00278","Pergilah, anak-anakku... Masa depan Wu kuserahkan...@00278",YES,Entry10 s3 batch A idx150-464
 10,3,279,0x6BC5,68,Charge! Leave not a single enemy soldier standing before you!@00279,Serang! Tinggalkan satu musuh tentara berdiri di depan kau!@00279,YES,Entry10 s3 batch A idx150-464
 10,3,280,0x6C09,65,Concentrate on our defenses! We must fight with a purpose!@00280,Fokus pada pertahanan! Kita harus bertarung dengan tujuan!@00280,YES,Entry10 s3 batch A idx150-464
-10,3,281,0x6C4A,51,I see it is up to me to hunt down the enemy.@00281,Aku lihat terserah padaku buat memburu @00281,YES,Entry10 s3 batch A idx150-464
+10,3,281,0x6C4A,51,I see it is up to me to hunt down the enemy.@00281,Aku lihat terserah padaku buat memburu.@00281,YES,Entry10 s3 batch A idx150-464
 10,3,282,0x6C7D,90,Increase defenses around the base! We must not give the enemy an opening to attack!@00282,Perkuat pertahanan sekitar markas! Jangan beri musuh celah menyerang!@00282,YES,Entry10 s3 batch A idx150-464
 10,3,283,0x6CD7,90,"All units, advance on the enemy main camp! We shall engulf them like a giant river!@00283","Semua unit, maju ke markas utama musuh! Kita akan serbu seperti banjir!@00283",YES,Entry10 s3 batch A idx150-464
 10,3,284,0x6D31,94,"Everybody, we must protect the main camp! Sharpen your claws in preparation for battle!@00284","Semuanya, kita harus melindungi kamp utama! Asah cakarmu untuk persiapan pertempuran!@00284",YES,Entry10 s3 batch A idx150-464
@@ -142,7 +142,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,290,0x6EF4,70,Welcome to the Tiger's Den! You will not be leaving here alive!@00290,Selamat datang di Sarang Macan! Kau takkan keluar hidup-hidup!@00290,YES,Entry10 s3 batch A idx150-464
 10,3,291,0x6F3A,56,"Company, halt! We shall wait here for our allies.@00291","Kompi, berhenti! Kita tunggu sekutu di sini.@00291",YES,Entry10 s3 batch A idx150-464
 10,3,292,0x6F72,50,Let's go! Our prey shall be the enemy base!@00292,Ayo! Target kita markas musuh!@00292,YES,Entry10 s3 batch A idx150-464
-10,3,293,0x6FA4,83,"Forward! By demolishing the enemy's camp, we'll crush their spirits as well!@00293","Maju! Dengan hancurkan markas musuh, kita akan hancurkan semangat mereka @00293",YES,Entry10 s3 batch A idx150-464
+10,3,293,0x6FA4,83,"Forward! By demolishing the enemy's camp, we'll crush their spirits as well!@00293","Maju! Dengan hancurkan markas musuh, kita akan hancurkan semangat mereka!@00293",YES,Entry10 s3 batch A idx150-464
 10,3,294,0x6FF7,65,Join up with our allies and put the pressure on the enemy!@00294,Bergabunglah sekutu kita dan berikan tekanan di musuh! @00294,YES,Entry10 s3 batch A idx150-464
 10,3,295,0x7038,92,We cannot afford to let this position fall to the enemy. It is up to us to defend it.@00295,Posisi ini tak boleh jatuh ke musuh. Kita yang harus menjaganya.@00295,YES,Entry10 s3 batch A idx150-464
 10,3,296,0x7094,93,"Fall back to the base for now! If we stay here, the enemy will finish us off for sure!@00296","Mundur ke markas dulu! Bila bertahan di sini, musuh pasti habisi kita!@00296",YES,Entry10 s3 batch A idx150-464
@@ -150,7 +150,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,298,0x714E,70,Now! Do not even give the enemy a chance to draw their weapons!@00298,! Jangan beri musuh kesempatan buat menarik senjata mereka!@00298,YES,Entry10 s3 batch A idx150-464
 10,3,299,0x7194,90,Such foolishness will do nothing to benefit the army as a whole! Fall back at once!@00299,Kebodohan itu tak berguna bagi pasukan! Segera mundur!@00299,YES,Entry10 s3 batch A idx150-464
 10,3,300,0x71EE,38,Another has fallen to my spear!@00300,Yang lain jatuh ke tombakku!@00300,YES,Entry10 s3 batch A idx150-464
-10,3,301,0x7214,35,This base belongs to us now!@00301,Markas ini milik kita @00301,YES,Entry10 s3 batch A idx150-464
+10,3,301,0x7214,35,This base belongs to us now!@00301,Markas ini milik kita!@00301,YES,Entry10 s3 batch A idx150-464
 10,3,302,0x7237,64,Now is our chance to turn the tide! Follow me to victory!@00302,Saatnya membalik keadaan! Ikuti aku menuju kemenangan!@00302,YES,Entry10 s3 batch A idx150-464
 10,3,303,0x7277,80,"The enemy is strong... Everybody, we must give it our all in this battle!@00303","Musuh itu kuat... Semuanya, kita harus beri semuanya dalam tempur ini!@00303",YES,Entry10 s3 batch A idx150-464
 10,3,304,0x72C7,76,"I can't hold out much longer... Somebody, I am in need of assistance!@00304","Aku tak bisa bertahan lebih lama... Seseorang, aku butuh bantuan!@00304",YES,Entry10 s3 batch A idx150-464
@@ -162,7 +162,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,310,0x7436,73,"There is to be no retreat! Everybody, let's show them what we got!@00310","Tak ada kata mundur! Semua, tunjukkan kemampuan kita!@00310",YES,Entry10 s3 batch A idx150-464
 10,3,311,0x747F,88,That enemy warrior appears to be a formidable opponent... I relish the challenge!@00311,Prajurit musuh itu tampaknya lawan yang tangguh... Aku menikmati tantangannya!@00311,YES,Entry10 s3 batch A idx150-464
 10,3,312,0x74D7,68,Protect the base! We cannot afford to lose it in this battle!@00312,Lindungi markas! Kita tak boleh kalah dalam pertempuran ini!@00312,YES,Entry10 s3 batch A idx150-464
-10,3,313,0x751B,81,I want everybody to attack the enemy main camp! Drown it in a sea of fire!@00313,Aku ingin orang serang markas utama musuh! Tenggelamkan di lautan api!@00313,YES,Entry10 s3 batch A idx150-464
+10,3,313,0x751B,81,I want everybody to attack the enemy main camp! Drown it in a sea of fire!@00313,Aku ingin semua serang markas utama musuh! Tenggelamkan di lautan api!@00313,YES,Entry10 s3 batch A idx150-464
 10,3,314,0x756C,104,"All units, take up defensive positions! I want you to form a ring in order to hold off the enemy!@00314","Semua unit, ambil posisi bertahan! Aku ingin kau membentuk cincin untuk menahan musuh!@00314",YES,Entry10 s3 batch A idx150-464
 10,3,315,0x75D4,46,I am not afraid of such lowly trickery!@00315,Aku tidak takut dengan tipuan rendahan!@00315,YES,Entry10 s3 batch A idx150-464
 10,3,316,0x7602,77,You will see that it takes more than this to get an advantage over me!@00316,Kau akan lihat dibutuhkan dari buat mendapatkan keuntungan dariku! @00316,YES,Entry10 s3 batch A idx150-464
@@ -170,12 +170,12 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,318,0x7691,49,What?! Enemy reinforcements have arrived?!@00318,Apa?! Pasukan musuh sudah tiba?!@00318,YES,Entry10 s3 batch A idx150-464
 10,3,319,0x76C2,48,I think I may have overextended myself...@00319,Kurasa aku terlalu memaksakan diri...@00319,YES,Entry10 s3 batch A idx150-464
 10,3,320,0x76F2,51,I've been waiting for you! Come and face me!@00320,Aku sudah menunggumu! Datang dan hadapi aku!@00320,YES,Entry10 s3 batch A idx150-464
-10,3,321,0x7725,51,We shall wait here for our allies to arrive.@00321,Kita akan menunggu disini buat sekutu kita @00321,YES,Entry10 s3 batch A idx150-464
+10,3,321,0x7725,51,We shall wait here for our allies to arrive.@00321,Kita tunggu di sini sampai sekutu datang.@00321,YES,Entry10 s3 batch A idx150-464
 10,3,322,0x7758,71,"It is up to us to take out the enemy base! Everybody, follow me!@00322","Terserah kita untuk mengambil markas musuh! Semuanya, ikuti aku!@00322",YES,Entry10 s3 batch A idx150-464
 10,3,323,0x779F,83,Forward! Attack with the power of the dragon and the swiftness of the eagle!@00323,Maju! Serang dengan kekuatan naga dan kecepatan elang!@00323,YES,Entry10 s3 batch A idx150-464
 10,3,324,0x77F2,69,Join up with the allied forces and crush the enemy resistance!@00324,Bergabunglah pasukan sekutu dan hancurkan perlawanan musuh! @00324,YES,Entry10 s3 batch A idx150-464
 10,3,325,0x7837,61,"All units, halt! This is where we will make our stand!@00325","Semua unit, berhenti! Di sinilah kita akan bertahan!@00325",YES,Entry10 s3 batch A idx150-464
-10,3,326,0x7874,80,"The men are getting tired... Okay, we will fall back to the base for now!@00326","Para pria semakin lelah... Oke, kita akan kembali ke markas buat saat @00326",YES,Entry10 s3 batch A idx150-464
+10,3,326,0x7874,80,"The men are getting tired... Okay, we will fall back to the base for now!@00326","Para pria semakin lelah... Oke, kita kembali ke markas dulu!@00326",YES,Entry10 s3 batch A idx150-464
 10,3,327,0x78C4,43,After them! Don't let them get away!@00327,Kejar mereka! Jangan biarkan kabur!@00327,YES,Entry10 s3 batch A idx150-464
 10,3,328,0x78EF,72,"Charge the enemy camp! Everybody, I want you to give it your all!@00328","Serang markas musuh! Semuanya, aku ingin kalian beri semuanya!@00328",YES,Entry10 s3 batch A idx150-464
 10,3,329,0x7937,97,Fall back in with the unit! You are too important to just throw away your life carelessly!@00329,Kembali ke unit! Kau terlalu penting untuk membuang hidupmu begitu saja!@00329,YES,Entry10 s3 batch A idx150-464
@@ -187,16 +187,16 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,335,0x7AD6,75,"We shall never give in! If we are to die, then let it be with honor!@00335","Kita takkan menyerah! Bila harus mati, matilah dengan hormat!@00335",YES,Entry10 s3 batch A idx150-464
 10,3,336,0x7B21,49,I am a True Warrior of the Three Kingdoms!@00336,Aku Pejuang sejati dari Tiga Kerajaan!@00336,YES,Entry10 s3 batch A idx150-464
 10,3,337,0x7B52,73,I will not be able to forget the shame of fleeing from a battle...@00337,Aku tak akan bisa melupakan rasa malu kabur dari tempur...@00337,YES,Entry10 s3 batch A idx150-464
-10,3,338,0x7B9B,63,So my struggle against the chaos is to end in failure...@00338,Jadi perjuanganku melawan kekacauan buat mengakhiri @00338,YES,Entry10 s3 batch A idx150-464
+10,3,338,0x7B9B,63,So my struggle against the chaos is to end in failure...@00338,Jadi perjuanganku melawan kekacauan buat mengakhiri.@00338,YES,Entry10 s3 batch A idx150-464
 10,3,339,0x7BDA,75,Charge the enemy! Follow me as I cut a path through the enemy ranks!@00339,Serbu musuh! Ikuti aku menembus barisan mereka!@00339,YES,Entry10 s3 batch A idx150-464
-10,3,340,0x7C25,78,"Summon up your inner strength, for we will need it to defend this area!@00340","Panggil kekuatan batinmu, kita akan membutuhkannya buat @00340",YES,Entry10 s3 batch A idx150-464
+10,3,340,0x7C25,78,"Summon up your inner strength, for we will need it to defend this area!@00340","Panggil kekuatan batinmu, kita butuh itu untuk pertahankan area ini!@00340",YES,Entry10 s3 batch A idx150-464
 10,3,341,0x7C73,66,A most impressive display of might... Leave this one to me!@00341,Kekuatan yang mengesankan... Serahkan yang ini padaku!@00341,YES,Entry10 s3 batch A idx150-464
 10,3,342,0x7CB5,81,Shore up the defenses where needed! We must protect the camp at all costs!@00342,Buat pertahanannya lebih kuat! Kita harus melindungi kamp dengan cara!@00342,YES,Entry10 s3 batch A idx150-464
 10,3,343,0x7D06,89,"All units, I want you to attack on my orders! Prepare to take the enemy main camp!@00343","Semua unit, serang atas perintahku! Bersiap rebut markas utama musuh!@00343",YES,Entry10 s3 batch A idx150-464
-10,3,344,0x7D5F,105,"Everyone, our defense must be as an iron wall until an opportunity to strike back presents itself!@00344","Semuanya, pertahanan kita harus seperti dinding besi sampai kesempatan buat serang balik hadiah @00344",YES,Entry10 s3 batch A idx150-464
+10,3,344,0x7D5F,105,"Everyone, our defense must be as an iron wall until an opportunity to strike back presents itself!@00344","Semuanya, pertahanan kita harus seperti dinding besi sampai kesempatan buat serang balik hadiah!@00344",YES,Entry10 s3 batch A idx150-464
 10,3,345,0x7DC8,67,This was a trap?! It seems the enemy saw through my plans...@00345,Apakah ini jebakan?! Musuh lihat melalui rencana aku...@00345,YES,Entry10 s3 batch A idx150-464
 10,3,346,0x7E0B,95,Hahaha! I have not seen such a pathetic attempt at a surprise attack in quite some time!@00346,Hahaha! Lama aku tak lihat serangan mendadak yang begitu menyedihkan!@00346,YES,Entry10 s3 batch A idx150-464
-10,3,347,0x7E6A,64,It was most wise for them to place their soldiers here...@00347,Paling bijaksana mereka buat menempatkan tentara mereka @00347,YES,Entry10 s3 batch A idx150-464
+10,3,347,0x7E6A,64,It was most wise for them to place their soldiers here...@00347,Paling bijaksana mereka buat menempatkan tentara mereka.@00347,YES,Entry10 s3 batch A idx150-464
 10,3,348,0x7EAA,90,So there are more of them... This battle is proving more difficult than I imagined.@00348,Jadi ada dari mereka... Tempur ini terbukti lebih sulit dari yang aku bayangkan.@00348,YES,Entry10 s3 batch A idx150-464
 10,3,349,0x7F04,70,I have allowed the enemy to lead me right where they want me...@00349,Aku biarkan musuh menuntunku ke tempat yang mereka inginkan...@00349,YES,Entry10 s3 batch A idx150-464
 10,3,350,0x7F4A,87,"Your passion is admirable, yet foolish if you think you can take us by yourself!@00350","Gairahmu mengagumkan, tapi bodoh jika kau pikir kau bisa membawa kami sendiri!@00350",YES,Entry10 s3 batch A idx150-464
@@ -206,36 +206,36 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,354,0x806A,97,Our allies are currently engaged with the enemy forces... We must go to their aid at once!@00354,Sekutu kita sedang bertempur dengan musuh... Kita harus segera membantu!@00354,YES,Entry10 s3 batch A idx150-464
 10,3,355,0x80CB,73,"All units, halt! This place is to be where we set up our defenses!@00355","Semua unit, berhenti! Di sini kita dirikan pertahanan!@00355",YES,Entry10 s3 batch A idx150-464
 10,3,356,0x8114,74,I see the men grow weary... We must fall back to the base and rest.@00356,Pasukan mulai lelah... Kita mundur ke markas dan beristirahat.@00356,YES,Entry10 s3 batch A idx150-464
-10,3,357,0x815E,57,My blade has never lost an enemy it has set after!@00357,Pedangku tak pernah kehilangan musuh dia @00357,YES,Entry10 s3 batch A idx150-464
+10,3,357,0x815E,57,My blade has never lost an enemy it has set after!@00357,Pedangku tak pernah kehilangan musuh dia!@00357,YES,Entry10 s3 batch A idx150-464
 10,3,358,0x8197,70,Now! Strike the enemy down before they even know what hit them!@00358,! Serang musuh sebelum mereka tahu apa yang menimpa mereka!@00358,YES,Entry10 s3 batch A idx150-464
 10,3,359,0x81DD,74,This battle cannot be won by you alone! Look at the bigger picture!@00359,Tempur ini tak bisa kau menangkan sendiri! Lihat gambaran besar!@00359,YES,Entry10 s3 batch A idx150-464
 10,3,360,0x8227,41,That's another notch for my blade!@00360,Itu taktik lain buat pedangku!@00360,YES,Entry10 s3 batch A idx150-464
-10,3,361,0x8250,46,I'm still waiting for a real challenge!@00361,Aku masih menunggu tantangan yang @00361,YES,Entry10 s3 batch A idx150-464
+10,3,361,0x8250,46,I'm still waiting for a real challenge!@00361,Aku masih menunggu tantangan sejati!@00361,YES,Entry10 s3 batch A idx150-464
 10,3,362,0x827E,38,"Hey, not bad! Now it's my turn!@00362","Hei, lumayan! Giliranku!@00362",YES,Entry10 s3 batch A idx150-464
 10,3,363,0x82A4,63,The enemy's tough... But that's never stopped me before!@00363,Musuh ini kuat... Tapi itu tak pernah menghentikanku!@00363,YES,Entry10 s3 batch A idx150-464
 10,3,364,0x82E3,48,We're going to have try harder than this!@00364,Kita akan berusaha lebih keras dari ini!@00364,YES,Entry10 s3 batch A idx150-464
 10,3,365,0x8313,57,"Me, lose? I didn't even think that was possible...@00365","Me, kalah? Aku bahkan tak berpikir itu mungkin...@00365",YES,Entry10 s3 batch A idx150-464
 10,3,366,0x834C,49,I am a True Warrior of the Three Kingdoms!@00366,Aku Pejuang sejati dari Tiga Kerajaan!@00366,YES,Entry10 s3 batch A idx150-464
 10,3,367,0x837D,62,I might've had a little too much to drink last night...@00367,Aku mungkin terlalu banyak minum semalam...@00367,YES,Entry10 s3 batch A idx150-464
-10,3,368,0x83BB,48,I can't let my brothers down like this...@00368,Aku tak bisa biarkan saudaraku terpuruk @00368,YES,Entry10 s3 batch A idx150-464
-10,3,369,0x83EB,47,(Roar) Outta my way if you wish to live!@00369,(Roar) Keluar jalan aku kau ingin @00369,YES,Entry10 s3 batch A idx150-464
+10,3,368,0x83BB,48,I can't let my brothers down like this...@00368,Aku tak bisa biarkan saudaraku terpuruk.@00368,YES,Entry10 s3 batch A idx150-464
+10,3,369,0x83EB,47,(Roar) Outta my way if you wish to live!@00369,(Roar) Keluar jalan aku kau ingin!@00369,YES,Entry10 s3 batch A idx150-464
 10,3,370,0x841A,93,Guard this place with all you've got! I don't want you to even think about retreating!@00370,Jaga tempat ini dengan semua yang kau punya! Aku tak ingin kau berpikir mundur!@00370,YES,Entry10 s3 batch A idx150-464
 10,3,371,0x8477,66,I'll deal with that one... This should be good for a laugh!@00371,Biar kuhadapi yang itu... Ini pasti lucu!@00371,YES,Entry10 s3 batch A idx150-464
 10,3,372,0x84B9,105,"Even though I hate wasting time with defense, I want reinforcements sent to that base immediately!@00372","Meskipun aku benci membuang-buang waktu pertahanan, aku ingin bala bantuan dikirim markas cepat! @00372",YES,Entry10 s3 batch A idx150-464
 10,3,373,0x8522,82,"We're getting nowhere! Everybody, I want you to attack the enemy main camp!@00373","Kita tak maju-maju! Semua, serang markas utama musuh!@00373",YES,Entry10 s3 batch A idx150-464
 10,3,374,0x8574,95,"We must pursue another strategy... All units, tighten the defenses around the main camp!@00374","Kita harus kejar strategi lain... Unit, kencangkan pertahanan di sekitar kamp utama!@00374",YES,Entry10 s3 batch A idx150-464
-10,3,375,0x85D3,57,"If I find who set this trap, I'm gonna smash them!@00375","Aku menemukan siapa mengatur perangkap, aku akan @00375",YES,Entry10 s3 batch A idx150-464
+10,3,375,0x85D3,57,"If I find who set this trap, I'm gonna smash them!@00375","Kutahu siapa pemasang perangkap, kuhajar dia! @00375",YES,Entry10 s3 batch A idx150-464
 10,3,376,0x860C,70,Coward! What's the matter? Afraid to fight me fair and square?!@00376,Pengecut! Kenapa? Takut lawan aku secara adil?!@00376,YES,Entry10 s3 batch A idx150-464
 10,3,377,0x8652,44,What?! Where were these guys hiding?!@00377,Apa?! Di mana orang ini bersembunyi?!@00377,YES,Entry10 s3 batch A idx150-464
 10,3,378,0x867E,40,They just keep coming and coming!@00378,Mereka terus datang dan datang!@00378,YES,Entry10 s3 batch A idx150-464
-10,3,379,0x86A6,47,How did I let them lure me out this far?@00379,Bagaimana aku biarkan mereka @00379,YES,Entry10 s3 batch A idx150-464
+10,3,379,0x86A6,47,How did I let them lure me out this far?@00379,Bagaimana aku biarkan mereka?@00379,YES,Entry10 s3 batch A idx150-464
 10,3,380,0x86D5,59,There you are... I've been waiting to challenge you!@00380,Di sana kau... Aku menunggu buat menantangmu!@00380,YES,Entry10 s3 batch A idx150-464
-10,3,381,0x8710,91,"I know we could take them ourselves, but our orders are to wait here for our allies.@00381","Aku tahu kita ambil mereka sendiri, tapi perintah kita buat menunggu sini buat @00381",YES,Entry10 s3 batch A idx150-464
+10,3,381,0x8710,91,"I know we could take them ourselves, but our orders are to wait here for our allies.@00381","Aku tahu kita bisa hadapi mereka, tapi perintah kita tunggu sekutu di sini.@00381",YES,Entry10 s3 batch A idx150-464
 10,3,382,0x876B,38,Crush the enemy base! Let's go!@00382,Hancurkan markas musuh! Ayo!@00382,YES,Entry10 s3 batch A idx150-464
 10,3,383,0x8791,82,"Okay, time to move. If the enemy shows up, make 'em regret ever being born!@00383","Ayo bergerak. Kalau musuh muncul, buat mereka menyesal lahir!@00383",YES,Entry10 s3 batch A idx150-464
 10,3,384,0x87E3,75,"Looks like the party's started without us! Let's crash it, shall we!@00384","Sepertinya pesta dimulai tanpa kita! Ayo kita hancurkan, ayo!@00384",YES,Entry10 s3 batch A idx150-464
 10,3,385,0x882E,105,"We're to make our stand against the enemy here! I don't want anything to get past us, understand?!@00385","Kita harus melawan musuh di sini! Aku tak ingin ada yang melewati kita, mengerti?!@00385",YES,Entry10 s3 batch A idx150-464
-10,3,386,0x8897,73,The men are exhausted... We've no choice but to fall back for now.@00386,Para pria kelelahan... Kita tak punya pilihan selain mundur @00386,YES,Entry10 s3 batch A idx150-464
+10,3,386,0x8897,73,The men are exhausted... We've no choice but to fall back for now.@00386,Para pria kelelahan... Kita tak punya pilihan selain mundur.@00386,YES,Entry10 s3 batch A idx150-464
 10,3,387,0x88E0,73,After them! That's one enemy that we can't afford to let get away!@00387,Kejar! Musuh itu tak boleh sampai lolos!@00387,YES,Entry10 s3 batch A idx150-464
 10,3,388,0x8929,68,You'll regret the day you even heard the name <ESC>A0Zhang Fei<ESC>R!@00388,Kau akan menyesal saat kau mendengar namanya. <ESC>A0Zhang Fei<ESC>R!@00388,YES,Entry10 s3 batch A idx150-464
 10,3,389,0x896D,68,Get back here at once! Leave the heroics to us professionals!@00389,Kembali ke sini! Serahkan pahlawan ke kami profesional!@00389,YES,Entry10 s3 batch A idx150-464
@@ -245,7 +245,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,393,0x8A75,66,"The opponent is formidable. However, we must not lose hope.@00393","Lawannya tangguh. Namun, kita tak boleh kehilangan harapan.@00393",YES,Entry10 s3 batch A idx150-464
 10,3,394,0x8AB7,68,"Even with my strategies, victory here may prove impossible...@00394","Bahkan dengan strategiku, menang di sini mungkin mustahil...@00394",YES,Entry10 s3 batch A idx150-464
 10,3,395,0x8AFB,56,I have exhausted every strategy at my disposal...@00395,Aku menghabiskan semua strategi yang kumiliki...@00395,YES,Entry10 s3 batch A idx150-464
-10,3,396,0x8B33,60,My strategies shall be studied for centuries to come.@00396,Strategiku akan dipelajari selama berabad-abad @00396,YES,Entry10 s3 batch A idx150-464
+10,3,396,0x8B33,60,My strategies shall be studied for centuries to come.@00396,Strategiku akan dipelajari selama berabad-abad.@00396,YES,Entry10 s3 batch A idx150-464
 10,3,397,0x8B6F,54,Retreat is merely yet another form of strategy.@00397,Mundur hanyalah bentuk lain dari strategi.@00397,YES,Entry10 s3 batch A idx150-464
 10,3,398,0x8BA5,53,It appears that even wisdom cannot alter fate.@00398,"Tampaknya, hikmat tak dapat mengubah nasib.@00398",YES,Entry10 s3 batch A idx150-464
 10,3,399,0x8BDA,89,Now is the time to make our move. We must call upon all the might at our disposal.@00399,Waktu buat membuat kita bergerak. Kita harus memanggil kekuatan yang kita miliki.@00399,YES,Entry10 s3 batch A idx150-464
@@ -265,8 +265,8 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,413,0x90E6,80,"Now is our chance to take the enemy camp. Everybody, prepare to move out.@00413","Kesempatan kita buat ambil kamp musuh. Semuanya, bersiap buat bergerak.@00413",YES,Entry10 s3 batch A idx150-464
 10,3,414,0x9136,59,Let's go. There are units in need of our assistance.@00414,Ayo pergi. Ada unit yang membutuhkan bantuan kita.@00414,YES,Entry10 s3 batch A idx150-464
 10,3,415,0x9171,89,This place is vital to our strategy. We must stay here and defend it at all costs.@00415,Tempat ini vital bagi strategi kita. Kita harus bertahan mati-matian.@00415,YES,Entry10 s3 batch A idx150-464
-10,3,416,0x91CA,97,"I see the men have grown tired... Very well, we shall return to the base and rest for now.@00416","Kulihat orang sudah lelah... Baiklah, kita akan kembali ke markas dan beristirahat buat @00416",YES,Entry10 s3 batch A idx150-464
-10,3,417,0x922B,87,This is one enemy we cannot afford to let get away. I shall give pursuit myself.@00417,Ini satu musuh kita tak mampu buat biarkan lolos. Aku akan lakukan pengejaran @00417,YES,Entry10 s3 batch A idx150-464
+10,3,416,0x91CA,97,"I see the men have grown tired... Very well, we shall return to the base and rest for now.@00416","Kulihat orang sudah lelah... Baiklah, kita kembali ke markas dan istirahat.@00416",YES,Entry10 s3 batch A idx150-464
+10,3,417,0x922B,87,This is one enemy we cannot afford to let get away. I shall give pursuit myself.@00417,Ini satu musuh kita tak mampu buat biarkan lolos. Aku akan lakukan pengejaran.@00417,YES,Entry10 s3 batch A idx150-464
 10,3,418,0x9282,81,This is the chance I have been waiting for. Now to let my strategy unfold.@00418,Ini kesempatan yang kutunggu. Buat biarkan strategi aku terungkap.@00418,YES,Entry10 s3 batch A idx150-464
 10,3,419,0x92D3,116,There are limits to what a single man can do. You must remember to fight within the confines of our strategy.@00419,"Ada batas bagi satu orang. Ingat, bertarunglah dalam kerangka strategi kita.@00419",YES,Entry10 s3 batch A idx150-464
 10,3,420,0x9347,55,Those who stand in the way of virtue shall fail!@00420,Orang ikuti jalan yang dan lurus akan merugi. @00420,YES,Entry10 s3 batch A idx150-464
@@ -275,7 +275,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,423,0x93F0,68,"We are outnumbered... However, we must not let that deter us!@00423",Kita kalah jumlah... Tapi itu tak boleh melemahkan kita!@00423,YES,Entry10 s3 batch A idx150-464
 10,3,424,0x9434,61,"This doesn't look good... Somebody, send help at once!@00424",Ini tak bagus... Cepat kirim bantuan!@00424,YES,Entry10 s3 batch A idx150-464
 10,3,425,0x9471,51,My path... appears to be coming to an end...@00425,Jalanku... Tampaknya akan berakhir...@00425,YES,Entry10 s3 batch A idx150-464
-10,3,426,0x94A4,37,I fight in the name of virtue!@00426,Aku bertarung atas nama @00426,YES,Entry10 s3 batch A idx150-464
+10,3,426,0x94A4,37,I fight in the name of virtue!@00426,Aku bertarung atas nama!@00426,YES,Entry10 s3 batch A idx150-464
 10,3,427,0x94C9,83,There is still much that needs to be done... I cannot afford to fall here...@00427,Masih banyak yang harus dilakukan... Aku tak mampu untuk jatuh di sini...@00427,YES,Entry10 s3 batch A idx150-464
 10,3,428,0x951C,71,All that I ask... is that somebody bring an end to this chaos...@00428,Yang kuminta... Hanya ada yang mengakhiri kekacauan ini...@00428,YES,Entry10 s3 batch A idx150-464
 10,3,429,0x9563,52,We must fight as one! Charge the enemy ranks!@00429,Kita harus bersatu! Serbu barisan musuh!@00429,YES,Entry10 s3 batch A idx150-464
@@ -288,7 +288,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,436,0x97D2,78,I train my men to be on high alert. Such an attack will not work on us!@00436,Pasukan dilatih selalu waspada. Serangan begitu tak mempan pada kami!@00436,YES,Entry10 s3 batch A idx150-464
 10,3,437,0x9820,73,I let down my guard... I was not expecting a surprise attack here.@00437,Aku lengah... Tak kuduga ada serangan mendadak di sini.@00437,YES,Entry10 s3 batch A idx150-464
 10,3,438,0x9869,95,I was so focused on the enemies before us that I didn't see the reinforcements coming...@00438,Aku begitu fokus pada musuh sebelum kita bahwa aku tidak melihat bala bantuan datang...@00438,YES,Entry10 s3 batch A idx150-464
-10,3,439,0x98C8,69,It's a trap! We must find some way to escape from this area...@00439,Ini jebakan! Kita harus menemukan cara buat kabur dari daerah @00439,YES,Entry10 s3 batch A idx150-464
+10,3,439,0x98C8,69,It's a trap! We must find some way to escape from this area...@00439,Ini jebakan! Kita harus menemukan cara buat kabur dari daerah.@00439,YES,Entry10 s3 batch A idx150-464
 10,3,440,0x990D,78,That is as far as you go! I shall put an end to your foolish arrogance!@00440,Itu sejauh yang kau bisa! Aku akan mengakhiri kesombongan bodohmu!@00440,YES,Entry10 s3 batch A idx150-464
 10,3,441,0x995B,73,I cannot do this on my own. Let us wait for our allies to join us.@00441,Aku tak bisa sendiri. Kita tunggu sekutu bergabung.@00441,YES,Entry10 s3 batch A idx150-464
 10,3,442,0x99A4,52,"Take down the enemy base! Everybody, forward!@00442","Turunkan markas musuh! Semuanya, maju!@00442",YES,Entry10 s3 batch A idx150-464
@@ -307,10 +307,10 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,455,0x9D0D,72,I cannot go any further... Is there anybody that can assist me...@00455,Aku tak bisa pergi jauh... Apa ada orang yang bisa membantuku...@00455,YES,Entry10 s3 batch A idx150-464
 10,3,456,0x9D55,49,I am a True Warrior of the Three Kingdoms!@00456,Aku Pejuang sejati dari Tiga Kerajaan!@00456,YES,Entry10 s3 batch A idx150-464
 10,3,457,0x9D86,80,I can see I was ill-prepared for this performance. I must train harder...@00457,Aku bisa lihat aku tak siap buat kinerja ini. Aku harus berlatih keras...@00457,YES,Entry10 s3 batch A idx150-464
-10,3,458,0x9DD6,37,So this is to be my destiny...@00458,Jadi buat menjadi takdir @00458,YES,Entry10 s3 batch A idx150-464
+10,3,458,0x9DD6,37,So this is to be my destiny...@00458,Jadi buat menjadi takdir.@00458,YES,Entry10 s3 batch A idx150-464
 10,3,459,0x9DFB,72,"Charge! If our minds and wills are as one, we cannot be defeated!@00459","Serbu! Bila hati dan tekad kita satu, kita tak terkalahkan!@00459",YES,Entry10 s3 batch A idx150-464
 10,3,460,0x9E43,75,"We must focus on defense! I know it is difficult, but hang in there!@00460","Kita harus fokus bertahan! Aku tahu sulit, tapi bertahanlah!@00460",YES,Entry10 s3 batch A idx150-464
 10,3,461,0x9E8E,96,The strength of that one is clearly evident. Which is why we must give chase immediately!@00461,Kekuatan yang satu itu jelas terlihat. Itulah sebabnya kita harus segera mengejar!@00461,YES,Entry10 s3 batch A idx150-464
 10,3,462,0x9EEE,102,"If we lose our bases, we will have nowhere to go home to... We need reinforcements immediately!@00462","Bila markas jatuh, kita tak punya tempat pulang... Butuh bala bantuan segera!@00462",YES,Entry10 s3 batch A idx150-464
 10,3,463,0x9F54,55,Put aside your fears and charge the enemy ranks!@00463,Singkirkan ketakutanmu dan menyerang musuh!@00463,YES,Entry10 s3 batch A idx150-464
-10,3,464,0x9F8B,68,We must steel ourselves and stand as one in a common defense!@00464,Kita baja diri kita sendiri berdiri salah pertahanan @00464,YES,Entry10 s3 batch A idx150-464
+10,3,464,0x9F8B,68,We must steel ourselves and stand as one in a common defense!@00464,Kita baja diri kita sendiri berdiri salah pertahanan!@00464,YES,Entry10 s3 batch A idx150-464

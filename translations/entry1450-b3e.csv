@@ -93,7 +93,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4412,0x2DD97,11,nZhang Yan,NZhang Yan,YES,Entry1450 ensik cepat
 1450,0,4413,0x2DDA3,78,"A Black Mountain bandit. He led an army of 100,000 troops and surrendered to ",Bandit Black Mountain. Dia memimpin pasukan 100.000 pasukan dan menyerah,YES,Entry1450 ensik cepat
 1450,0,4414,0x2DDF1,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,4415,0x2DDFB,4,R. ,R,YES,Entry1450 ensik cepat
+1450,0,4415,0x2DDFB,4,R. ,R.,YES,Entry1450 ensik cepat
 1450,0,4416,0x2DDFF,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,4417,0x2DE09,86,R appointed him as 2nd North General and ordered him to secure his northern position.,R menunjuknya jend Utara ke-2 dan memerintahkan dia mengamankan posisi utara nya.,YES,Entry1450 ensik cepat
 1450,0,4418,0x2DEB8,11,Zhang Ying,Zhang Ying,YES,Entry1450 ensik cepat
@@ -283,7 +283,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4602,0x2FC1C,11,C1Zhao Yun,C1Zhao Yun,YES,Entry1450 ensik cepat
 1450,0,4603,0x2FC27,16,"R, who came to ","R, datang ke",YES,Entry1450 ensik cepat
 1450,0,4604,0x2FC37,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,4605,0x2FC41,33,"R's aid, allowing him to escape.","Bantuan R, memungkinkan dia",YES,Entry1450 ensik cepat
+1450,0,4605,0x2FC41,33,"R's aid, allowing him to escape.","Bantuan R, memungkinkan dia.",YES,Entry1450 ensik cepat
 1450,0,4606,0x2FCBC,8,Zhu Zhi,Zhu Zhi,YES,Entry1450 ensik cepat
 1450,0,4607,0x2FCC5,96,A Wu officer. He served three generations of the Sun Family. He was the one who suggested that ,Seorang perwira Wu. Dia melayani tiga generasi Keluarga Matahari. Dia orang menyarankan bahwa,YES,Entry1450 ensik cepat
 1450,0,4608,0x2FD25,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
@@ -365,7 +365,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4684,0x30C40,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
 1450,0,4685,0x30C4A,15,R followed by ,R diikuti,YES,Entry1450 ensik cepat
 1450,0,4686,0x30C59,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,4687,0x30C63,4,R. ,R,YES,Entry1450 ensik cepat
+1450,0,4687,0x30C63,4,R. ,R.,YES,Entry1450 ensik cepat
 1450,0,4688,0x30C67,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
 1450,0,4689,0x30C6F,101,"R fought all three at once, but seeing that the odds were against him, he fell back to Hu Lao Gate. ","R melawan mereka bertiga sekaligus, tapi lihat kemungkinan melawan dia, ia jatuh kembali Gerbang Hu",YES,Entry1450 ensik cepat
 1450,0,4690,0x30CD4,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik cepat
@@ -392,7 +392,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4711,0x30F7C,9,C1Wei Xu,C1Wei Xu,YES,Entry1450 ensik cepat
 1450,0,4712,0x30F85,8,"R, and ","R, dan",YES,Entry1450 ensik cepat
 1450,0,4713,0x30F8D,12,C1Song Xian,C1Song Xian,YES,Entry1450 ensik cepat
-1450,0,4714,0x30F99,4,R. ,R,YES,Entry1450 ensik cepat
+1450,0,4714,0x30F99,4,R. ,R.,YES,Entry1450 ensik cepat
 1450,0,4715,0x30F9D,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
 1450,0,4716,0x30FA5,10,R begged ,R,YES,Entry1450 ensik cepat
 1450,0,4717,0x30FAF,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -444,7 +444,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4763,0x3141C,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,4764,0x31426,25,R and set out to defeat ,R dan pergi kalahkan,YES,Entry1450 ensik cepat
 1450,0,4765,0x3143F,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
-1450,0,4766,0x3144A,4,R. ,R,YES,Entry1450 ensik cepat
+1450,0,4766,0x3144A,4,R. ,R.,YES,Entry1450 ensik cepat
 1450,0,4767,0x3144E,10,C1Ji Ling,C1Ji Ling,YES,Entry1450 ensik cepat
 1450,0,4768,0x31458,35,R was slain by a single blow from ,R dibunuh oleh satu pukulan dari,YES,Entry1450 ensik cepat
 1450,0,4769,0x3147B,12,C1Zhang Fei,C1Zhang Fei,YES,Entry1450 ensik cepat
@@ -472,7 +472,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4791,0x316DB,12,C1Taishi Ci,C1Taishi Ci,YES,Entry1450 ensik cepat
 1450,0,4792,0x316E7,69,"R leading the way, they lost control of Qu E to a unit commanded by ","R memimpin jalan, mereka kehilangan kendali Qu E unit diperintahkan",YES,Entry1450 ensik cepat
 1450,0,4793,0x3172C,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
-1450,0,4794,0x31736,45,"R, which caused despair among the soldiers. ","R, menyebabkan keputusasaan antara",YES,Entry1450 ensik cepat
+1450,0,4794,0x31736,45,"R, which caused despair among the soldiers. ","R, menyebabkan keputusasaan antara.",YES,Entry1450 ensik cepat
 1450,0,4795,0x31763,12,C1Taishi Ci,C1Taishi Ci,YES,Entry1450 ensik cepat
 1450,0,4796,0x3176F,61,"R's best efforts were not enough, and they were routed from ","Usaha terbaik R tak cukup, dan mereka diusir dari",YES,Entry1450 ensik cepat
 1450,0,4797,0x317AC,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
@@ -584,7 +584,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4903,0x32227,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,4904,0x32235,75,"R's trickery, would not approach him. Then, with a thunderous battle cry, ","Trik R, tak akan mendekatinya. Kemudian, dengan teriakan gemuruh tempur,",YES,Entry1450 ensik cepat
 1450,0,4905,0x32280,12,C1Zhang Fei,C1Zhang Fei,YES,Entry1450 ensik cepat
-1450,0,4906,0x3228C,33,R routed the entire enemy force.,R diarahkan seluruh kekuatan,YES,Entry1450 ensik cepat
+1450,0,4906,0x3228C,33,R routed the entire enemy force.,R diarahkan seluruh kekuatan.,YES,Entry1450 ensik cepat
 1450,0,4907,0x32301,18,[Battle of Chi Bi,[Perang Chi Bi,YES,Entry1450 ensik cepat
 1450,0,4908,0x32315,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
 1450,0,4909,0x3231F,43,R had planned a fire attack to finish off ,R merencanakan serangan api menyelesaikan,YES,Entry1450 ensik cepat
@@ -595,7 +595,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4914,0x323A7,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,4915,0x323B5,58,"R conjured a southeast wind. With the wind in his favor, ","R menyulap angin tenggara. Dengan angin mendukung,",YES,Entry1450 ensik cepat
 1450,0,4916,0x323EF,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
-1450,0,4917,0x323F9,36,R ordered his troops to the field. ,R memerintahkan pasukannya,YES,Entry1450 ensik cepat
+1450,0,4917,0x323F9,36,R ordered his troops to the field. ,R memerintahkan pasukannya.,YES,Entry1450 ensik cepat
 1450,0,4918,0x3241D,12,C1Huang Gai,C1Huang Gai,YES,Entry1450 ensik cepat
 1450,0,4919,0x32429,28,R sent his fire ships into ,R kirim kapal api ke dalam,YES,Entry1450 ensik cepat
 1450,0,4920,0x32445,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -619,7 +619,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4938,0x3268D,9,C1Jia Xu,C1Jia Xu,YES,Entry1450 ensik cepat
 1450,0,4939,0x32696,66,"R, whose cunning strategy ended the alliance between himself and ","R, strategi licik berakhir aliansi antara dirinya sendiri dan",YES,Entry1450 ensik cepat
 1450,0,4940,0x326D8,10,C1Han Sui,C1Han Sui,YES,Entry1450 ensik cepat
-1450,0,4941,0x326E2,4,R. ,R,YES,Entry1450 ensik cepat
+1450,0,4941,0x326E2,4,R. ,R.,YES,Entry1450 ensik cepat
 1450,0,4942,0x326E6,10,C1Han Sui,C1Han Sui,YES,Entry1450 ensik cepat
 1450,0,4943,0x326F0,18,R's surrender to ,R menyerah pada,YES,Entry1450 ensik cepat
 1450,0,4944,0x32702,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -700,11 +700,11 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5019,0x32F49,13,C1Zhang Liao,C1Zhang Liao,YES,Entry1450 ensik cepat
 1450,0,5020,0x32F56,14,"R at He Fei, ","R at He Fei,",YES,Entry1450 ensik cepat
 1450,0,5021,0x32F64,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,5022,0x32F6E,67,"R took a large force south, sensing a chance to unify Jiang Dong. ","R ambil kekuatan besar selatan, merasakan kesempatan menyatukan",YES,Entry1450 ensik cepat
+1450,0,5022,0x32F6E,67,"R took a large force south, sensing a chance to unify Jiang Dong. ","R ambil kekuatan besar selatan, merasakan kesempatan menyatukan.",YES,Entry1450 ensik cepat
 1450,0,5023,0x32FB1,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,5024,0x32FBC,18,"R's forces, with ",Pasukan R,YES,Entry1450 ensik cepat
 1450,0,5025,0x32FCE,12,C1Ling Tong,C1Ling Tong,YES,Entry1450 ensik cepat
-1450,0,5026,0x32FDA,54,"R leading the way, lay in wait for him at Ru Xu Kou. ",R memimpin menunggu penyergapan terhadapnya Ru Xu,YES,Entry1450 ensik cepat
+1450,0,5026,0x32FDA,54,"R leading the way, lay in wait for him at Ru Xu Kou. ",R memimpin menunggu penyergapan terhadapnya Ru Xu.,YES,Entry1450 ensik cepat
 1450,0,5027,0x33010,11,C1Gan Ning,C1Gan Ning,YES,Entry1450 ensik cepat
 1450,0,5028,0x3301B,87,"R's surprise attack enabled Wu to claim the upper hand temporarily, but the losses of ","Serangan mendadak R diaktifkan Wu mengklaim tangan atas sementara, tapi kerugian",YES,Entry1450 ensik cepat
 1450,0,5029,0x33072,10,C1Dong Xi,C1Dong Xi,YES,Entry1450 ensik cepat
@@ -780,7 +780,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5099,0x337BC,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,5100,0x337C6,111,"R escaped the scorching heat by spreading his forces in a long line along the Chang Jiang River. Seeing this, ","R lolos dari panas terik dengan menyebarkan pasukannya berbaris panjang di Sungai Chang Jiang. Lihat ini,",YES,Entry1450 ensik cepat
 1450,0,5101,0x33835,9,C1Lu Xun,C1Lu Xun,YES,Entry1450 ensik cepat
-1450,0,5102,0x3383E,90,R waited until nightfall to set the Shu encampments ablaze and launch incessant attacks. ,R menunggu sampai malam mengatur markas Shu terbakar meluncurkan serangan tak,YES,Entry1450 ensik cepat
+1450,0,5102,0x3383E,90,R waited until nightfall to set the Shu encampments ablaze and launch incessant attacks. ,R menunggu sampai malam mengatur markas Shu terbakar meluncurkan serangan tak.,YES,Entry1450 ensik cepat
 1450,0,5103,0x33898,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,5104,0x338A2,99,R was forced to flee to Bai Di Castle after losing more than half of his men in the ensuing chaos.,R dipaksa kabur ke Bai Di Castle setelah kehilangan setengah anak buahnya kekacauan berikutnya.,YES,Entry1450 ensik cepat
 1450,0,5105,0x33959,21,bBattle of Han Zhong,BPerang Han Zhong,YES,Entry1450 ensik cepat
@@ -829,7 +829,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5148,0x33D5B,10,C1Cao Xiu,C1Cao Xiu,YES,Entry1450 ensik cepat
 1450,0,5149,0x33D65,88,"R positioned his forces at Shi Ting. There, he was attacked by hidden Wu troops led by ",R menempatkan pasukan di Shi Ting. Di sana ia diserang pasukan Wu tersembunyi pimpinan,YES,Entry1450 ensik cepat
 1450,0,5150,0x33DBD,9,C1Lu Xun,C1Lu Xun,YES,Entry1450 ensik cepat
-1450,0,5151,0x33DC6,4,R. ,R,YES,Entry1450 ensik cepat
+1450,0,5151,0x33DC6,4,R. ,R.,YES,Entry1450 ensik cepat
 1450,0,5152,0x33DCA,10,C1Cao Xiu,C1Cao Xiu,YES,Entry1450 ensik cepat
 1450,0,5153,0x33DD4,83,"R realized he had been tricked, but suffered great losses before he could retreat.","R menyadari dia ditipu, tapi menderita kerugian besar sebelum ia bisa mundur.",YES,Entry1450 ensik cepat
 1450,0,5154,0x33E79,20,SBattle of Jie Ting,SPerang Jie Ting,YES,Entry1450 ensik cepat
@@ -930,7 +930,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5249,0x35509,22,R started respecting ,R mulai menghormati,YES,Entry1450 ensik cepat
 1450,0,5250,0x3551F,10,C1Lu Meng,C1Lu Meng,YES,Entry1450 ensik cepat
 1450,0,5251,0x35529,14,R's opinions.,Pendapat R.,YES,Entry1450 ensik cepat
-1450,0,5252,0x3558A,20,"Among men, Lu Bu...","Antara pria, Lu Bu",YES,Entry1450 ensik cepat
+1450,0,5252,0x3558A,20,"Among men, Lu Bu...","Antara pria, Lu Bu.",YES,Entry1450 ensik cepat
 1450,0,5253,0x3559F,74,"The entire phrase is ""Among men, Lu Bu. Among horses, Red Hare,"" meaning ","Frasa lengkap ""Antara manusia Lu Bu, antara kuda Kelinci Merah"" berarti",YES,Entry1450 ensik cepat
 1450,0,5254,0x355E9,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
 1450,0,5255,0x355F1,111,"R is the strongest of all warriors and Red Hare the best of all horses. Like the famous Han general Li Guang, ","R terkuat dari semua prajurit dan Red Hare terbaik dari semua kuda. Seperti Jenderal Han terkenal Li Guang,",YES,Entry1450 ensik cepat

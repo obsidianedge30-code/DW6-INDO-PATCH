@@ -206,3 +206,43 @@ kata ganti, dan judul-judul bab ensiklopedia Entry 1450.
 
 Validasi akhir: **33.746 baris, 0 pelanggaran**; `warn_slotlen` 438 baris bersifat
 informasional (kolom `SlotLen` memang lebih sempit dari teks Inggrisnya sendiri).
+
+## Inspeksi menyeluruh lapis keempat (bug pipeline + dialog menggantung)
+
+Temuan paling penting: **bug di `tools/perbaiki-terjemahan.py`**. Fungsi `glossary()`
+memakai `str.replace()` tanpa batas kata, sehingga aturan kata ganti
+`('anda','kau')` ikut merusak kata lain:
+
+| Rusak | Seharusnya | Baris |
+|---|---|---|
+| `mengkaulkan` | `mengandalkan` | 4 |
+| `landasan` -> `lkausan` | `landasan` | 1 |
+| `bersandar` -> `berskaur` | `bersandar` | 1 |
+| `melipatgandakan` -> `melipatgkaukan` | `melipatgandakan` | 2 |
+| `pertanda` -> `pertkau` | `pertanda` | 2 |
+| `pandai`/`petugas`/lainnya | utuh | sisa |
+
+Perbaikan: `glossary()` kini memakai `_apply_rules()` yang menerapkan `re.sub` dengan
+`\b` untuk aturan satu kata (aturan frasa tetap `str.replace`). **33 baris** pulih,
+dan bug ini tidak bisa muncul lagi pada regenerasi berikutnya.
+
+Perbaikan lain di lapis ini:
+
+- **49 dialog menggantung** di Entry 10 (kalimat Indonesia berhenti di kata sambung
+  padahal teks Inggris utuh), contoh:
+  - `I won't forget this!` -> `Aku tak akan` menjadi `Aku tak akan lupakan ini!`
+  - `I will fight you!` -> `Aku akan` menjadi `Aku akan melawanmu!`
+  - `We must retreat for now.` -> `Kita harus mundur buat` menjadi `Kita harus mundur sekarang.`
+- **361 tanda baca akhir** ditambahkan agar tiap kalimat ditutup seperti teks aslinya.
+- **10 baris kehilangan makna** dipulihkan (mis. `Tuan. Liu Bei!` -> `Tuan Liu Bei!`,
+  `Kau pemandangan yang menyenangkan. Zhang Fei!` -> `Senang melihatmu, Zhang Fei! Aku butuh bantuanmu mengalahkan para penjahat ini.`).
+- Salah arti dibetulkan: `Anyamankan musuh` -> `Telan musuh`, `Bagaimana lucu...` ->
+  `Sungguh lucu...`, `Aku ingin orang serang` -> `Aku ingin semua serang`,
+  `menunggu disini buat sekutu kita` -> `menunggu di sini sampai sekutu kita datang`,
+  `kesatria kesatria` -> `kesatria`.
+- Pipeline kini **idempoten**: menjalankan `perbaiki-terjemahan.py` dua kali
+  menghasilkan checksum identik (`b0d37f25...`).
+
+Catatan yang sengaja **tidak** diubah: 182 label tombol SLUS (`Back`, `Next`, `Done`,
+`Enter`, `Force`, `Zoom`) — slotnya hanya 4 karakter setelah kode tombol, sehingga
+`Kembali`/`Lanjut`/`Selesai` tidak mungkin muat tanpa singkatan yang lebih membingungkan.

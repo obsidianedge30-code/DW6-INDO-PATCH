@@ -116,12 +116,20 @@ def recapitalize(t):
     t = re.sub(r'(^|[.!?]\s+)([a-z])', lambda m: m.group(1) + m.group(2).upper(), t)
     return t
 
-def glossary(t, is_dialog=False):
-    for a, b in GLOSSARY:
-        t = t.replace(a, b)
-    if is_dialog:
-        for a, b in DIALOG_GLOSSARY:
+def _apply_rules(t, rules):
+    # aturan satu kata memakai batas kata agar tidak merusak kata lain
+    # (mis. 'anda' tidak boleh mengubah 'tanda' / 'pandangan')
+    for a, b in rules:
+        if re.fullmatch(r'\w+', a):
+            t = re.sub(r'\b' + re.escape(a) + r'\b', b, t)
+        else:
             t = t.replace(a, b)
+    return t
+
+def glossary(t, is_dialog=False):
+    t = _apply_rules(t, GLOSSARY)
+    if is_dialog:
+        t = _apply_rules(t, DIALOG_GLOSSARY)
     return recapitalize(t)
 
 def normalize(o, t, is_dialog=False):

@@ -203,7 +203,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,282,0x36CC,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik b2
 1450,0,283,0x36D6,32,R pointed out the precedent of ,R menunjukkan preseden,YES,Entry1450 ensik b2
 1450,0,284,0x36F6,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik b2
-1450,0,285,0x3702,4,R. ,R,YES,Entry1450 ensik b2
+1450,0,285,0x3702,4,R. ,R.,YES,Entry1450 ensik b2
 1450,0,286,0x3706,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik b2
 1450,0,287,0x370E,33,R immediately barked threats at ,R langsung gertak ke,YES,Entry1450 ensik b2
 1450,0,288,0x372F,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik b2

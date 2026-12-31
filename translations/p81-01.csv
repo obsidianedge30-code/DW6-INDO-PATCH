@@ -139,7 +139,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 81,0,137,0xA05C,38,R have launched a full-scale assault!,R meluncurkan serangan skala penuh!,YES,65-127
 81,0,138,0xA140,31,We must drive off Wei's boats! ,Usir kapal Wei!,YES,65-127
 81,0,139,0xA160,10,C1Zhou Yu,C1Zhou Yu,YES,65-127
-81,0,140,0xA16A,45,R! I leave command of the army to you!@03279,R! Komando pasukan kuserahkan padamu@03279,YES,65-127
+81,0,140,0xA16A,45,R! I leave command of the army to you!@03279,R! Komando pasukan kuserahkan padamu!@03279,YES,65-127
 81,0,141,0xA197,11,We'll make ,Kami akan,YES,65-127
 81,0,142,0xA1A3,10,C2Cao Cao,C2Cao Cao,YES,65-127
 81,0,143,0xA1AD,27,R regret ever coming here! ,R menyesal ke sini!,YES,65-127
@@ -177,7 +177,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 81,0,175,0xA8B8,10,C2Cao Cao,C2Cao Cao,YES,65-127
 81,0,176,0xA8C2,66,R is dead! We have won the battle! The land is almost ours!@03302,R tewas! Kita menang tempur ini! Negeri hampir milik kita!@03302,YES,65-127
 81,0,177,0xA904,68,"You didn't think we'd let you go that easy, did you? Now die!@03210","Kau tak menyangka kami membiarkanmu pergi semudah itu, kan? @03210",YES,65-127
-81,0,178,0xA948,94,My lord! A strange boat has been sighted on the Sun side of the river. It reeks of oil.@03317,Tuanku! Perahu aneh terlihat di sisi sungai yang menghadap matahari. @03317,YES,65-127
+81,0,178,0xA948,94,My lord! A strange boat has been sighted on the Sun side of the river. It reeks of oil.@03317,Tuanku! Perahu aneh terlihat di sisi sungai yang menghadap matahari. Bau minyak.@03317,YES,65-127
 81,0,179,0xA9A6,11,Up against ,Melawan,YES,65-127
 81,0,180,0xA9B2,10,C2Cao Cao,C2Cao Cao,YES,65-127
 81,0,181,0xA9BC,82,"R, huh? This should be a quite a fight! Try to keep up, will ya, Ling Tong?@03775","R, ya? Ini pasti pertarungan seru! Coba ikuti aku, ya, Ling Tong?@03775",YES,65-127
@@ -197,7 +197,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 81,0,195,0xAC25,118,"With this victory, this chaotic world is set to welcome a new peace. My lord's path has been bathed in light...@03782","Dengan kemenangan ini, dunia yang kacau ini akan menyambut perdamaian baru. Jalan tuanku dimandikan cahaya...@03782",YES,65-127
 81,0,196,0xAC9B,95,Indeed... It also seems that this battle has blessed my path in life with light as well.@03781,Memang... Pertempuran ini pun tampaknya memberkati jalan hidupku dengan cahaya.@03781,YES,65-127
 81,0,197,0xACFA,22,I'll fight you!@04134,Aku lawan kau!@04134,YES,65-127
-81,0,198,0xAD10,17,Pitiful...@04135,Menyedihk @04135,YES,65-127
+81,0,198,0xAD10,17,Pitiful...@04135,Menyedihk.@04135,YES,65-127
 81,0,199,0xAD21,110,"So Wu have resorted to using magic, have they? There must be someone there casting the spell. Find him!@03307","Jadi Wu menggunakan sihir, ya? Pasti ada seseorang yang merapal mantra di sana. Temukan dia!@03307",YES,65-127
 81,0,200,0xAD8F,76,The time is now! This is our chance to finish off the enemy for good!@00178,Waktunya! Ini kesempatan habisi musuh selamanya!@00178,YES,65-127
 81,0,201,0xADDB,82,"Prepare to march! Everybody, show the enemy the strength of the Sun family!@00863","Bersiaplah berbaris! Semua, tunjukkan kekuatan keluarga Sun kepada musuh!@00863",YES,65-127

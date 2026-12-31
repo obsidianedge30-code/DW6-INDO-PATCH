@@ -5,14 +5,14 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,2373,0x2ADF9,48,Uh huh! Our little plan worked perfectly!@02373,Ya! Rencana kecil kita sempurna!@02373,YES,Entry10 s4 batch D idx2370-2487
 10,4,2374,0x2AE29,24,That was awesome!@02374,Itu mengagumkan!@02374,YES,Entry10 s4 batch D idx2370-2487
 10,4,2375,0x2AE41,72,I wanna go on a little further... Will you come with me? Please? @02375,Aku ingin pergi sedikit jauh... Maukah kau ikut denganku? @02375,YES,Entry10 s4 batch D idx2370-2487
-10,4,2376,0x2AE89,73,Woo hoo! That's my man! Watch me now! I'm gonna fight even harder!@02376,Woo hoo! Itu jagoanku! Lihat aku! Aku akan bertarung keras @02376,YES,Entry10 s4 batch D idx2370-2487
+10,4,2376,0x2AE89,73,Woo hoo! That's my man! Watch me now! I'm gonna fight even harder!@02376,Woo hoo! Itu jagoanku! Lihat aku! Aku akan bertarung keras!@02376,YES,Entry10 s4 batch D idx2370-2487
 10,4,2377,0x2AED2,85,"Yeah! That's my husband! These guys are tough, so let's take them on together!@02377","Ya! Itu suamiku! Orang ini tangguh, jadi mari kita hadapi mereka bersama-sama!@02377",YES,Entry10 s4 batch D idx2370-2487
 10,4,2378,0x2AF27,102,"Darling, you look so strong when you fight. Hehehe... I think I'll go up and get a closer look!@02378","Sayang, kau terlihat kuat saat bertarung. Hehehehe... Kurasa aku akan naik dan lihat dekat!@02378",YES,Entry10 s4 batch D idx2370-2487
 10,4,2379,0x2AF8D,86,Darling! Are you playing tag without me? No fair! Let me have some of them too!@02379,Sayang! Kau main kejar-kejaran tanpa aku? Tak adil! Beri aku bagian!@02379,YES,Entry10 s4 batch D idx2370-2487
 10,4,2380,0x2AFE3,64,Hooray! We did it! Our secret tactic was a great success!@02380,Hore! Kami berhasil! Taktik rahasia kami sukses besar!@02380,YES,Entry10 s4 batch D idx2370-2487
 10,4,2381,0x2B023,39,Amazing! That's my <ESC>C1Zhou Yu<ESC>R!@02381,Menakjubkan! Aku <ESC>C1Zhou Yu<ESC>R! @02381,YES,Entry10 s4 batch D idx2370-2487
 10,4,2382,0x2B04A,65,"Let's go, dear. I want to get a closer look at the action.@02382","Ayo, sayang. Aku ingin melihat lebih dekat aksinya.@02382",YES,Entry10 s4 batch D idx2370-2487
-10,4,2383,0x2B0A0,54,Good work! Now we must live up to that as well.@02383,Kerja bagus! Sekarang kita harus hidup sampai @02383,YES,Entry10 s4 batch D idx2370-2487
+10,4,2383,0x2B0A0,54,Good work! Now we must live up to that as well.@02383,Kerja bagus! Sekarang kita harus hidup sampai.@02383,YES,Entry10 s4 batch D idx2370-2487
 10,4,2384,0x2B0D6,44,You have come to aid us? I thank you.@02384,Kau datang membantu? Terima kasih.@02384,YES,Entry10 s4 batch D idx2370-2487
 10,4,2385,0x2B102,92,"You are valiant indeed, but one mustn't be overconfident. Let us fight here together.@02385","Kau memang gagah, tapi jangan terlalu percaya diri. Ayo bertarung di sini bersama.@02385",YES,Entry10 s4 batch D idx2370-2487
 10,4,2386,0x2B15E,103,You were careless to lead them back here. There is nothing to be done about it now but to fight.@02386,Kau ceroboh membawa mereka ke sini. Tak ada yang bisa dilakukan selain bertarung.@02386,YES,Entry10 s4 batch D idx2370-2487
@@ -28,24 +28,24 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,2396,0x2B40B,79,It would strengthen my courage if you would accompany us on the advance.@02396,Itu akan memperkuat keberanianku jika kau mau menemani kami di depan.@02396,YES,Entry10 s4 batch D idx2370-2487
 10,4,2397,0x2B45A,110,"My husband, you are indeed the incarnation of the dragon. I know your strength will come to me as well.@02397","Suamiku, kau memang inkarnasi naga. Aku tahu kekuatanmu akan datang padaku juga.@02397",YES,Entry10 s4 batch D idx2370-2487
 10,4,2398,0x2B4C8,85,"My husband, you have come! Although I have caused you trouble, I am overjoyed.@02398","Suamiku, kau telah datang! Meskipun aku telah menyebabkan masalah, aku senang.@02398",YES,Entry10 s4 batch D idx2370-2487
-10,4,2399,0x2B51D,105,My darling! You must not attempt too much! It is in times like these that I ask you to rely on me.@02399,Sayangku! Jangan berusaha terlalu banyak! Saat seperti inilah aku minta kau mengkaulkanku.@02399,YES,Entry10 s4 batch D idx2370-2487
+10,4,2399,0x2B51D,105,My darling! You must not attempt too much! It is in times like these that I ask you to rely on me.@02399,Sayangku! Jangan berusaha terlalu banyak! Saat seperti inilah aku minta kau mengandalkanku.@02399,YES,Entry10 s4 batch D idx2370-2487
 10,4,2400,0x2B586,77,"My darling, you depend on me so much... You know how to please a wife.@02400","Sayangku, kau sangat bergantung padaku... Kau tahu caranya.@02400",YES,Entry10 s4 batch D idx2370-2487
 10,4,2401,0x2B5D3,71,That went well! Such cooperation is what truly binds a marriage.@02401,Berjalan baik! Kerja sama itu yang merekatkan pernikahan.@02401,YES,Entry10 s4 batch D idx2370-2487
 10,4,2402,0x2B61A,48,Splendid! I expect nothing less from you.@02402,Bagus! Aku tak harap kurang darimu.@02402,YES,Entry10 s4 batch D idx2370-2487
 10,4,2403,0x2B64A,67,"Let us go, my husband. Our final destination is still ahead.@02403","Biarkan kami pergi, suamiku. Tujuan akhir kita masih depan.@02403",YES,Entry10 s4 batch D idx2370-2487
 10,4,2404,0x2B6A2,85,You certainly live up to your reputation. Everyone else must rouse themselves!@02404,Kau memang sesuai reputasimu. Yang lain harus membangkitkan semangat!@02404,YES,Entry10 s4 batch D idx2370-2487
-10,4,2405,0x2B6F7,52,You made your way here! I will depend on you!@02405,Kau sampai ke sini! Aku berskaur padamu!@02405,YES,Entry10 s4 batch D idx2370-2487
+10,4,2405,0x2B6F7,52,You made your way here! I will depend on you!@02405,Kau sampai ke sini! Aku bersandar padamu!@02405,YES,Entry10 s4 batch D idx2370-2487
 10,4,2406,0x2B72B,77,Hmm! You're as good as they say. I am proud to have you as my officer.@02406,Hmm! Kau sehebat kata orang. Aku bangga kau perwiraku.@02406,YES,Entry10 s4 batch D idx2370-2487
 10,4,2407,0x2B778,71,You have drawn them out! Good! Now double back and destroy them!@02407,Kau menarik mereka keluar! Bagus! Kembali dan hancurkan mereka!@02407,YES,Entry10 s4 batch D idx2370-2487
-10,4,2408,0x2B7BF,82,Such wonderful coordination. I expect similar results from you from now on.@02408,Koordinasi yang luar biasa. Aku berharap hasil yang sama darimu mulai @02408,YES,Entry10 s4 batch D idx2370-2487
+10,4,2408,0x2B7BF,82,Such wonderful coordination. I expect similar results from you from now on.@02408,Koordinasi yang luar biasa. Aku berharap hasil yang sama darimu mulai.@02408,YES,Entry10 s4 batch D idx2370-2487
 10,4,2409,0x2B811,40,Well done! I praise your efforts.@02409,Bagus! Aku memuji usahamu.@02409,YES,Entry10 s4 batch D idx2370-2487
 10,4,2410,0x2B839,62,I am taking the troops forward. You shall accompany me.@02410,Aku membawa pasukan maju. Kau ikut denganku.@02410,YES,Entry10 s4 batch D idx2370-2487
 10,4,2411,0x2B877,74,You live up to your reputation. We must rouse ourselves for battle.@02411,Kau sesuai reputasimu. Kita harus bangkit untuk perang.@02411,YES,Entry10 s4 batch D idx2370-2487
-10,4,2412,0x2B8C1,35,You have come to our rescue!@02412,Kau datang buat selamatkan @02412,YES,Entry10 s4 batch D idx2370-2487
+10,4,2412,0x2B8C1,35,You have come to our rescue!@02412,Kau datang buat selamatkan!@02412,YES,Entry10 s4 batch D idx2370-2487
 10,4,2413,0x2B8E4,74,You are as good as they say! I won't let your hard work be in vain.@02413,Kau sehebat kata orang! Kerja kerasmu tak akan sia-sia.@02413,YES,Entry10 s4 batch D idx2370-2487
 10,4,2414,0x2B92E,78,You have drawn them out! Good! Now we shall turn back and destroy them!@02414,Kau pancing mereka keluar! Bagus! Sekarang balik dan hancurkan!@02414,YES,Entry10 s4 batch D idx2370-2487
 10,4,2415,0x2B97C,61,I am constantly amazed. You even fight well in a team!@02415,Aku terus terkesan. Kau pun jago dalam tim!@02415,YES,Entry10 s4 batch D idx2370-2487
-10,4,2416,0x2B9B9,66,I'm not sure amazing is a good enough word to describe you.@02416,Aku tak yakin menakjubkan kata cukup baik buat @02416,YES,Entry10 s4 batch D idx2370-2487
+10,4,2416,0x2B9B9,66,I'm not sure amazing is a good enough word to describe you.@02416,"Kurasa ""menakjubkan"" belum cukup untuk menggambarkanmu.@02416",YES,Entry10 s4 batch D idx2370-2487
 10,4,2417,0x2B9FB,85,"I am ordering an advance. If you please, we would be glad to have you with us.@02417","Aku memesan uang muka. Jika kau berkenan, kami akan senang kau bersama kami.@02417",YES,Entry10 s4 batch D idx2370-2487
 10,4,2418,0x2BA6C,49,Well done! We aren't any pushovers either!@02418,Bagus! Kami bukan orang yang suka memaksa!@02418,YES,Entry10 s4 batch D idx2370-2487
 10,4,2419,0x2BA9D,83,Ooh! I never expected aid to arrive. It seems you understand the art of war.@02419,Ooh! Tak kusangka bantuan datang. Sepertinya kau paham seni perang.@02419,YES,Entry10 s4 batch D idx2370-2487
@@ -99,18 +99,18 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,2467,0x2C6A5,83,True to your reputation. Such a display will boost the morale of our troops.@02467,Memang reputasimu. Penampilan itu angkat semangat pasukan.@02467,YES,Entry10 s4 batch D idx2370-2487
 10,4,2468,0x2C6F8,47,That was close. Thank you for aiding us.@02468,Hampir saja. Makasih membantu kami.@02468,YES,Entry10 s4 batch D idx2370-2487
 10,4,2469,0x2C727,59,Such gallantry! Though you left none of them for me.@02469,Ksatria sekali! Walau kau tak sisakan untukku.@02469,YES,Entry10 s4 batch D idx2370-2487
-10,4,2470,0x2C762,89,Luring them out like that is the mark of a true tactician. Allow me to assist you.@02470,Memancing mereka begitu tkau taktik sejati. Biar kubantu.@02470,YES,Entry10 s4 batch D idx2370-2487
+10,4,2470,0x2C762,89,Luring them out like that is the mark of a true tactician. Allow me to assist you.@02470,Memancing mereka begitu tanda taktik sejati. Izinkan aku membantumu.@02470,YES,Entry10 s4 batch D idx2370-2487
 10,4,2471,0x2C7BB,70,"I was just following your lead, but I think it went quite well.@02471","Aku hanya ikuti petunjukmu, tapi kurasa berjalan cukup baik.@02471",YES,Entry10 s4 batch D idx2370-2487
 10,4,2472,0x2C801,24,Ohhh! Astounding!@02472,Ohhh! @02472,YES,Entry10 s4 batch D idx2370-2487
 10,4,2473,0x2C819,85,Let us advance together. I shall require your strength to carry out our plans.@02473,Ayo maju bersama. Aku butuh kekuatanmu jalankan rencana kita.@02473,YES,Entry10 s4 batch D idx2370-2487
 10,4,2474,0x2C88A,42,Well done! You embolden our forces.@02474,Bagus! Kau bangkitkan semangat!@02474,YES,Entry10 s4 batch D idx2370-2487
 10,4,2475,0x2C8B4,70,You are just in time. We were about to begin the counterattack.@02475,Kau tepat waktu. Kami akan memulai serangan balik.@02475,YES,Entry10 s4 batch D idx2370-2487
-10,4,2476,0x2C8FA,71,Your deeds are beyond expectations. I know we can depend on you.@02476,Perbuatanmu melampaui harapan. Kami bisa kaulkanmu.@02476,YES,Entry10 s4 batch D idx2370-2487
+10,4,2476,0x2C8FA,71,Your deeds are beyond expectations. I know we can depend on you.@02476,Perbuatanmu melampaui harapan. Kami bisa andalkanmu.@02476,YES,Entry10 s4 batch D idx2370-2487
 10,4,2477,0x2C941,66,"Well done luring them out to us. Now, leave the rest to me.@02477",Bagus memancing mereka ke sini. Sisanya biar kuurus.@02477,YES,Entry10 s4 batch D idx2370-2487
 10,4,2478,0x2C983,69,Great teamwork. Perhaps I'll let you plan the next engagement.@02478,Kerja sama hebat. Kau rencanakan pertarungan berikutnya.@02478,YES,Entry10 s4 batch D idx2370-2487
 10,4,2479,0x2C9C8,46,Amazing! We cannot succeed without you.@02479,Luar biasa! Tanpamu kita gagal.@02479,YES,Entry10 s4 batch D idx2370-2487
 10,4,2480,0x2C9F6,75,We can have no fear with you here. I trust you will advance with us?@02480,Kita tak perlu takut denganmu di sini. Kau maju bersama kami?@02480,YES,Entry10 s4 batch D idx2370-2487
-10,4,2481,0x2CA41,52,Now that's how it's done. You inspire us all.@02481,Begitulah caranya. Kau menginspirasi kami @02481,YES,Entry10 s4 batch D idx2370-2487
+10,4,2481,0x2CA41,52,Now that's how it's done. You inspire us all.@02481,Begitulah caranya. Kau menginspirasi kami.@02481,YES,Entry10 s4 batch D idx2370-2487
 10,4,2482,0x2CA75,67,I trusted that you would come. I appreciate your assistance.@02482,Aku percaya kau akan datang. Aku menghargai bantuanmu.@02482,YES,Entry10 s4 batch D idx2370-2487
 10,4,2483,0x2CAB8,83,Such courage. You dazzle us with it. We can scatter them with one last push.@02483,Keberanian itu mempesona kami. Satu desakan lagi mereka tercerai.@02483,YES,Entry10 s4 batch D idx2370-2487
 10,4,2484,0x2CB0B,67,Are you unharmed? We are in position to intercept the enemy.@02484,Kau tak terluka? Kita sudah siap menghadang musuh.@02484,YES,Entry10 s4 batch D idx2370-2487

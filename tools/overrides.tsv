@@ -2015,7 +2015,7 @@
 10|3|679|0xD94D|Kutukan! Aku melampaui tkau aku. Aku harus mencari jalan keluar
 10|3|810|0xF842|Wow, seseorang bahkan malas aku.
 10|4|1456|0x1BB49|Akan menjadi sepotong kue buat kau aku, Tuanku!
-10|4|2026|0x253AC|Ya, itu dia! Kerja yang bagus! Aku perlu untuk melipatgkaukan usaha aku!
+10|4|2026|0x253AC|Ya, itu dia! Kerja yang bagus! Aku perlu untuk melipatgandakan usaha aku!
 10|4|2121|0x26B22|Bagus! Tempur selalu lebih menyenangkan ketika kau dengan aku!
 10|5|2532|0x2F525|Bagus, Tuan Guan Yu! Mari kita lihat wajah kau aku!
 10|5|2548|0x2F97D|Kau tahu apa artinya untuk melawan aku. Lalu, Sima Yi Aku menerima tantanganmu!
@@ -2023,3 +2023,445 @@
 10|5|2662|0x31545|Tuan Cao Cao, tampaknya prinsip-prinsip kau melampaui tugas aku...
 81|0|72|0x9AC5|R sebelum utusan melaporkan posisi kau!
 1450|0|5319|0x3619A|R, kata, "Sulit membuang tulang rusuk ayam karena mereka dapat membuat kaldu, tapi tak akan memuaskan rasa lapar kau. Tuan kami pasti putuskan bahwa Han Zhong tulang rusuk ayam". Tapi
+
+# --- dialog menggantung (49 baris) ---
+10|3|157|0x4A70|Maafkan aku... Aku harus mundur sekarang.
+10|3|187|0x5322|Bukan begini caraku membayangkan akhir tempur ini...
+10|3|214|0x5A89|Ini tak baik... Aku mungkin tak cukup kuat menangi tempur ini sendirian.
+10|3|227|0x5DE6|Hei! Kau tak boleh mengendap-endap seperti itu!
+10|3|228|0x5E1D|Ada lagi mereka?! Aku sudah cukup kewalahan begini!
+10|3|326|0x7874|Para pria semakin lelah... Oke, kita kembali ke markas dulu!
+10|3|340|0x7C25|Panggil kekuatan batinmu, kita butuh itu untuk pertahankan area ini!
+10|3|361|0x8250|Aku masih menunggu tantangan sejati!
+10|3|375|0x85D3|Kalau kutahu siapa pemasang perangkap, kuhajar dia!
+10|3|381|0x8710|Aku tahu kita bisa hadapi mereka, tapi perintah kita tunggu sekutu di sini.
+10|3|416|0x91CA|Kulihat orang sudah lelah... Baiklah, kita kembali ke markas dan istirahat.
+10|3|11|0x240B|Sepertinya aku harus berurusan dengan yang ini sendiri...
+10|3|134|0x441A|Semua unit, kita bertahan sampai ada celah!
+10|3|491|0xA602|Sepertinya akhirnya ada lawan yang sepadan.
+10|3|506|0xAA14|Para pria semakin lelah... Kurasa aku harus kembali ke markas.
+10|3|527|0xAF01|Hei! Kau benar-benar tak boleh buatku kaget!
+10|3|604|0xC577|Bukan begini harapanku soal semua ini...
+10|3|688|0xDB95|Aku tak ingin membanggakan diri, tapi serangan ini layak ditonton.
+10|3|712|0xE13D|Aku akan memimpin - markas musuh akan jadi milik kita!
+10|3|718|0xE2BC|Aku tak suka tipuan, tapi akan kulakukan bila perlu.
+10|3|746|0xEA06|Kelelahan adalah musuh terbesar kita. Kita mundur dulu.
+10|3|771|0xF086|Kita harus bertemu sekutu, jadi kita hentikan dulu di sini.
+10|3|772|0xF0CC|Tak ada yang seasyik menghancurkan markas musuh!
+10|3|776|0xF1DC|Tempur ini tak baik buat tulangku... Mari kembali ke markas dulu.
+10|3|785|0xF3EA|Aku menolak menyerah.
+10|3|787|0xF436|Kita harus mundur sekarang.
+10|3|797|0xF5E2|Seharusnya aku siap menghadapi pertemuan seperti itu.
+10|3|868|0x10771|Ayo beri musuh perkelahian yang tak akan mereka lupa!
+10|3|907|0x111A3|Meski menghina kehormatanku, aku harus mundur sekarang.
+10|3|1022|0x12AA0|Rasanya kali ini keadaan berpihak pada kita...
+10|3|1181|0x155C4|Hmm... Kurasa aku tahu siapa orang jahatnya. Aku serang dia!
+10|3|1235|0x16410|Jadi jalanku berakhir di sini...
+10|3|1328|0x17B84|Aku tak pernah menyangka akhirnya begini...
+10|4|1607|0x1DE16|Saudara Ce, kau datang! Maaf aku jadi beban!
+10|4|1783|0x2102B|Meski bangga melihatmu menahan mereka sendiri, sebagai suamimu aku khawatir.
+10|4|1949|0x23DDD|Ahh! Usahamu luar biasa! Kau akan melihatku bersinar juga... Ya, bahkan lebih terang!
+10|4|1986|0x2483F|Bukankah seharusnya kau serahkan kecerobohan itu ke yang lain? Jangan lupa peranmu.
+10|4|2035|0x2566B|Aku tak hentikan kau menyerbu sendiri, tapi akan kucegah mereka.
+10|4|2054|0x25C2F|Yang ini menakjubkan! Aku harus bisa seperti itu!
+10|4|2262|0x28F66|Menakjubkan! Teruskan seperti itu!
+10|4|2416|0x2B9B9|Kurasa "menakjubkan" belum cukup untuk menggambarkanmu.
+10|5|2559|0x2FCA5|Liu Bei, apa yang bisa kau lakukan sendiri tanpa saudaramu di sisimu?
+10|5|2605|0x30858|Aku tak akan lupakan ini!
+10|5|2628|0x30D7D|Aku akan melawanmu!
+10|5|2637|0x30F13|Tugasku menghadangmu!
+10|5|2828|0x33DAA|Aku tak akan kalah!
+10|5|2831|0x33E19|Kurasa kau layak jadi lawanku.
+10|5|2913|0x350CD|Aku menyerah! Aku mundur sekarang.
+10|5|2919|0x35260|Siapa menghalangiku akan mati!
+
+# --- perbaikan salah arti + tanda baca akhir ---
+10|3|193|0x54E0|Sekarang kesempatan kita! Telan musuh dalam lautan api merah!
+10|3|196|0x55C7|Hah! Sungguh lucu... Kau pikir bisa menangkapku seperti itu?
+10|3|313|0x751B|Aku ingin semua serang markas utama musuh! Tenggelamkan di lautan api!
+10|3|158|0x4A9C|Aku sangat ingin melihat daratan bersatu di bawah bendera keluarga Sun.
+10|3|338|0x7B9B|Jadi perjuanganku melawan kekacauan berakhir gagal...
+10|3|5|0x22BF|Aku tak mampu buat jatuh.@00005
+10|3|21|0x26D4|Kami berlatih keras buat mempertahankan barisan kami.@00021
+10|3|30|0x291D|Adakah!@00030
+10|3|31|0x2938|Tempat ini milik kita!@00031
+10|3|32|0x2956|Aku tahu kesempatan kita akan datang kita tetap!@00032
+10|3|38|0x2A81|Maafkan aku, Tuanku... Aku tak bisa melindungimu.@00038
+10|3|40|0x2ADD|Waktunya kita buat pergi sana mendapatkan terus!@00040
+10|3|48|0x2CD8|Apa?! Mereka di sana? Apakah tak ada akhir dari gangguan!@00048
+10|3|52|0x2DEC|Kita hancurkan markas musuh!@00052
+10|3|61|0x2FEB|Waktu buat meletakkan dasar buat digunakan mewujudkan.@00061
+10|3|62|0x302A|Hmm... Jadi kita punya kesempatan buat serang balik... Baiklah, aku akan ikut dalam usaha.@00062
+10|3|77|0x34CA|Bagaimana aku tak lihat!@00077
+10|3|79|0x3533|Butuh strategi yang cukup buat memancingku keluar.@00079
+10|3|83|0x3658|Tindakan kita ambil sini akan menjadi kunci buat membuka tempur.@00083
+10|3|90|0x3895|Petugas musuh!@00090
+10|3|91|0x38B3|Tempat ini milikku!@00091
+10|3|95|0x39A5|Apakah sejauh jalan aku buat membawa.@00095
+10|3|105|0x3C6A|Apakah kau berpikir aku mudah takut tipu muslihat!@00105
+10|3|121|0x40B0|Aku mengklaim markas milikku!@00121
+10|3|125|0x41A8|Aku terlalu menganggap remeh peluang kita dalam tempur.@00125
+10|3|128|0x4262|Tampaknya ambisi itu... Hanya bisa membawamu sejauh.@00128
+10|3|141|0x4624|Kita akan ambil waktu sejenak buat meninjau barisan kita.@00141
+10|3|150|0x48DB|Petugas musuh!@00150
+10|3|153|0x4979|Tentara musuh bertekad buat memenangkan tempur.@00153
+10|3|157|0x4A70|Maafkan aku... Aku harus mundur.@00157
+10|3|175|0x5012|Kita tak bertahan posisi, kita tak akan pernah memenangkan tempur!@00175
+10|3|187|0x5322|Bukan begini caraku membayangkan akhir tempur.@00187
+10|3|188|0x535A|Aku punya banyak hal buat dicapai dalam hidup.@00188
+10|3|191|0x5438|Aku mengerti... Kalahkan yang satu kunci buat memenangkan tempur.@00191
+10|3|215|0x5ADD|Membuktikan menjadi tempur terakhir.@00215
+10|3|231|0x5EFA|Kita harus bergabung dengan sisa pasukan kita... Semuanya, tunggu di sini!@00231
+10|3|240|0x6178|Kau tak punya kesempatan!@00240
+10|3|242|0x61D4|Baiklah anak-anak, mari kita bersiap-siap buat mulai!@00242
+10|3|247|0x62E9|Aku benci kalah pertarungan, tapi kali aku tak punya.@00247
+10|3|254|0x64E9|Aku tak bisa bertahan, tapi sepertinya kita tak punya pilihan lain kali!@00254
+10|3|261|0x66A7|Kita menunggu teman-teman kita sini bersiap-siap buat tempur!@00261
+10|3|281|0x6C4A|Aku lihat terserah padaku buat memburu.@00281
+10|3|293|0x6FA4|Maju! Dengan hancurkan markas musuh, kita akan hancurkan semangat mereka!@00293
+10|3|301|0x7214|Markas ini milik kita!@00301
+10|3|321|0x7725|Kita akan menunggu disini buat sekutu kita.@00321
+10|3|338|0x7B9B|Jadi perjuanganku melawan kekacauan buat mengakhiri.@00338
+10|3|344|0x7D5F|Semuanya, pertahanan kita harus seperti dinding besi sampai kesempatan buat serang balik hadiah!@00344
+10|3|347|0x7E6A|Paling bijaksana mereka buat menempatkan tentara mereka.@00347
+10|3|357|0x815E|Pedangku tak pernah kehilangan musuh dia!@00357
+10|3|368|0x83BB|Aku tak bisa biarkan saudaraku terpuruk.@00368
+10|3|369|0x83EB|(Roar) Keluar jalan aku kau ingin!@00369
+10|3|379|0x86A6|Bagaimana aku biarkan mereka?@00379
+10|3|386|0x8897|Para pria kelelahan... Kita tak punya pilihan selain mundur.@00386
+10|3|396|0x8B33|Strategiku akan dipelajari selama berabad-abad.@00396
+10|3|417|0x922B|Ini satu musuh kita tak mampu buat biarkan lolos. Aku akan lakukan pengejaran.@00417
+10|3|426|0x94A4|Aku bertarung atas nama!@00426
+10|3|439|0x98C8|Ini jebakan! Kita harus menemukan cara buat kabur dari daerah.@00439
+10|3|458|0x9DD6|Jadi buat menjadi takdir.@00458
+10|3|464|0x9F8B|Kita baja diri kita sendiri berdiri salah pertahanan!@00464
+10|3|466|0xA01F|Apa kau mencoba bersembunyi? Bahkan seorang anak bisa lakukan lebih baik.@00466
+10|3|484|0xA4A6|Orang jauh tangguh daripada mereka.@00484
+10|3|486|0xA516|Kau terus mengirimnya, aku akan terus menghajar!@00486
+10|3|487|0xA54F|Perang ini membuatku bosan. Aku akan pergi!@00487
+10|3|492|0xA63F|Jangan biarkan dasar kita jatuh!@00492
+10|3|495|0xA6F7|Hah! Satu-satunya harapan mereka mencoba dan menggunakan trik kotor!@00495
+10|3|498|0xA7D6|Bala bantuan musuh?! Bawa mereka! Aku menyambut tantangan!@00498
+10|3|502|0xA901|Pergi hancurkan markas!@00502
+10|3|511|0xAB70|Haha! Markas ini milik kita!@00511
+10|3|514|0xAC0E|Kita tak biarkan mereka memilih kami!@00514
+10|3|541|0xB2E7|Sepertinya mereka hanya ingin kita punya markas.@00541
+10|3|550|0xB54B|Kita harus punya antusiasme di akhir defensif juga. Aku tak akan biarkan siapa!@00550
+10|3|555|0xB6C9|Hei! Mengapa kau harus pergi dan lakukan sesuatu!@00555
+10|3|557|0xB76E|Tunggu sebentar! Kau tak bisa menyelinap begitu di orang!@00557
+10|3|572|0xBC65|Waktu buat menunjukkan mereka hasil pelatihan!@00572
+10|3|585|0xC04F|Aku tak mengharapkan perangkap!@00585
+10|3|587|0xC0BB|Bagaimana aku biarkan diriku tertangkap tanpa!@00587
+10|3|591|0xC1D1|Mari kita menunggu sini buat sekutu kita.@00591
+10|3|607|0xC645|Aku pergi mengasah kerajinan.@00607
+10|3|609|0xC6B2|Sekarang waktu bagi kita buat mulai serangan kita. Ini akan mengubah jalannya tempur!@00609
+10|3|630|0xCD86|Musuh lain bertahan!@00630
+10|3|634|0xCE5F|Kita harus bertahan! Saat ini akan datang!@00634
+10|3|636|0xCED7|Aku tak akan pernah menyerah, tak!@00636
+10|3|637|0xCF02|Kekalahan noda nama keluarga.@00637
+10|3|641|0xD00E|Sifat mementingkan diri tak dapat dibiarkan berlanjut!@00641
+10|3|645|0xD118|Musuh memanfaatkan medan itu dengan baik - sekauinya aku memikirkan hal!@00645
+10|3|647|0xD1C3|Cepat kembali kelompok, kerusakan!@00647
+10|3|649|0xD23D|Aku harus berjuang melalui pengadilan.@00649
+10|3|652|0xD2F7|Markas musuh itu adalah tujuan kita. Ambillah, dan kita akan ambil roh musuh.@00652
+10|3|655|0xD3E5|Tanah tak akan hilang sementara aku!@00655
+10|3|660|0xD53F|Bahkan tak cocok buat berbagi medan perang.@00660
+10|3|664|0xD5ED|Orang lain patah semangat, tetapi aku tetap.@00664
+10|3|665|0xD621|Tak.@00665
+10|3|670|0xD70C|Tunjukkan musuh anak-anak lemah tak akan pernah hancurkan.@00670
+10|3|677|0xD8C0|Jaga keseimbanganmu. Hanya orang bodoh yang akan bingung dengan taktik remaja.@00677
+10|3|679|0xD94D|Kutukan! Aku melampaui tkau aku. Aku harus mencari jalan keluar.@00679
+10|3|699|0xDE16|Ikuti aku menuju!@00699
+10|3|707|0xDFDE|Pejuang sejati bertarung kehormatan - manusia melawan manusia, tanpa.@00707
+10|3|711|0xE10B|Tunggu bantuan, tapi pastikan kau tetap.@00711
+10|3|712|0xE13D|Aku akan memimpin - markas musuh akan jadi milik!@00712
+10|3|718|0xE2BC|Aku tak suka tipuan, tapi akan kulakukan bila.@00718
+10|3|731|0xE5B9|Jangan biarkan pengecut lolos - menang tempur bergantung di hal!@00731
+10|3|734|0xE684|Momentum berarti apa-apa - kita akan bertahan sampai pasang berbalik!@00734
+10|3|736|0xE725|Aku sudah lama melihatnya. Kekeraskepalaanmu telah menggali kuburanmu.@00736
+10|3|740|0xE824|Barbar perkelahian kau lakukan - kau belajar buat menggunakan kepala.@00740
+10|3|761|0xEDAE|Sepertinya aku akhirnya punya beberapa!@00761
+10|3|765|0xEED5|, lokasi paling mengesankan buat memasang.@00765
+10|3|766|0xEF0D|Bertahun-tahun aku medan perang mempersiapkanku buat tipu muslihat!@00766
+10|3|767|0xEF58|Aku pasti kehilangan sentuhanku jika kau bisa menyelinap!@00767
+10|3|777|0xF234|Lihatlah musuh berjalan ketakutan kekuatan!@00777
+10|3|778|0xF26A|Oke, mari kita memukul musuh sisi terbuka!@00778
+10|3|780|0xF2F3|Petugas musuh.@00780
+10|3|785|0xF3EA|Aku menolak.@00785
+10|3|787|0xF436|Kita harus mundur.@00787
+10|3|800|0xF667|Kau akan menyesal meninggalkan.@00800
+10|3|803|0xF6F6|Mari kita pergi serang markas.@00803
+10|3|808|0xF7E4|(serangan Kami) mereka, yaitu orang.@00808
+10|3|813|0xF909|Sini aku berharap mereka akan berguling biarkan kita.@00813
+10|3|820|0xFAA3|Sayangnya, kita harus tetap di posisi kita. Jadi kita mungkin juga beri kita!@00820
+10|3|821|0xFAF8|Apa tak ada orang lain di sini yang bisa menangani?@00821
+10|3|823|0xFB8B|Mengapa kita hendaknya mengerahkan diri perorangan sewaktu kita bekerja?@00823
+10|3|835|0xFF24|Bahkan aku khawatir pertahanan kita sini, jadi sebaiknya kita mendirikan kemah.@00835
+10|3|838|0xFFFF|Ini kesempatan kita buat pamer. Mari kita selesaikan musuh di sini!@00838
+10|3|840|0x1009B|Satu jatuh, masih banyak!@00840
+10|3|844|0x1014D|Musuh akan membawa kita kembali?! Ayo, kalian semua bisa lebih baik!@00844
+10|3|845|0x10199|Ugh... Aku tak bisa jatuh di tempat!@00845
+10|3|858|0x104F5|Mereka terus datang, aku akan terus mengetuk!@00858
+10|3|871|0x10843|Aku telah ambil alih komando markas!@00871
+10|3|874|0x108EA|Kita tak terus begini.@00874
+10|3|875|0x10912|Orang keluarga Sun menolak buat pergi!@00875
+10|3|878|0x109BC|Aku berharap buat membentuk era dengan tangan.@00878
+10|3|900|0x11034|Aku bertarung atas nama!@00900
+10|3|902|0x1108A|Sudah waktunya! Mari kita membuat sesuatu dari kesempatan!@00902
+10|3|919|0x114B9|Aku terlalu jauh di belakang garis mereka! Betapa bodohnya aku menjadi umpan!@00919
+10|3|924|0x1160B|Kita tak boleh biarkan sekutu kita jatuh!@00924
+10|3|930|0x117E1|Aku kalahkan perwira musuh yang lain!@00930
+10|3|958|0x11EDA|Mari kita beri mereka ketakutan, anak!@00958
+10|3|965|0x1200F|Permainan?@00965
+10|3|1001|0x12563|Itu dia! Yang harus kita lakukan kalahkan!@01001
+10|3|1005|0x12680|Aku tak percaya aku terjebak perangkap.@01005
+10|3|1049|0x132E7|Oke, oke... Kau membuktikan keberanianmu. Kembali ke sini bersama kita.@01049
+10|3|1069|0x13805|Huh? Aku sudah sedikit di depan diriku.@01069
+10|3|1102|0x140F5|Hmm... Musuh punya lebih dari dasar. Mereka tak akan keberatan jika kita ambil!@01102
+10|3|1103|0x14153|Bahkan seberang empat laut, orang akan bersorak keberanian!@01103
+10|3|1128|0x148D1|Dan mereka masih datang... Aku akan menghakimi mereka!@01128
+10|3|1145|0x14D1A|Ugh... Aku... Tak bisa bertahan lama.@01145
+10|3|1147|0x14D81|Aku tak bisa menangani lebih banyak.@01147
+10|3|1163|0x151B2|Tunjukkan padaku bagaimana kau bertarung orang!@01163
+10|3|1170|0x153B7|Kembali lagi nanti dan coba!@01170
+10|3|1178|0x15525|Seharusnya aku tetap.@01178
+10|3|1188|0x15790|Apa? Lebih banyak orang? Aku tak bisa tinggal di sini.@01188
+10|3|1201|0x15B12|Aku menaklukkan markas!@01201
+10|3|1203|0x15B97|Bahkan masa - masa sulit, kita tak boleh putus!@01203
+10|3|1207|0x15C5C|Aku gagal. Aku harus mundur sampai kita bertemu.@01207
+10|3|1221|0x16007|Mari kita stop sini menunggu sekutu.@01221
+10|3|1224|0x160CB|Satu unit telah mulai serangan. Mari kita bawa bantuan ke skuad.@01224
+10|3|1230|0x162AB|Aku belum mendapatkan tempatku hidup melalui!@01230
+10|3|1233|0x1637B|Kita berada posisi kurang menguntungkan, tapi kita!@01233
+10|3|1235|0x16410|Jadi jalanku berakhir.@01235
+10|3|1245|0x166ED|Seharusnya aku tahu mereka memasang.@01245
+10|3|1248|0x167B3|Mereka terus datang! Kita tak bisa mendapatkan pijakan jika ini terus lama!@01248
+10|3|1260|0x16B40|Aku tak pernah mundur!@01260
+10|3|1261|0x16B66|Markas akan melayani pasukan kita!@01261
+10|3|1262|0x16B95|Menang belum diputuskan! Kita harus mendorong!@01262
+10|3|1265|0x16C48|Ugh! Kita tak bisa bertahan lama!@01265
+10|3|1267|0x16CA2|Kita tak punya pilihan lain selain.@01267
+10|3|1270|0x16D38|Kita mempertahankan tempat, bahkan mengorbankan hidup!@01270
+10|3|1281|0x1702D|Mari kita bertemu sekutu kita.@01281
+10|3|1291|0x1728F|Oke! Markas ini milik kita!@01291
+10|3|1321|0x179EE|Markas akan menjadi tambahan bagus buat pasukan!@01321
+10|3|1331|0x17C35|Aku datang untukmu! Aku tak bisa membiarkanmu hancurkan tempat!@01331
+10|3|1335|0x17D78|Mari kita lihat wajah kau aku tanpa trik kecil!@01335
+10|3|1352|0x18253|Tempur ini belum berakhir. Kita telah dibangunkan buat beraksi!@01352
+10|3|1357|0x1837D|Aku mundur memikirkan kembali.@01357
+10|3|1369|0x186EB|Aku tak percaya aku biarkan diriku ditarik sejauh.@01369
+10|3|1371|0x1876A|Mari kita tunggu sekutu kita.@01371
+10|3|1383|0x18A59|Kita berada keadaan kurang menguntungkan, tapi kita pintar, kita!@01383
+10|3|1384|0x18AA3|Kita berada posisi paling.@01384
+10|3|1399|0x18E98|Aku tak percaya aku biarkan musuh memancing aku keluar.@01399
+10|4|1411|0x1B0A6|Ah, akhirnya kau datang juga. Maaf atas masalah.@01411
+10|4|1433|0x1B642|Kau tak membutuhkannya, Yuan, tapi aku sini!@01433
+10|4|1473|0x1BF5A|Bagus sekali! Kita semua dimotivasi oleh keterampilan!@01473
+10|4|1482|0x1C1A8|Buat telah mencapai begitu banyak sendirian! Kau harus biarkan aku belajar darimu!@01482
+10|4|1484|0x1C244|Pedang kami saling mengayunkan bersama-sama!@01484
+10|4|1494|0x1C4C5|Mengesankan. Selalu menginspirasi buat lihat bakat.@01494
+10|4|1511|0x1C886|Kau memimpin musuh padaku? Kau seharusnya tahu baik!@01511
+10|4|1519|0x1CA92|<ESC>C1Dian Wei<ESC>R Kau!@01519
+10|4|1539|0x1CF0F|Izinkan aku buat berurusan.@01539
+10|4|1541|0x1CF5E|Tampilan luar biasa!@01541
+10|4|1559|0x1D30E|Berbahaya buat melawan sendirian, tak peduli seberapa kuat.@01559
+10|4|1603|0x1DD50|Kita berhasil, Tuanku! Kita bekerja sama dengan baik, bukan?@01603
+10|4|1609|0x1DE91|Saudara Ce, ada orang yang mengejarmu? Kalau lihat!@01609
+10|4|1618|0x1E0BA|Wow! Aku tak pernah tahu kau bisa bertarung!@01618
+10|4|1630|0x1E3DD|Mengapa kau tak meninggalkan?@01630
+10|4|1632|0x1E450|Whoa! Betapa mengagumkan!@01632
+10|4|1637|0x1E55B|Hahaha! Lupakan saja, orang tua. Biar aku yang urus para pelawak!@01637
+10|4|1639|0x1E5D5|Aku terkesan, orang!@01639
+10|4|1656|0x1EA5A|Aku berharap kau tak melihatku keadaan putus asa, tapi aku menghargai.@01656
+10|4|1657|0x1EAB1|Aku mengagumi keberanianmu, tapi kau membahayakan kami kau pergi bertarung.@01657
+10|4|1705|0x1F825|Makasih datang. Bersama-sama kita akan memusnahkan penjahat.@01705
+10|4|1706|0x1F86D|Aku terkesan. Dibutuhkan keberanian buat melawan banyak lawan dengan diri.@01706
+10|4|1748|0x20578|Kau bertahan sendirian? Kau punya nyali. Aku di sini, kita tak akan punya banyak masalah dengan banyak.@01748
+10|4|1754|0x20729|Makasih datang, Kakak, tapi aku lebih dari cukup kuat buat ambil banyak.@01754
+10|4|1768|0x20B75|Aku tahu bahwa jika aku berpura - pura menjadi rendah, kelegaan akan cepat tiba. Makasih membuktikan aku.@01768
+10|4|1769|0x20BE7|Tempur bukan tentang seberapa keras kau berjuang. Kau akan belajar taktik kalahkan kekuatan brutal.@01769
+10|4|1824|0x21C28|Makasih datang. Kurasa aku tak bisa bertahan lebih lama.@01824
+10|4|1856|0x22508|Whoa... Begitulah seharusnya! Tekan serangan!@01856
+10|4|1857|0x2253E|Ayo pergi. Stop berdiri di sekitar, kau datang!@01857
+10|4|1862|0x226A9|Bagus sekali, <ESC>C1Zhang Liao<ESC>R. Kau satu-satunya yang bisa bertahan denganku selama.@01862
+10|4|1896|0x22FC8|Tuan <ESC>C1Cao Cao<ESC>R! Di sini! Cepat! Aku akan menghajar orang jahat!@01896
+10|4|1900|0x230E9|Kau hebat, huh! Aku bisa merasakannya!@01900
+10|4|1932|0x238C6|Kau sehebat yang kudengar! Aku akan bertarung denganmu kapan!@01932
+10|4|1938|0x23A62|Jangan takut, biar aku!@01938
+10|4|1943|0x23BEF|Aku menunggumu... Pegang tanganku dan mari kita hancurkan musuh-musuh.@01943
+10|4|1963|0x2420C|Kau mendorong kami, tapi kami tak akan dikalahkan!@01963
+10|4|1965|0x24296|Kau sudah cukup baik, tapi bukankah kau sudah terlalu jauh? Biarkan aku membelamu.@01965
+10|4|2027|0x253FC|Makasih datang buat membantuku. Kau bisa meminjamkan kekuatanmu buat mengeluarkan kami dari rawa?@02027
+10|4|2041|0x2582E|Makasih datang, <ESC>C1Lu Xun<ESC>R. Aku butuh bantuanmu buat memecahkan kunci mati.@02041
+10|4|2049|0x25AA3|Tentu saja kau akan masuk, atau kau bukan dirimu! Paksa mereka kembali jika kau!@02049
+10|4|2054|0x25C2F|Yang ini menakjubkan! Aku harus bisa seperti!@02054
+10|4|2077|0x26165|Biarkan aku.@02077
+10|4|2078|0x26178|Serahkan mereka.@02078
+10|4|2079|0x26190|Kerja.@02079
+10|4|2080|0x261A1|Mengesanka.@02080
+10|4|2084|0x26221|Aku akan membantu.@02084
+10|4|2086|0x26253|Kita bekerja sama.@02086
+10|4|2106|0x26692|Sudah kubilang jangan berlebihan. Kau istirahat, aku akan mengurus orang.@02106
+10|4|2166|0x27682|Ohh! Bagus! Aku lihat aku harus mencapai banyak!@02166
+10|4|2196|0x27FAC|Kakak, kau selalu bertarung intensitas, tapi aku tak akan biarkan kau menjadi -satunya Sun terlihat!@02196
+10|4|2222|0x2872D|Lumayan buat seekor greenhorn! Kau membuatku merasa muda!@02222
+10|4|2241|0x28BF8|Bagus.@02241
+10|4|2242|0x28C06|Pergi...... Kau... Ikut.@02242
+10|4|2251|0x28D2F|<ESC>C1Liu Bei<ESC>R Selamatkan.@02251
+10|4|2262|0x28F66|Menakjubkan! Teruskan seperti!@02262
+10|4|2265|0x28FF0|Kau membawakanku bala bantuan? Aku tak akan dikalahkan oleh banyak orang.@02265
+10|4|2281|0x2944F|Criminy! Apa kau membawa musuh kemari? Sebuah trik yang cerdas, jika cukup mengganggu.@02281
+10|4|2303|0x29B44|Hmph.. Itu berjalan dengan baik karena aku! Ingat.@02303
+10|4|2310|0x29CF4|Jadilah nyaman <ESC>C1Dong Zhuo<ESC>R Kau berada.@02310
+10|4|2321|0x2A012|Kedatanganmu meyakinkan. Aku akan menghapus babi kurang ajar!@02321
+10|4|2329|0x2A272|Bahkan dewa mengagumi pekerjaanmu, tapi jangan biarkan.@02329
+10|4|2351|0x2A8B5|Kau berencana kalahkan musuh-musuh yang mengikutimu? Aku tak bisa bilang aku benci tipuan.@02351
+10|4|2358|0x2AACC|Kau berharap aku biarkan mereka ikut?@02358
+10|4|2376|0x2AE89|Woo hoo! Itu jagoanku! Lihat aku! Aku akan bertarung keras!@02376
+10|4|2383|0x2B0A0|Kerja bagus! Sekarang kita harus hidup sampai.@02383
+10|4|2408|0x2B7BF|Koordinasi yang luar biasa. Aku berharap hasil yang sama darimu mulai.@02408
+10|4|2412|0x2B8C1|Kau datang buat selamatkan!@02412
+10|4|2481|0x2CA41|Begitulah caranya. Kau menginspirasi kami.@02481
+10|5|2507|0x2EF24|Aku akan kembali! Aku tahu wajahmu! Ingat!@02507
+10|5|2508|0x2EF5D|Aku pergi, siapa akan melindungi.@02508
+10|5|2523|0x2F33D|Datang hadapi!@02523
+10|5|2529|0x2F485|Apakah tempat dimana jalan prajurit.@02529
+10|5|2546|0x2F8B7|<ESC>C1Sima Yi<ESC>R, kau lakukan apa yang kau rencanakan? Maka bergembiralah, sebab kalian tak akan pergi!@02546
+10|5|2551|0x2FA75|<ESC>C1Guan Yu<ESC>R Jadi kau menolak buat bergabung.@02551
+10|5|2565|0x2FE5F|Hmph! Jadi kau putra dari Tiger. Mari kita lihat apa yang kau terbuat.@02565
+10|5|2581|0x302CF|Kau tak boleh memutuskan tempur!@02581
+10|5|2586|0x303B8|<ESC>C1Zhuge Liang<ESC>R, Aku akan membawa kau!@02586
+10|5|2593|0x3058B|Biarkan aku menjadi!@02593
+10|5|2605|0x30858|Aku tak akan!@02605
+10|5|2607|0x308C0|Hadapi aku kau!@02607
+10|5|2608|0x308DC|Bertarung?! Seorang pria setelah hatiku!@02608
+10|5|2620|0x30B78|Jadi aku bukan -satunya ditakdirkan buat tetap.@02620
+10|5|2626|0x30CF2|Lain kali kita bertemu, akan menjadi!@02626
+10|5|2628|0x30D7D|Aku akan!@02628
+10|5|2629|0x30D95|Kau pikir kau bisa melakukannya?@02629
+10|5|2630|0x30DBF|Aku akan mengalahkanmu mengakhiri!@02630
+10|5|2640|0x30FB6|Aku gagal. Aku akan pergi!@02640
+10|5|2642|0x31004|<ESC>C1Xiahou Dun<ESC>R, hadapi!@02642
+10|5|2654|0x31326|Bagus sekali, <ESC>C1Zhang Liao<ESC>R! Semoga jalanmu lebih tinggi!@02654
+10|5|2670|0x3177E|Apa kau siap?@02670
+10|5|2671|0x3179E|Kau pikir kau bisa mengalahkanku!@02671
+10|5|2676|0x3189C|Bagaimana aku.@02676
+10|5|2682|0x31A68|Kami akan menarik kembali.@02682
+10|5|2688|0x31BC2|Buat teman-temanku, buat rakyatku, buat masa depan kita, aku!@02688
+10|5|2696|0x31E22|Aku tak kalah.@02696
+10|5|2711|0x321BA|Ahhh! Aku merasakan kekuatanku menghilang. Aku tak bisa menari.@02711
+10|5|2732|0x3270D|Aku tak pernah membayangkan dipukuli.@02732
+10|5|2735|0x327A8|Cukup! Kau tak akan pergi lebih jauh!@02735
+10|5|2738|0x3283D|Aku lapar, jadi cukup buat hari!@02738
+10|5|2784|0x333A5|Apakah kau ingin terlihat anak ayahmu sehingga kau terburu-buru buat berjuang tempur tak?@02784
+10|5|2788|0x334B8|Jadi dia menyembunyikan taringnya selama.@02788
+10|5|2789|0x33506|Apa kau akan datang?@02789
+10|5|2792|0x335A9|Aku akan menghentikanmu mati!@02792
+10|5|2800|0x33798|Tuan <ESC>C1Sun Ce<ESC>R. Mari kita putuskan!@02800
+10|5|2801|0x337CA|Apa aku masih gagal? Aku akan datang!@02801
+10|5|2809|0x339BE|Bagaimana ini bisa terjadi. Kukira aku telah belajar lebih.@02809
+10|5|2823|0x33D02|Aku berharap buat menjalani hidupku.@02823
+10|5|2828|0x33DAA|Aku tak akan!@02828
+10|5|2829|0x33DC1|Aku akan mengingat!@02829
+10|5|2837|0x33F57|Aku tak berakhir.@02837
+10|5|2852|0x342C3|Datang hadapi!@02852
+10|5|2863|0x3452F|Ini tempur memutuskan? Baik. <ESC>C1Cao Cao<ESC>R! Mari kita selesaikan!@02863
+10|5|2870|0x346F2|Tanah ini tak akan menjadi milikmu! Kau tahu itu benar. Kalau mari kita akhiri!@02870
+10|5|2871|0x3474E|Bagaimana aku kalah?@02871
+10|5|2883|0x349BB|Tunggu, <ESC>C1Cao Cao<ESC>R! Aku akan menjatuhkanmu!@02883
+10|5|2884|0x349F3|Aku akan memimpin pasukan kita buat menang atasmu, <ESC>C1Cao Cao<ESC>R! Aku menunggu lama hari!@02884
+10|5|2887|0x34ADF|Datang hadapi aku kau!@02887
+10|5|2903|0x34E63|Aku tak akan mengampunimu bahkan kau!@02903
+10|5|2921|0x352BC|Mimpiku di luar jangkauan. Hanya keluar.@02921
+10|5|2925|0x353D0|Aku akan menghancurkanmu pribadi, dasar bajingan tak!@02925
+10|5|2927|0x3545E|Aku akan mengingat, binatang tak tahu!@02927
+10|5|2928|0x35491|Seharusnya aku tak membawamu.@02928
+10|5|2933|0x355BC|Kau sudah sejauh ini. Buat menghormati itu, aku akan hadapi kau.@02933
+10|5|2943|0x35872|Aku akan meletakkan murka surga!@02943
+10|5|2950|0x359F5|Izinkan aku buat menguji.@02950
+10|5|2977|0x36068|Apakah nasib?@02977
+10|5|3005|0x36692|Kebijaksanaanku tak.@03005
+10|5|3011|0x3682E|Kau akan belajar buat menyesali!@03011
+35|4|426|0xC1FA|Ia selesai bertarung, tapi pasukannya terlalu banyak! Kita harus mundur!
+81|0|140|0xA16A|R! Komando pasukan kuserahkan padamu!@03279
+81|0|198|0xAD10|Menyedihk.@04135
+1450|0|53|0x14E2|R.
+1450|0|285|0x3702|R.
+1450|0|325|0x3CFA|R akhirnya.
+1450|0|366|0x4193|R atas.
+1450|0|604|0x6EBA|R.
+1450|0|625|0x722E|R akhirnya putuskan membawa Cheng.
+1450|0|699|0x7C89|R.
+1450|0|1011|0xBB3F|R.
+1450|0|1089|0xCF07|R ke posisi figurehead tanpa kekuatan sebenarnya, dan mencoba merebut kekuasaan dirinya.
+1450|0|1153|0xE066|R.
+1450|0|1176|0xEA27|R, melindungi perbatasan Wu baik, tapi bahkan ia tak bisa mencegah pembusukan dari.
+1450|0|1554|0x13CD1|R, berkontribusi ahli.
+1450|0|1697|0x151C7|R, dia merekomendasikan menyerah, tapi dibunuh Pang De.
+1450|0|1785|0x16122|R.
+1450|0|1830|0x16760|R.
+1450|0|1919|0x1737A|R meninggal.
+1450|0|2403|0x1BBC2|Kematian R, dia dipromosikan jadi Perdana.
+1450|0|2437|0x1C10B|R.
+1450|0|2725|0x1E990|Anak buah R sedang menunggu persimpangan Sungai.
+1450|0|2747|0x1EDAA|R serang Cheng Du, memaksanya mengundurkan.
+1450|0|2929|0x207E0|R.
+1450|0|3108|0x21FEE|R.
+1450|0|3128|0x2224E|R.
+1450|0|3190|0x22D34|R. Dia jadi Putra Mahkota ketika Sun Quan ambil tahta sebagai kaisar. Baik bijaksana dan berbudi luhur, ia punya bakat dari pria besar, tapi meninggal karena sakit di usia muda. Di tempat tidur kematiannya, berkemauan adiknya, Sun He, jadi Putra Mahkota.
+1450|0|3227|0x2348E|R dekat kematian, ia kembali membantu.
+1450|0|3325|0x242E5|R.
+1450|0|3422|0x24FFA|R membuatnya jadi Kapten Si.
+1450|0|3912|0x29360|R.
+1450|0|4113|0x2AEC7|R sejak pertama kali dia angkat.
+1450|0|4117|0x2AF6C|R.
+1450|0|4297|0x2CA87|R.
+1450|0|4415|0x2DDFB|R.
+1450|0|4605|0x2FC41|Bantuan R, memungkinkan dia.
+1450|0|4687|0x30C63|R.
+1450|0|4714|0x30F99|R.
+1450|0|4766|0x3144A|R.
+1450|0|4794|0x31736|R, menyebabkan keputusasaan antara.
+1450|0|4906|0x3228C|R diarahkan seluruh kekuatan.
+1450|0|4917|0x323F9|R memerintahkan pasukannya.
+1450|0|4941|0x326E2|R.
+1450|0|5022|0x32F6E|R ambil kekuatan besar selatan, merasakan kesempatan menyatukan.
+1450|0|5026|0x32FDA|R memimpin menunggu penyergapan terhadapnya Ru Xu.
+1450|0|5102|0x3383E|R menunggu sampai malam mengatur markas Shu terbakar meluncurkan serangan tak.
+1450|0|5151|0x33DC6|R.
+1450|0|5252|0x3558A|Antara pria, Lu Bu.
+1450|0|5356|0x36ABA|R Wei meluncurkan serangan.
+1450|0|5621|0x3A144|R.
+1450|0|5699|0x3B1D4|R.
+1450|0|5846|0x3D3F9|R memerintahkan pengikut.
+1450|0|5860|0x3D5D7|R pingsan kalahkan pasukan pemberontak.
+1450|0|5869|0x3D77F|R dipimpin Zhang.
+1450|0|5873|0x3D7B3|R membantai.
+1450|0|6022|0x3E94E|R.
+1450|0|6189|0x3FB72|R menaklukkan Han Zhong menyatakan dirinya.
+1450|0|6221|0x3FFAB|R membangkitkan kekuatan.
+1450|0|6258|0x404D2|R serang selatan mendapatkan rasa.
+1450|0|6348|0x411A4|Sima Yan memerintahkan Du Yu Wang Jun angkat pasukan menaklukkan.
+10|3|321|0x7725|Kita tunggu di sini sampai sekutu datang.
+
+# --- pemulihan makna & typo dialog ---
+10|4|1701|0x1F704|Aku merasa terhormat bertarung denganmu, Tuan Liu Bei! Lebih dari yang bisa kuminta.
+10|4|1817|0x21A06|Senang melihatmu, Zhang Fei! Aku butuh bantuanmu mengalahkan para penjahat ini.
+10|4|1820|0x21B48|Kita berhasil, Zhang Fei! Aku selalu merasa lebih kuat di dekatmu.
+10|5|2553|0x2FAE3|Aku puji perbuatanmu, Guan Yu! Tapi datang sendiri berarti kematianmu!
+10|4|1679|0x1F0A8|Kau terpisah, Quan? Tentu saja tidak, kau terlalu pintar untuk itu.
+10|4|2357|0x2AA5B|Bertarung sendiri tanpa aku, sayang? Apa maksudmu? Mulai sekarang kita bersama!
+10|4|2470|0x2C762|Memancing mereka begitu tanda taktik sejati. Izinkan aku membantumu.
+10|4|2044|0x25933|Ya! Kerja sama hebat, Lu Xun. Kami yakin kau bisa memikul masa depan Wu.
+10|4|2009|0x24EFC|Kau maju kalau bisa mengimbangiku. Ya, kita cocok berpasangan.
+81|0|178|0xA948|Tuanku! Perahu aneh terlihat di sisi sungai yang menghadap matahari. Bau minyak.
+10|3|18|0x25FF|Dari mana mereka datang?! Ini pertanda buruk bagi pasukan kita!
+10|3|679|0xD94D|Kutukan! Aku melampaui batas diriku. Aku harus mencari jalan keluar.
+10|3|109|0x3D7A|Aku begitu terlena mengejar kejayaan sampai lupa di mana aku berada...
+10|5|2655|0x3136C|Bahkan tugasku pun kau lampaui? Selamat tinggal, Zhang Liao, kesatria sejati!
+35|4|970|0x1566B|Pemimpin Turban
+35|4|992|0x15D13|Pemimpin Turban
+35|5|113|0x22B19|Pemimpin Turban
+35|4|970|0x1566B|Ya, dari hajar bandit Turban Kuning sampai ini. Siapa sangka, ya?
+35|4|992|0x15D13|Turban Kuning salah karena buatku marah... Kuberi pelajaran!
+10|5|2655|0x3136C|Bahkan tugasku pun kau lampaui? Selamat tinggal, <ESC>C1Zhang Liao<ESC>R, kesatria!

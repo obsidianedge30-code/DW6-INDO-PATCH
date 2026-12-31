@@ -232,7 +232,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1551,0x13CA2,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1552,0x13CAC,28,R at the recommendation of ,R pada rekomendasi,YES,Entry1450 ensik cepat
 1450,0,1553,0x13CC8,9,C1Xun Yu,C1Xun Yu,YES,Entry1450 ensik cepat
-1450,0,1554,0x13CD1,31,"R, contributing as strategist.","R, berkontribusi ahli",YES,Entry1450 ensik cepat
+1450,0,1554,0x13CD1,31,"R, contributing as strategist.","R, berkontribusi ahli.",YES,Entry1450 ensik cepat
 1450,0,1555,0x13D48,14,Cheng Yuanzhi,Cheng Yuanzhi,YES,Entry1450 ensik cepat
 1450,0,1556,0x13D57,90,"A Yellow Turban officer. Controlling an army of rebels, he attacked You Province. He met ","Perwira Turban Kuning. Memimpin pasukan pemberontak, ia serang Provinsi You. Ia bertemu",YES,Entry1450 ensik cepat
 1450,0,1557,0x13DB1,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
@@ -375,7 +375,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1694,0x15170,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
 1450,0,1695,0x1517A,65,"R, but were later surrounded by his water attack. Together with ","R, tapi lalu dikelilingi oleh serangan airnya. Bersama dengan",YES,Entry1450 ensik cepat
 1450,0,1696,0x151BB,12,C1Dong Heng,C1Dong Heng,YES,Entry1450 ensik cepat
-1450,0,1697,0x151C7,64,"R, he recommended surrender, but was killed by Pang De instead.","R, dia merekomendasikan menyerah, tapi dibunuh Pang De",YES,Entry1450 ensik cepat
+1450,0,1697,0x151C7,64,"R, he recommended surrender, but was killed by Pang De instead.","R, dia merekomendasikan menyerah, tapi dibunuh Pang De.",YES,Entry1450 ensik cepat
 1450,0,1698,0x15260,11,Dong Cheng,Dong Cheng,YES,Entry1450 ensik cepat
 1450,0,1699,0x1526C,137,"Brigadier General of the Late Han. Emperor Xian's father-in-law. When Emperor Xian left Chang An and left for Luo Yang, he defeated the ","Brigadir Jenderal akhir Han. Mertua Kaisar Xian. Saat Kaisar Xian meninggalkan Chang An menuju Luo Yang, ia mengalahkan",YES,Entry1450 ensik cepat
 1450,0,1700,0x152F5,9,C1Guo Si,C1Guo Si,YES,Entry1450 ensik cepat
@@ -463,7 +463,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1782,0x160E0,10,C1Han Sui,C1Han Sui,YES,Entry1450 ensik cepat
 1450,0,1783,0x160EA,47,"R to escape, and was consequently executed by ","R kabur, dan akibatnya dieksekusi oleh",YES,Entry1450 ensik cepat
 1450,0,1784,0x16119,9,C1Li Jue,C1Li Jue,YES,Entry1450 ensik cepat
-1450,0,1785,0x16122,15,R for treason.,R,YES,Entry1450 ensik cepat
+1450,0,1785,0x16122,15,R for treason.,R.,YES,Entry1450 ensik cepat
 1450,0,1786,0x1618C,9,Fan Neng,Fan Neng,YES,Entry1450 ensik cepat
 1450,0,1787,0x16196,15,An officer of ,Perwira,YES,Entry1450 ensik cepat
 1450,0,1788,0x161A5,11,C1Liu Yong,C1Liu Yong,YES,Entry1450 ensik cepat
@@ -508,7 +508,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1827,0x1673C,8,Feng Ji,Feng Ji,YES,Entry1450 ensik cepat
 1450,0,1828,0x16745,15,Officer under ,Petugas bawah,YES,Entry1450 ensik cepat
 1450,0,1829,0x16754,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
-1450,0,1830,0x16760,4,R. ,R,YES,Entry1450 ensik cepat
+1450,0,1830,0x16760,4,R. ,R.,YES,Entry1450 ensik cepat
 1450,0,1831,0x16764,9,C1Xun Yu,C1Xun Yu,YES,Entry1450 ensik cepat
 1450,0,1832,0x1676D,122,"R said that Feng Ji ""...has courage but does not listen to other's opinions."" He had a competitive nature, and slandered ","R kata Feng Ji... Punya keberanian tapi tak mendengarkan pendapat orang lain. Dia punya sifat kompetitif, dan difitnah",YES,Entry1450 ensik cepat
 1450,0,1833,0x167E7,12,C1Tian Feng,C1Tian Feng,YES,Entry1450 ensik cepat
@@ -597,7 +597,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1916,0x17345,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
 1450,0,1917,0x1734D,35,"R's defeat, he was brought before ","Kekalahan R, dia dibawa sebelum",YES,Entry1450 ensik cepat
 1450,0,1918,0x17370,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,1919,0x1737A,22,R and died honorably.,R meninggal,YES,Entry1450 ensik cepat
+1450,0,1919,0x1737A,22,R and died honorably.,R meninggal.,YES,Entry1450 ensik cepat
 1450,0,1920,0x173E8,10,Gao Xiang,Gao Xiang,YES,Entry1450 ensik cepat
 1450,0,1921,0x173F3,54,Lower general of Shu. He participated in a number of ,Turunkan Jenderal Shu. Dia berpartisipasi sejumlah,YES,Entry1450 ensik cepat
 1450,0,1922,0x17429,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
