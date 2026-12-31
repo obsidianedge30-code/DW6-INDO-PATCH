@@ -5323,6 +5323,130 @@ Letnan Kolonel"
 36,6,10,0x1003,10,9,9,muat-slot,tidak,,Wang Ping,Wang Ping
 36,6,11,0x100D,10,9,9,muat-slot,tidak,,Xiahou Ba,Xiahou Ba
 36,6,12,0x1017,8,7,7,muat-slot,tidak,,Cao Cao,Cao Cao
+65,0,0,0x132c,10,9,9,muat-slot,tidak,,West Fort,Benteng B
+65,0,1,0x1336,24,23,21,muat-slot,tidak,,Yellow Turban Main Camp,Kemah Utama S. Kuning
+65,0,2,0x134e,10,9,9,muat-slot,tidak,,East Fort,Benteng T
+65,0,3,0x1358,13,12,12,muat-slot,tidak,,Central Camp,Kemah Tengah
+65,0,4,0x1365,15,14,14,muat-slot,tidak,,Southwest Fort,Benteng B.Daya
+65,0,5,0x1374,15,14,14,muat-slot,tidak,,Southeast Fort,Benteng T.Daya
+65,0,6,0x1383,14,13,9,muat-slot,tidak,,Han Main Camp,Kemah Han
+65,0,7,0x1391,15,14,10,muat-slot,tidak,,Northwest Gate,Gerbang BL
+65,0,8,0x13a0,21,20,17,muat-slot,tidak,,Northeast Third Gate,Gerbang TL Ketiga
+65,0,9,0x13b5,22,21,16,muat-slot,tidak,,Northeast Second Gate,Gerbang TL Kedua
+65,0,10,0x13cb,21,20,18,muat-slot,tidak,,Northeast First Gate,Gerbang TL Pertama
+65,0,11,0x13e0,20988,14,14,muat-slot,tidak,,Southeast Gate,Gerbang T.Daya
+65,0,12,0x65dc,7,5,2,muat-slot,tidak,,11The,11
+65,0,13,0x65e3,13,12,10,muat-slot,tidak,,C4drawbridge,C4Jembatan
+65,0,14,0x65f0,23,19,19,muat-slot,tidak,,R has been lowered!,R sudah diturunkan!
+65,0,15,0x6607,12,11,11,muat-slot,tidak,,C2Zhang Bao,C2Zhang Bao
+65,0,16,0x6613,26,24,16,muat-slot,tidak,,R has conjured clouds of,R memanggil awan
+65,0,17,0x662d,10,6,6,muat-slot,tidak,,C4dust,C4debu
+65,0,18,0x6637,7,5,2,muat-slot,tidak,,11The,11
+65,0,19,0x663e,7,6,6,muat-slot,tidak,,C4dust,C4Debu
+65,0,20,0x6645,22,18,17,muat-slot,tidak,,R has disappeared!,R pun menghilang!
+65,0,21,0x665b,14,13,13,muat-slot,tidak,,C2Zhang Liang,C2Zhang Liang
+65,0,22,0x6669,16,14,11,muat-slot,tidak,,R has conjured,R memanggil
+65,0,23,0x6679,22,18,15,muat-slot,tidak,,C2phantom soldiers,C2prajurit maya
+65,0,24,0x668f,7,5,2,muat-slot,tidak,,11The,11
+65,0,25,0x6696,19,18,15,muat-slot,tidak,,C2phantom soldiers,C2Prajurit maya
+65,0,26,0x66a9,23,19,17,muat-slot,tidak,,R have disappeared!,R pun menghilang!
+65,0,27,0x66c0,17,16,16,muat-slot,tidak,,C2Zhang Mancheng,C2Zhang Mancheng
+65,0,28,0x66d1,31,29,20,muat-slot,tidak,,R's sorcery has activated the,Sihir R mengaktifkan
+65,0,29,0x66f0,19,15,12,muat-slot,tidak,,C4flame battery,C4meriam api
+65,0,30,0x6703,7,5,2,muat-slot,tidak,,11The,11
+65,0,31,0x670a,16,15,12,muat-slot,tidak,,C4flame battery,C4Meriam api
+65,0,32,0x671a,27,26,21,muat-slot,tidak,,R has stopped functioning!,R berhenti berfungsi!
+65,0,33,0x6735,13,11,10,muat-slot,tidak,,00Lower the,00Turunkan
+65,0,34,0x6742,13,12,10,muat-slot,tidak,,C4drawbridge,C4jembatan
+65,0,35,0x674f,16,14,8,muat-slot,tidak,,R and send out,"R, kirim"
+65,0,36,0x675f,11,10,10,muat-slot,tidak,,C1Wang Yun,C1Wang Yun
+65,0,37,0x676a,7,5,5,muat-slot,tidak,,R and,R dan
+65,0,38,0x6771,12,8,8,muat-slot,tidak,,C1Guo Si,C1Guo Si
+65,0,39,0x677d,13,11,10,muat-slot,tidak,,00Lower the,00Turunkan
+65,0,40,0x678a,13,12,10,muat-slot,tidak,,C4drawbridge,C4jembatan
+65,0,41,0x6797,27,26,24,muat-slot,tidak,,R by attacking its planks!,R dengan pukul papannya!
+65,0,42,0x67b2,7,5,2,muat-slot,tidak,,11The,11
+65,0,43,0x67b9,41,40,27,muat-slot,tidak,,C4dust on the north side of the stairway,C4debu di sisi utara tangga
+65,0,44,0x67e2,19,18,17,muat-slot,tidak,,R has disappeared!,R pun menghilang!
+65,0,45,0x67f5,7,5,2,muat-slot,tidak,,11The,11
+65,0,46,0x67fc,41,40,29,muat-slot,tidak,,C4dust on the south side of the stairway,C4debu di sisi selatan tangga
+65,0,47,0x6825,19,18,17,muat-slot,tidak,,R has disappeared!,R pun menghilang!
+65,0,48,0x6838,12,10,10,muat-slot,tidak,,00Stop the,00Hentikan
+65,0,49,0x6844,7,6,6,muat-slot,tidak,,C4dust,C4debu
+65,0,50,0x684b,21,19,18,muat-slot,tidak,,R by destroying the,R dengan hancurkan
+65,0,51,0x6860,11,7,7,muat-slot,tidak,,C4altar,C4altar
+65,0,52,0x686b,7,5,2,muat-slot,tidak,,23The,23
+65,0,53,0x6872,17,16,15,muat-slot,tidak,,C2Yellow Turbans,C2Serban Kuning
+65,0,54,0x6883,33,32,29,muat-slot,tidak,,R have launched a counterattack!,R melancarkan serangan balik!
+65,0,55,0x68a4,28,26,20,muat-slot,tidak,,00Circle around behind the,00Putari ke belakang
+65,0,56,0x68c0,13,12,10,muat-slot,tidak,,C4drawbridge,C4jembatan
+65,0,57,0x68cd,18,14,14,muat-slot,tidak,,R and open it!,R dan bukalah!
+65,0,58,0x68df,11,10,10,muat-slot,tidak,,C1Wang Yun,C1Wang Yun
+65,0,59,0x68ea,7,5,5,muat-slot,tidak,,R and,R dan
+65,0,60,0x68f1,9,8,8,muat-slot,tidak,,C1Guo Si,C1Guo Si
+65,0,61,0x68fa,26,25,22,muat-slot,tidak,,R have started advancing!,R mulai bergerak maju!
+65,0,62,0x6914,28,26,17,muat-slot,tidak,,11Start advancing from the,11Mulai maju dari
+65,0,63,0x6930,19,15,11,muat-slot,tidak,,C4Han main camp,C4kemah Han
+65,0,64,0x6943,15,13,11,muat-slot,tidak,,11Destroy the,11Hancurkan
+65,0,65,0x6952,16,12,11,muat-slot,tidak,,C4east altar,C4altar Tmr
+65,0,66,0x6962,15,13,11,muat-slot,tidak,,11Destroy the,11Hancurkan
+65,0,67,0x6971,112,12,11,muat-slot,tidak,,C4west altar,C4altar Brt
+65,0,68,0x69e1,13,12,12,muat-slot,tidak,,C2Zhang Jiao,C2Zhang Jiao
+65,0,69,0x69ee,124,123,98,muat-slot,tidak,,R must be punished for causing this rebellion. One force go east. The other west. We will catch the enemy between us!@03019,"R harus dihukum karena memberontak. Satu pasukan ke timur, satu ke barat. Kita kepung musuh!@03019"
+65,0,70,0x6a6a,67,66,57,muat-slot,tidak,,The bridge is down! Now! All forces advance over the bridge!@03020,Jembatan turun! Semua pasukan maju lewati jembatan!@03020
+65,0,71,0x6aad,66,65,61,muat-slot,tidak,,You foul spawn shall fall before the splendor of our power!@03021,Kau ciptaan kotor akan jatuh oleh keagungan kuasa kami!@03021
+65,0,72,0x6aef,49,48,42,muat-slot,tidak,,Tch. We can advance through this trickery!@03022,Cih. Kita bisa lewati tipu daya ini!@03022
+65,0,73,0x6b20,103,102,82,muat-slot,tidak,,All of these tricks have a source. There should be some kind of altar in their base! Destroy it!@03023,Semua tipuan ini ada sumbernya. Pasti ada altar di markas mereka! Hancurkan!@03023
+65,0,74,0x6b87,94,93,60,muat-slot,tidak,,"You fools, your time is finished! You see before you the new age of the Yellow Turbans!@03024",Bodoh! Waktumu habis. Inilah zaman baru Serban Kuning!@03024
+65,0,75,0x6be5,93,92,76,muat-slot,tidak,,"Do not falter! It is merely an illusion! If you cut down the caster, it will all fade!@03025","Jangan goyah! Itu cuma ilusi! Tumbangkan penyihirnya, semua kan sirna!@03025"
+65,0,76,0x6c42,91,90,65,muat-slot,tidak,,There is no place for you in the new world. May these flames burn you to the ground!@03026,Tak ada tempatmu di dunia baru. Biar api ini hanguskan kau!@03026
+65,0,77,0x6c9d,106,105,78,muat-slot,tidak,,They think to stop our progress with fire? Find out where the flames are coming from and stop them!@03027,Mereka kira api bisa menghentikan kami? Cari sumber apinya dan hentikan!@03027
+65,0,78,0x6d07,58,57,49,muat-slot,tidak,,Alright! We have stopped all their so-called magic!@03028,Bagus! Semua sihir mereka sudah dihentikan!@03028
+65,0,79,0x6d41,19,17,16,muat-slot,tidak,,Only their leader,Tinggal pemimpin
+65,0,80,0x6d54,13,12,12,muat-slot,tidak,,C2Zhang Jiao,C2Zhang Jiao
+65,0,81,0x6d61,34,33,23,muat-slot,tidak,,R is left! Troops! Forward!@03029,R! Pasukan! Maju!@03029
+65,0,82,0x6d83,109,108,83,muat-slot,tidak,,The people have shown their support for the new age! We shall not fall to the dregs of a dying empire!@03030,Rakyat sudah mendukung zaman baru! Kami tak tumbang oleh sisa negeri sekarat!@03030
+65,0,83,0x6df0,68,67,56,muat-slot,tidak,,Ahh... The land fails and the new age is still so far away...@03031,"Ahh... Negeri ini runtuh, zaman baru masih jauh...@03031"
+65,0,84,0x6e34,97,96,86,muat-slot,tidak,,The Yellow Turbans' rebellion has been quelled! You have all fought well! Victory is ours!@03032,Pemberontakan Serban Kuning sudah ditumpas! Kalian bertempur hebat! Kita menang!@03032
+65,0,85,0x6e95,94,93,49,muat-slot,tidak,,It looks like you really know how to use those things. I can tell this is gonna be fun!@03677,Rupanya kau pandai memakai itu. Pasti seru!@03677
+65,0,86,0x6ef3,17,15,14,muat-slot,tidak,,"You too, Master","Kau juga, Tuan"
+65,0,87,0x6f04,9,8,8,muat-slot,tidak,,C1Sun Ce,C1Sun Ce
+65,0,88,0x6f0d,77,76,58,muat-slot,tidak,,"R, are quite skilled. Together, we will surely claim victory this day!@03678","R, cukup mahir. Bersama, hari ini kita pasti menang!@03678"
+65,0,89,0x6f5a,6,4,3,muat-slot,tidak,,That,Itu
+65,0,90,0x6f60,12,11,11,muat-slot,tidak,,C1Taishi Ci,C1Taishi Ci
+65,0,91,0x6f6c,68,67,53,muat-slot,tidak,,R is an interesting guy. I hope I can meet him again someday.@03679,R orang yang menarik. Semoga bisa bertemu lagi.@03679
+65,0,92,0x6fb0,86,84,73,muat-slot,tidak,,"The rebellion seems to have been quelled. With this, I have repaid my debt to Master","Pemberontakan tampaknya sudah tumpas. Dengan ini, lunas utangku pada Tuan"
+65,0,93,0x7006,12,11,11,muat-slot,tidak,,C1Kong Rong,C1Kong Rong
+65,0,94,0x7012,150,8,8,muat-slot,tidak,,R.@03680,R.@03680
+65,0,95,0x70a8,8,6,6,muat-slot,tidak,,Defeat,Kalahi
+65,0,96,0x70b0,9,4,4,muat-slot,tidak,,C2%s,C2%s
+65,0,97,0x70b9,5,4,4,muat-slot,tidak,,C1%s,C1%s
+65,0,98,0x70be,13,12,12,muat-slot,tidak,,R withdraws.,R pun mundur
+65,0,99,0x70cb,11,9,8,muat-slot,tidak,,Lower the,Turunkan
+65,0,100,0x70d6,13,12,10,muat-slot,tidak,,C4drawbridge,C4jembatan
+65,0,101,0x70e3,12,11,11,muat-slot,tidak,,R in 5 min.,R 5mnt lagi
+65,0,102,0x70ef,8,6,6,muat-slot,tidak,,Defeat,Kalahi
+65,0,103,0x70f7,5,4,4,muat-slot,tidak,,C2%s,C2%s
+65,0,104,0x70fc,7,5,5,muat-slot,tidak,,R and,R dan
+65,0,105,0x7103,5,4,4,muat-slot,tidak,,C2%s,C2%s
+65,0,106,0x7108,16,14,14,muat-slot,tidak,,R and stop the,R dan hentikan
+65,0,107,0x7118,7,6,6,muat-slot,tidak,,C4dust,C4debu
+65,0,108,0x711f,13,12,12,muat-slot,tidak,,R in 15 min.,R 15mnt lagi
+65,0,109,0x712c,21,19,19,muat-slot,tidak,,Win in 20 min. with,Menang 20mnt dengan
+65,0,110,0x7141,5,4,4,muat-slot,tidak,,C1%s,C1%s
+65,0,111,0x7146,7,5,5,muat-slot,tidak,,R and,R dan
+65,0,112,0x714d,5,4,4,muat-slot,tidak,,C1%s,C1%s
+65,0,113,0x7152,6,4,4,muat-slot,tidak,,R in,R di
+65,0,114,0x7158,744,4,4,muat-slot,tidak,,C4%s,C4%s
+65,0,115,0x7440,18,10,8,muat-slot,tidak,,Drawbridge,Jembatan
+65,0,116,0x7452,22,4,4,muat-slot,tidak,,Dust,Debu
+65,0,117,0x7468,44,42,36,muat-slot,tidak,,There are three routes to the enemy leader,Ada tiga jalur menuju pemimpin musuh
+65,0,118,0x7494,13,12,12,muat-slot,tidak,,C2Zhang Jiao,C2Zhang Jiao
+65,0,119,0x74a1,64,62,51,muat-slot,tidak,,"R, but the enemy will no doubt use various means to impede the","R, tapi musuh pasti pakai berbagai cara menghalangi"
+65,0,120,0x74e1,13,12,10,muat-slot,tidak,,C1Han Forces,C1Pas. Han
+65,0,121,0x74ee,176,174,140,muat-slot,tidak,,R. But man can be a resourceful beast. Provide steadfast assistance to your allies to take out their leader. Quelling the rebellion should be a simple matter if you keep your,R. Tapi manusia bisa cerdik. Bantu sekutumu dengan tekun untuk menumbangkan pemimpin mereka. Menumpas pemberontakan akan mudah bila kau jaga
+65,0,122,0x759e,9,8,6,muat-slot,tidak,,C1forces,C1bala
+65,0,123,0x75a7,153,18,17,muat-slot,tidak,,R in high spirits.,R tetap semangat.
 81,0,0,0x132C,11,10,9,muat-slot,ya,koreksi-manual,North Fort,Benteng U
 81,0,1,0x1337,11,10,9,muat-slot,tidak,,North Post,Pos Utara
 81,0,2,0x1342,10,9,9,muat-slot,ya,koreksi-manual,East Fort,Benteng T

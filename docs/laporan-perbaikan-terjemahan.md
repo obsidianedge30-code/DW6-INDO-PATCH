@@ -706,3 +706,38 @@ Contoh sebelum → sesudah:
 
 Entry **1462** (3.857 byte) tidak memuat string sama sekali → tidak ada yang bisa
 diterjemahkan; kalau ada layar yang masih Inggris, sumbernya entry grafis.
+
+## Lapis kedua puluh empat: temuan entri 65–127 + batch pertama (entry 65)
+
+Berkas `hasil-04/teks-entri.txt` dari ISO asli membuka **63 entry yang selama ini
+tidak ada di repo**: `65`–`127`. Ini bank pesan per stage — bukan file teks
+besar, melainkan kumpulan fragmen yang dirangkai di layar:
+
+| Isi | Contoh |
+|---|---|
+| Label peta | `West Fort`, `Fan Castle South Yard`, `Hu Lao Gate Watchpost` |
+| Pesan objektif | `Defeat`, `C2%s`, `R withdraws.` |
+| Pengumuman | `R has conjured clouds of`, `C4dust`, `R has disappeared!` |
+| Briefing taktis panjang | sampai 336 karakter, memuat token `R` dan `C1..C4` |
+
+Angka: **6.900 string, 3.056 unik**, panjang 2–336 karakter (median 30).
+Semua berslot mepet (`slot = len(asli) + 1`), jadi label pendek wajib memakai
+singkatan arah: `B`/`T`/`U`/`S`/`Tg`, `TL`/`BL`/`BD`/`TG`.
+
+### Batch pertama: entry 65 (124 string) — selesai
+
+`translations/entry65-pesan-id.csv`, semua **muat slot**.
+
+| Offset | Sebelum | Sesudah |
+|---|---|---|
+| `0x1336` | `Yellow Turban Main Camp` | `Kemah Utama S. Kuning` |
+| `0x6696` + `0x66a9` | `phantom soldiers` + `have disappeared!` | `Prajurit maya` + `pun menghilang!` |
+| `0x6e34` | `The Yellow Turbans' rebellion has been quelled! You have all fought well! Victory is ours!` | `Pemberontakan Serban Kuning sudah ditumpas! Kalian bertempur hebat! Kita menang!` |
+
+Catatan teknis: dua perbaikan pada `tools/perbaiki-terjemahan.py`
+- `normalize()` dulu menyisipkan spasi setelah titik pada singkatan
+  (`B.Daya` → `B. Daya`, lalu baris dipangkas jadi `Benteng B.`). Kini
+  singkatan satu huruf dan token `<ESC>R` dikecualikan → 51 baris entry 10
+  terverifikasi kembali identik dengan versi sebelumnya.
+
+Sisa: **62 entry** (`66`–`127`), dikerjakan bertahap per entry.

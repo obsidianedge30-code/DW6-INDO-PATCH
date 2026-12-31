@@ -145,7 +145,17 @@ def normalize(o, t, is_dialog=False):
         t = t.replace('\n', NL)
     t = re.sub(r'\s+', ' ', t).strip()
     t = re.sub(r'\s+([,.!?;:])', r'\1', t)
-    t = re.sub(r'(?<=[.!?])(?=[A-Z][a-z])', r' ', t)
+    # Sisipkan spasi setelah akhir kalimat, TAPI jangan setelah singkatan satu huruf
+    # (mis. 'B.Daya') dan jangan setelah token nama '<ESC>R'.
+    def _spasi(m):
+        s0, i = m.string, m.start()
+        j = i - 2
+        if j >= 0 and s0[j - 1:j + 1] == '>R':
+            return ' '           # token nama '<ESC>R' tetap diikuti spasi
+        if j >= 0 and s0[j].isupper() and (j == 0 or not s0[j - 1].isalpha()):
+            return ''            # singkatan satu huruf, mis. B.Daya
+        return ' '
+    t = re.sub(r'(?<=[.!?])(?=[A-Z][a-z])', _spasi, t)
     tag_m = TAG_END.search(o)
     o_tag = tag_m.group(1) if tag_m else ''
     t = re.sub(r'@\s*\d+\s*$', '', t).rstrip()

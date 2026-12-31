@@ -1,0 +1,125 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+65,0,0,0x132c,10,West Fort,Benteng B,YES,Entry65 pesan misi stage 1
+65,0,1,0x1336,24,Yellow Turban Main Camp,Kemah Utama S. Kuning,YES,Entry65 pesan misi stage 1
+65,0,2,0x134e,10,East Fort,Benteng T,YES,Entry65 pesan misi stage 1
+65,0,3,0x1358,13,Central Camp,Kemah Tengah,YES,Entry65 pesan misi stage 1
+65,0,4,0x1365,15,Southwest Fort,Benteng B.Daya,YES,Entry65 pesan misi stage 1
+65,0,5,0x1374,15,Southeast Fort,Benteng T.Daya,YES,Entry65 pesan misi stage 1
+65,0,6,0x1383,14,Han Main Camp,Kemah Han,YES,Entry65 pesan misi stage 1
+65,0,7,0x1391,15,Northwest Gate,Gerbang BL,YES,Entry65 pesan misi stage 1
+65,0,8,0x13a0,21,Northeast Third Gate,Gerbang TL Ketiga,YES,Entry65 pesan misi stage 1
+65,0,9,0x13b5,22,Northeast Second Gate,Gerbang TL Kedua,YES,Entry65 pesan misi stage 1
+65,0,10,0x13cb,21,Northeast First Gate,Gerbang TL Pertama,YES,Entry65 pesan misi stage 1
+65,0,11,0x13e0,20988,Southeast Gate,Gerbang T.Daya,YES,Entry65 pesan misi stage 1
+65,0,12,0x65dc,7,11The,11,YES,Entry65 pesan misi stage 1
+65,0,13,0x65e3,13,C4drawbridge,C4Jembatan,YES,Entry65 pesan misi stage 1
+65,0,14,0x65f0,23,R has been lowered!,R sudah diturunkan!,YES,Entry65 pesan misi stage 1
+65,0,15,0x6607,12,C2Zhang Bao,C2Zhang Bao,YES,Entry65 pesan misi stage 1
+65,0,16,0x6613,26,R has conjured clouds of,R memanggil awan,YES,Entry65 pesan misi stage 1
+65,0,17,0x662d,10,C4dust,C4debu,YES,Entry65 pesan misi stage 1
+65,0,18,0x6637,7,11The,11,YES,Entry65 pesan misi stage 1
+65,0,19,0x663e,7,C4dust,C4Debu,YES,Entry65 pesan misi stage 1
+65,0,20,0x6645,22,R has disappeared!,R pun menghilang!,YES,Entry65 pesan misi stage 1
+65,0,21,0x665b,14,C2Zhang Liang,C2Zhang Liang,YES,Entry65 pesan misi stage 1
+65,0,22,0x6669,16,R has conjured,R memanggil,YES,Entry65 pesan misi stage 1
+65,0,23,0x6679,22,C2phantom soldiers,C2prajurit maya,YES,Entry65 pesan misi stage 1
+65,0,24,0x668f,7,11The,11,YES,Entry65 pesan misi stage 1
+65,0,25,0x6696,19,C2phantom soldiers,C2Prajurit maya,YES,Entry65 pesan misi stage 1
+65,0,26,0x66a9,23,R have disappeared!,R pun menghilang!,YES,Entry65 pesan misi stage 1
+65,0,27,0x66c0,17,C2Zhang Mancheng,C2Zhang Mancheng,YES,Entry65 pesan misi stage 1
+65,0,28,0x66d1,31,R's sorcery has activated the,Sihir R mengaktifkan,YES,Entry65 pesan misi stage 1
+65,0,29,0x66f0,19,C4flame battery,C4meriam api,YES,Entry65 pesan misi stage 1
+65,0,30,0x6703,7,11The,11,YES,Entry65 pesan misi stage 1
+65,0,31,0x670a,16,C4flame battery,C4Meriam api,YES,Entry65 pesan misi stage 1
+65,0,32,0x671a,27,R has stopped functioning!,R berhenti berfungsi!,YES,Entry65 pesan misi stage 1
+65,0,33,0x6735,13,00Lower the,00Turunkan,YES,Entry65 pesan misi stage 1
+65,0,34,0x6742,13,C4drawbridge,C4jembatan,YES,Entry65 pesan misi stage 1
+65,0,35,0x674f,16,R and send out,"R, kirim",YES,Entry65 pesan misi stage 1
+65,0,36,0x675f,11,C1Wang Yun,C1Wang Yun,YES,Entry65 pesan misi stage 1
+65,0,37,0x676a,7,R and,R dan,YES,Entry65 pesan misi stage 1
+65,0,38,0x6771,12,C1Guo Si,C1Guo Si,YES,Entry65 pesan misi stage 1
+65,0,39,0x677d,13,00Lower the,00Turunkan,YES,Entry65 pesan misi stage 1
+65,0,40,0x678a,13,C4drawbridge,C4jembatan,YES,Entry65 pesan misi stage 1
+65,0,41,0x6797,27,R by attacking its planks!,R dengan pukul papannya!,YES,Entry65 pesan misi stage 1
+65,0,42,0x67b2,7,11The,11,YES,Entry65 pesan misi stage 1
+65,0,43,0x67b9,41,C4dust on the north side of the stairway,C4debu di sisi utara tangga,YES,Entry65 pesan misi stage 1
+65,0,44,0x67e2,19,R has disappeared!,R pun menghilang!,YES,Entry65 pesan misi stage 1
+65,0,45,0x67f5,7,11The,11,YES,Entry65 pesan misi stage 1
+65,0,46,0x67fc,41,C4dust on the south side of the stairway,C4debu di sisi selatan tangga,YES,Entry65 pesan misi stage 1
+65,0,47,0x6825,19,R has disappeared!,R pun menghilang!,YES,Entry65 pesan misi stage 1
+65,0,48,0x6838,12,00Stop the,00Hentikan,YES,Entry65 pesan misi stage 1
+65,0,49,0x6844,7,C4dust,C4debu,YES,Entry65 pesan misi stage 1
+65,0,50,0x684b,21,R by destroying the,R dengan hancurkan,YES,Entry65 pesan misi stage 1
+65,0,51,0x6860,11,C4altar,C4altar,YES,Entry65 pesan misi stage 1
+65,0,52,0x686b,7,23The,23,YES,Entry65 pesan misi stage 1
+65,0,53,0x6872,17,C2Yellow Turbans,C2Serban Kuning,YES,Entry65 pesan misi stage 1
+65,0,54,0x6883,33,R have launched a counterattack!,R melancarkan serangan balik!,YES,Entry65 pesan misi stage 1
+65,0,55,0x68a4,28,00Circle around behind the,00Putari ke belakang,YES,Entry65 pesan misi stage 1
+65,0,56,0x68c0,13,C4drawbridge,C4jembatan,YES,Entry65 pesan misi stage 1
+65,0,57,0x68cd,18,R and open it!,R dan bukalah!,YES,Entry65 pesan misi stage 1
+65,0,58,0x68df,11,C1Wang Yun,C1Wang Yun,YES,Entry65 pesan misi stage 1
+65,0,59,0x68ea,7,R and,R dan,YES,Entry65 pesan misi stage 1
+65,0,60,0x68f1,9,C1Guo Si,C1Guo Si,YES,Entry65 pesan misi stage 1
+65,0,61,0x68fa,26,R have started advancing!,R mulai bergerak maju!,YES,Entry65 pesan misi stage 1
+65,0,62,0x6914,28,11Start advancing from the,11Mulai maju dari,YES,Entry65 pesan misi stage 1
+65,0,63,0x6930,19,C4Han main camp,C4kemah Han,YES,Entry65 pesan misi stage 1
+65,0,64,0x6943,15,11Destroy the,11Hancurkan,YES,Entry65 pesan misi stage 1
+65,0,65,0x6952,16,C4east altar,C4altar Tmr,YES,Entry65 pesan misi stage 1
+65,0,66,0x6962,15,11Destroy the,11Hancurkan,YES,Entry65 pesan misi stage 1
+65,0,67,0x6971,112,C4west altar,C4altar Brt,YES,Entry65 pesan misi stage 1
+65,0,68,0x69e1,13,C2Zhang Jiao,C2Zhang Jiao,YES,Entry65 pesan misi stage 1
+65,0,69,0x69ee,124,R must be punished for causing this rebellion. One force go east. The other west. We will catch the enemy between us!@03019,"R harus dihukum karena memberontak. Satu pasukan ke timur, satu ke barat. Kita kepung musuh!@03019",YES,Entry65 pesan misi stage 1
+65,0,70,0x6a6a,67,The bridge is down! Now! All forces advance over the bridge!@03020,Jembatan turun! Semua pasukan maju lewati jembatan!@03020,YES,Entry65 pesan misi stage 1
+65,0,71,0x6aad,66,You foul spawn shall fall before the splendor of our power!@03021,Kau ciptaan kotor akan jatuh oleh keagungan kuasa kami!@03021,YES,Entry65 pesan misi stage 1
+65,0,72,0x6aef,49,Tch. We can advance through this trickery!@03022,Cih. Kita bisa lewati tipu daya ini!@03022,YES,Entry65 pesan misi stage 1
+65,0,73,0x6b20,103,All of these tricks have a source. There should be some kind of altar in their base! Destroy it!@03023,Semua tipuan ini ada sumbernya. Pasti ada altar di markas mereka! Hancurkan!@03023,YES,Entry65 pesan misi stage 1
+65,0,74,0x6b87,94,"You fools, your time is finished! You see before you the new age of the Yellow Turbans!@03024",Bodoh! Waktumu habis. Inilah zaman baru Serban Kuning!@03024,YES,Entry65 pesan misi stage 1
+65,0,75,0x6be5,93,"Do not falter! It is merely an illusion! If you cut down the caster, it will all fade!@03025","Jangan goyah! Itu cuma ilusi! Tumbangkan penyihirnya, semua kan sirna!@03025",YES,Entry65 pesan misi stage 1
+65,0,76,0x6c42,91,There is no place for you in the new world. May these flames burn you to the ground!@03026,Tak ada tempatmu di dunia baru. Biar api ini hanguskan kau!@03026,YES,Entry65 pesan misi stage 1
+65,0,77,0x6c9d,106,They think to stop our progress with fire? Find out where the flames are coming from and stop them!@03027,Mereka kira api bisa menghentikan kami? Cari sumber apinya dan hentikan!@03027,YES,Entry65 pesan misi stage 1
+65,0,78,0x6d07,58,Alright! We have stopped all their so-called magic!@03028,Bagus! Semua sihir mereka sudah dihentikan!@03028,YES,Entry65 pesan misi stage 1
+65,0,79,0x6d41,19,Only their leader,Tinggal pemimpin,YES,Entry65 pesan misi stage 1
+65,0,80,0x6d54,13,C2Zhang Jiao,C2Zhang Jiao,YES,Entry65 pesan misi stage 1
+65,0,81,0x6d61,34,R is left! Troops! Forward!@03029,R! Pasukan! Maju!@03029,YES,Entry65 pesan misi stage 1
+65,0,82,0x6d83,109,The people have shown their support for the new age! We shall not fall to the dregs of a dying empire!@03030,Rakyat sudah mendukung zaman baru! Kami tak tumbang oleh sisa negeri sekarat!@03030,YES,Entry65 pesan misi stage 1
+65,0,83,0x6df0,68,Ahh... The land fails and the new age is still so far away...@03031,"Ahh... Negeri ini runtuh, zaman baru masih jauh...@03031",YES,Entry65 pesan misi stage 1
+65,0,84,0x6e34,97,The Yellow Turbans' rebellion has been quelled! You have all fought well! Victory is ours!@03032,Pemberontakan Serban Kuning sudah ditumpas! Kalian bertempur hebat! Kita menang!@03032,YES,Entry65 pesan misi stage 1
+65,0,85,0x6e95,94,It looks like you really know how to use those things. I can tell this is gonna be fun!@03677,Rupanya kau pandai memakai itu. Pasti seru!@03677,YES,Entry65 pesan misi stage 1
+65,0,86,0x6ef3,17,"You too, Master","Kau juga, Tuan",YES,Entry65 pesan misi stage 1
+65,0,87,0x6f04,9,C1Sun Ce,C1Sun Ce,YES,Entry65 pesan misi stage 1
+65,0,88,0x6f0d,77,"R, are quite skilled. Together, we will surely claim victory this day!@03678","R, cukup mahir. Bersama, hari ini kita pasti menang!@03678",YES,Entry65 pesan misi stage 1
+65,0,89,0x6f5a,6,That,Itu,YES,Entry65 pesan misi stage 1
+65,0,90,0x6f60,12,C1Taishi Ci,C1Taishi Ci,YES,Entry65 pesan misi stage 1
+65,0,91,0x6f6c,68,R is an interesting guy. I hope I can meet him again someday.@03679,R orang yang menarik. Semoga bisa bertemu lagi.@03679,YES,Entry65 pesan misi stage 1
+65,0,92,0x6fb0,86,"The rebellion seems to have been quelled. With this, I have repaid my debt to Master","Pemberontakan tampaknya sudah tumpas. Dengan ini, lunas utangku pada Tuan",YES,Entry65 pesan misi stage 1
+65,0,93,0x7006,12,C1Kong Rong,C1Kong Rong,YES,Entry65 pesan misi stage 1
+65,0,94,0x7012,150,R.@03680,R.@03680,YES,Entry65 pesan misi stage 1
+65,0,95,0x70a8,8,Defeat,Kalahi,YES,Entry65 pesan misi stage 1
+65,0,96,0x70b0,9,C2%s,C2%s,YES,Entry65 pesan misi stage 1
+65,0,97,0x70b9,5,C1%s,C1%s,YES,Entry65 pesan misi stage 1
+65,0,98,0x70be,13,R withdraws.,R pun mundur,YES,Entry65 pesan misi stage 1
+65,0,99,0x70cb,11,Lower the,Turunkan,YES,Entry65 pesan misi stage 1
+65,0,100,0x70d6,13,C4drawbridge,C4jembatan,YES,Entry65 pesan misi stage 1
+65,0,101,0x70e3,12,R in 5 min.,R 5mnt lagi,YES,Entry65 pesan misi stage 1
+65,0,102,0x70ef,8,Defeat,Kalahi,YES,Entry65 pesan misi stage 1
+65,0,103,0x70f7,5,C2%s,C2%s,YES,Entry65 pesan misi stage 1
+65,0,104,0x70fc,7,R and,R dan,YES,Entry65 pesan misi stage 1
+65,0,105,0x7103,5,C2%s,C2%s,YES,Entry65 pesan misi stage 1
+65,0,106,0x7108,16,R and stop the,R dan hentikan,YES,Entry65 pesan misi stage 1
+65,0,107,0x7118,7,C4dust,C4debu,YES,Entry65 pesan misi stage 1
+65,0,108,0x711f,13,R in 15 min.,R 15mnt lagi,YES,Entry65 pesan misi stage 1
+65,0,109,0x712c,21,Win in 20 min. with,Menang 20mnt dengan,YES,Entry65 pesan misi stage 1
+65,0,110,0x7141,5,C1%s,C1%s,YES,Entry65 pesan misi stage 1
+65,0,111,0x7146,7,R and,R dan,YES,Entry65 pesan misi stage 1
+65,0,112,0x714d,5,C1%s,C1%s,YES,Entry65 pesan misi stage 1
+65,0,113,0x7152,6,R in,R di,YES,Entry65 pesan misi stage 1
+65,0,114,0x7158,744,C4%s,C4%s,YES,Entry65 pesan misi stage 1
+65,0,115,0x7440,18,Drawbridge,Jembatan,YES,Entry65 pesan misi stage 1
+65,0,116,0x7452,22,Dust,Debu,YES,Entry65 pesan misi stage 1
+65,0,117,0x7468,44,There are three routes to the enemy leader,Ada tiga jalur menuju pemimpin musuh,YES,Entry65 pesan misi stage 1
+65,0,118,0x7494,13,C2Zhang Jiao,C2Zhang Jiao,YES,Entry65 pesan misi stage 1
+65,0,119,0x74a1,64,"R, but the enemy will no doubt use various means to impede the","R, tapi musuh pasti pakai berbagai cara menghalangi",YES,Entry65 pesan misi stage 1
+65,0,120,0x74e1,13,C1Han Forces,C1Pas. Han,YES,Entry65 pesan misi stage 1
+65,0,121,0x74ee,176,R. But man can be a resourceful beast. Provide steadfast assistance to your allies to take out their leader. Quelling the rebellion should be a simple matter if you keep your,R. Tapi manusia bisa cerdik. Bantu sekutumu dengan tekun untuk menumbangkan pemimpin mereka. Menumpas pemberontakan akan mudah bila kau jaga,YES,Entry65 pesan misi stage 1
+65,0,122,0x759e,9,C1forces,C1bala,YES,Entry65 pesan misi stage 1
+65,0,123,0x75a7,153,R in high spirits.,R tetap semangat.,YES,Entry65 pesan misi stage 1
