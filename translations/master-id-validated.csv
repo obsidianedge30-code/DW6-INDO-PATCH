@@ -3356,12 +3356,12 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,282,0x96A7,46,Well... You have polished your skills I see. ,"Yah... Kemampuanmu sudah terasah, kulihat.",YES,
 35,4,283,0x96D5,87,"You have become a masterful warrior. Yes, even I who fight with you feel a bit scared.","Kau jadi kesatria ulung. Ya, bahkan aku yang bertarung bersamamu merasa agak takut.",YES,
 35,4,284,0x972C,105,"In the time since I joined this army, I have crossed paths with many fine warriors, including yourself. ","Sejak bergabung dengan pasukan ini, aku bertemu banyak kesatria hebat, termasuk kau.",YES,
-35,4,285,0x9795,90,I am a better warrior. I'm free of all doubt. I can give all I have to achieve our goals.,"Aku kesatria lebih baik, bebas keraguan. Kuberikan semua demi tujuan kita.",YES,
+35,4,285,0x9795,90,I am a better warrior. I'm free of all doubt. I can give all I have to achieve our goals.,"Aku pejuang lebih baik, bebas dari keraguan. Kuberi segalanya demi tujuan kita.",YES,koreksi-manual
 35,4,286,0x97EF,43,"Hmph. You've done well, perhaps too well. ","Hmph. Bagus sekali, mungkin terlalu bagus",YES,
 35,4,287,0x981A,81,"It may soon be you, Zhang Liao, standing at the forefront of the armies of Wei. ","Mungkin segera kau, Zhang Liao, yang berdiri di garda depan pasukan Wei.",YES,
 35,4,288,0x986B,70,"Ohh... So, it will change all the land? This principle that you seek?",Ohh... Jadi prinsip yang kau cari itu akan mengubah seluruh negeri?,YES,koreksi-manual
 35,4,289,0x98B1,89,"Tell me, what will happen with the common people? Is this principal just for the strong?","Katakan, apa yang terjadi pada rakyat biasa? Apa prinsip ini cuma untuk yang kuat?",YES,
-35,4,290,0x990A,77,Don't you see? Most of us believe that the common people lack any strength. ,"Tidakkah kau sadar, kita anggap rakyat biasa tak punya kekuatan?",YES,
+35,4,290,0x990A,77,Don't you see? Most of us believe that the common people lack any strength. ,Tidakkah kau lihat? Kita anggap rakyat jelata tak punya kekuatan.,YES,koreksi-manual
 35,4,291,0x9957,99,What would happen if the idea that common people are without strength was overturned? Think of it.,Apa yang terjadi bila gagasan rakyat biasa tanpa kekuatan itu runtuh? Pikirkan.,YES,
 35,4,292,0x99BA,122,"There would be no more nobles, and no commoners. So you say that everyone would have an equal chance to prove themselves?","Takkan ada lagi bangsawan, dan tak ada rakyat jelata. Jadi kau bilang semua punya kesempatan sama membuktikan diri?",YES,
 35,4,293,0x9A34,30,Equality for everyone. I see.,Setara untuk semua. Kupaham.,YES,
@@ -3452,10 +3452,10 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,378,0xB3FE,87,"But you must know, cousin. People will always be drawn to those who shine so brightly.","Tapi kau harus tahu, Sepupu. Orang selalu tertarik pada yang bersinar begitu terang.",YES,
 35,4,379,0xB455,84,It's logical only the talented should govern. But most people trust their feelings.,Wajarnya yang berbakat memerintah. Tapi orang lebih percaya perasaan.,YES,
 35,4,380,0xB4A9,86,"Let them have their feelings. After all, it is feelings that make life worth living. ",Biarkan perasaan mereka. Toh perasaanlah yang membuat hidup berarti.,YES,
-35,4,381,0xB4FF,79,However! Those imprisoned by their feelings and the past will miss the future.,Yang terpenjara perasaan dan masa lalu akan lewatkan masa depan!,YES,
+35,4,381,0xB4FF,79,However! Those imprisoned by their feelings and the past will miss the future.,Namun! Yang terpenjara perasaan dan masa lalu akan kehilangan masa depan!,YES,koreksi-manual
 35,4,382,0xB54E,101,"This land must find a pathway out of the past, so it will never again suffer through years of chaos.","Negeri ini harus cari jalan keluar dari masa lalu, agar tak lagi menderita tahun-tahun kekacauan.",YES,
 35,4,383,0xB5B3,47,I will do it! My vision shall change the land!,Akan kulakukan! Visiku akan mengubah negeri!,YES,
-35,4,384,0xB5E2,91,And now. I have given commands to those who will guide this land into its glorious future.,Kini kuperintahkan mereka membimbing negeri ini ke masa depan gemilang.,YES,
+35,4,384,0xB5E2,91,And now. I have given commands to those who will guide this land into its glorious future.,Kini kuperintahkan mereka membimbing negeri ini ke masa depan gemilang.,YES,koreksi-manual
 35,4,385,0xB63D,35,There is still one portion undone.,Masih ada satu bagian tertunda.,YES,
 35,4,386,0xB660,100,"If I remain in the land, both nobles and commoners alike will look to me for guidance in governing.","Bila aku tetap di negeri, bangsawan dan rakyat sama-sama akan memandangku penuntun pemerintahan.",YES,
 35,4,387,0xB6C4,50,"As in the past, when they looked to the Emperor. ","Seperti masa lalu, saat mereka memandang Kaisar.",YES,
@@ -4217,7 +4217,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1143,0x185C8,106,"Will be my lord's spirit, as well as those of all the soldiers who will be fighting in the battle today. ","Semangat tuanku, dan semua prajurit bertarung hari ini.",YES,
 35,4,1144,0x18632,74,Ahh... Today is the day when all the ambitions of Cao Cao come to an end!,Ahh... Hari ini ambisi Cao Cao berakhir!,YES,
 35,4,1145,0x1867C,72,And the day... when this long age of chaos will be brought to a close. ,Dan hari... Kekacauan panjang ini ditutup.,YES,
-35,4,1146,0x186C4,82,"Not now! Not now! I can control the fate of this great army, but not my own body?","Jangan sekarang! Bisa kendali nasib pasukan, tapi tubuhku tidak?",YES,
+35,4,1146,0x186C4,82,"Not now! Not now! I can control the fate of this great army, but not my own body?","Jangan sekarang! Aku kendalikan nasib pasukan, tapi bukan tubuhku?",YES,koreksi-manual
 35,4,1147,0x18716,46,Just a bit more... Just a little bit more... ,Sedikit lagi... Sedikit lagi...,YES,
 35,4,1148,0x18744,59,"It's not for much longer... Then I can go, when we've won.","Tak lama lagi... Lalu bisa pergi, saat menang.",YES,
 35,4,1149,0x1877F,82,"Now, we have our victory and it's all thanks to you! I wanted to tell you that...",Kita menang berkat kau! Itu yang mau kubilang...,YES,

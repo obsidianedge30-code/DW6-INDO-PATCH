@@ -134,12 +134,12 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,282,0x96A7,46,Well... You have polished your skills I see. ,"Yah... Kemampuanmu sudah terasah, kulihat.",YES,Batch2 pool idx 150-299
 35,4,283,0x96D5,87,"You have become a masterful warrior. Yes, even I who fight with you feel a bit scared.","Kau jadi kesatria ulung. Ya, bahkan aku yang bertarung bersamamu merasa agak takut.",YES,Batch2 pool idx 150-299
 35,4,284,0x972C,105,"In the time since I joined this army, I have crossed paths with many fine warriors, including yourself. ","Sejak bergabung dengan pasukan ini, aku bertemu banyak kesatria hebat, termasuk kau.",YES,Batch2 pool idx 150-299
-35,4,285,0x9795,90,I am a better warrior. I'm free of all doubt. I can give all I have to achieve our goals.,"Aku kesatria lebih baik, bebas keraguan. Kuberikan semua demi tujuan kita.",YES,Batch2 pool idx 150-299
+35,4,285,0x9795,90,I am a better warrior. I'm free of all doubt. I can give all I have to achieve our goals.,"Aku pejuang lebih baik, bebas dari keraguan. Kuberi segalanya demi tujuan kita.",YES,Batch2 pool idx 150-299
 35,4,286,0x97EF,43,"Hmph. You've done well, perhaps too well. ","Hmph. Bagus sekali, mungkin terlalu bagus",YES,Batch2 pool idx 150-299
 35,4,287,0x981A,81,"It may soon be you, Zhang Liao, standing at the forefront of the armies of Wei. ","Mungkin segera kau, Zhang Liao, yang berdiri di garda depan pasukan Wei.",YES,Batch2 pool idx 150-299
 35,4,288,0x986B,70,"Ohh... So, it will change all the land? This principle that you seek?",Ohh... Jadi prinsip yang kau cari itu akan mengubah seluruh negeri?,YES,Batch2 pool idx 150-299
 35,4,289,0x98B1,89,"Tell me, what will happen with the common people? Is this principal just for the strong?","Katakan, apa yang terjadi pada rakyat biasa? Apa prinsip ini cuma untuk yang kuat?",YES,Batch2 pool idx 150-299
-35,4,290,0x990A,77,Don't you see? Most of us believe that the common people lack any strength. ,"Tidakkah kau sadar, kita anggap rakyat biasa tak punya kekuatan?",YES,Batch2 pool idx 150-299
+35,4,290,0x990A,77,Don't you see? Most of us believe that the common people lack any strength. ,Tidakkah kau lihat? Kita anggap rakyat jelata tak punya kekuatan.,YES,Batch2 pool idx 150-299
 35,4,291,0x9957,99,What would happen if the idea that common people are without strength was overturned? Think of it.,Apa yang terjadi bila gagasan rakyat biasa tanpa kekuatan itu runtuh? Pikirkan.,YES,Batch2 pool idx 150-299
 35,4,292,0x99BA,122,"There would be no more nobles, and no commoners. So you say that everyone would have an equal chance to prove themselves?","Takkan ada lagi bangsawan, dan tak ada rakyat jelata. Jadi kau bilang semua punya kesempatan sama membuktikan diri?",YES,Batch2 pool idx 150-299
 35,4,293,0x9A34,30,Equality for everyone. I see.,Setara untuk semua. Kupaham.,YES,Batch2 pool idx 150-299

@@ -177,7 +177,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1143,0x185C8,106,"Will be my lord's spirit, as well as those of all the soldiers who will be fighting in the battle today. ","Semangat tuanku, dan semua prajurit bertarung hari ini.",YES,Batch8 pool idx 1118-1267
 35,4,1144,0x18632,74,Ahh... Today is the day when all the ambitions of Cao Cao come to an end!,Ahh... Hari ini ambisi Cao Cao berakhir!,YES,Batch8 pool idx 1118-1267
 35,4,1145,0x1867C,72,And the day... when this long age of chaos will be brought to a close. ,Dan hari... Kekacauan panjang ini ditutup.,YES,Batch8 pool idx 1118-1267
-35,4,1146,0x186C4,82,"Not now! Not now! I can control the fate of this great army, but not my own body?","Jangan sekarang! Bisa kendali nasib pasukan, tapi tubuhku tidak?",YES,Batch8 pool idx 1118-1267
+35,4,1146,0x186C4,82,"Not now! Not now! I can control the fate of this great army, but not my own body?","Jangan sekarang! Aku kendalikan nasib pasukan, tapi bukan tubuhku?",YES,Batch8 pool idx 1118-1267
 35,4,1147,0x18716,46,Just a bit more... Just a little bit more... ,Sedikit lagi... Sedikit lagi...,YES,Batch8 pool idx 1118-1267
 35,4,1148,0x18744,59,"It's not for much longer... Then I can go, when we've won.","Tak lama lagi... Lalu bisa pergi, saat menang.",YES,Batch8 pool idx 1118-1267
 35,4,1149,0x1877F,82,"Now, we have our victory and it's all thanks to you! I wanted to tell you that...",Kita menang berkat kau! Itu yang mau kubilang...,YES,Batch8 pool idx 1118-1267
