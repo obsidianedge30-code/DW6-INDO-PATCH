@@ -281,7 +281,7 @@ SLUS,0,92,0x2BC28C,16,PMExplanation  ,PMPenjelasan,YES,
 SLUS,0,93,0x2B6970,22,Unlocks Renbu Rank 3.,Buka Renbu Rank 3.,YES,
 SLUS,0,93,0x2B81F0,29,Begin installing game data? ,Pasang data permainan?,YES,koreksi-manual
 SLUS,0,93,0x2BC29C,10,PQDiscard,PQBuang,YES,
-SLUS,0,94,0x2B6990,32,Unlocks the highest Renbu rank.,Buka Rank Renbu tertinggi.,YES,
+SLUS,0,94,0x2B6990,32,Unlocks the highest Renbu rank.,Buka Peringkat Renbu tertinggi.,YES,koreksi-manual
 SLUS,0,94,0x2B820D,103, (During installation the HDD light will flash. Please do not turn the power off during installation.),(Saat pemasangan lampu HDD berkedip. Jangan matikan daya.),YES,koreksi-manual
 SLUS,0,94,0x2BC2B1,11,PISelect  ,PIPilih,YES,
 SLUS,0,95,0x2B69B0,79,Inflicts heavy damage on weak enemies by touching them while using True Speed.,Sentuh musuh lemah dengan Kecepatan Sejati = kerusakan besar.,YES,koreksi-manual

@@ -93,7 +93,7 @@ SLUS,0,90,0x2B68A0,37,Receive one Tome for every 300 K.O.s,Dapat 1 Tome tiap 300
 SLUS,0,91,0x2B68D0,72,Allows you to carry up to 2 Tomes and they will appear more frequently.,"Bawa sampai 2 Tome, lebih sering muncul.",YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,92,0x2B6920,73,Allows you to carry up to 3 Tomes and they will appear quite frequently.,"Bawa sampai 3 Tome, sangat sering muncul.",YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,93,0x2B6970,22,Unlocks Renbu Rank 3.,Buka Renbu Rank 3.,YES,Menu SLUS batch3 stage/kontrol/efek
-SLUS,0,94,0x2B6990,32,Unlocks the highest Renbu rank.,Buka Rank Renbu tertinggi.,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,94,0x2B6990,32,Unlocks the highest Renbu rank.,Buka Peringkat Renbu tertinggi.,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,95,0x2B69B0,79,Inflicts heavy damage on weak enemies by touching them while using True Speed.,Sentuh musuh lemah dengan Kecepatan Sejati = kerusakan besar.,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,96,0x2B6A00,62,Defeats weak enemies by touching them while using True Speed.,Kalahkan musuh lemah dengan sentuhan Kecepatan Sejati.,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,97,0x2B6A40,109,Using True Speed gives your allies the ability to dash and the resulting K.O.s are added to your K.O. count.,"Kecepatan Sejati beri sekutu dash, K.O. Masuk hitunganmu.",YES,Menu SLUS batch3 stage/kontrol/efek

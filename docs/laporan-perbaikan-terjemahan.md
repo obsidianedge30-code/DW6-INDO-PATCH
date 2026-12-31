@@ -302,3 +302,35 @@ bahasa Inggris kini diterjemahkan seluruhnya — **53 baris**:
 Yang **tetap** dalam bahasa aslinya hanya: nama merek dan judul produk
 (`Dynasty Warriors 6`, `MobileJOY`), nama stat khas seri (`Musou`), serta nama
 tokoh dan tempat (mis. `Xu You`, `Fu Shiren`, `Ju Shou`, `Bai Di`).
+
+## Pemeriksaan layar pra-permainan (briefing) — lapis ketujuh
+
+Pertanyaan: apakah bagian sebelum mulai game (condition, target, dll.) sudah
+diterjemahkan? Hasil periksa per bagian:
+
+| Bagian layar | Sumber teks | Status |
+|---|---|---|
+| Judul tahap, nama stage | `SLUS` + `1461` | Indonesia |
+| Label layar briefing + narasi pengarahan | `1461` (276 baris) | Indonesia |
+| Kondisi menang / kalah | `SLUS#44` `Victory`→`Menang`, `#45` `Defeat - Slain`→`Kalah - Tewas`, `#46` `Defeat - Commander Slain`→`Kalah - Panglima Tewas` | Indonesia |
+| Layar hasil: EXP, K.O., Waktu, Evaluasi, rank | `SLUS#38` `Winning`→`Menang`, `#40` `Losing`→`Kalah` | Indonesia |
+| Teks misi/target di dialog & event | `10` (3.072 baris), `81` | Indonesia |
+| **Deskripsi misi/stage (entri 1460)** | `1460` (4.983 byte) | **belum ada CSV terjemahan** |
+| **Entri 1462** | `1462` (3.857 byte) | **belum ada CSV terjemahan** |
+
+Catatan: repo ini hanya menyimpan CSV teks, bukan `LINKDATA.BIN`, sehingga isi
+entri `1460` dan `1462` belum pernah diekstrak ke CSV. Kedua entri itu yang
+kemungkinan besar memuat kalimat syarat/target tahap. Untuk menerjemahkannya,
+jalankan `scripts/04-ambil-teks-entri.ps1` pada ISO lalu kirim `hasil-04/teks-entri.txt`.
+
+Sisa Inggris yang masih ditemukan pada lapis ini dan sudah dibereskan:
+
+| Entry | Sebelum | Sesudah |
+|---|---|---|
+| `10#488` | `Mustahil! Me, kalah?` | `Mustahil! Aku kalah?` |
+| `10#968` | `Aku...` | `Aku... kalah...` |
+| `1450#5020` | `R at He Fei,` | `R di He Fei,` |
+| `SLUS#94` | `Buka Rank Renbu tertinggi.` | `Buka Peringkat Renbu tertinggi.` |
+
+`SLUS#93` (`Buka Renbu Rank 3.`) tidak diubah: slot aslinya 21 karakter,
+`Buka Renbu Peringkat 3.` butuh 23 karakter sehingga akan terpotong.

@@ -546,7 +546,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,485,0xA4DA,60,59,54,muat-slot,ya,terjemahan-ulang-model,How could this be?! I have never known defeat! Never!@00485,Bagaimana bisa?! Aku tak pernah tahu kekalahan! @00485
 10,3,486,0xA516,57,56,54,muat-slot,ya,koreksi-manual,"You keep sending 'em, I'll keep knocking 'em down!@00486","Kau terus mengirimnya, aku akan terus menghajar!@00486"
 10,3,487,0xA54F,55,54,49,muat-slot,ya,koreksi-manual,This battle bores me. I shall take my leave now!@00487,Perang ini membuatku bosan. Aku akan pergi!@00487
-10,3,488,0xA586,28,27,26,muat-slot,ya,terjemahan-ulang-model,"Impossible! Me, lose?@00488","Mustahil! Me, kalah?@00488"
+10,3,488,0xA586,28,27,26,muat-slot,tidak,koreksi-manual,"Impossible! Me, lose?@00488",Mustahil! Aku kalah?@00488
 10,3,489,0xA5A2,45,44,41,muat-slot,ya,terjemahan-ulang-model,Attack with the swiftness of Red Hare!@00489,Serangan dengan kecepatan Red Hare!@00489
 10,3,490,0xA5CF,51,50,48,muat-slot,ya,terjemahan-ulang-model,Retreat is unforgivable! Fight to the death!@00490,Mundur pengampunan! Bertarung sampai mati!@00490
 10,3,491,0xA602,61,60,49,muat-slot,ya,koreksi-manual,It looks like there is finally somebody worth my time.@00491,Sepertinya akhirnya ada lawan yang sepadan.@00491
@@ -1026,7 +1026,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,3,965,0x1200F,23,22,16,muat-slot,ya,koreksi-manual,Game... Over...?@00965,Permainan?@00965
 10,3,966,0x12026,52,51,47,muat-slot,ya,terjemahan-ulang-model,Me... True... Warrior... Three... Kingdoms...@00966,Aku...... Prajurit... Tiga... Kerajaan...@00966
 10,3,967,0x1205A,24,23,22,muat-slot,ya,terjemahan-ulang-model,Me... withdraw...@00967,Aku... Mundur...@00967
-10,3,968,0x12072,20,19,13,muat-slot,ya,terjemahan-ulang-model,Me... lose...@00968,Aku... @00968
+10,3,968,0x12072,20,19,13,muat-slot,ya,koreksi-manual,Me... lose...@00968,Aku... @00968
 10,3,969,0x12086,14,13,13,muat-slot,tidak,terjemahan-ulang-model,Attack!@00969,Serang!@00969
 10,3,970,0x12094,14,13,12,muat-slot,ya,terjemahan-ulang-model,Defend!@00970,Tahan!@00970
 10,3,971,0x120A2,43,42,35,muat-slot,ya,terjemahan-ulang-model,Enemy... dangerous... Me... chase...@00971,Musuh... Berbahaya... Aku... @00971
@@ -10562,7 +10562,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,5017,0x32F11,21,20,17,muat-slot,ya,koreksi-manual,SBattle of Ru Xu Kou,SPerang Ru Xu Kou
 1450,0,5018,0x32F27,34,32,32,muat-slot,tidak,,Receiving a request for aid from ,Menerima permintaan bantuan dari
 1450,0,5019,0x32F49,13,12,12,muat-slot,tidak,,C1Zhang Liao,C1Zhang Liao
-1450,0,5020,0x32F56,14,12,12,muat-slot,tidak,,"R at He Fei, ","R at He Fei,"
+1450,0,5020,0x32F56,14,12,12,muat-slot,ya,koreksi-manual,"R at He Fei, ","R di He Fei,"
 1450,0,5021,0x32F64,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
 1450,0,5022,0x32F6E,67,65,64,muat-slot,ya,koreksi-manual,"R took a large force south, sensing a chance to unify Jiang Dong. ","R ambil kekuatan besar selatan, merasakan kesempatan menyatukan."
 1450,0,5023,0x32FB1,11,10,10,muat-slot,tidak,,C1Sun Quan,C1Sun Quan
@@ -12473,7 +12473,7 @@ SLUS,0,92,0x2BC28C,16,13,12,muat-slot,tidak,,PMExplanation  ,PMPenjelasan
 SLUS,0,93,0x2B6970,22,21,18,muat-slot,tidak,,Unlocks Renbu Rank 3.,Buka Renbu Rank 3.
 SLUS,0,93,0x2B81F0,29,27,22,muat-slot,ya,koreksi-manual,Begin installing game data? ,Pasang data permainan?
 SLUS,0,93,0x2BC29C,10,9,7,muat-slot,tidak,,PQDiscard,PQBuang
-SLUS,0,94,0x2B6990,32,31,26,muat-slot,tidak,,Unlocks the highest Renbu rank.,Buka Rank Renbu tertinggi.
+SLUS,0,94,0x2B6990,32,31,31,muat-slot,ya,koreksi-manual,Unlocks the highest Renbu rank.,Buka Peringkat Renbu tertinggi.
 SLUS,0,94,0x2B820D,103,102,58,muat-slot,ya,koreksi-manual, (During installation the HDD light will flash. Please do not turn the power off during installation.),(Saat pemasangan lampu HDD berkedip. Jangan matikan daya.)
 SLUS,0,94,0x2BC2B1,11,8,7,muat-slot,tidak,,PISelect  ,PIPilih
 SLUS,0,95,0x2B69B0,79,78,61,muat-slot,ya,koreksi-manual,Inflicts heavy damage on weak enemies by touching them while using True Speed.,Sentuh musuh lemah dengan Kecepatan Sejati = kerusakan besar.

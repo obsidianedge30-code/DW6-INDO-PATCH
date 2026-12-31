@@ -546,7 +546,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,485,0xA4DA,60,How could this be?! I have never known defeat! Never!@00485,Bagaimana bisa?! Aku tak pernah tahu kekalahan! @00485,YES,terjemahan-ulang-model
 10,3,486,0xA516,57,"You keep sending 'em, I'll keep knocking 'em down!@00486","Kau terus mengirimnya, aku akan terus menghajar!@00486",YES,koreksi-manual
 10,3,487,0xA54F,55,This battle bores me. I shall take my leave now!@00487,Perang ini membuatku bosan. Aku akan pergi!@00487,YES,koreksi-manual
-10,3,488,0xA586,28,"Impossible! Me, lose?@00488","Mustahil! Me, kalah?@00488",YES,terjemahan-ulang-model
+10,3,488,0xA586,28,"Impossible! Me, lose?@00488",Mustahil! Aku kalah?@00488,YES,koreksi-manual
 10,3,489,0xA5A2,45,Attack with the swiftness of Red Hare!@00489,Serangan dengan kecepatan Red Hare!@00489,YES,terjemahan-ulang-model
 10,3,490,0xA5CF,51,Retreat is unforgivable! Fight to the death!@00490,Mundur pengampunan! Bertarung sampai mati!@00490,YES,terjemahan-ulang-model
 10,3,491,0xA602,61,It looks like there is finally somebody worth my time.@00491,Sepertinya akhirnya ada lawan yang sepadan.@00491,YES,koreksi-manual
@@ -1026,7 +1026,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,965,0x1200F,23,Game... Over...?@00965,Permainan?@00965,YES,koreksi-manual
 10,3,966,0x12026,52,Me... True... Warrior... Three... Kingdoms...@00966,Aku...... Prajurit... Tiga... Kerajaan...@00966,YES,terjemahan-ulang-model
 10,3,967,0x1205A,24,Me... withdraw...@00967,Aku... Mundur...@00967,YES,terjemahan-ulang-model
-10,3,968,0x12072,20,Me... lose...@00968,Aku... @00968,YES,terjemahan-ulang-model
+10,3,968,0x12072,20,Me... lose...@00968,Aku... @00968,YES,koreksi-manual
 10,3,969,0x12086,14,Attack!@00969,Serang!@00969,YES,terjemahan-ulang-model
 10,3,970,0x12094,14,Defend!@00970,Tahan!@00970,YES,terjemahan-ulang-model
 10,3,971,0x120A2,43,Enemy... dangerous... Me... chase...@00971,Musuh... Berbahaya... Aku... @00971,YES,terjemahan-ulang-model
@@ -10562,7 +10562,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5017,0x32F11,21,SBattle of Ru Xu Kou,SPerang Ru Xu Kou,YES,koreksi-manual
 1450,0,5018,0x32F27,34,Receiving a request for aid from ,Menerima permintaan bantuan dari,YES,
 1450,0,5019,0x32F49,13,C1Zhang Liao,C1Zhang Liao,YES,
-1450,0,5020,0x32F56,14,"R at He Fei, ","R at He Fei,",YES,
+1450,0,5020,0x32F56,14,"R at He Fei, ","R di He Fei,",YES,koreksi-manual
 1450,0,5021,0x32F64,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,5022,0x32F6E,67,"R took a large force south, sensing a chance to unify Jiang Dong. ","R ambil kekuatan besar selatan, merasakan kesempatan menyatukan.",YES,koreksi-manual
 1450,0,5023,0x32FB1,11,C1Sun Quan,C1Sun Quan,YES,

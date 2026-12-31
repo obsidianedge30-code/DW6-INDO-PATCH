@@ -22,7 +22,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,485,0xA4DA,60,How could this be?! I have never known defeat! Never!@00485,Bagaimana bisa?! Aku tak pernah tahu kekalahan! @00485,YES,Entry10 s3 batch B idx465-779
 10,3,486,0xA516,57,"You keep sending 'em, I'll keep knocking 'em down!@00486","Kau terus mengirimnya, aku akan terus menghajar!@00486",YES,Entry10 s3 batch B idx465-779
 10,3,487,0xA54F,55,This battle bores me. I shall take my leave now!@00487,Perang ini membuatku bosan. Aku akan pergi!@00487,YES,Entry10 s3 batch B idx465-779
-10,3,488,0xA586,28,"Impossible! Me, lose?@00488","Mustahil! Me, kalah?@00488",YES,Entry10 s3 batch B idx465-779
+10,3,488,0xA586,28,"Impossible! Me, lose?@00488",Mustahil! Aku kalah?@00488,YES,Entry10 s3 batch B idx465-779
 10,3,489,0xA5A2,45,Attack with the swiftness of Red Hare!@00489,Serangan dengan kecepatan Red Hare!@00489,YES,Entry10 s3 batch B idx465-779
 10,3,490,0xA5CF,51,Retreat is unforgivable! Fight to the death!@00490,Mundur pengampunan! Bertarung sampai mati!@00490,YES,Entry10 s3 batch B idx465-779
 10,3,491,0xA602,61,It looks like there is finally somebody worth my time.@00491,Sepertinya akhirnya ada lawan yang sepadan.@00491,YES,Entry10 s3 batch B idx465-779

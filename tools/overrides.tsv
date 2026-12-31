@@ -2740,3 +2740,8 @@ SLUS|0|31|0x2AD140|Akhiri pemeriksaan kartu memori (PS2) slot 1 dan mulai main?
 SLUS|0|225|0x2BC9E1|PHGanti Tahap
 SLUS|0|62|0x2B6350|Darah +5
 SLUS|0|67|0x2B6410|Darah +20
+# --- sisa Inggris lapis ketujuh (layar briefing/hasil) ---
+10|3|488|0xA586|Mustahil! Aku kalah?@00488
+10|3|968|0x12072|Aku... kalah...@00968
+1450|0|5020|0x32F56|R di He Fei,
+SLUS|0|94|0x2B6990|Buka Peringkat Renbu tertinggi.
