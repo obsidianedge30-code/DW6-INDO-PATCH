@@ -20,7 +20,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5339,0x36886,12,C1Huang Gai,C1Huang Gai,YES,Entry1450 ensik cepat
 1450,0,5340,0x36892,14,R before the ,R sebelum,YES,Entry1450 ensik cepat
 1450,0,5341,0x368A0,19,C1Battle of Chi Bi,C1Battle of Chi Bi,YES,Entry1450 ensik cepat
-1450,0,5342,0x368B3,45,"R. Hearing a spy's report of what happened, ",R.,YES,Entry1450 ensik cepat
+1450,0,5342,0x368B3,45,"R. Hearing a spy's report of what happened, ","R. Mendengar laporan pengintai,",YES,Entry1450 ensik cepat
 1450,0,5343,0x368E0,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,5344,0x368EA,17,R believed that ,R percaya bahwa,YES,Entry1450 ensik cepat
 1450,0,5345,0x368FB,12,C1Huang Gai,C1Huang Gai,YES,Entry1450 ensik cepat
@@ -36,7 +36,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5355,0x36AB0,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
 1450,0,5356,0x36ABA,38,R of Wei launched a massive assault. ,R Wei meluncurkan serangan,YES,Entry1450 ensik cepat
 1450,0,5357,0x36AE0,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
-1450,0,5358,0x36AEE,136,R left the castle gate open on purpose and had music performed from the rooftops as if to welcome the enemy troops in. It is said that ,R meninggalkan gerbang kastil terbuka sengaja dan musik dilakukan dari atap seolah-olah menyambut pasukan musuh masuk Dikatakan bahwa,YES,Entry1450 ensik cepat
+1450,0,5358,0x36AEE,136,R left the castle gate open on purpose and had music performed from the rooftops as if to welcome the enemy troops in. It is said that ,R sengaja membiarkan gerbang kastel terbuka dan menyuruh musik dimainkan dari atap seolah menyambut musuh. Konon,YES,Entry1450 ensik cepat
 1450,0,5359,0x36B76,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
 1450,0,5360,0x36B80,58,"R, fearing an ambush, called off the attack and withdrew.","R, takut penyergapan, membatalkan serangan menarik diri.",YES,Entry1450 ensik cepat
 1450,0,5361,0x36C0E,8,Eunuchs,Kasim,YES,Entry1450 ensik cepat
@@ -147,7 +147,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5466,0x380B0,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,5467,0x380BA,25,R's tactician after the ,R 's taktik setelah,YES,Entry1450 ensik cepat
 1450,0,5468,0x380D3,15,C1Three Visits,C1Three Visits,YES,Entry1450 ensik cepat
-1450,0,5469,0x380E2,137,"R. The plan called for first securing Jing Province as a base, and then taking Yi Province, thereby creating a state of balance between ",R.,YES,Entry1450 ensik cepat
+1450,0,5469,0x380E2,137,"R. The plan called for first securing Jing Province as a base, and then taking Yi Province, thereby creating a state of balance between ","R. Rencananya lebih dulu menguasai Provinsi Jing sebagai markas, lalu merebut Provinsi Yi, sehingga tercipta keseimbangan antara",YES,Entry1450 ensik cepat
 1450,0,5470,0x3816B,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,5471,0x38175,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,5472,0x3817C,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -355,7 +355,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5674,0x3ACCC,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,5675,0x3ACDA,24,"R was not at home, but ","R tak di rumah, tapi",YES,Entry1450 ensik cepat
 1450,0,5676,0x3ACF2,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,5677,0x3ACFC,63,"R finally saw him on the third try. Admiring his persistence, ",R akhirnya melihatnya di percobaan ketiga.,YES,Entry1450 ensik cepat
+1450,0,5677,0x3ACFC,63,"R finally saw him on the third try. Admiring his persistence, ","R akhirnya bertemu pada coba ketiga. Kagum kegigihannya,",YES,Entry1450 ensik cepat
 1450,0,5678,0x3AD3B,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,5679,0x3AD49,17,R explained his ,R menjelaskan,YES,Entry1450 ensik cepat
 1450,0,5680,0x3AD5A,17,C1Longzhong Plan,C1Strategi Long,YES,Entry1450 ensik cepat
@@ -587,7 +587,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5906,0x3DC93,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik cepat
 1450,0,5907,0x3DC9F,52,R disbands and the governors return to their homes.,R disband dan gubernur kembali ke rumah mereka.,YES,Entry1450 ensik cepat
 1450,0,5908,0x3DD01,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
-1450,0,5909,0x3DD0D,52,R takes Ji Prov. from Han Fu by deceit and battles ,R ambil Ji Prov Han Fu oleh penipuan dan tempur,YES,Entry1450 ensik cepat
+1450,0,5909,0x3DD0D,52,R takes Ji Prov. from Han Fu by deceit and battles ,"R rebut Prov Ji dari Han Fu dengan tipu, bertarung",YES,Entry1450 ensik cepat
 1450,0,5910,0x3DD41,14,C1Gongsun Zan,C1Gongsun Zan,YES,Entry1450 ensik cepat
 1450,0,5911,0x3DD4F,13,R at Pan He.,R di Pan He.,YES,Entry1450 ensik cepat
 1450,0,5912,0x3DD89,11,C1Sun Jian,C1Sun Jian,YES,Entry1450 ensik cepat
@@ -654,7 +654,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5973,0x3E435,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
 1450,0,5974,0x3E440,24,R and takes Jiang Dong.,R dan ambil Jiang Dong.,YES,Entry1450 ensik cepat
 1450,0,5975,0x3E485,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
-1450,0,5976,0x3E48D,48,R takes over Xu Prov. and then seeks help from ,R ambil alih Xu Prov dan lalu mencari bantuan,YES,Entry1450 ensik cepat
+1450,0,5976,0x3E48D,48,R takes over Xu Prov. and then seeks help from ,R merebut Prov. Xu lalu mencari bantuan dari,YES,Entry1450 ensik cepat
 1450,0,5977,0x3E4BD,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,5978,0x3E4C7,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,5979,0x3E4CE,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -826,7 +826,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,6145,0x3F63C,12,C1Liu Zhang,C1Liu Zhang,YES,Entry1450 ensik cepat
 1450,0,6146,0x3F648,14,"R's request, ","R,",YES,Entry1450 ensik cepat
 1450,0,6147,0x3F656,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,6148,0x3F660,60,R enters Yi Prov. and garrisons his force at Jia Meng Gate.,R memasuki Yi Prov garrisons pasukannya di Jia Meng Gate.,YES,Entry1450 ensik cepat
+1450,0,6148,0x3F660,60,R enters Yi Prov. and garrisons his force at Jia Meng Gate.,R masuk Prov. Yi dan berkedudukan di Gerbang Jia Meng.,YES,Entry1450 ensik cepat
 1450,0,6149,0x3F6C9,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,6150,0x3F6D3,21,R named Duke of Wei.,R bernama Duke of,YES,Entry1450 ensik cepat
 1450,0,6151,0x3F715,27,C1Pacification of Cheng Du,C1Pasifik dari Cheng Du,YES,Entry1450 ensik cepat
@@ -849,7 +849,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,6168,0x3F912,11,C1Zhang Lu,C1Zhang Lu,YES,Entry1450 ensik cepat
 1450,0,6169,0x3F91D,26,R and conquers Han Zhong.,R menaklukkan Han Zhong.,YES,Entry1450 ensik cepat
 1450,0,6170,0x3F965,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,6171,0x3F96F,74,"R returns the Jing Prov. cities of Jiang Xia, Chang Sha, and Gui Yang to ","R kembali Kota Jing Prov Jiang Xia, Chang Sha, dan Gui ke",YES,Entry1450 ensik cepat
+1450,0,6171,0x3F96F,74,"R returns the Jing Prov. cities of Jiang Xia, Chang Sha, and Gui Yang to ","R mengembalikan Jiang Xia, Chang Sha, dan Gui Yang kepada",YES,Entry1450 ensik cepat
 1450,0,6172,0x3F9B9,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,6173,0x3F9F5,19,C1Battle of He Fei,C1Perang He Fei,YES,Entry1450 ensik cepat
 1450,0,6174,0x3FA08,5,R : ,R:,YES,Entry1450 ensik cepat

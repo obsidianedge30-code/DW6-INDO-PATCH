@@ -520,7 +520,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2839,0x1FA49,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
 1450,0,2840,0x1FA53,38,"R's recommendation, he went to serve ","R apos; s rekomendasi, ia pergi",YES,Entry1450 ensik cepat
 1450,0,2841,0x1FA79,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
-1450,0,2842,0x1FA84,23,R. He advised joining ,R.,YES,Entry1450 ensik cepat
+1450,0,2842,0x1FA84,23,R. He advised joining ,R. Ia saran bergabung,YES,Entry1450 ensik cepat
 1450,0,2843,0x1FA9B,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,2844,0x1FAA5,53,R at Chi Bi. He became commander after the death of ,R di Chi Bi. Dia jadi komandan setelah kematian,YES,Entry1450 ensik cepat
 1450,0,2845,0x1FADA,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
@@ -661,7 +661,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2980,0x20E0E,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,2981,0x20E18,35,"R's Shu campaign, but he deserted ","Kampanye Shu R, tapi dia sepi.",YES,Entry1450 ensik cepat
 1450,0,2982,0x20E3B,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
-1450,0,2983,0x20E45,38,R and joined Wei. After the death of ,R dan bergabung Wei.,YES,Entry1450 ensik cepat
+1450,0,2983,0x20E45,38,R and joined Wei. After the death of ,R dan ikut Wei. Setelah wafatnya,YES,Entry1450 ensik cepat
 1450,0,2984,0x20E6B,9,C1Cao Pi,C1Cao Pi,YES,Entry1450 ensik cepat
 1450,0,2985,0x20E74,55,"R, he attempted to return to Shu, but was defeated by ","R, ia berusaha kembali ke Shu, tapi dikalahkan oleh",YES,Entry1450 ensik cepat
 1450,0,2986,0x20EAB,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
@@ -730,7 +730,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3049,0x2186C,14,Pei Yuan Shao,Pei Yuan Shao,YES,Entry1450 ensik cepat
 1450,0,3050,0x2187B,171,"A Yellow Turban officer. After the Yellow Turban Rebellion, he became the leader of a group of bandits. He tried to steal Red Hare, but after finding that it belonged to ","Seorang perwira Kuning Turban. Setelah pemberontakan Turban Kuning, dia jadi pemimpin sekelompok bandit. Dia mencoba mencuri Red Hare, tapi setelah menemukan bahwa milik",YES,Entry1450 ensik cepat
 1450,0,3051,0x21926,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
-1450,0,3052,0x21930,48,"R, he gave up trying. He introduced his friend ","R, ia menyerah mencoba.",YES,Entry1450 ensik cepat
+1450,0,3052,0x21930,48,"R, he gave up trying. He introduced his friend ","R, ia berhenti mencoba. Ia kenalkan kawannya",YES,Entry1450 ensik cepat
 1450,0,3053,0x21960,12,C1Zhou Cang,C1Zhou Cang,YES,Entry1450 ensik cepat
 1450,0,3054,0x2196C,6,R to ,R ke,YES,Entry1450 ensik cepat
 1450,0,3055,0x21972,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
@@ -909,7 +909,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3228,0x2351B,8,fSun Li,FSun Li,YES,Entry1450 ensik cepat
 1450,0,3229,0x23524,53,An officer of Wei. He slayed a tiger that leaped at ,Seorang perwira Wei. Dia bunuh harimau melompat di,YES,Entry1450 ensik cepat
 1450,0,3230,0x23559,10,C1Cao Rui,C1Cao Rui,YES,Entry1450 ensik cepat
-1450,0,3231,0x23563,74,R while they were hunting on Mt. Da Shi. He campaigned against Shu under ,R saat mereka berburu di Gunung Da Shi. Dia berkampanye melawan Shu.,YES,Entry1450 ensik cepat
+1450,0,3231,0x23563,74,R while they were hunting on Mt. Da Shi. He campaigned against Shu under ,R saat berburu di Gunung Da Shi. Ia berkampanye lawan Shu di bawah,YES,Entry1450 ensik cepat
 1450,0,3232,0x235AD,11,C1Cao Zhen,C1Cao Zhen,YES,Entry1450 ensik cepat
 1450,0,3233,0x235B8,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,3234,0x235BF,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
@@ -918,7 +918,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3237,0x2363D,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,3238,0x23647,62,"R. Immediately before his death, Yan Qian recommended him to ","R. Tepat sebelum wafat, Yan Qian merekomendasikannya kepada",YES,Entry1450 ensik cepat
 1450,0,3239,0x23685,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,3240,0x2368F,27,R. He aided the wandering ,R.,YES,Entry1450 ensik cepat
+1450,0,3240,0x2368F,27,R. He aided the wandering ,R. Ia bantu si pengembara,YES,Entry1450 ensik cepat
 1450,0,3241,0x236AA,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,3242,0x236B4,38,R as an advisor and a diplomat. When ,R sebagai penasihat dan diplomat.,YES,Entry1450 ensik cepat
 1450,0,3243,0x236DA,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
@@ -997,5 +997,5 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3316,0x24203,12,C1Kong Rong,C1Kong Rong,YES,Entry1450 ensik cepat
 1450,0,3317,0x2420F,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,3318,0x24216,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,3319,0x24220,47,"R. Later, he fell ill and died, leaving Xu to ",R.,YES,Entry1450 ensik cepat
+1450,0,3319,0x24220,47,"R. Later, he fell ill and died, leaving Xu to ","R. Kelak ia sakit dan wafat, wariskan Xu pada",YES,Entry1450 ensik cepat
 1450,0,3320,0x2424F,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
