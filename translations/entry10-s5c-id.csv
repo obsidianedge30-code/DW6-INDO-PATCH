@@ -26,7 +26,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2837,0x33F57,26,I can't end here...@02837,Aku tak berakhir @02837,YES,Entry10 s5 batch C idx2813-3012
 10,5,2838,0x33F94,44,Come and face me! This oughta be fun!@02838,Ayo hadapi aku! Ini akan seru!@02838,YES,Entry10 s5 batch C idx2813-3012
 10,5,2839,0x33FC0,56,You're alone? You've got confidence. I like that!@02839,Kau sendirian? Kau punya keyakinan. Aku suka itu!@02839,YES,Entry10 s5 batch C idx2813-3012
-10,5,2840,0x33FF8,79,Those are my people you've been cutting down! You're gonna pay for that!@02840,Mereka adalah orang saya kau telah memotong turun! Kau akan membayarnya!@02840,YES,Entry10 s5 batch C idx2813-3012
+10,5,2840,0x33FF8,79,Those are my people you've been cutting down! You're gonna pay for that!@02840,Mereka adalah orang aku kau telah memotong turun! Kau akan membayarnya!@02840,YES,Entry10 s5 batch C idx2813-3012
 10,5,2841,0x34047,38,"Hey, wait! You have to face me!@02841","Hei, tunggu! Hadapi aku!@02841",YES,Entry10 s5 batch C idx2813-3012
 10,5,2842,0x3406D,45,I won't let you stop us! Now fight me!@02842,Kau tak hentikan kami! Lawan aku!@02842,YES,Entry10 s5 batch C idx2813-3012
 10,5,2843,0x3409A,54,That was fun! I look forward to doing it again!@02843,Itu seru! Aku menantikan ulanginya!@02843,YES,Entry10 s5 batch C idx2813-3012
@@ -133,7 +133,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2944,0x3589C,58,A single person cannot overturn the will of heaven!@02944,Satu orang tidak bisa membatalkan kehendak langit!@02944,YES,Entry10 s5 batch C idx2813-3012
 10,5,2945,0x358D6,66,I cannot allow you to ignore the will of heaven any longer!@02945,Aku tak bisa membiarkanmu mengabaikan kehendak surga lagi!@02945,YES,Entry10 s5 batch C idx2813-3012
 10,5,2946,0x35918,57,Your deeds cannot be forgiven. Face heaven's will!@02946,Tak termaafkan. Hadapi kehendak langit!@02946,YES,Entry10 s5 batch C idx2813-3012
-10,5,2947,0x35951,64,Your death shall further the cause of the Yellow Turbans!@02947,Kematianmu akan lebih lanjut penyebab Yellow Turbans!@02947,YES,Entry10 s5 batch C idx2813-3012
+10,5,2947,0x35951,64,Your death shall further the cause of the Yellow Turbans!@02947,Kematianmu akan lebih lanjut penyebab Turban Kuning!@02947,YES,Entry10 s5 batch C idx2813-3012
 10,5,2948,0x35991,25,I am being tested.@02948,Aku sedang diuji.@02948,YES,Entry10 s5 batch C idx2813-3012
 10,5,2949,0x359AA,40,The Yellow Turbans have fallen...@02949,Turban Kuning telah jatuh...@02949,YES,Entry10 s5 batch C idx2813-3012
 10,5,2950,0x359F5,37,Allow me to test your resolve.@02950,Izinkan aku buat menguji @02950,YES,Entry10 s5 batch C idx2813-3012

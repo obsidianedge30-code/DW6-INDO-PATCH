@@ -45,7 +45,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1453,0x1BA75,59,You shouldn't have had to come and help. Forgive me!@01453,Kau seharusnya tak datang dan membantu. Maafkan aku!@01453,YES,Entry10 s4 batch A idx1410-1729
 10,4,1454,0x1BAB0,72,"My lord, you're okay? Everything will be fine now that I'm here. @01454","Tuanku, kau baik-baik? Semuanya akan baik-baik aku di sini.@01454",YES,Entry10 s4 batch A idx1410-1729
 10,4,1455,0x1BAF8,81,"My lord, do you have any use for them? If not, I'll wipe them out for you!@01455","Tuan, mereka masih berguna? Kalau tidak, kubereskan untukmu!@01455",YES,Entry10 s4 batch A idx1410-1729
-10,4,1456,0x1BB49,60,"This will be a piece of cake for you and me, my lord!@01456","Akan menjadi sepotong kue buat kau saya, Tuanku! @01456",YES,Entry10 s4 batch A idx1410-1729
+10,4,1456,0x1BB49,60,"This will be a piece of cake for you and me, my lord!@01456","Akan menjadi sepotong kue buat kau aku, Tuanku!@01456",YES,Entry10 s4 batch A idx1410-1729
 10,4,1457,0x1BB85,26,My lord! Well done!@01457,Tuanku! Bagus!@01457,YES,Entry10 s4 batch A idx1410-1729
 10,4,1458,0x1BB9F,49,"Let's go, my lord! I'm right at your side!@01458","Ayo, Tuanku! Aku tepat di sisimu!@01458",YES,Entry10 s4 batch A idx1410-1729
 10,4,1459,0x1BBD0,76,"You did good, <ESC>C1Xu Zhu<ESC>R! But you're not going to do better than me!@01459","Kerja bagus, <ESC>C1Xu Zhu<ESC>R! Tapi kau tak bisa mengalahkanku!@01459",YES,Entry10 s4 batch A idx1410-1729
@@ -87,7 +87,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1495,0x1C504,53,Well met! Let me see what you are capable of! @01495,Yah bertemu! Coba kulihat kemampuanmu!@01495,YES,Entry10 s4 batch A idx1410-1729
 10,4,1496,0x1C539,55,Excellent. Your skill was the stuff of legends. @01496,Bagus. Kemampuanmu adalah legenda.@01496,YES,Entry10 s4 batch A idx1410-1729
 10,4,1497,0x1C570,60,You would have me fight for you? Fine. I will do so. @01497,"Kau ingin aku bertarung untukmu? Baik, kulakukan.@01497",YES,Entry10 s4 batch A idx1410-1729
-10,4,1498,0x1C5AC,59,You have potential. And it is potential that I seek.@01498,Kau punya potensi. Dan itu potensi yang saya cari.@01498,YES,Entry10 s4 batch A idx1410-1729
+10,4,1498,0x1C5AC,59,You have potential. And it is potential that I seek.@01498,Kau punya potensi. Dan itu potensi yang aku cari.@01498,YES,Entry10 s4 batch A idx1410-1729
 10,4,1499,0x1C5E7,49,Very good. I shall remember your efforts. @01499,Bagus. Aku akan mengingat usaha kau.@01499,YES,Entry10 s4 batch A idx1410-1729
 10,4,1500,0x1C618,34,Let's go. You come with me.@01500,Ayo. Kau ikut aku.@01500,YES,Entry10 s4 batch A idx1410-1729
 10,4,1501,0x1C63A,53,I am impressed. You are an inspiration to us. @01501,Aku terkesan. Kau adalah inspirasi bagi kami.@01501,YES,Entry10 s4 batch A idx1410-1729
@@ -166,7 +166,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1574,0x1D6B1,82,Master Lu? Ahh... You have lured them here. Then allow me to aid your plan!@01574,Tuan Lu? Ahh... Kau memancing mereka ke sini. Biar kubantu rencanamu!@01574,YES,Entry10 s4 batch A idx1410-1729
 10,4,1575,0x1D703,52,"Thank you , Master Lu! We work well together!@01575","Terima kasih, Tuan Lu! Kerja sama bagus!@01575",YES,Entry10 s4 batch A idx1410-1729
 10,4,1576,0x1D737,44,"Your example is inspiring, Master Lu!@01576","Teladanmu menginspirasi, Tuan Lu!@01576",YES,Entry10 s4 batch A idx1410-1729
-10,4,1577,0x1D763,67,"Let us go, Master Lu! I shall gain victory with these hands!@01577","Mari kita pergi, Master Lu! Aku akan menang dengan tangan @01577",YES,Entry10 s4 batch A idx1410-1729
+10,4,1577,0x1D763,67,"Let us go, Master Lu! I shall gain victory with these hands!@01577","Mari kita pergi, Tuan Lu! Aku akan menang dengan tangan ini!@01577",YES,Entry10 s4 batch A idx1410-1729
 10,4,1578,0x1D7BB,64,That's incredible! Alright! I'm not going to lose to you!@01578,Itu luar biasa! Baiklah! Aku tidak akan kalah darimu!@01578,YES,Entry10 s4 batch A idx1410-1729
 10,4,1579,0x1D7FB,55,You came just in time! Could you help me please?@01579,Kau datang tepat waktu! Bisakah kau membantuku?@01579,YES,Entry10 s4 batch A idx1410-1729
 10,4,1580,0x1D832,84,I have to admit you fight well! But you better leave some for the rest of us!@01580,Kuakui kau jago! Tapi sisakan juga untuk kami!@01580,YES,Entry10 s4 batch A idx1410-1729
@@ -286,12 +286,12 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1694,0x1F4CF,81,Thank you for your cooperation! We cannot be beaten when we work together!@01694,Terima kasih kerja samanya! Kita tak terkalahkan bila bersama!@01694,YES,Entry10 s4 batch A idx1410-1729
 10,4,1695,0x1F520,37,Whoa! What an amazing fighter!@01695,Wah! Petarung hebat!@01695,YES,Entry10 s4 batch A idx1410-1729
 10,4,1696,0x1F545,80,"There is only one path to victory, and the only way is forward! Let's go!@01696","Hanya ada satu jalan menuju menang, dan satu-satunya jalan maju! Ayo!@01696",YES,Entry10 s4 batch A idx1410-1729
-10,4,1697,0x1F595,76,"Most impressive, Master <ESC>C1Liu Bei<ESC>R! Now I must follow your example!@01697","Mengesankan, Master <ESC>C1Liu Bei<ESC>R! Aku harus ikuti contoh kau!@01697",YES,Entry10 s4 batch A idx1410-1729
+10,4,1697,0x1F595,76,"Most impressive, Master <ESC>C1Liu Bei<ESC>R! Now I must follow your example!@01697","Mengesankan, Tuan <ESC>C1Liu Bei<ESC>R! Sekarang aku harus ikuti contoh kau!@01697",YES,Entry10 s4 batch A idx1410-1729
 10,4,1698,0x1F5E1,97,"It pains me to have troubled you, Master <ESC>C1Liu Bei<ESC>R... though I thank you for your help.@01698","Aku menyesal menyusahkanmu, Tuan <ESC>C1Liu Bei<ESC>R... Tapi terima kasih.@01698",YES,Entry10 s4 batch A idx1410-1729
 10,4,1699,0x1F642,83,Master <ESC>C1Liu Bei<ESC>R! It is too risky to fight alone! I will join your fight!@01699,Tuan <ESC>C1Liu Bei<ESC>R! Terlalu berbahaya bertarung sendiri! Aku ikut!@01699,YES,Entry10 s4 batch A idx1410-1729
 10,4,1700,0x1F695,111,"Master <ESC>C1Liu Bei<ESC>R, what you do is reckless! Leave the enemy to me and quickly get to a safer position.@01700","Tuan <ESC>C1Liu Bei<ESC>R, itu nekat! Serahkan musuh padaku dan cepat mundur ke posisi aman.@01700",YES,Entry10 s4 batch A idx1410-1729
-10,4,1701,0x1F704,97,"I am honored to fight with you, Master <ESC>C1Liu Bei<ESC>R! It is more than I could ever ask for.@01701","Aku merasa terhormat bisa bertarung denganmu, Master. <ESC>C1Liu Bei<ESC>R! @01701",YES,Entry10 s4 batch A idx1410-1729
-10,4,1702,0x1F765,60,"Master <ESC>C1Liu Bei<ESC>R, your swordsmanship is unrivaled!@01702","Master <ESC>C1Liu Bei<ESC>R, ilmu pedangmu tak tertandingi!@01702",YES,Entry10 s4 batch A idx1410-1729
+10,4,1701,0x1F704,97,"I am honored to fight with you, Master <ESC>C1Liu Bei<ESC>R! It is more than I could ever ask for.@01701","Aku merasa terhormat bisa bertarung denganmu, Tuan. <ESC>C1Liu Bei<ESC>R! @01701",YES,Entry10 s4 batch A idx1410-1729
+10,4,1702,0x1F765,60,"Master <ESC>C1Liu Bei<ESC>R, your swordsmanship is unrivaled!@01702","Tuan <ESC>C1Liu Bei<ESC>R, ilmu pedangmu tak tertandingi!@01702",YES,Entry10 s4 batch A idx1410-1729
 10,4,1703,0x1F7A1,57,"Let's go, Master! I will defend you with my spear!@01703","Ayo, Tuan! Aku akan membelamu dengan tombakku!@01703",YES,Entry10 s4 batch A idx1410-1729
 10,4,1704,0x1F7EF,54,Yes! Spectacular! I will try hard to match you!@01704,Ya! Luar biasa! Aku akan berusaha menyamaimu!@01704,YES,Entry10 s4 batch A idx1410-1729
 10,4,1705,0x1F825,72,Thank you for coming. Together we will annihilate these villains.@01705,Makasih datang. Bersama-sama kita akan memusnahkan penjahat @01705,YES,Entry10 s4 batch A idx1410-1729
@@ -304,7 +304,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,1712,0x1F9DB,71,Your help is more than welcome! Together we shall run them down!@01712,Bantuanmu sangat diterima! Bersama kita habisi mereka!@01712,YES,Entry10 s4 batch A idx1410-1729
 10,4,1713,0x1FA22,122,"Exalted one, you must cease putting yourself at such needless risk! If you insist, I shall not let you fight alone!@01713","Yang Mulia, jangan pertaruhkan dirimu begitu! Bila kau bersikeras, aku takkan biarkan kau sendiri!@01713",YES,Entry10 s4 batch A idx1410-1729
 10,4,1714,0x1FA9C,93,"So, you ask this of me as a favor? Then stand back and keep a careful eye on my blade!@01714",Jadi kau minta ini sebagai bantuan? Mundur dan perhatikan pedangku baik-baik!@01714,YES,Entry10 s4 batch A idx1410-1729
-10,4,1715,0x1FAF9,74,Keeping up with me is something to be proud of. You were brilliant!@01715,Menjaga dengan saya sesuatu yang bisa dibanggakan. Kau brilian!@01715,YES,Entry10 s4 batch A idx1410-1729
+10,4,1715,0x1FAF9,74,Keeping up with me is something to be proud of. You were brilliant!@01715,Menjaga dengan aku sesuatu yang bisa dibanggakan. Kau brilian!@01715,YES,Entry10 s4 batch A idx1410-1729
 10,4,1716,0x1FB43,42,Excellent! I marvel at your skills.@01716,Bagus! Aku kagum di keahlianmu.@01716,YES,Entry10 s4 batch A idx1410-1729
 10,4,1717,0x1FB6D,80,Let's go. We must be the tip of the spear that pierces the enemy's lines.@01717,Ayo pergi. Kita harus ujung tombak yang menembus garis musuh.@01717,YES,Entry10 s4 batch A idx1410-1729
 10,4,1718,0x1FBBD,100,"That's it, <ESC>C1Zhang Fei<ESC>R! No less than what I expect from you. I shall have to fight harder.@01718","Itu, <ESC>C1Zhang Fei<ESC>R! Sama seperti apa yang aku harapkan darimu. Aku harus berjuang keras.@01718",YES,Entry10 s4 batch A idx1410-1729

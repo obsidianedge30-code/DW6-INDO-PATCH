@@ -70,7 +70,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,2118,0x26A54,82,"Hey! You're here too? These guys are strong, and they really like to fight!@02118","Hei! Kau di sini juga? Orang ini kuat, dan mereka suka berkelahi!@02118",YES,Entry10 s4 batch C idx2050-2369
 10,4,2119,0x26AA6,42,Way to go! Let me have a piece too!@02119,Bagus! Beri aku bagian juga!@02119,YES,Entry10 s4 batch C idx2050-2369
 10,4,2120,0x26AD0,82,"What are you doing with so many enemies? Alright, let's take them together!@02120","Apa yang kau lakukan dengan begitu banyak musuh? Baiklah, hadapi bersama!@02120",YES,Entry10 s4 batch C idx2050-2369
-10,4,2121,0x26B22,71,Well done! The battles are always more fun when you are with me!@02121,Bagus! Tempur selalu lebih menyenangkan ketika kau dengan saya!@02121,YES,Entry10 s4 batch C idx2050-2369
+10,4,2121,0x26B22,71,Well done! The battles are always more fun when you are with me!@02121,Bagus! Tempur selalu lebih menyenangkan ketika kau dengan aku!@02121,YES,Entry10 s4 batch C idx2050-2369
 10,4,2122,0x26B69,30,Nice going! Keep it up!@02122,Bagus sekali! Teruskan!@02122,YES,Entry10 s4 batch C idx2050-2369
 10,4,2123,0x26B87,46,Let's move! Nobody can stop you and me.@02123,Ayo! Kau dan aku tak terhentikan.@02123,YES,Entry10 s4 batch C idx2050-2369
 10,4,2124,0x26BB5,72,Ohh! That was awesome! I'm gonna have to get cracking to keep up.@02124,Ohh! Itu luar biasa! Aku harus bekerja keras mengimbangi.@02124,YES,Entry10 s4 batch C idx2050-2369
@@ -169,7 +169,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,2217,0x28597,52,"You mustn't forget about me, Master Zhao Yun!@02217","Jangan lupakan aku, Tuan Zhao Yun!@02217",YES,Entry10 s4 batch C idx2050-2369
 10,4,2218,0x285CB,74,"Master, over here! Let us combine our strength and crush the enemy!@02218","Tuan, ke sini! Ayo gabungkan tenaga dan hancurkan musuh!@02218",YES,Entry10 s4 batch C idx2050-2369
 10,4,2219,0x28615,73,"Our enemies will cower before our combined might, Master Zhao Yun!@02219","Musuh kita akan takut kekuatan gabungan kita, Tuan Zhao Yun! @02219",YES,Entry10 s4 batch C idx2050-2369
-10,4,2220,0x2865E,106,"I could learn a lot from you, Master <ESC>C1Zhao Yun<ESC>R. I had expected nothing less than this from you.@02220","Aku bisa belajar banyak darimu, Master <ESC>C1Zhao Yun<ESC>R. Aku tidak mengharapkan apapun darimu.@02220",YES,Entry10 s4 batch C idx2050-2369
+10,4,2220,0x2865E,106,"I could learn a lot from you, Master <ESC>C1Zhao Yun<ESC>R. I had expected nothing less than this from you.@02220","Aku bisa belajar banyak darimu, Tuan <ESC>C1Zhao Yun<ESC>R. Aku tidak mengharapkan apapun darimu.@02220",YES,Entry10 s4 batch C idx2050-2369
 10,4,2221,0x286C8,80,"Let's go, Master <ESC>C1Zhao Yun<ESC>R! Together we will break through the enemy.@02221","Ayo, Tuan <ESC>C1Zhao Yun<ESC>R! Bersama-sama kita akan menembus musuh.@02221",YES,Entry10 s4 batch C idx2050-2369
 10,4,2222,0x2872D,66,Not bad for a greenhorn! You've got me feeling young again!@02222,Lumayan buat seekor greenhorn! Kau membuatku merasa muda @02222,YES,Entry10 s4 batch C idx2050-2369
 10,4,2223,0x2876F,86,Ohh... You've come to my aid? You're a lot sharper than these other youngsters.@02223,Ohh... Kau datang buat membantuku? Kau jauh tajam daripada anak-anak lain.@02223,YES,Entry10 s4 batch C idx2050-2369

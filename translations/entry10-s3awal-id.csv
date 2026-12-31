@@ -2,7 +2,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,0,0x21A8,45,Another victim has fallen to my blade!@00000,Korban lain telah jatuh ke pisauku!@00000,YES,Entry10 s3 awal idx0-149
 10,3,1,0x21D5,35,This base belongs to me now!@00001,Markas ini milikku sekarang!@00001,YES,Entry10 s3 awal idx0-149
 10,3,2,0x21F8,80,So... The tide of battle is changing... Now is our chance to strike back!@00002,Jadi... Gelombang tempur berubah... Kesempatan kita buat serang kembali!@00002,YES,Entry10 s3 awal idx0-149
-10,3,3,0x2248,69,"Although we may be outnumbered, it is nothing I cannot handle.@00003","Meskipun kita kalah jumlah, tak ada saya tak bisa menangani. @00003",YES,Entry10 s3 awal idx0-149
+10,3,3,0x2248,69,"Although we may be outnumbered, it is nothing I cannot handle.@00003","Meskipun kita kalah jumlah, tak ada aku tak bisa menangani. @00003",YES,Entry10 s3 awal idx0-149
 10,3,4,0x228D,50,The enemy is stronger than I anticipated...@00004,Musuh lebih kuat dari yang kuduga...@00004,YES,Entry10 s3 awal idx0-149
 10,3,5,0x22BF,38,I cannot afford to fall here...@00005,Aku tak mampu buat jatuh @00005,YES,Entry10 s3 awal idx0-149
 10,3,6,0x22E5,49,I am a True Warrior of the Three Kingdoms!@00006,Aku Pejuang sejati dari Tiga Kerajaan!@00006,YES,Entry10 s3 awal idx0-149
@@ -94,8 +94,8 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,92,0x38D1,65,The tide of this battle is changing! Follow me to victory!@00092,Gelombang tempur ini berubah! Ikuti aku menuju kemenangan!@00092,YES,Entry10 s3 awal idx0-149
 10,3,93,0x3912,80,This opponent is not one to be underestimated. We must proceed carefully.@00093,Lawan ini tidak boleh diremehkan. Kita harus berhati-hati.@00093,YES,Entry10 s3 awal idx0-149
 10,3,94,0x3962,67,To think that there would be one who could surpass my might!@00094,Berpikir akan ada orang yang bisa melampaui kekuatanku!@00094,YES,Entry10 s3 awal idx0-149
-10,3,95,0x39A5,49,Is this as far as my path is to take me...@00095,Apakah sejauh jalan saya buat membawa @00095,YES,Entry10 s3 awal idx0-149
-10,3,96,0x39D6,49,I am a True Warrior of the Three Kingdoms!@00096,Saya Pejuang sejati dari Tiga Kerajaan!@00096,YES,Entry10 s3 awal idx0-149
+10,3,95,0x39A5,49,Is this as far as my path is to take me...@00095,Apakah sejauh jalan aku buat membawa @00095,YES,Entry10 s3 awal idx0-149
+10,3,96,0x39D6,49,I am a True Warrior of the Three Kingdoms!@00096,Aku Pejuang sejati dari Tiga Kerajaan!@00096,YES,Entry10 s3 awal idx0-149
 10,3,97,0x3A07,63,Even defeat has its lessons... We must withdraw for now.@00097,Kekalahan pun memberi pelajaran... Kita mundur dulu.@00097,YES,Entry10 s3 awal idx0-149
 10,3,98,0x3A46,58,I still had so much further to travel on my path...@00098,Aku punya banyak waktu buat bepergian di jalanku...@00098,YES,Entry10 s3 awal idx0-149
 10,3,99,0x3A80,56,Charge! The enemy shall crumble before our might!@00099,Serang! Musuh akan hancur sebelum kita berkuasa!@00099,YES,Entry10 s3 awal idx0-149
@@ -104,11 +104,11 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,102,0x3B66,71,We can't afford to lose that base! We must hurry to its defense!@00102,Markas itu tak boleh jatuh! Kita harus cepat ke sana!@00102,YES,Entry10 s3 awal idx0-149
 10,3,103,0x3BAD,73,Let's go! The enemy shall soon know the extent of our superiority!@00103,Ayo! Musuh akan segera tahu tingkat keunggulan kita!@00103,YES,Entry10 s3 awal idx0-149
 10,3,104,0x3BF6,116,"We need to focus on defense for the time being... All units, line up and prepare to counterattack on my mark!@00104","Kita harus fokus di pertahanan buat saat ini... Unit, berbaris dan bersiap buat serangan balik di aba-abaku!@00104",YES,Entry10 s3 awal idx0-149
-10,3,105,0x3C6A,62,Do you think that I am easily scared by mere trickery?!@00105,Apakah kau berpikir saya mudah takut tipu muslihat @00105,YES,Entry10 s3 awal idx0-149
-10,3,106,0x3CA8,53,It takes more than that to get the jump on me!@00106,Dibutuhkan buat mendapatkan melompat di saya! @00106,YES,Entry10 s3 awal idx0-149
+10,3,105,0x3C6A,62,Do you think that I am easily scared by mere trickery?!@00105,Apakah kau berpikir aku mudah takut tipu muslihat @00105,YES,Entry10 s3 awal idx0-149
+10,3,106,0x3CA8,53,It takes more than that to get the jump on me!@00106,Dibutuhkan buat mendapatkan melompat di aku!@00106,YES,Entry10 s3 awal idx0-149
 10,3,107,0x3CDD,91,To attack us when we are most vulnerable... We are dealing with an expert tactician!@00107,Menyerang saat kita lengah... Musuh ini ahli taktik!@00107,YES,Entry10 s3 awal idx0-149
 10,3,108,0x3D38,66,What?! I had no idea they had reinforcements lying in wait!@00108,Apa?! Aku tak tahu mereka punya bala bantuan yang menunggu!@00108,YES,Entry10 s3 awal idx0-149
-10,3,109,0x3D7A,84,I was so caught up in my pursuit of glory that I lost sight of where I was...@00109,Aku terjebak kejar kemuliaan saya kehilangan pandangan mana saya @00109,YES,Entry10 s3 awal idx0-149
+10,3,109,0x3D7A,84,I was so caught up in my pursuit of glory that I lost sight of where I was...@00109,Aku terjebak kejar kemuliaan aku aku kehilangan pandangan mana aku berada... @00109,YES,Entry10 s3 awal idx0-149
 10,3,110,0x3DCE,83,I've been waiting for you! I shall be the one to put an end to your efforts!@00110,Aku sudah menunggumu! Aku akan menjadi orang yang mengakhiri usaha kalian!@00110,YES,Entry10 s3 awal idx0-149
 10,3,111,0x3E21,44,Let us wait for our allies to arrive.@00111,Mari kita tunggu sekutu kita tiba.@00111,YES,Entry10 s3 awal idx0-149
 10,3,112,0x3E4D,78,Let's go! The enemy fortress does not stand a chance against our might!@00112,Ayo! Benteng musuh tidak punya kesempatan melawan kekuatan kita!@00112,YES,Entry10 s3 awal idx0-149

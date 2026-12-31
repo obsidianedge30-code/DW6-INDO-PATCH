@@ -14,12 +14,12 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5333,0x36682,166,"R of the inner palace would often take political matters into their own hands, and by the Later Han Dynasty, there was frequent rivalry between the consort clan and ","R dari istana bagian dalam sering membawa masalah politik ke tangan mereka sendiri, dan oleh Dinasti Han Kemudian, sering ada persaingan antara klan permaisuri dan",YES,Entry1450 ensik cepat
 1450,0,5334,0x36728,10,C1eunuchs,C1kasim,YES,Entry1450 ensik cepat
 1450,0,5335,0x3678A,17,Desperate scheme,Skema putus asa,YES,Entry1450 ensik cepat
-1450,0,5336,0x3679C,216,Strategy in which you injure yourself just enough to deceive the enemy into thinking you are no longer a serious threat or that a rift has developed among allies. A famous example is the violent clubbing Wu general ,Strategi di mana Anda melukai diri sendiri cukup untuk menipu musuh untuk berpikir Anda tak lagi ancaman serius atau bahwa keretakan dikembangkan antara sekutu. Sebuah contoh terkenal kekerasan jenderal Wu clubbing,YES,Entry1450 ensik cepat
+1450,0,5336,0x3679C,216,Strategy in which you injure yourself just enough to deceive the enemy into thinking you are no longer a serious threat or that a rift has developed among allies. A famous example is the violent clubbing Wu general ,Strategi di mana kau melukai diri sendiri cukup untuk menipu musuh untuk berpikir kau tak lagi ancaman serius atau bahwa keretakan dikembangkan antara sekutu. Sebuah contoh terkenal kekerasan jenderal Wu clubbing,YES,Entry1450 ensik cepat
 1450,0,5337,0x36874,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
 1450,0,5338,0x3687E,8,R gave ,R,YES,Entry1450 ensik cepat
 1450,0,5339,0x36886,12,C1Huang Gai,C1Huang Gai,YES,Entry1450 ensik cepat
 1450,0,5340,0x36892,14,R before the ,R sebelum,YES,Entry1450 ensik cepat
-1450,0,5341,0x368A0,19,C1Battle of Chi Bi,C1Battle of Chi Bi,YES,Entry1450 ensik cepat
+1450,0,5341,0x368A0,19,C1Battle of Chi Bi,C1Perang Chi Bi,YES,Entry1450 ensik cepat
 1450,0,5342,0x368B3,45,"R. Hearing a spy's report of what happened, ","R. Mendengar laporan pengintai,",YES,Entry1450 ensik cepat
 1450,0,5343,0x368E0,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,5344,0x368EA,17,R believed that ,R percaya bahwa,YES,Entry1450 ensik cepat
@@ -27,7 +27,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5346,0x36907,22,R would switch sides.,R akan beralih sisi.,YES,Entry1450 ensik cepat
 1450,0,5347,0x36972,22,Empty castle strategy,Strategi kastil,YES,Entry1450 ensik cepat
 1450,0,5348,0x36989,64,"A strategy used in the ""Romance of the Three Kingdoms."" At the ","Strategi dalam ""Romance of the Three Kingdoms"". Pada",YES,Entry1450 ensik cepat
-1450,0,5349,0x369C9,22,C1Battle of Han Zhong,C1Battle of Han Zhong,YES,Entry1450 ensik cepat
+1450,0,5349,0x369C9,22,C1Battle of Han Zhong,C1Perang Han Zhong,YES,Entry1450 ensik cepat
 1450,0,5350,0x369DF,4,"R, ",R,YES,Entry1450 ensik cepat
 1450,0,5351,0x369E3,11,C1Zhao Yun,C1Zhao Yun,YES,Entry1450 ensik cepat
 1450,0,5352,0x369EE,9,R lured ,R,YES,Entry1450 ensik cepat
@@ -71,7 +71,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5390,0x3711B,11,C1Zhang Lu,C1Zhang Lu,YES,Entry1450 ensik cepat
 1450,0,5391,0x37126,247,"R's grandfather. They cured the sick, opened free lodging houses, and gave aid to the people. The name comes from the five pecks of rice it cost to join. In the fifth century, Kou Qianzhi established a new form of Tianshi Dao. The descendents of ","Kakek R. Mereka menyembuhkan orang sakit, membuka rumah penginapan gratis, dan beri bantuan ke orang-orang. Nama berasal dari lima padi beras biaya untuk bergabung. Pada abad kelima, Kou Qianzhi membentuk bentuk baru Tianshi Dao. Keturunan",YES,Entry1450 ensik cepat
 1450,0,5392,0x3721D,11,C1Zhang Lu,C1Zhang Lu,YES,Entry1450 ensik cepat
-1450,0,5393,0x37228,65,R who headed the sect received the title Celestial Master Zhang.,R memimpin sekte menerima gelar Celestial Master Zhang.,YES,Entry1450 ensik cepat
+1450,0,5393,0x37228,65,R who headed the sect received the title Celestial Master Zhang.,R memimpin sekte menerima gelar Celestial Tuan Zhang.,YES,Entry1450 ensik cepat
 1450,0,5394,0x372BE,20,Five Tiger Generals,Lima Jenderal Macan,YES,Entry1450 ensik cepat
 1450,0,5395,0x372D3,47,The collective name give to the five generals ,Nama kolektif beri ke lima jenderal,YES,Entry1450 ensik cepat
 1450,0,5396,0x37302,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
@@ -298,7 +298,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5617,0x3A0F0,26,Early Taoist sect led by ,Sekte awal Tao dipimpin,YES,Entry1450 ensik cepat
 1450,0,5618,0x3A10A,13,C1Zhang Jiao,C1Zhang Jiao,YES,Entry1450 ensik cepat
 1450,0,5619,0x3A117,15,"R, inciter of ","R, menghasut",YES,Entry1450 ensik cepat
-1450,0,5620,0x3A126,30,C1The Yellow Turban Rebellion,C1Pemberontakan Yellow Turban,YES,Entry1450 ensik cepat
+1450,0,5620,0x3A126,30,C1The Yellow Turban Rebellion,C1Pemberontakan Turban Kuning,YES,Entry1450 ensik cepat
 1450,0,5621,0x3A144,4,R. ,R,YES,Entry1450 ensik cepat
 1450,0,5622,0x3A148,21,C1Five Pecks of Rice,C1Lima Gantang Beras,YES,Entry1450 ensik cepat
 1450,0,5623,0x3A15D,34,R was another early Taoist sect. ,R sekte awal Tao.,YES,Entry1450 ensik cepat
@@ -314,7 +314,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5633,0x3A374,22,The entire phrase by ,Seluruh frase oleh,YES,Entry1450 ensik cepat
 1450,0,5634,0x3A38A,13,C1Zhang Jiao,C1Zhang Jiao,YES,Entry1450 ensik cepat
 1450,0,5635,0x3A397,14,"R, leader of ","R, pemimpin",YES,Entry1450 ensik cepat
-1450,0,5636,0x3A3A5,30,C1The Yellow Turban Rebellion,C1Pemberontakan Yellow Turban,YES,Entry1450 ensik cepat
+1450,0,5636,0x3A3A5,30,C1The Yellow Turban Rebellion,C1Pemberontakan Turban Kuning,YES,Entry1450 ensik cepat
 1450,0,5637,0x3A3C3,365,"R, is ""The Blue Sky has perished, the Yellow Sky shall now rise. In this year of Jia Zi, there shall be prosperity across the land!"" Blue Sky referred to the Han Dynasty and Yellow Sky to the Yellow Turbans. It is supposedly based on the Theory of Five Elements, but an inconsistency arises due to the fact that red, not blue, was the color representing Later Han.","R, ""Langit Biru binasa, Langit Kuning sekarang akan bangkit. Thn Jia Zi ini, akan ada kemakmuran di seluruh negeri!"" Blue Sky mengacu pada Dinasti Han dan Langit Kuning untuk Turbans Kuning. Hal ini seharusnya didasarkan pada Teori Lima Elemen, tapi ketidakkonsistenan muncul karena fakta bahwa merah, tak biru, warna mewakili Kemudian Han.",YES,Entry1450 ensik cepat
 1450,0,5638,0x3A582,24,The Capture of Meng Huo,Penangkapan Meng Huo,YES,Entry1450 ensik cepat
 1450,0,5639,0x3A59B,41,"In the ""Romance of the Three Kingdoms,"" ","Dalam ""Kisah Tiga Kerajaan"",",YES,Entry1450 ensik cepat
@@ -400,7 +400,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5719,0x3B54B,22,"R, most likely after ","R, kemungkinan besar",YES,Entry1450 ensik cepat
 1450,0,5720,0x3B561,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
 1450,0,5721,0x3B56A,27,"R's death, but before the ","R 's kematian, tapi",YES,Entry1450 ensik cepat
-1450,0,5722,0x3B585,19,C1Battle of Chi Bi,C1Battle of Chi Bi,YES,Entry1450 ensik cepat
+1450,0,5722,0x3B585,19,C1Battle of Chi Bi,C1Perang Chi Bi,YES,Entry1450 ensik cepat
 1450,0,5723,0x3B598,47,R. After correctly analyzing the movements of ,R. Setelah benar menganalisis gerakan,YES,Entry1450 ensik cepat
 1450,0,5724,0x3B5C7,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,5725,0x3B5D1,59,"R's forces, the two generals suggested they could counter ","Pasukan R, dua jenderal menyarankan mereka bisa melawan",YES,Entry1450 ensik cepat
@@ -412,11 +412,11 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5731,0x3B654,80,"R in Jing Province, thereby gaining territory in the Chang Jiang river valley. ","R di Provinsi Jing, sehingga memperoleh wilayah di lembah sungai Chang Jiang.",YES,Entry1450 ensik cepat
 1450,0,5732,0x3B6A4,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
 1450,0,5733,0x3B6AE,89,R is historically credited with proposing the more detailed Two Kingdoms Plan after the ,R secara historis dikreditkan mengusulkan lebih rinci Dua Kerajaan Rencana setelah,YES,Entry1450 ensik cepat
-1450,0,5734,0x3B707,19,C1Battle of Chi Bi,C1Battle of Chi Bi,YES,Entry1450 ensik cepat
+1450,0,5734,0x3B707,19,C1Battle of Chi Bi,C1Perang Chi Bi,YES,Entry1450 ensik cepat
 1450,0,5735,0x3B71A,47,"R, but he died before it could be implemented.","R, tapi dia meninggal bisa diimplementasikan.",YES,Entry1450 ensik cepat
 1450,0,5736,0x3B79E,26,Valor through and through,Valor melalui dan melalui,YES,Entry1450 ensik cepat
 1450,0,5737,0x3B7B9,58,This term is used to praise people full of valor. At the ,Istilah ini digunakan memuji orang penuh keberanian. Di,YES,Entry1450 ensik cepat
-1450,0,5738,0x3B7F3,22,C1Battle of Han Zhong,C1Battle of Han Zhong,YES,Entry1450 ensik cepat
+1450,0,5738,0x3B7F3,22,C1Battle of Han Zhong,C1Perang Han Zhong,YES,Entry1450 ensik cepat
 1450,0,5739,0x3B809,4,"R, ",R,YES,Entry1450 ensik cepat
 1450,0,5740,0x3B80D,11,C1Zhao Yun,C1Zhao Yun,YES,Entry1450 ensik cepat
 1450,0,5741,0x3B818,49,R single handedly confronted the great hosts of ,R seorang diri hadapi host besar,YES,Entry1450 ensik cepat
@@ -429,7 +429,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5748,0x3B8F0,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,5749,0x3B8FA,88,"R praised him using his courtesy name, saying, ""Zi Long has valor through and through.""","R memujinya pakai nama sopannya, dan berkata, ""Zi Long punya keberanian melewatinya"".",YES,Entry1450 ensik cepat
 1450,0,5750,0x3B9A6,19,White Wave Bandits,Bandit Gelombang,YES,Entry1450 ensik cepat
-1450,0,5751,0x3B9BA,178,"In 188, remnants of the Yellow Turban rebels rose up in Baibo Gorge. It said they numbered in the hundreds of thousands and even the Imperial Court could not quell them. Later, ","Thn 188, sisa-sisa pemberontak Kuning Turban bangkit di Baibo Gorge. Dikatakan mereka dihitung ratusan ribu dan bahkan Pengadilan Imperial tak bisa memadamkan mereka. Nanti,",YES,Entry1450 ensik cepat
+1450,0,5751,0x3B9BA,178,"In 188, remnants of the Yellow Turban rebels rose up in Baibo Gorge. It said they numbered in the hundreds of thousands and even the Imperial Court could not quell them. Later, ","Thn 188, sisa-sisa pemberontak Turban Kuning bangkit di Baibo Gorge. Dikatakan mereka dihitung ratusan ribu dan bahkan Pengadilan Imperial tak bisa memadamkan mereka. Nanti,",YES,Entry1450 ensik cepat
 1450,0,5752,0x3BA6C,13,C1Dong Cheng,C1Dong Cheng,YES,Entry1450 ensik cepat
 1450,0,5753,0x3BA79,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,5754,0x3BA80,12,C1Yang Feng,C1Feng,YES,Entry1450 ensik cepat
@@ -466,7 +466,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5785,0x3C484,10,C1Liu Bao,C1Liu Bao,YES,Entry1450 ensik cepat
 1450,0,5786,0x3C48E,31,R used them into their forces.,R pakai mereka pasukan mereka.,YES,Entry1450 ensik cepat
 1450,0,5787,0x3C502,14,Young Phoenix,Phoenix Muda,YES,Entry1450 ensik cepat
-1450,0,5788,0x3C511,11,Refers to ,Refers to,YES,Entry1450 ensik cepat
+1450,0,5788,0x3C511,11,Refers to ,Merujuk,YES,Entry1450 ensik cepat
 1450,0,5789,0x3C51C,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,5790,0x3C526,15,R's tactician ,Ahli taktik R,YES,Entry1450 ensik cepat
 1450,0,5791,0x3C535,12,C1Pang Tong,C1Pang Tong,YES,Entry1450 ensik cepat
@@ -521,7 +521,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5840,0x3D353,8,R born.,R lahir,YES,Entry1450 ensik cepat
 1450,0,5841,0x3D389,9,C1Lu Xun,C1Lu Xun,YES,Entry1450 ensik cepat
 1450,0,5842,0x3D392,8,R born.,R lahir,YES,Entry1450 ensik cepat
-1450,0,5843,0x3D3C9,30,C1The Yellow Turban Rebellion,C1Pemberontakan Yellow Turban,YES,Entry1450 ensik cepat
+1450,0,5843,0x3D3C9,30,C1The Yellow Turban Rebellion,C1Pemberontakan Turban Kuning,YES,Entry1450 ensik cepat
 1450,0,5844,0x3D3E7,5,R : ,R:,YES,Entry1450 ensik cepat
 1450,0,5845,0x3D3EC,13,C1Zhang Jiao,C1Zhang Jiao,YES,Entry1450 ensik cepat
 1450,0,5846,0x3D3F9,29,R orders followers to rebel.,R memerintahkan pengikut,YES,Entry1450 ensik cepat
@@ -534,10 +534,10 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5853,0x3D4D1,9,C1He Jin,C1He Jin,YES,Entry1450 ensik cepat
 1450,0,5854,0x3D4DA,42,R appointed General-in-Chief. Lu Zhi and ,R ditunjuk Jenderal-in-Chief. Lu Zhi dan,YES,Entry1450 ensik cepat
 1450,0,5855,0x3D504,15,C1Huangfu Song,C1Huangfu Song,YES,Entry1450 ensik cepat
-1450,0,5856,0x3D513,38,R set out to put down Yellow Turbans.,R diatur meletakkan Yellow Turbans.,YES,Entry1450 ensik cepat
+1450,0,5856,0x3D513,38,R set out to put down Yellow Turbans.,R diatur meletakkan Turban Kuning.,YES,Entry1450 ensik cepat
 1450,0,5857,0x3D569,13,C1Zhang Jiao,C1Zhang Jiao,YES,Entry1450 ensik cepat
 1450,0,5858,0x3D576,19,R dies of illness.,R meninggal sakit.,YES,Entry1450 ensik cepat
-1450,0,5859,0x3D5B9,30,C1The Yellow Turban Rebellion,C1Pemberontakan Yellow Turban,YES,Entry1450 ensik cepat
+1450,0,5859,0x3D5B9,30,C1The Yellow Turban Rebellion,C1Pemberontakan Turban Kuning,YES,Entry1450 ensik cepat
 1450,0,5860,0x3D5D7,44,R quelled after defeat of main rebel force.,R pingsan kalahkan pasukan pemberontak,YES,Entry1450 ensik cepat
 1450,0,5861,0x3D631,11,C1Sun Jian,C1Sun Jian,YES,Entry1450 ensik cepat
 1450,0,5862,0x3D63C,78,R appointed Grand Administrator of Chang Sha and tasked with subduing rebels.,R ditunjuk Administrator Besar Chang Sha dan ditugaskan pemberontak subduing.,YES,Entry1450 ensik cepat
@@ -606,7 +606,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5925,0x3DE9E,28,R take Chang An and murder ,R ambil Chang An,YES,Entry1450 ensik cepat
 1450,0,5926,0x3DEBA,11,C1Wang Yun,C1Wang Yun,YES,Entry1450 ensik cepat
 1450,0,5927,0x3DEF5,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,5928,0x3DEFF,61,R forces the surrender of Qing Yellow Turbans and forms the ,R memaksa menyerah dari Qing Kuning Turbans dan bentuk,YES,Entry1450 ensik cepat
+1450,0,5928,0x3DEFF,61,R forces the surrender of Qing Yellow Turbans and forms the ,R memaksa menyerah dari Qing Turban Kunings dan bentuk,YES,Entry1450 ensik cepat
 1450,0,5929,0x3DF3C,17,C1Qing Zhou Army,C1Pasukan Qing,YES,Entry1450 ensik cepat
 1450,0,5930,0x3DF4D,20,R from their ranks.,R jajaran mereka.,YES,Entry1450 ensik cepat
 1450,0,5931,0x3DF91,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
@@ -724,7 +724,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,6043,0x3EBAD,20,C1Battle of Guan Du,C1Perang Guan Du,YES,Entry1450 ensik cepat
 1450,0,6044,0x3EBC1,6,R :  ,R:,YES,Entry1450 ensik cepat
 1450,0,6045,0x3EBC7,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,6046,0x3EBD1,9,R beats ,Beat R,YES,Entry1450 ensik cepat
+1450,0,6046,0x3EBD1,9,R beats ,R kalah,YES,Entry1450 ensik cepat
 1450,0,6047,0x3EBDA,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
 1450,0,6048,0x3EBE6,35,R in a decisive battle at Guan Du.,R tempur menentukan di Guan Du.,YES,Entry1450 ensik cepat
 1450,0,6049,0x3EC39,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
@@ -749,7 +749,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,6068,0x3EE1C,10,C1Zhen Ji,C1Zhen Ji,YES,Entry1450 ensik cepat
 1450,0,6069,0x3EE26,14,R as his own.,R miliknya.,YES,Entry1450 ensik cepat
 1450,0,6070,0x3EE61,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,6071,0x3EE6B,13,R decimates ,Decimata R,YES,Entry1450 ensik cepat
+1450,0,6071,0x3EE6B,13,R decimates ,R hancurkan,YES,Entry1450 ensik cepat
 1450,0,6072,0x3EE78,11,C1Yuan Tan,C1Yuan Tan,YES,Entry1450 ensik cepat
 1450,0,6073,0x3EE83,26,R and conquers Qing Prov.,R menaklukkan Qing Prov.,YES,Entry1450 ensik cepat
 1450,0,6074,0x3EECD,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -778,7 +778,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,6097,0x3F15E,43,"R, who dies of illness, but surrenders to ","R, meninggal karena sakit, tapi menyerah",YES,Entry1450 ensik cepat
 1450,0,6098,0x3F189,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,6099,0x3F193,19,R without a fight.,R tanpa perlawanan,YES,Entry1450 ensik cepat
-1450,0,6100,0x3F1D5,22,C1Battle of Chang Ban,C1Battle of Chang Ban,YES,Entry1450 ensik cepat
+1450,0,6100,0x3F1D5,22,C1Battle of Chang Ban,C1Perang Chang Ban,YES,Entry1450 ensik cepat
 1450,0,6101,0x3F1EB,5,R : ,R:,YES,Entry1450 ensik cepat
 1450,0,6102,0x3F1F0,11,C1Zhao Yun,C1Zhao Yun,YES,Entry1450 ensik cepat
 1450,0,6103,0x3F1FB,9,R saves ,R,YES,Entry1450 ensik cepat
@@ -792,7 +792,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,6111,0x3F29D,35,R after realizing a showdown with ,R setelah menyadari showdown,YES,Entry1450 ensik cepat
 1450,0,6112,0x3F2C0,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,6113,0x3F2CA,17,R is inevitable.,R tak terelakkan,YES,Entry1450 ensik cepat
-1450,0,6114,0x3F309,19,C1Battle of Chi Bi,C1Battle of Chi Bi,YES,Entry1450 ensik cepat
+1450,0,6114,0x3F309,19,C1Battle of Chi Bi,C1Perang Chi Bi,YES,Entry1450 ensik cepat
 1450,0,6115,0x3F31C,5,R : ,R:,YES,Entry1450 ensik cepat
 1450,0,6116,0x3F321,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,6117,0x3F32B,38,R is crushed by the allied forces of ,R hancur oleh pasukan sekutu,YES,Entry1450 ensik cepat
@@ -828,8 +828,8 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,6147,0x3F656,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,6148,0x3F660,60,R enters Yi Prov. and garrisons his force at Jia Meng Gate.,R masuk Prov. Yi dan berkedudukan di Gerbang Jia Meng.,YES,Entry1450 ensik cepat
 1450,0,6149,0x3F6C9,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,6150,0x3F6D3,21,R named Duke of Wei.,R bernama Duke of,YES,Entry1450 ensik cepat
-1450,0,6151,0x3F715,27,C1Pacification of Cheng Du,C1Pasifik dari Cheng Du,YES,Entry1450 ensik cepat
+1450,0,6150,0x3F6D3,21,R named Duke of Wei.,R Adipati Wei.,YES,Entry1450 ensik cepat
+1450,0,6151,0x3F715,27,C1Pacification of Cheng Du,C1Pasifikasi Cheng Du,YES,Entry1450 ensik cepat
 1450,0,6152,0x3F730,5,R : ,R:,YES,Entry1450 ensik cepat
 1450,0,6153,0x3F735,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,6154,0x3F73F,46,R takes Fu Shui Gate and goes to war against ,R ambil Gerbang Fu Shui berperang melawan,YES,Entry1450 ensik cepat
@@ -858,13 +858,13 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,6177,0x3FA3B,13,C1Zhang Liao,C1Zhang Liao,YES,Entry1450 ensik cepat
 1450,0,6178,0x3FA79,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,6179,0x3FA83,23,R becomes King of Wei.,R jadi Raja Wei.,YES,Entry1450 ensik cepat
-1450,0,6180,0x3FAC9,25,C1Battle of Mt. Ding Jun,C1Battle of Mt Ding Jun,YES,Entry1450 ensik cepat
+1450,0,6180,0x3FAC9,25,C1Battle of Mt. Ding Jun,C1Perang Mt Ding Jun,YES,Entry1450 ensik cepat
 1450,0,6181,0x3FAE2,5,R : ,R:,YES,Entry1450 ensik cepat
 1450,0,6182,0x3FAE7,14,C1Huang Zhong,C1Huang Zhong,YES,Entry1450 ensik cepat
 1450,0,6183,0x3FAF5,9,R slays ,R slays,YES,Entry1450 ensik cepat
 1450,0,6184,0x3FAFE,14,C1Xiahou Yuan,C1Xiahou Yuan,YES,Entry1450 ensik cepat
 1450,0,6185,0x3FB0C,19,R at Mt. Ding Jun.,R Gunung Ding Jun.,YES,Entry1450 ensik cepat
-1450,0,6186,0x3FB4D,22,C1Battle of Han Zhong,C1Battle of Han Zhong,YES,Entry1450 ensik cepat
+1450,0,6186,0x3FB4D,22,C1Battle of Han Zhong,C1Perang Han Zhong,YES,Entry1450 ensik cepat
 1450,0,6187,0x3FB63,5,R : ,R:,YES,Entry1450 ensik cepat
 1450,0,6188,0x3FB68,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,6189,0x3FB72,48,R conquers Han Zhong and declares himself king.,R menaklukkan Han Zhong menyatakan dirinya,YES,Entry1450 ensik cepat
@@ -908,7 +908,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,6227,0x400BD,11,C1Gan Ning,C1Gan Ning,YES,Entry1450 ensik cepat
 1450,0,6228,0x400C8,71,"R goes out to battle, despite his illness, and is felled in battle by ","R pergi berperang, meskipun penyakitnya, dan ditebang tempur oleh",YES,Entry1450 ensik cepat
 1450,0,6229,0x4010F,11,C1Sha Moke,C1Sha Moke,YES,Entry1450 ensik cepat
-1450,0,6230,0x4014D,20,C1Battle of Yi Ling,C1Battle of Yi Ling,YES,Entry1450 ensik cepat
+1450,0,6230,0x4014D,20,C1Battle of Yi Ling,C1Perang Yi Ling,YES,Entry1450 ensik cepat
 1450,0,6231,0x40161,5,R : ,R:,YES,Entry1450 ensik cepat
 1450,0,6232,0x40166,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,6233,0x40170,24,R is badly defeated by ,R dikalahkan oleh,YES,Entry1450 ensik cepat
@@ -959,7 +959,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,6278,0x40779,21,C1Battle of Shi Ting,C1Perang Shi Ting,YES,Entry1450 ensik cepat
 1450,0,6279,0x4078E,5,R : ,R:,YES,Entry1450 ensik cepat
 1450,0,6280,0x40793,9,C1Lu Xun,C1Lu Xun,YES,Entry1450 ensik cepat
-1450,0,6281,0x4079C,13,R decimates ,Decimata R,YES,Entry1450 ensik cepat
+1450,0,6281,0x4079C,13,R decimates ,R hancurkan,YES,Entry1450 ensik cepat
 1450,0,6282,0x407A9,10,C1Cao Xiu,C1Cao Xiu,YES,Entry1450 ensik cepat
 1450,0,6283,0x407B3,22,R of Wei at Shi Ting.,R Wei di Shi Ting.,YES,Entry1450 ensik cepat
 1450,0,6284,0x407F9,11,C1Zhao Yun,C1Zhao Yun,YES,Entry1450 ensik cepat
@@ -972,7 +972,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,6291,0x4091C,18,R is ambushed by ,R disergap oleh,YES,Entry1450 ensik cepat
 1450,0,6292,0x4092E,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,6293,0x4093C,47,R's troops and dies in battle on Mu Men Trail.,Pasukan R dan tewas tempur di Mu Men Trail.,YES,Entry1450 ensik cepat
-1450,0,6294,0x40999,28,C1Battle of Wu Zhang Plains,C1Battle of Wu Zhang Plains,YES,Entry1450 ensik cepat
+1450,0,6294,0x40999,28,C1Battle of Wu Zhang Plains,C1Perang Wu Zhang Plains,YES,Entry1450 ensik cepat
 1450,0,6295,0x409B5,5,R : ,R:,YES,Entry1450 ensik cepat
 1450,0,6296,0x409BA,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,6297,0x409C8,47,R advances onto Wu Zhang Plains and confronts ,R maju ke Wu Zhang Plains dan konfrontasi,YES,Entry1450 ensik cepat

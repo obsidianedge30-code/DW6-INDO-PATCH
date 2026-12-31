@@ -29,7 +29,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,807,0xF7BB,41,You will not escape from my grasp.@00807,Kau tak akan lolos genggamanku. @00807,YES,Entry10 s3 batch C idx780-1094
 10,3,808,0xF7E4,44,Our attack shall be swift and fierce.@00808,"(serangan Kami) mereka, yaitu orang @00808",YES,Entry10 s3 batch C idx780-1094
 10,3,809,0xF810,50,You are too far out. Come back immediately.@00809,Kau terlalu jauh. Kembalilah segera.@00809,YES,Entry10 s3 batch C idx780-1094
-10,3,810,0xF842,43,"Wow, somebody even lazier than I am.@00810","Wow, seseorang bahkan malas saya. @00810",YES,Entry10 s3 batch C idx780-1094
+10,3,810,0xF842,43,"Wow, somebody even lazier than I am.@00810","Wow, seseorang bahkan malas aku.@00810",YES,Entry10 s3 batch C idx780-1094
 10,3,811,0xF86D,67,"Now that it belongs to us, who's gonna look after this base?@00811","Sekarang itu milik kita, siapa yang akan menjaga markas ini?@00811",YES,Entry10 s3 batch C idx780-1094
 10,3,812,0xF8B0,89,The tide seems to be turning in our favor. I suppose I should go and do something.@00812,Keadaan tampak berpihak pada kita. Sepertinya aku harus bertindak.@00812,YES,Entry10 s3 batch C idx780-1094
 10,3,813,0xF909,62,Here I was hoping they'd just roll over and let us win.@00813,Sini aku berharap mereka akan berguling biarkan kita @00813,YES,Entry10 s3 batch C idx780-1094
@@ -302,7 +302,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,1080,0x13AA1,48,Yet another enemy officer bows before me!@01080,Tapi ada perwira musuh sujud hadapanku! @01080,YES,Entry10 s3 batch C idx780-1094
 10,3,1081,0x13AD1,49,My forces have taken this base in my name!@01081,Pasukanku menguasai markas atas namaku! @01081,YES,Entry10 s3 batch C idx780-1094
 10,3,1082,0x13B02,93,That is why I chose you to be an officer! We won't get a better opportunity than this!@01082,Itulah alasan kau kupilih jadi perwira! Peluang sebaik ini tak datang lagi!@01082,YES,Entry10 s3 batch C idx780-1094
-10,3,1083,0x13B5F,97,"The enemy is quite formidable... but, little do they know that my forces cannot be beaten!@01083","Musuh cukup tangguh... Tapi, mereka tidak tahu bahwa pasukan saya tidak dapat dikalahkan!@01083",YES,Entry10 s3 batch C idx780-1094
+10,3,1083,0x13B5F,97,"The enemy is quite formidable... but, little do they know that my forces cannot be beaten!@01083","Musuh cukup tangguh... Tapi, mereka tidak tahu bahwa pasukan aku tidak dapat dikalahkan!@01083",YES,Entry10 s3 batch C idx780-1094
 10,3,1084,0x13BC0,53,Agh! What are you doing? Someone come quickly!@01084,Agh! Apa yang kau lakukan? Cepat kemari!@01084,YES,Entry10 s3 batch C idx780-1094
 10,3,1085,0x13BF5,58,No... impossible. My clan has never known defeat...@01085,Tak... Tak. Klanku tak pernah tahu kekalahan...@01085,YES,Entry10 s3 batch C idx780-1094
 10,3,1086,0x13C2F,63,Honor me! For I am a True Warrior of the Three Kingdoms!@01086,Hormati aku! Akulah Pejuang Sejati Tiga Kerajaan!@01086,YES,Entry10 s3 batch C idx780-1094

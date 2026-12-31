@@ -187,3 +187,22 @@ Catatan tentang `warn_slotlen` (438 baris): ini **bukan** pelanggaran. Aturan pa
 hanya mewajibkan `len(Translation) <= len(Original)`; kolom `SlotLen` kadang lebih
 sempit daripada teks Inggrisnya sendiri, sehingga baris tersebut tetap muat saat
 ditambal.
+
+## Pemeriksaan mendalam (istilah asing, judul, kata ganti)
+
+Audit lapis ketiga membandingkan istilah Inggris yang masih tertinggal, konsistensi
+kata ganti, dan judul-judul bab ensiklopedia Entry 1450.
+
+| Butir | Sebelum | Sesudah |
+|---|---|---|
+| `Yellow Turban(s)` tak diterjemahkan | 45 baris | 0 (`Turban Kuning`) |
+| `Battle of Chi Bi` / `Battle of Mt. Ding Jun` | 41 + 1 baris | 0 (`Perang Chi Bi`, `Perang Gunung Ding Jun`) |
+| `Master` / `master` | 13 + 4 baris | 0 (`Tuan` / `tuan`) |
+| `Duke of Jin/Wei`, `Grand Marshal`, `Marshal of Peace`, `Lord Grand Marshal` | 6 baris | 0 (`Adipati Jin/Wei`, `Panglima Besar`, `Marsekal Damai`) |
+| Judul bab salah/mesin: `Dismissal Sima Yi`, `Pasien Sima Yi`, `Penurunan Wu`, `Konser Zhou Yu`, `Decimata R`, `Beat R`, `Urutan R`, `C1Pasifik dari Cheng Du`, `Antara pria, Lu` | 12 baris | 0 (`Pemecatan Sima Yi`, `Sima Yi yang Sabar`, `Kemunduran Wu`, `Khawatir Zhou Yu`, `R hancurkan`, `R kalah`, `R suruh`, `C1Pasifikasi Cheng Du`, `Antara pria, Lu Bu`) |
+| `Mandate of Heaven`, `Little Conqueror of Jiang Dong`, `Refers to`, `Conquest of Wu` | 4 baris | 0 (`Mandat Langit`, `Penakluk Jiang Dong`, `Merujuk`, `Penaklukan Wu`) |
+| Kata ganti campur (`Saya`/`Anda` vs `Aku`/`kau`) | 58 baris | 0 (diseragamkan ke `Aku`/`aku`, `kau`/`Kau`) |
+| `Tebal dan berani ... dibebankan melalui` (salah arti) | 1 baris | `Berani dan nekat ... menerobos` |
+
+Validasi akhir: **33.746 baris, 0 pelanggaran**; `warn_slotlen` 438 baris bersifat
+informasional (kolom `SlotLen` memang lebih sempit dari teks Inggrisnya sendiri).

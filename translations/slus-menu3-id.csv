@@ -1,5 +1,5 @@
 Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
-SLUS,0,0,0x2B19F0,28,The Yellow Turban Rebellion,Pemberontakan Yellow Turban,YES,Menu SLUS batch3 stage/kontrol/efek
+SLUS,0,0,0x2B19F0,28,The Yellow Turban Rebellion,Pemberontakan Turban Kuning,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,1,0x2B1A10,22,Battle of Hu Lao Gate,Perang Hu Lao Gate,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,2,0x2B1A30,17,Battle of Xia Pi,Perang Xia Pi,YES,Menu SLUS batch3 stage/kontrol/efek
 SLUS,0,3,0x2B1A48,15,Conquest of Wu,Penaklukan Wu,YES,Menu SLUS batch3 stage/kontrol/efek

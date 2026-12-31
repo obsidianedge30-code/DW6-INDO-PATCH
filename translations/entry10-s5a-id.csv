@@ -43,7 +43,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2529,0x2F485,52,Is this where the path of the warrior ends...@02529,Apakah tempat dimana jalan prajurit @02529,YES,Entry10 s5 batch A idx2488-2647
 10,5,2530,0x2F4B9,62,Master <ESC>C1Guan Yu<ESC>R! I would challenge you to fight me!@02530,Tuan <ESC>C1Guan Yu<ESC>R! Aku menantangmu bertarung!@02530,YES,Entry10 s5 batch A idx2488-2647
 10,5,2531,0x2F4F7,46,"Alone? You are confident, are you not? @02531","Apa kau sendirian? Kau yakin, bukan?@02531",YES,Entry10 s5 batch A idx2488-2647
-10,5,2532,0x2F525,66,"Well done, Master <ESC>C1Guan Yu<ESC>R! Now let us see you face me!@02532","Bagus, Master <ESC>C1Guan Yu<ESC>R! Mari kita lihat wajah kau saya!@02532",YES,Entry10 s5 batch A idx2488-2647
+10,5,2532,0x2F525,66,"Well done, Master <ESC>C1Guan Yu<ESC>R! Now let us see you face me!@02532","Bagus, Tuan <ESC>C1Guan Yu<ESC>R! Hadapi aku lihat kini yuk kita!@02532",YES,Entry10 s5 batch A idx2488-2647
 10,5,2533,0x2F567,45,"I shall stop you, Master <ESC>C1Guan Yu<ESC>R!@02533",<ESC>C1Guan Yu<ESC>R! Kuhentikan kau!@02533,YES,Entry10 s5 batch A idx2488-2647
 10,5,2534,0x2F594,94,"Though I may be the commander, as one warrior to another I challenge you, <ESC>C1Guan Yu<ESC>R!@02534","Meskipun aku komandan, salah satu prajurit lain Aku menantang kau, <ESC>C1Guan Yu<ESC>R! @02534",YES,Entry10 s5 batch A idx2488-2647
 10,5,2535,0x2F5F2,42,A grand fight. We shall meet again!@02535,Pertarungan hebat. Sampai lagi!@02535,YES,Entry10 s5 batch A idx2488-2647
@@ -59,7 +59,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2545,0x2F85E,89,"You who pride yourself on cunning, rides alone. Have you a plan, or a wish to die?@02545","Kau yang bangga pada kelicikan, sendiri. Kau punya rencana, atau mau mati?@02545",YES,Entry10 s5 batch A idx2488-2647
 10,5,2546,0x2F8B7,109,"<ESC>C1Sima Yi<ESC>R, have you done what you set out to do? Then be glad of that, for you shall go no further!@02546","<ESC>C1Sima Yi<ESC>R, kau lakukan apa yang kau rencanakan? Maka bergembiralah, sebab kalian tak akan pergi @02546",YES,Entry10 s5 batch A idx2488-2647
 10,5,2547,0x2F924,89,To find myself chasing you on the battlefield. <ESC>C1Sima Yi<ESC>R! Are you ready to die?@02547,Aku mengejarmu di medan perang. <ESC>C1Sima Yi<ESC>R! Siap mati?@02547,YES,Entry10 s5 batch A idx2488-2647
-10,5,2548,0x2F97D,95,"You know what it means to stand against me. Then, <ESC>C1Sima Yi<ESC>R, I accept your challenge!@02548","Kau tahu apa artinya untuk melawan saya. Lalu, <ESC>C1Sima Yi<ESC>R Aku menerima tantanganmu!@02548",YES,Entry10 s5 batch A idx2488-2647
+10,5,2548,0x2F97D,95,"You know what it means to stand against me. Then, <ESC>C1Sima Yi<ESC>R, I accept your challenge!@02548","Tahu lawan berdiri aku apa artinya kau. Lalu, <ESC>C1Sima Yi<ESC>R, tantanganmu kuterima aku!@02548",YES,Entry10 s5 batch A idx2488-2647
 10,5,2549,0x2F9DC,54,"Well done, <ESC>C1Sima Yi<ESC>R! You have surpassed me.@02549","Bagus, <ESC>C1Sima Yi<ESC>R! Kau telah melampauiku.@02549",YES,Entry10 s5 batch A idx2488-2647
 10,5,2550,0x2FA12,99,"So it is not me that must lead into the future. I entrust you with that dream, <ESC>C1Sima Yi<ESC>R.@02550","Jadi bukan aku harus memimpin ke masa depan. Aku mempercayakanmu mimpi itu, <ESC>C1Sima Yi<ESC>R. @02550",YES,Entry10 s5 batch A idx2488-2647
 10,5,2551,0x2FA75,59,"<ESC>C1Guan Yu<ESC>R, so you refuse to join me to the end...@02551",<ESC>C1Guan Yu<ESC>R Jadi kau menolak buat bergabung @02551,YES,Entry10 s5 batch A idx2488-2647

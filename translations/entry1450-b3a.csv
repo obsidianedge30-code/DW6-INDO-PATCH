@@ -221,7 +221,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,540,0x5F5B,12,C1Pang Tong,C1Pang Tong,YES,Entry1450 ensik cepat
 1450,0,541,0x5F67,195,"R was sent to the Wei Camp to advise them to link their boats together with chains to prevent troops from getting seasick. The stage had been set for the ploy, but one problem still loomed over ","R dikirim ke Wei Camp menyarankan mereka menghubungkan perahu mereka bersama-sama rantai mencegah pasukan dari mabuk laut. Panggung ditetapkan taktik, tapi satu masalah masih menjulang atas",YES,Entry1450 ensik cepat
 1450,0,542,0x602A,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
-1450,0,543,0x608E,18,Zhou Yu's Concern,Konser Zhou Yu,YES,Entry1450 ensik cepat
+1450,0,543,0x608E,18,Zhou Yu's Concern,Khawatir Zhou Yu,YES,Entry1450 ensik cepat
 1450,0,544,0x60A0,208,"The season was Winter, and the winds blew from the northwest, almost exactly where the Wei fleet was positioned in relation to the Wu fleet. Currently, a Wu fire attack would spread towards their own fleet. ","Musim musim dingin, dan angin bertiup dari barat laut, hampir persis di mana armada Wei diposisikan dalam kaitannya dengan armada Wu. Saat ini, serangan api Wu akan menyebar ke arah armada mereka sendiri.",YES,Entry1450 ensik cepat
 1450,0,545,0x6170,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
 1450,0,546,0x617A,76,"R's concern over this detail was so grave that it led to illness. However, ","Kekhawatiran R atas detail ini begitu serius menyebabkan penyakit. Namun,",YES,Entry1450 ensik cepat
@@ -559,7 +559,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,878,0x9C77,97,"R officers betrayed Meng Huo and handed him over to the Shu Army. Still, Meng Huo did not yield.","Petugas R mengkhianati Meng Huo dan menyerahkannya di pasukan Shu. Tetap, Meng Huo tak menyerah.",YES,Entry1450 ensik cepat
 1450,0,879,0x9D2E,17,The Third Battle,Tempur Ketiga,YES,Entry1450 ensik cepat
 1450,0,880,0x9D40,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
-1450,0,881,0x9D4E,256,"R gave Meng Huo a tour of the Shu encampment before releasing him a second time. Meng Huo, excited about his knowledge of the enemy camp, sent in his brother Meng You on a false defection ploy, but it was easily discovered and both brothers were captured.","R memberi Meng Huo tur markas Shu sebelum melepaskan dia kedua kalinya. Meng Huo, bersemangat tentang pengetahuan tentang kamp musuh, dikirim dalam saudaranya Meng Anda pada taktik pembelotan palsu, tapi mudah ditemukan dan kedua saudara ditangkap.",YES,Entry1450 ensik cepat
+1450,0,881,0x9D4E,256,"R gave Meng Huo a tour of the Shu encampment before releasing him a second time. Meng Huo, excited about his knowledge of the enemy camp, sent in his brother Meng You on a false defection ploy, but it was easily discovered and both brothers were captured.","R memberi Meng Huo tur markas Shu sebelum melepaskan dia kedua kalinya. Meng Huo, bersemangat tentang pengetahuan tentang kamp musuh, dikirim dalam saudaranya Meng kau pada taktik pembelotan palsu, tapi mudah ditemukan dan kedua saudara ditangkap.",YES,Entry1450 ensik cepat
 1450,0,882,0x9EA6,18,The Fourth Battle,Tempur Keempat,YES,Entry1450 ensik cepat
 1450,0,883,0x9EB8,112,"Released once again, and very angry, Meng Huo gathered a force of 100,000 and attacked the Shu Camp, whereupon ","Dibebaskan sekali lagi, dan marah, Meng Huo mengumpulkan 100.000 pasukan dan serang markas Shu, dimana",YES,Entry1450 ensik cepat
 1450,0,884,0x9F28,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
@@ -589,7 +589,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,908,0xA733,10,C1Cao Rui,C1Cao Rui,YES,Entry1450 ensik cepat
 1450,0,909,0xA73D,81,R as his successor. The chief advisor to this child emperor was none other than ,R sebagai penggantinya. Kepala penasihat kaisar anak ini tak lain adalah,YES,Entry1450 ensik cepat
 1450,0,910,0xA78E,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
-1450,0,911,0xA7F2,20,Sima Yi's Dismissal,Dismissal Sima Yi,YES,Entry1450 ensik cepat
+1450,0,911,0xA7F2,20,Sima Yi's Dismissal,Pemecatan Sima Yi,YES,Entry1450 ensik cepat
 1450,0,912,0xA807,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
 1450,0,913,0xA811,48,"R's cunning knew no bounds, and even the great ","Kekelicikan R tak mengenal batas, bahkan besar",YES,Entry1450 ensik cepat
 1450,0,914,0xA841,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -659,7 +659,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,978,0xB50D,46,"R, and requested that he attack Wei as well. ","R, dan meminta bahwa ia serang Wei juga.",YES,Entry1450 ensik cepat
 1450,0,979,0xB53B,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,980,0xB546,69,R responded in kind by promising to attack the new castle at He Fei.,R merespon dengan baik dengan janji serang benteng baru di He Fei.,YES,Entry1450 ensik cepat
-1450,0,981,0xB5E2,20,The Patient Sima Yi,Pasien Sima Yi,YES,Entry1450 ensik cepat
+1450,0,981,0xB5E2,20,The Patient Sima Yi,Sima Yi yang Sabar,YES,Entry1450 ensik cepat
 1450,0,982,0xB5F6,14,"Furthermore, ","Selebihnya,",YES,Entry1450 ensik cepat
 1450,0,983,0xB604,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,984,0xB612,11,R taunted ,R,YES,Entry1450 ensik cepat
@@ -851,7 +851,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1170,0xE805,71,"After Sun Xiu succumbed to his illness, Wu's Mandate passed to one of ","Setelah Sun Xiu meninggal penyakitnya, Mandate Wu meninggal dunia",YES,Entry1450 ensik cepat
 1450,0,1171,0xE84C,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,1172,0xE857,185,"R's grandchildren, Sun Hao. Sun Hao was thought to be a promising young man who had the makings of a great leader, but as soon as he ascended to the throne, he began a rule of tyranny.","Cucu R, Sun Hao. Sun Hao dianggap seorang pemuda menjanjikan memiliki bakat jadi pemimpin besar, tapi begitu ia naik tahta, ia mulai memerintah tirani.",YES,Entry1450 ensik cepat
-1450,0,1173,0xE966,18,The Decline of Wu,Penurunan Wu,YES,Entry1450 ensik cepat
+1450,0,1173,0xE966,18,The Decline of Wu,Kemunduran Wu,YES,Entry1450 ensik cepat
 1450,0,1174,0xE978,166,"Eventually, no one dared to go against the word of Sun Hao, and the hearts of Wu's citizens began to stray from the Sun Family. Lu Kang, son of the great Wu General ","Akhirnya, tak ada berani melawan perkataan Sun Hao, dan hati warga Wu mulai menyimpang dari Keluarga Matahari. Lu Kang, putra Jenderal Wu hebat.",YES,Entry1450 ensik cepat
 1450,0,1175,0xEA1E,9,C1Lu Xun,C1Lu Xun,YES,Entry1450 ensik cepat
 1450,0,1176,0xEA27,85,"R, protected Wu's borders well, but even he could not prevent the decay from within.","R, melindungi perbatasan Wu baik, tapi bahkan ia tak bisa mencegah pembusukan dari",YES,Entry1450 ensik cepat
@@ -861,7 +861,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1180,0xEC9D,293,"Before the military might of Jin, many Wu soldiers surrendered without a fight. Finally, Sun Hao, like Liu Chan before him, surrendered his territory. In 280 AD, the Wu Dynasty crumbled, and the land was at last unified under the Jin Dynasty. The Era of the Three Kingdoms had come to an end.","Sebelum militer Jin, banyak prajurit Wu menyerah tanpa perlawanan. Akhirnya, Sun Hao, seperti Liu Chan sebelum dia, menyerahkan wilayahnya. Pada 280 Masehi, Dinasti Wu hancur, dan tanah akhirnya bersatu di bawah Dinasti Jin. Era Tiga Kerajaan berakhir.",YES,Entry1450 ensik cepat
 1450,0,1181,0xEDC4,6,DICCJ,DIICC,YES,Entry1450 ensik cepat
 1450,0,1182,0x107F3,9,sBian Xi,SBian Xi,YES,Entry1450 ensik cepat
-1450,0,1183,0x107FD,100,"Member of the Yellow Turbans and a master with his weapon, the Shooting Star. Bian Xi later served ","Anggota Yellow Turbans dan master dengan senjatanya, Shooting Star. Bian Xi lalu dilayani",YES,Entry1450 ensik cepat
+1450,0,1183,0x107FD,100,"Member of the Yellow Turbans and a master with his weapon, the Shooting Star. Bian Xi later served ","Anggota Turban Kuning dan tuan dengan senjatanya, Shooting Star. Bian Xi lalu dilayani",YES,Entry1450 ensik cepat
 1450,0,1184,0x10861,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1185,0x1086B,70,R and defended Yi Shui Gate. He set an ambush at Zhen Guo Temple for ,R dan menjaga Gerbang Yi Shui. Ia menyergap di Kuil Zhen Guo untuk,YES,Entry1450 ensik cepat
 1450,0,1186,0x108B1,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
@@ -871,7 +871,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1190,0x10923,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
 1450,0,1191,0x1092D,23,"R, Bian Xi was killed.","R, Bian Xi tewas.",YES,Entry1450 ensik cepat
 1450,0,1192,0x1099C,9,Bo Zhang,Bo Zhang,YES,Entry1450 ensik cepat
-1450,0,1193,0x109A6,36,A Yellow Turban officer. Following ,Seorang perwira Kuning Turban.,YES,Entry1450 ensik cepat
+1450,0,1193,0x109A6,36,A Yellow Turban officer. Following ,Seorang perwira Turban Kuning.,YES,Entry1450 ensik cepat
 1450,0,1194,0x109CA,13,C1Zhang Jiao,C1Zhang Jiao,YES,Entry1450 ensik cepat
 1450,0,1195,0x109D7,129,"R, he rebelled across the land with his fellow followers of the Way of Peace during the Yellow Turban Rebellion. He fought with ","R, ia memberontak di seluruh negeri rekan pengikutnya dari Jalan Perdamaian selama Pemberontakan Turban Kuning. Dia berjuang",YES,Entry1450 ensik cepat
 1450,0,1196,0x10A58,15,C1Huangfu Song,C1Huangfu Song,YES,Entry1450 ensik cepat
@@ -955,10 +955,10 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1274,0x115C5,22,A general of Wei and ,Jenderal Wei dan,YES,Entry1450 ensik cepat
 1450,0,1275,0x115DB,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1276,0x115E5,98,"R's cousin. Cao Ren excelled in all the martial arts, including archery and horsemanship. At the ","Sepupu R. Cao Ren unggul dalam semua seni bela diri, termasuk memanah dan keahlian berkuda. Di",YES,Entry1450 ensik cepat
-1450,0,1277,0x11647,19,C1Battle of Chi Bi,C1Battle of Chi Bi,YES,Entry1450 ensik cepat
+1450,0,1277,0x11647,19,C1Battle of Chi Bi,C1Perang Chi Bi,YES,Entry1450 ensik cepat
 1450,0,1278,0x1165A,28,"R, he defended Jing. Under ","R, dia membela Jing. Bawah",YES,Entry1450 ensik cepat
 1450,0,1279,0x11676,9,C1Cao Pi,C1Cao Pi,YES,Entry1450 ensik cepat
-1450,0,1280,0x1167F,43,"R, he held the rank of Lord Grand Marshal.","R, dia memegang pangkat Lord Grand Marshal",YES,Entry1450 ensik cepat
+1450,0,1280,0x1167F,43,"R, he held the rank of Lord Grand Marshal.","R, dia memegang pangkat Panglima Besar.",YES,Entry1450 ensik cepat
 1450,0,1281,0x11704,8,Cao Rui,Cao Rui,YES,Entry1450 ensik cepat
 1450,0,1282,0x1170D,12,The son of ,Putra dari,YES,Entry1450 ensik cepat
 1450,0,1283,0x11719,9,C1Cao Pi,C1Cao Pi,YES,Entry1450 ensik cepat

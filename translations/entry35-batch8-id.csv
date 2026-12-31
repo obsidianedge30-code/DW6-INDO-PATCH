@@ -1,7 +1,7 @@
 Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,968,0x155B3,86,"Yes, and no matter what kind of trouble might still face us, we must honor that oath!","Ya, apa pun masalahnya, kita harus hormati sumpah itu!",YES,Batch8 pool idx 968-1117
 35,4,969,0x15609,98,"We are nearing the end. Soon, Brother. Just one more battle. And then we will realize your dream.","Hampir akhir. Segera, Saudaraku. Satu perang lagi. Lalu wujudkan mimpimu.",YES,Batch8 pool idx 968-1117
-35,4,970,0x1566B,76,"Yeah, from beating up on Yellow Turban bandits to this. Whoda guessed, huh?","Ya, dari hajar bandit Yellow Turban sampai ini. Siapa sangka, ya?",YES,Batch8 pool idx 968-1117
+35,4,970,0x1566B,76,"Yeah, from beating up on Yellow Turban bandits to this. Whoda guessed, huh?","Ya, dari hajar bandit Turban Kuning sampai ini. Siapa sangka, ya?",YES,Batch8 pool idx 968-1117
 35,4,971,0x156B7,95,"Who knew back then, that I would ever be calling you my friend? Or should I say, ""my brother?""","Dulu siapa sangka kupanggil kau teman? Atau ""saudaraku?""",YES,Batch8 pool idx 968-1117
 35,4,972,0x15716,40,"Ooohh, you looked like a weakling then.","Ooohh, dulu kau kelihatan lemah.",YES,Batch8 pool idx 968-1117
 35,4,973,0x1573E,42,"Hahaha... I did not look weak, Zhang Fei.","Hahaha... Tak kelihatan lemah, Zhang Fei.",YES,Batch8 pool idx 968-1117
@@ -23,7 +23,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,989,0x15C12,97,But things have sure changed in this crazy world. A man can't go out and drink in peace anymore.,Tapi dunia gila ini berubah. Tak bisa minum tenang lagi di luar.,YES,Batch8 pool idx 968-1117
 35,4,990,0x15C73,97,Hah! We must stop the rebels and their uprising. It spreads like a sickness throughout the land.,Hah! Hentikan pemberontak. Menyebar seperti penyakit se-negeri.,YES,Batch8 pool idx 968-1117
 35,4,991,0x15CD4,63,Well those rebels will be plenty sick when I'm done with them.,Para pemberontak itu akan sakit parah setelah kutangani.,YES,Batch8 pool idx 968-1117
-35,4,992,0x15D13,87,Those Yellow Turbans made a mistake when they got me angry... I'll teach 'em a lesson!,Yellow Turban salah buatku marah... Kuberi pelajaran!,YES,Batch8 pool idx 968-1117
+35,4,992,0x15D13,87,Those Yellow Turbans made a mistake when they got me angry... I'll teach 'em a lesson!,Turban Kuning salah buatku marah... Kuberi pelajaran!,YES,Batch8 pool idx 968-1117
 35,4,993,0x15D6A,8,Yaaahh!,Yaaahh!,YES,Batch8 pool idx 968-1117
 35,4,994,0x15D72,29,Ha! This is almost too easy!,Ha! Terlalu mudah ini!,YES,Batch8 pool idx 968-1117
 35,4,995,0x15D8F,52,"Excellent! You and your spear, ensured our victory!",Hebat! Kau dan tombakmu pastikan kemenangan!,YES,Batch8 pool idx 968-1117

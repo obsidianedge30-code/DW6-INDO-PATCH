@@ -9,7 +9,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 81,0,7,0x138D,11,West Barge,Tongkang B,YES,65-127
 81,0,8,0x1398,14,Central Barge,Tongkang Tgh,YES,65-127
 81,0,9,0x13A6,12,South Barge,Tongkang S,YES,65-127
-81,0,10,0x9618,12,00Go to the ,00Go ke,YES,65-127
+81,0,10,0x9618,12,00Go to the ,00Pergi ke,YES,65-127
 81,0,11,0x9625,8,C4altar,C4altar,YES,65-127
 81,0,12,0x962D,21,R and start praying!,R dan mulai berdoa!,YES,65-127
 81,0,13,0x9642,9,00DUMMY!,00DUMMY!,YES,65-127
@@ -71,7 +71,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 81,0,69,0x9AA0,13,C4fire ships,C4kapal api,YES,65-127
 81,0,70,0x9AB0,12,00Reach the ,00Capai,YES,65-127
 81,0,71,0x9ABD,8,C4docks,C4docks,YES,65-127
-81,0,72,0x9AC5,46,R before the messenger reports your position!,R sebelum utusan melaporkan posisi Anda!,YES,65-127
+81,0,72,0x9AC5,46,R before the messenger reports your position!,R sebelum utusan melaporkan posisi kau!,YES,65-127
 81,0,73,0x9AF3,7,00Lead ,00Ajak,YES,65-127
 81,0,74,0x9AFB,12,C1Huang Gai,C1Huang Gai,YES,65-127
 81,0,75,0x9B07,9,R to the ,R ke,YES,65-127
@@ -215,8 +215,8 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 81,0,213,0xAFF7,6,R and ,R dan,YES,65-127
 81,0,214,0xAFFE,5,C4%s,C4%s,YES,65-127
 81,0,215,0xB003,13,R in 10 min.,R 10 menit.,YES,65-127
-81,0,216,0xB010,29,None of your units withdraw.,Tak ada unit Anda mundur.,YES,65-127
+81,0,216,0xB010,29,None of your units withdraw.,Tak ada unit kau mundur.,YES,65-127
 81,0,217,0xB32C,130,Victory directly hinges on the success of the fire ships. This attack must succeed at all costs. Enemy troops will advance on the ,Kemenangan bergantung langsung pada keberhasilan kapal api. Serangan ini harus berhasil segala cara. Pasukan musuh akan serang.,YES,65-127
 81,0,218,0xB3AF,8,C4altar,C4altar,YES,65-127
-81,0,219,0xB3B7,224,"R, so you must drive them back and complete the ritual. Furthermore, allied assistance is essential to getting your fire ships to the enemy fleet. The enemy will do everything in its power to win. Never let your guard down.","R, jadi Anda harus mendorong mereka kembali dan menyelesaikan ritual. Selain itu, bantuan sekutu penting untuk membawa kapal apimu ke armada musuh. Musuh akan buat apapun untuk menang. Jangan pernah lengah.",YES,65-127
+81,0,219,0xB3B7,224,"R, so you must drive them back and complete the ritual. Furthermore, allied assistance is essential to getting your fire ships to the enemy fleet. The enemy will do everything in its power to win. Never let your guard down.","R, jadi kau harus mendorong mereka kembali dan menyelesaikan ritual. Selain itu, bantuan sekutu penting untuk membawa kapal apimu ke armada musuh. Musuh akan buat apapun untuk menang. Jangan pernah lengah.",YES,65-127
 81,0,220,0xB514,6,Altar,Altar,YES,65-127

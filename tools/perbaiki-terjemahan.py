@@ -320,7 +320,7 @@ POST = [('berpkaungan','berpandangan'),('pkaungan','pandangan'),
         ('Basis','Markas'),('basis','markas'),('Reinforce','Perkuat'),
         ('makasih','terima kasih'),('bakal','akan'),
         ('aku , gila','aku benar-benar marah'),('Me... ','Aku... '),
-        ('saya saya','saya'),('komkaunnya','komandan'),('komkaun','komandan'),('Pemkaungan','Pemandangan'),('pemkaungan','pemandangan'),('Pkaungan','Pandangan'),('pkaungan','pandangan')]
+        ('saya saya','saya'),('komkaunnya','komandan'),('komkaun','komandan'),('Pemkaungan','Pemandangan'),('pemkaungan','pemandangan'),('Pkaungan','Pandangan'),('pkaungan','pandangan'),('Yellow Turbans','Turban Kuning'),('Yellow Turban','Turban Kuning'),('Battle of ','Perang '),('Master','Tuan'),('Mandate of Heaven','Mandat Langit'),('Little Conqueror of Jiang Dong','Penakluk Jiang Dong'),('master','tuan'),('Lord Grand Marshal','Panglima Besar'),('Duke Wei','Adipati Wei'),('Marshal of Peace','Marsekal Damai'),('Kuning Turban','Turban Kuning'),('kekalahan besar ke','kekalahan besar dari'),('Saya ','Aku '),(' saya ',' aku '),(' Anda ',' kau '),('Anda ','Kau ')]
 
 def postfix(t):
     for a, b in POST:

@@ -16,14 +16,14 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,15,0xE88,7,R and ,R dan,YES,Entry1450 ensik b1
 1450,0,16,0xE8F,14,C1Zhang Liang,C1Zhang Liang,YES,Entry1450 ensik b1
 1450,0,17,0xE9D,92,R. The bulk of this force was a peasant militia that numbered in the hundreds of thousands.,R. Sebagian besar pasukan ini milisi petani jumlahnya mencapai ratusan ribu orang.,YES,Entry1450 ensik b1
-1450,0,18,0xF52,28,The Yellow Turban Rebellion,Pemberontakan Yellow Turban,YES,Entry1450 ensik b1
+1450,0,18,0xF52,28,The Yellow Turban Rebellion,Pemberontakan Turban Kuning,YES,Entry1450 ensik b1
 1450,0,19,0xF6E,20,All soldiers under ,Prajurit di bawah,YES,Entry1450 ensik b1
 1450,0,20,0xF82,13,C1Zhang Jiao,C1Zhang Jiao,YES,Entry1450 ensik b1
-1450,0,21,0xF8F,183,"R wore yellow scarves around their heads as a tribute to their master. Thus, these soldiers came to be known as the ""Yellow Turbans,"" and their movement would go down in history as ""","R pakai syal kuning kepala hormat pemimpin. Prajurit ini dikenal ""Yellow Turbans"", gerakan tercatat sejarah sebagai """,YES,Entry1450 ensik b1
-1450,0,22,0x1046,30,C1The Yellow Turban Rebellion,C1Pemberontakan Yellow Turban,YES,Entry1450 ensik b1
+1450,0,21,0xF8F,183,"R wore yellow scarves around their heads as a tribute to their master. Thus, these soldiers came to be known as the ""Yellow Turbans,"" and their movement would go down in history as ""","R pakai syal kuning kepala hormat pemimpin. Prajurit ini dikenal ""Turban Kuning"", gerakan tercatat sejarah sebagai """,YES,Entry1450 ensik b1
+1450,0,22,0x1046,30,C1The Yellow Turban Rebellion,C1Pemberontakan Turban Kuning,YES,Entry1450 ensik b1
 1450,0,23,0x1064,112,"R."" Their unity made them seem unstoppable as they tore through the Imperial Forces in regions across the land.","R."" Kesatuan buat mereka tak terbendung saat terobos Pasukan Kekaisaran berbagai wilayah negeri.",YES,Entry1450 ensik b1
 1450,0,24,0x112A,20,The Han's Offensive,Serangan Han,YES,Entry1450 ensik b1
-1450,0,25,0x113E,100,"To seize back the momentum from the Yellow Turban Forces, the Imperial Court assigned the generals ","Rebut momentum dari Pasukan Yellow Turban, istana tugaskan para jenderal",YES,Entry1450 ensik b1
+1450,0,25,0x113E,100,"To seize back the momentum from the Yellow Turban Forces, the Imperial Court assigned the generals ","Rebut momentum dari Pasukan Turban Kuning, istana tugaskan para jenderal",YES,Entry1450 ensik b1
 1450,0,26,0x11A2,15,C1Huangfu Song,C1Huangfu Song,YES,Entry1450 ensik b1
 1450,0,27,0x11B1,4,"R, ",R,YES,Entry1450 ensik b1
 1450,0,28,0x11B5,8,C1Lu Su,C1Lu Su,YES,Entry1450 ensik b1
@@ -53,11 +53,11 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,52,0x14D4,14,C1Zhang Liang,C1Zhang Liang,YES,Entry1450 ensik b1
 1450,0,53,0x14E2,4,R. ,R,YES,Entry1450 ensik b1
 1450,0,54,0x14E6,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik b1
-1450,0,55,0x14F0,129,"R, though joining the battle later, also makes an impression by breaking through Yellow Turban lines to rescue Imperial General ","R, walau gabung tempur belakangan, juga berkesan terobos barisan Yellow Turban selamatkan Jenderal Kekaisaran",YES,Entry1450 ensik b1
+1450,0,55,0x14F0,129,"R, though joining the battle later, also makes an impression by breaking through Yellow Turban lines to rescue Imperial General ","R, walau gabung tempur belakangan, juga berkesan terobos barisan Turban Kuning selamatkan Jenderal Kekaisaran",YES,Entry1450 ensik b1
 1450,0,56,0x1571,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik b1
 1450,0,57,0x157D,63,R. The momentum had begun to sway towards the Imperial Forces.,R. Momentum mulai berpihak pada Pasukan Kekaisaran.,YES,Entry1450 ensik b1
-1450,0,58,0x1612,27,Fall of the Yellow Turbans,Jatuhnya Yellow Turban,YES,Entry1450 ensik b1
-1450,0,59,0x162D,100,"The loss of momentum for the Yellow Turbans would become permanent after the loss of their leader, ","Momentum Yellow Turban hilang permanen usai pemimpin hilang,",YES,Entry1450 ensik b1
+1450,0,58,0x1612,27,Fall of the Yellow Turbans,Jatuhnya Turban Kuning,YES,Entry1450 ensik b1
+1450,0,59,0x162D,100,"The loss of momentum for the Yellow Turbans would become permanent after the loss of their leader, ","Momentum Turban Kuning hilang permanen usai pemimpin hilang,",YES,Entry1450 ensik b1
 1450,0,60,0x1691,13,C1Zhang Jiao,C1Zhang Jiao,YES,Entry1450 ensik b1
 1450,0,61,0x169E,16,"R, to illness. ","R, sakit.",YES,Entry1450 ensik b1
 1450,0,62,0x16AE,12,C1Zhang Bao,C1Zhang Bao,YES,Entry1450 ensik b1
@@ -67,11 +67,11 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,66,0x1790,11,C1Sun Jian,C1Sun Jian,YES,Entry1450 ensik b1
 1450,0,67,0x17F6,10,Aftermath,AKIBAT,YES,Entry1450 ensik b1
 1450,0,68,0x1800,7,"Thus, ","Maka,",YES,Entry1450 ensik b1
-1450,0,69,0x1807,30,C1The Yellow Turban Rebellion,C1Pemberontakan Yellow Turban,YES,Entry1450 ensik b1
+1450,0,69,0x1807,30,C1The Yellow Turban Rebellion,C1Pemberontakan Turban Kuning,YES,Entry1450 ensik b1
 1450,0,70,0x1825,274,"R came to an end. The end results were various. There were some who gained power, and some who lost it. There were those rewarded amply, and those who came away nearly empty-handed. As such, the end of this rebellion was only to be the beginning of an age of war and chaos.","R berakhir. Hasil akhirnya beragam. Ada meraih kekuasaan, dan ada kehilangan kekuasaan. Ada mendapat imbalan berlimpah, dan ada hampir pulang dengan tangan hampa. Oleh karena itu, berakhirnya pemberontakan ini hanyalah awal dari zaman perang dan kekacauan.",YES,Entry1450 ensik b1
 1450,0,71,0x198E,18,Rise of Dong Zhuo,Bangkit Dong Zhuo,YES,Entry1450 ensik b1
 1450,0,72,0x19A0,12,Even after ,Bahkan,YES,Entry1450 ensik b1
-1450,0,73,0x19AC,30,C1The Yellow Turban Rebellion,C1Pemberontakan Yellow Turban,YES,Entry1450 ensik b1
+1450,0,73,0x19AC,30,C1The Yellow Turban Rebellion,C1Pemberontakan Turban Kuning,YES,Entry1450 ensik b1
 1450,0,74,0x19CA,101,"R had come to an end, internal power struggles within the Imperial Court did not cease. Ultimately, ","R berakhir, persaingan kekuasaan internal di Istana Kekaisaran tidak berhenti. Pada akhirnya,",YES,Entry1450 ensik b1
 1450,0,75,0x1A2F,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik b1
 1450,0,76,0x1A3B,181,"R of Xi Liang would take advantage of the confusion in the Capital and take control over the Imperial Court through his immense military might. Here, a rule of tyranny would begin.",R dari Xi Liang memanfaatkan kekacauan di Ibu Kota dan menguasai Istana Kekaisaran lewat kekuatan militer besarnya. Di sini tirani dimulai.,YES,Entry1450 ensik b1
