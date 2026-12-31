@@ -2856,7 +2856,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,5,2795,0x33672,71,70,60,muat-slot,ya,koreksi-manual,I hate to end here. But it was an honor to fight you to the end.@02795,Aku benci berakhir di sini. Tapi kehormatan melawanmu.@02795
 10,5,2796,0x336B9,54,61,58,muat-slot,ya,koreksi-manual,Master <ESC>C1Sun Ce<ESC>R! I challenge you to a fight!@02796,Tuan <ESC>C1Sun Ce<ESC>R! Aku menantangmu bertarung!@02796
 10,5,2797,0x336EF,53,52,48,muat-slot,ya,koreksi-manual,"Alone? You are a brave man. Now, let us fight!@02797",Sendiri? Kau lelaki berani. Ayo bertarung!@02797
-10,5,2798,0x33724,59,66,52,muat-slot,ya,terjemahan-ulang-model,"I applaud you, Master <ESC>C1Sun Ce<ESC>R. But it ends here!@02798","Aku salut padamu, Master <ESC>C1Sun Ce<ESC>R. @02798"
+10,5,2798,0x33724,59,66,63,muat-slot,ya,koreksi-manual,"I applaud you, Master <ESC>C1Sun Ce<ESC>R. But it ends here!@02798","Aku puji kau, Tuan <ESC>C1Sun Ce<ESC>R. Berakhir di sini!@02798"
 10,5,2799,0x3375F,57,56,52,muat-slot,ya,terjemahan-ulang-model,It seems that I am the only one that can stop you!@02799,Sepertinya hanya aku yang bisa menghentikanmu!@02799
 10,5,2800,0x33798,50,57,51,muat-slot,ya,terjemahan-ulang-model,Master <ESC>C1Sun Ce<ESC>R. Let us decide this now!@02800,Tuan <ESC>C1Sun Ce<ESC>R. Mari kita putuskan @02800
 10,5,2801,0x337CA,46,45,44,muat-slot,ya,terjemahan-ulang-model,I still fall short? I shall come again!@02801,Apa aku masih gagal? Aku bakal datang @02801
