@@ -31,7 +31,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,29,0x28DD,64,"Stand down, you fool! You cannot do anything on your own!@00029","Mundur, bodoh! Kau tak bisa melakukan apapun sendirian!@00029",YES,Entry10 s3 awal idx0-149
 10,3,30,0x291D,27,Can anyone stop me?!@00030,Adakah @00030,YES,Entry10 s3 awal idx0-149
 10,3,31,0x2938,30,This place is ours now!@00031,Tempat ini milik kita @00031,YES,Entry10 s3 awal idx0-149
-10,3,32,0x2956,65,I knew our chance would come if we just kept our chins up!@00032,Aku tahu kesempatan kita bakal datang kita tetap @00032,YES,Entry10 s3 awal idx0-149
+10,3,32,0x2956,65,I knew our chance would come if we just kept our chins up!@00032,Aku tahu kesempatan kita akan datang kita tetap @00032,YES,Entry10 s3 awal idx0-149
 10,3,33,0x2997,54,Maybe we've bitten off more than we can chew...@00033,Kita menggigit dari yang kita bisa kunyah...@00033,YES,Entry10 s3 awal idx0-149
 10,3,34,0x29CD,32,This doesn't look good...@00034,Ini tak terlihat baik...@00034,YES,Entry10 s3 awal idx0-149
 10,3,35,0x29ED,60,So this is what it feels like to be losing a fight...@00035,Jadi ini rasanya kalah dalam pertarungan...@00035,YES,Entry10 s3 awal idx0-149
@@ -39,8 +39,8 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,37,0x2A51,48,I'm not willing to die just yet. Retreat!@00037,Aku belum bersedia mati. Mundur!@00037,YES,Entry10 s3 awal idx0-149
 10,3,38,0x2A81,60,"Forgive me, my lord... I can no longer protect you...@00038","Maafkan aku, Tuanku... Aku tak bisa melindungimu @00038",YES,Entry10 s3 awal idx0-149
 10,3,39,0x2ABD,32,Run them into the ground!@00039,Jalankan mereka ke tanah!@00039,YES,Entry10 s3 awal idx0-149
-10,3,40,0x2ADD,58,It's time for us to go out there and earn our keep!@00040,waktunya kita buat pergi sana mendapatkan terus @00040,YES,Entry10 s3 awal idx0-149
-10,3,41,0x2B17,70,"Until we defeat this one, the battle will never come to an end.@00041","Sampai kita kalahkan satu, tempur tak bakal pernah berakhir. @00041",YES,Entry10 s3 awal idx0-149
+10,3,40,0x2ADD,58,It's time for us to go out there and earn our keep!@00040,Waktunya kita buat pergi sana mendapatkan terus @00040,YES,Entry10 s3 awal idx0-149
+10,3,41,0x2B17,70,"Until we defeat this one, the battle will never come to an end.@00041","Sampai kita kalahkan satu, tempur tak akan pernah berakhir. @00041",YES,Entry10 s3 awal idx0-149
 10,3,42,0x2B5D,96,We won't survive this battle unless we can hold this position! Defend it with your lives!@00042,Kita takkan bertahan bila posisi ini lepas! Pertahankan sampai mati!@00042,YES,Entry10 s3 awal idx0-149
 10,3,43,0x2BBD,66,This is getting us nowhere! Prepare to attack on my signal!@00043,Ini tak akan berhasil! Bersiap menyerang dengan aba-abaku!@00043,YES,Entry10 s3 awal idx0-149
 10,3,44,0x2BFF,66,"It's time to show our resolve! All units, hold your ground!@00044","Saatnya menunjukkan tekad kita! Unit, tetap di tempat!@00044",YES,Entry10 s3 awal idx0-149
@@ -54,14 +54,14 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,52,0x2DEC,46,We must smash the enemy base to pieces!@00052,Kita hancurkan markas musuh @00052,YES,Entry10 s3 awal idx0-149
 10,3,53,0x2E1A,36,Alright! Let's wipe them out!@00053,Baik! Habisi mereka semua!@00053,YES,Entry10 s3 awal idx0-149
 10,3,54,0x2E3E,46,Not bad! Now to show 'em what I can do!@00054,Lumayan! Sekarang lihat kemampuanku!@00054,YES,Entry10 s3 awal idx0-149
-10,3,55,0x2E6C,67,"If we wait here, the enemy will fall right into our hands...@00055","kita menunggu sini, musuh bakal jatuh tepat tangan kita... @00055",YES,Entry10 s3 awal idx0-149
+10,3,55,0x2E6C,67,"If we wait here, the enemy will fall right into our hands...@00055","Kita menunggu sini, musuh akan jatuh tepat tangan kita... @00055",YES,Entry10 s3 awal idx0-149
 10,3,56,0x2EAF,85,I've cut myself off from the rest of the army... I'd better fall back for now.@00056,Aku sudah memotong diriku dari sisa tentara... Sebaiknya aku mundur sekarang.@00056,YES,Entry10 s3 awal idx0-149
 10,3,57,0x2F04,64,I've never been one to just let my prey escape so easily!@00057,Aku tak pernah membiarkan mangsaku kabur dengan mudah!@00057,YES,Entry10 s3 awal idx0-149
 10,3,58,0x2F44,49,Let's go! Leave none standing in our wake!@00058,Ayo! Jangan biarkan satu pun berdiri!@00058,YES,Entry10 s3 awal idx0-149
 10,3,59,0x2F75,77,Hey! What are you doing?! Get back here and fight with the rest of us!@00059,Hei! Apa kau lakukan?! Kembali dan bertarung bersama kami!@00059,YES,Entry10 s3 awal idx0-149
 10,3,60,0x2FC2,41,The mind shall vanquish the sword!@00060,Pikiran akan mengalahkan pedang!@00060,YES,Entry10 s3 awal idx0-149
 10,3,61,0x2FEB,63,Time to put this base to use in realizing my strategies.@00061,Waktu buat meletakkan dasar buat digunakan mewujudkan @00061,YES,Entry10 s3 awal idx0-149
-10,3,62,0x302A,103,"Hmm... So now we have an opportunity to strike back... Very well, I shall join in this endeavor.@00062","Hmm... Jadi kita punya kesempatan buat serang balik... Baiklah, aku bakal ikut dalam usaha @00062",YES,Entry10 s3 awal idx0-149
+10,3,62,0x302A,103,"Hmm... So now we have an opportunity to strike back... Very well, I shall join in this endeavor.@00062","Hmm... Jadi kita punya kesempatan buat serang balik... Baiklah, aku akan ikut dalam usaha @00062",YES,Entry10 s3 awal idx0-149
 10,3,63,0x3091,74,I prefer being at a disadvantage. It actually gives me a challenge.@00063,Aku lebih suka keadaan sulit. Itu justru jadi tantangan.@00063,YES,Entry10 s3 awal idx0-149
 10,3,64,0x30DB,52,We cannot afford to keep this up much longer!@00064,Kita tidak bisa terus begini lebih lama lagi!@00064,YES,Entry10 s3 awal idx0-149
 10,3,65,0x310F,61,My strategies have been bested in battle?! Impossible!@00065,Strategiku telah dikalahkan dalam tempur?! Mustahil!@00065,YES,Entry10 s3 awal idx0-149
@@ -69,7 +69,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,67,0x3186,67,I must retreat from the front lines and rethink my strategy.@00067,Aku harus mundur garis depan memikirkan kembali strategiku. @00067,YES,Entry10 s3 awal idx0-149
 10,3,68,0x31C9,71,Impossible... For me to fall to such a simple-minded opponent...@00068,Mustahil... Aku kalah oleh lawan sepicik itu...@00068,YES,Entry10 s3 awal idx0-149
 10,3,69,0x3210,64,Attack! I want the enemy camp cut into a thousand pieces!@00069,Serang! Hancurkan markas musuh berkeping-keping!@00069,YES,Entry10 s3 awal idx0-149
-10,3,70,0x3250,96,"If we lose this position, then the battle will be lost... Defend it with your very lives!@00070","Jika kita kehilangan posisi ini, maka tempur bakal kalah... tahan dengan nyawa kalian!@00070",YES,Entry10 s3 awal idx0-149
+10,3,70,0x3250,96,"If we lose this position, then the battle will be lost... Defend it with your very lives!@00070","Jika kita kehilangan posisi ini, maka tempur akan kalah... Tahan dengan nyawa kalian!@00070",YES,Entry10 s3 awal idx0-149
 10,3,71,0x32B0,98,So one exists who can see through my strategies... I must ensure that this one is the last!@00071,Jadi ada yang bisa membaca strategiku... Dia harus jadi yang terakhir!@00071,YES,Entry10 s3 awal idx0-149
 10,3,72,0x3312,86,Bases are a key element of any strategy! We must protect this one at all costs!@00072,Markas bagian penting dari strategi! Kita harus menjaganya mati-matian!@00072,YES,Entry10 s3 awal idx0-149
 10,3,73,0x3368,90,"Everything is riding on this battle! All units, go and lay waste to the enemy camp!@00073","Semuanya naik di tempur ini! Semua unit, pergi dan buang sampah ke markas musuh!@00073",YES,Entry10 s3 awal idx0-149
@@ -81,25 +81,25 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,79,0x3533,62,It takes quite the strategist to lure me out like this.@00079,Butuh strategi yang cukup buat memancingku keluar @00079,YES,Entry10 s3 awal idx0-149
 10,3,80,0x3571,111,"I knew you to be a fool, but I did not think that it would be this easy to isolate you from your army...@00080","Aku tahu kau bodoh, tapi aku tidak berpikir bahwa akan mudah untuk mengisolasi kau dari tentara kau...@00080",YES,Entry10 s3 awal idx0-149
 10,3,81,0x35E0,56,It is time to begin making preparations to march.@00081,Waktunya buat membuat persiapan buat berbaris.@00081,YES,Entry10 s3 awal idx0-149
-10,3,82,0x3618,64,Let us go and remove this eyesore that is the enemy base.@00082,Mari kita pergi dan menghapus pemkaungan basis musuh. @00082,YES,Entry10 s3 awal idx0-149
-10,3,83,0x3658,73,The actions we take here will be the key to unlocking this battle.@00083,Tindakan kita ambil sini bakal menjadi kunci buat membuka tempur @00083,YES,Entry10 s3 awal idx0-149
+10,3,82,0x3618,64,Let us go and remove this eyesore that is the enemy base.@00082,Mari kita pergi dan menghapus pemkaungan markas musuh. @00082,YES,Entry10 s3 awal idx0-149
+10,3,83,0x3658,73,The actions we take here will be the key to unlocking this battle.@00083,Tindakan kita ambil sini akan menjadi kunci buat membuka tempur @00083,YES,Entry10 s3 awal idx0-149
 10,3,84,0x36A1,103,We cannot allow our ranks to be depleted any further. We must meet up with them and assist them.@00084,Barisan kita tak boleh menipis lagi. Gabung dan bantu mereka.@00084,YES,Entry10 s3 awal idx0-149
 10,3,85,0x3708,71,"All units, halt! We shall make our stand against the enemy here.@00085","Semua unit, berhenti! Kita akan melawan musuh di sini.@00085",YES,Entry10 s3 awal idx0-149
 10,3,86,0x374F,91,Every strategy has its limits... Let us regroup so that we may come up with another.@00086,Setiap strategi punya batas... Mari kita berkumpul kembali buat mencari yang lain.@00086,YES,Entry10 s3 awal idx0-149
-10,3,87,0x37AA,55,To try and escape me is an exercise in futility.@00087,buat mencoba dan kabur adalah latihan sia-sia.@00087,YES,Entry10 s3 awal idx0-149
+10,3,87,0x37AA,55,To try and escape me is an exercise in futility.@00087,Buat mencoba dan kabur adalah latihan sia-sia.@00087,YES,Entry10 s3 awal idx0-149
 10,3,88,0x37E1,97,Mwahaha! The enemy ranks are riddled with holes! Exploit them to bring them to their doom!@00088,Mwahaha! Barisan musuh penuh celah! Manfaatkan untuk menghancurkan mereka!@00088,YES,Entry10 s3 awal idx0-149
 10,3,89,0x3842,83,Fool! I will not tolerate such idiotic behavior. Fall back in with the unit!@00089,Bodoh! Aku tak akan mentolerir perilaku bodoh seperti itu. Kembali ke unit!@00089,YES,Entry10 s3 awal idx0-149
 10,3,90,0x3895,30,Enemy officer defeated!@00090,Petugas musuh @00090,YES,Entry10 s3 awal idx0-149
 10,3,91,0x38B3,30,This place is mine now!@00091,Tempat ini milikku @00091,YES,Entry10 s3 awal idx0-149
 10,3,92,0x38D1,65,The tide of this battle is changing! Follow me to victory!@00092,Gelombang tempur ini berubah! Ikuti aku menuju kemenangan!@00092,YES,Entry10 s3 awal idx0-149
 10,3,93,0x3912,80,This opponent is not one to be underestimated. We must proceed carefully.@00093,Lawan ini tidak boleh diremehkan. Kita harus berhati-hati.@00093,YES,Entry10 s3 awal idx0-149
-10,3,94,0x3962,67,To think that there would be one who could surpass my might!@00094,Berpikir bakal ada orang yang bisa melampaui kekuatanku!@00094,YES,Entry10 s3 awal idx0-149
+10,3,94,0x3962,67,To think that there would be one who could surpass my might!@00094,Berpikir akan ada orang yang bisa melampaui kekuatanku!@00094,YES,Entry10 s3 awal idx0-149
 10,3,95,0x39A5,49,Is this as far as my path is to take me...@00095,Apakah sejauh jalan saya buat membawa @00095,YES,Entry10 s3 awal idx0-149
 10,3,96,0x39D6,49,I am a True Warrior of the Three Kingdoms!@00096,Saya Pejuang sejati dari Tiga Kerajaan!@00096,YES,Entry10 s3 awal idx0-149
 10,3,97,0x3A07,63,Even defeat has its lessons... We must withdraw for now.@00097,Kekalahan pun memberi pelajaran... Kita mundur dulu.@00097,YES,Entry10 s3 awal idx0-149
 10,3,98,0x3A46,58,I still had so much further to travel on my path...@00098,Aku punya banyak waktu buat bepergian di jalanku...@00098,YES,Entry10 s3 awal idx0-149
 10,3,99,0x3A80,56,Charge! The enemy shall crumble before our might!@00099,Serang! Musuh akan hancur sebelum kita berkuasa!@00099,YES,Entry10 s3 awal idx0-149
-10,3,100,0x3AB8,63,"With our combined might, this place will be impregnable!@00100","Dengan kekuatan gabungan kita, tempat bakal tertembus! @00100",YES,Entry10 s3 awal idx0-149
+10,3,100,0x3AB8,63,"With our combined might, this place will be impregnable!@00100","Dengan kekuatan gabungan kita, tempat akan tertembus! @00100",YES,Entry10 s3 awal idx0-149
 10,3,101,0x3AF7,111,I see that there is a formidable opponent amongst their ranks. I've been waiting for a worthy challenge!@00101,Kulihat ada lawan tangguh diantara barisan mereka. Aku sudah menunggu tantangan yang layak!@00101,YES,Entry10 s3 awal idx0-149
 10,3,102,0x3B66,71,We can't afford to lose that base! We must hurry to its defense!@00102,Markas itu tak boleh jatuh! Kita harus cepat ke sana!@00102,YES,Entry10 s3 awal idx0-149
 10,3,103,0x3BAD,73,Let's go! The enemy shall soon know the extent of our superiority!@00103,Ayo! Musuh akan segera tahu tingkat keunggulan kita!@00103,YES,Entry10 s3 awal idx0-149
@@ -108,11 +108,11 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,106,0x3CA8,53,It takes more than that to get the jump on me!@00106,Dibutuhkan buat mendapatkan melompat di saya! @00106,YES,Entry10 s3 awal idx0-149
 10,3,107,0x3CDD,91,To attack us when we are most vulnerable... We are dealing with an expert tactician!@00107,Menyerang saat kita lengah... Musuh ini ahli taktik!@00107,YES,Entry10 s3 awal idx0-149
 10,3,108,0x3D38,66,What?! I had no idea they had reinforcements lying in wait!@00108,Apa?! Aku tak tahu mereka punya bala bantuan yang menunggu!@00108,YES,Entry10 s3 awal idx0-149
-10,3,109,0x3D7A,84,I was so caught up in my pursuit of glory that I lost sight of where I was...@00109,Aku terjebak kejar kemuliaan saya saya kehilangan pkaungan mana saya @00109,YES,Entry10 s3 awal idx0-149
+10,3,109,0x3D7A,84,I was so caught up in my pursuit of glory that I lost sight of where I was...@00109,Aku terjebak kejar kemuliaan saya kehilangan pandangan mana saya @00109,YES,Entry10 s3 awal idx0-149
 10,3,110,0x3DCE,83,I've been waiting for you! I shall be the one to put an end to your efforts!@00110,Aku sudah menunggumu! Aku akan menjadi orang yang mengakhiri usaha kalian!@00110,YES,Entry10 s3 awal idx0-149
 10,3,111,0x3E21,44,Let us wait for our allies to arrive.@00111,Mari kita tunggu sekutu kita tiba.@00111,YES,Entry10 s3 awal idx0-149
 10,3,112,0x3E4D,78,Let's go! The enemy fortress does not stand a chance against our might!@00112,Ayo! Benteng musuh tidak punya kesempatan melawan kekuatan kita!@00112,YES,Entry10 s3 awal idx0-149
-10,3,113,0x3E9B,75,Let's go! We shall tear through the enemy ranks like a violent wind!@00113,Ayo! Kami bakal hancurkan musuh-musuh dengan menghancurkannya. @00113,YES,Entry10 s3 awal idx0-149
+10,3,113,0x3E9B,75,Let's go! We shall tear through the enemy ranks like a violent wind!@00113,Ayo! Kami akan hancurkan musuh-musuh dengan menghancurkannya. @00113,YES,Entry10 s3 awal idx0-149
 10,3,114,0x3EE6,48,Our allies are in need of our assistance!@00114,Sekutu kita membutuhkan bantuan kita!@00114,YES,Entry10 s3 awal idx0-149
 10,3,115,0x3F16,71,"Everybody, halt! Take up position here and prepare our defenses.@00115",Semua berhenti! Ambil posisi di sini dan siapkan pertahanan.@00115,YES,Entry10 s3 awal idx0-149
 10,3,116,0x3F5D,77,We must fall back for now! Let us regroup our forces back at the base.@00116,Kita harus mundur dulu! Kumpulkan pasukan di markas.@00116,YES,Entry10 s3 awal idx0-149
@@ -120,16 +120,16 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,118,0x3FFD,39,Now! Launch the surprise attack!@00118,! Luncurkan serangan mendadak!@00118,YES,Entry10 s3 awal idx0-149
 10,3,119,0x4024,103,You cannot do anything out there by yourself! Fall back and work alongside the rest of the unit!@00119,Sendirian kau tak bisa apa-apa! Mundur dan bertarung bersama unit!@00119,YES,Entry10 s3 awal idx0-149
 10,3,120,0x408B,37,My ambition cannot be stopped!@00120,Ambisiku tak bisa dihentikan!@00120,YES,Entry10 s3 awal idx0-149
-10,3,121,0x40B0,42,I hereby claim this base as my own!@00121,aku mengklaim markas milikku @00121,YES,Entry10 s3 awal idx0-149
+10,3,121,0x40B0,42,I hereby claim this base as my own!@00121,Aku mengklaim markas milikku @00121,YES,Entry10 s3 awal idx0-149
 10,3,122,0x40DA,56,"Everybody, follow me! This battle is ours to win.@00122","Semua, ikuti aku! Pertempuran ini milik kita.@00122",YES,Entry10 s3 awal idx0-149
 10,3,123,0x4112,90,Hmm... The enemy forces are well-prepared... This battle may prove to be difficult.@00123,Hmm... Pasukan musuh sudah siap... Pertempuran ini mungkin sulit.@00123,YES,Entry10 s3 awal idx0-149
 10,3,124,0x416C,60,Ugh... Is there nobody out there that can assist me?!@00124,Ugh... Tak ada satu pun yang bisa membantuku?!@00124,YES,Entry10 s3 awal idx0-149
 10,3,125,0x41A8,65,Perhaps I have overestimated our chances in this battle...@00125,Aku terlalu menganggap remeh peluang kita dalam tempur @00125,YES,Entry10 s3 awal idx0-149
-10,3,126,0x41E9,55,Now you see why I am known as the Hero of Chaos!@00126,kau tahu kenapa aku dikenal Pahlawan Chaos! @00126,YES,Entry10 s3 awal idx0-149
+10,3,126,0x41E9,55,Now you see why I am known as the Hero of Chaos!@00126,Kau tahu kenapa aku dikenal Pahlawan Chaos! @00126,YES,Entry10 s3 awal idx0-149
 10,3,127,0x4220,66,"I am willing to concede this one battle, but not the war...@00127","Aku bersedia mengakui satu tempur ini, tapi tak perang...@00127",YES,Entry10 s3 awal idx0-149
 10,3,128,0x4262,62,It appears that ambition... can only take you so far...@00128,Tampaknya ambisi itu... Hanya bisa membawamu sejauh @00128,YES,Entry10 s3 awal idx0-149
 10,3,129,0x42A0,64,Run them through! I don't want a single enemy left alive!@00129,Tembus mereka! Tak boleh ada musuh yang hidup!@00129,YES,Entry10 s3 awal idx0-149
-10,3,130,0x42E0,69,Stand your ground! It is essential that we hold this position!@00130,Tetap di tempatmu! penting buat mempertahankan posisi ini!@00130,YES,Entry10 s3 awal idx0-149
+10,3,130,0x42E0,69,Stand your ground! It is essential that we hold this position!@00130,Tetap di tempatmu! Penting buat mempertahankan posisi ini!@00130,YES,Entry10 s3 awal idx0-149
 10,3,131,0x4325,82,Hmph... This one shows promise... I think I shall go and get a closer look.@00131,Hmph... Yang ini menjanjikan... Aku mau lihat lebih dekat.@00131,YES,Entry10 s3 awal idx0-149
 10,3,132,0x4377,94,Tighten the defenses around the base's perimeter! We cannot win this battle without it!@00132,Rapatkan pertahanan sekeliling markas! Tanpa itu kita tak bisa menang!@00132,YES,Entry10 s3 awal idx0-149
 10,3,133,0x43D5,69,"Ready your blades, men! I want the enemy main camp by sundown!@00133",Siapkan senjata! Aku mau markas utama musuh sebelum petang!@00133,YES,Entry10 s3 awal idx0-149
@@ -139,8 +139,8 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,137,0x450C,54,What?! How come nobody saw this attack coming?!@00137,Apa?! Kenapa tak ada yang lihat serangan ini?!@00137,YES,Entry10 s3 awal idx0-149
 10,3,138,0x4542,58,It seems that my head is a most valued commodity...@00138,Kepalaku komoditas yang paling berharga...@00138,YES,Entry10 s3 awal idx0-149
 10,3,139,0x457C,72,They've lured me out in the open... How could I be so careless...@00139,Mereka memancingku ke tempat terbuka... Aku terlalu ceroboh...@00139,YES,Entry10 s3 awal idx0-149
-10,3,140,0x45C4,96,I see you have confidence in your abilities... Too bad it is going to cost you your life.@00140,Kulihat kau percaya di kemampuanmu... Sayang itu bakal membuatmu kehilangan nyawamu.@00140,YES,Entry10 s3 awal idx0-149
-10,3,141,0x4624,66,We shall take a moment to review our ranks before we march.@00141,Kita bakal ambil waktu sejenak buat meninjau barisan kita @00141,YES,Entry10 s3 awal idx0-149
+10,3,140,0x45C4,96,I see you have confidence in your abilities... Too bad it is going to cost you your life.@00140,Kulihat kau percaya di kemampuanmu... Sayang itu akan membuatmu kehilangan nyawamu.@00140,YES,Entry10 s3 awal idx0-149
+10,3,141,0x4624,66,We shall take a moment to review our ranks before we march.@00141,Kita akan ambil waktu sejenak buat meninjau barisan kita @00141,YES,Entry10 s3 awal idx0-149
 10,3,142,0x4666,74,Let's go! The enemy base does not stand a chance against our might!@00142,Ayo! Markas musuh tidak punya kesempatan melawan kekuatan kita!@00142,YES,Entry10 s3 awal idx0-149
 10,3,143,0x46B0,76,Forward! Those that cannot keep up will be cut down where they stand!@00143,Maju! Yang tak bisa ikut akan ditebas di tempat!@00143,YES,Entry10 s3 awal idx0-149
 10,3,144,0x46FC,61,We must go to the assistance of our allies! Follow me!@00144,Kita harus pergi ke bantuan sekutu kita! Ikuti aku!@00144,YES,Entry10 s3 awal idx0-149

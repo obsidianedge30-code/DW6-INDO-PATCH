@@ -164,7 +164,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 81,0,162,0xA5DB,12,C1Huang Gai,C1Huang Gai,YES,65-127
 81,0,163,0xA5E7,86,R! Wait there for a time! You must move when the wind blows from the southeast!@03293,R! Tunggu di sana! Bergeraklah saat angin bertiup dari tenggara!@03293,YES,65-127
 81,0,164,0xA63D,59,The wait is over. May this wind carry us to victory!@03294,Penantian usai. Semoga angin ini membawa kemenangan!@03294,YES,65-127
-81,0,165,0xA678,73,"He really has called forth the wind. No, I mustn't think about that now! ","Dia memanggil angin. tak, aku tak harus berpikir tentang sekarang!",YES,65-127
+81,0,165,0xA678,73,"He really has called forth the wind. No, I mustn't think about that now! ","Dia memanggil angin. Tak, aku tak harus berpikir tentang sekarang!",YES,65-127
 81,0,166,0xA6C2,12,C1Huang Gai,C1Huang Gai,YES,65-127
 81,0,167,0xA6CE,9,R!@03295,R!@03295,YES,65-127
 81,0,168,0xA6D7,64,I'm going now! This will be the greatest feat of my life!@03296,Aku pergi! Ini akan jadi prestasi terbesar hidupku!@03296,YES,65-127

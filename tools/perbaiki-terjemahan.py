@@ -103,6 +103,10 @@ GLOSSARY = [
     ('menyerang dasar', 'menyerang markas'), ('pertunjukan', 'peragaan'),
     ('membawa kemuliaan', 'membawa kejayaan'), ('Taruhan', 'Bertaruh'),
     ('menarik napas', 'ambil napas'), ('Tuhan', 'Tuan'),
+    ('pkaungan', 'pandangan'), ('Basis', 'Markas'), ('basis', 'markas'),
+    ('Reinforce', 'Perkuat'), ('reinforce', 'perkuat'),
+    ('bakal', 'akan'), ('makasih', 'terima kasih'),
+    ('Me... ', 'Aku... '), ('aku , gila', 'aku benar-benar marah'),
 ]
 DIALOG_GLOSSARY = [('Anda', 'kau'), ('anda', 'kau'), ('apakah kau', 'apa kau'),
                    ('Guru ', 'Tuan '), ('Guru,', 'Tuan,'), ('Guru!', 'Tuan!'),
@@ -312,6 +316,20 @@ def tokens_ok(o, t):
         return False
     return True
 
+POST = [('berpkaungan','berpandangan'),('pkaungan','pandangan'),
+        ('Basis','Markas'),('basis','markas'),('Reinforce','Perkuat'),
+        ('makasih','terima kasih'),('bakal','akan'),
+        ('aku , gila','aku benar-benar marah'),('Me... ','Aku... '),
+        ('saya saya','saya'),('komkaunnya','komandan')]
+
+def postfix(t):
+    for a, b in POST:
+        t = t.replace(a, b)
+    return t
+
+def kapital(t):
+    return re.sub(r'((?:^|[.!?]\s+))(\w)', lambda m: m.group(1) + m.group(2).upper(), t)
+
 def process(o, cur, key, slot, is_dialog):
     t = cur
     if key in OVERRIDES:
@@ -321,6 +339,7 @@ def process(o, cur, key, slot, is_dialog):
     elif o in DOUBLE_TAG:
         t = DOUBLE_TAG[o]
     t = normalize(o, t, is_dialog)
+    t = kapital(postfix(t))
     short = shorten(o, t, slot)
     if short is None:
         # slot asli lebih sempit dari teks Inggrisnya sendiri: pakai batas panjang asli
@@ -340,7 +359,19 @@ def process(o, cur, key, slot, is_dialog):
             short = en          # hasil tinggal token: teks asli lebih informatif
     if short is not None and len(short) <= 3 and len(en) <= len(short) and short != en:
         short = en      # fragmen sangat pendek: lebih baik pakai teks asli yang muat
-    return short
+    if short is None:
+        return None
+    res = kapital(postfix(short))
+    lim = slot_int(slot)
+    if lim and len(res) > lim:
+        pendek = res.replace('Terima kasih','Makasih').replace('terima kasih','makasih')
+        if len(pendek) <= lim:
+            res = pendek
+    if len(res) > len(short):
+        alt = shorten(o, res, slot)
+        if alt is not None and tokens_ok(o, alt):
+            res = kapital(postfix(alt))
+    return res
 
 def main():
     if not os.path.exists(BACKUP):

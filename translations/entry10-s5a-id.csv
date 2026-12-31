@@ -1,5 +1,5 @@
 Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
-10,5,2488,0x2EB08,51,"So you would face me, would you? Very well. @02488","Jadi kau bakal menghadapiku, kan? baik.@02488",YES,Entry10 s5 batch A idx2488-2647
+10,5,2488,0x2EB08,51,"So you would face me, would you? Very well. @02488","Jadi kau akan menghadapiku, kan? Baik.@02488",YES,Entry10 s5 batch A idx2488-2647
 10,5,2489,0x2EB3B,55,You thought you could win alone? What arrogance!@02489,Kau kira bisa menang sendiri? Arogan sekali!@02489,YES,Entry10 s5 batch A idx2488-2647
 10,5,2490,0x2EB72,55,I praise your skill. But you've gone far enough.@02490,Aku memuji keterampilanmu. Tapi kau cukup jauh.@02490,YES,Entry10 s5 batch A idx2488-2647
 10,5,2491,0x2EBA9,36,Halt! Your rampage ends here!@02491,Berhenti! Berakhir sudah!@02491,YES,Entry10 s5 batch A idx2488-2647
@@ -10,7 +10,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2496,0x2EC8B,60,"You come alone? You are sure of yourself, aren't you?@02496","Kau datang sendiri? Kau yakin sekali, ya?@02496",YES,Entry10 s5 batch A idx2488-2647
 10,5,2497,0x2ECC7,40,<ESC>C1Guan Yu<ESC>R! Do not be arrogant!@02497,<ESC>C1Guan Yu<ESC>R! Jangan arogan!@02497,YES,Entry10 s5 batch A idx2488-2647
 10,5,2498,0x2ECEF,50,"Halt, <ESC>C1Guan Yu<ESC>R! Your rampage ends here!@02498","Berhenti, <ESC>C1Guan Yu<ESC>R! Amukanmu berakhir!@02498",YES,Entry10 s5 batch A idx2488-2647
-10,5,2499,0x2ED21,88,"I am the commander, but I would face you as one warrior to another, <ESC>C1Guan Yu<ESC>R!@02499","Aku komkaunnya, tapi aku bakal menghadapimu prajurit bagi lain, <ESC>C1Guan Yu<ESC>R! @02499",YES,Entry10 s5 batch A idx2488-2647
+10,5,2499,0x2ED21,88,"I am the commander, but I would face you as one warrior to another, <ESC>C1Guan Yu<ESC>R!@02499","Aku komkaun, tapi aku hadapimu sebagai pejuang, <ESC>C1Guan Yu<ESC>R!@02499",YES,Entry10 s5 batch A idx2488-2647
 10,5,2500,0x2ED79,54,Now I know why Cousin was so interested in you!@02500,Aku tahu mengapa Sepupu tertarik padamu!@02500,YES,Entry10 s5 batch A idx2488-2647
 10,5,2501,0x2EDAF,53,<ESC>C1Guan Yu<ESC>R... I cannot lose... Not to you...@02501,<ESC>C1Guan Yu<ESC>R... Tak boleh kalah... Padamu?@02501,YES,Entry10 s5 batch A idx2488-2647
 10,5,2502,0x2EE00,53,"Meeting me? Today is just not your day, is it!@02502","Melawanku? Hari ini bukan harimu, kan!@02502",YES,Entry10 s5 batch A idx2488-2647
@@ -18,8 +18,8 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2504,0x2EE83,47,That's far enough! Now prepare yourself!@02504,Itu cukup jauh! Persiapkan dirimu!@02504,YES,Entry10 s5 batch A idx2488-2647
 10,5,2505,0x2EEB2,57,Stop right there! I'm going to teach you a lesson!@02505,Berhenti di sana! Aku akan memberimu pelajaran!@02505,YES,Entry10 s5 batch A idx2488-2647
 10,5,2506,0x2EEEB,57,My lord has placed his trust in me! I cannot lose!@02506,Tuanku percaya padaku! Aku tak boleh kalah!@02506,YES,Entry10 s5 batch A idx2488-2647
-10,5,2507,0x2EF24,57,I'll be back! I know your face now! Remember that!@02507,Aku bakal kembali! Aku tahu wajahmu! Ingat @02507,YES,Entry10 s5 batch A idx2488-2647
-10,5,2508,0x2EF5D,50,"If I'm gone, who's gonna protect my lord...@02508","aku pergi, siapa bakal melindungi @02508",YES,Entry10 s5 batch A idx2488-2647
+10,5,2507,0x2EF24,57,I'll be back! I know your face now! Remember that!@02507,Aku akan kembali! Aku tahu wajahmu! Ingat @02507,YES,Entry10 s5 batch A idx2488-2647
+10,5,2508,0x2EF5D,50,"If I'm gone, who's gonna protect my lord...@02508","Aku pergi, siapa akan melindungi @02508",YES,Entry10 s5 batch A idx2488-2647
 10,5,2509,0x2EFB2,56,You believe you can beat me? Ignorance is bliss. @02509,Kau yakin bisa kalahkanku? Bodoh itu nikmat.@02509,YES,Entry10 s5 batch A idx2488-2647
 10,5,2510,0x2EFEA,66,You ignorant peasant! Have you come to offer me your head? @02510,Dasar petani bodoh! Kau serahkan kepalamu?@02510,YES,Entry10 s5 batch A idx2488-2647
 10,5,2511,0x2F02C,89,You have interfered with my plans for long enough! Now you shall reap your reward.@02511,Kau sudah cukup lama mengganggu rencanaku! Sekarang kau akan menuai balasanmu.@02511,YES,Entry10 s5 batch A idx2488-2647
@@ -38,7 +38,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2524,0x2F355,49,Alone? You must trust your skill greatly. @02524,Sendirian? Kau percaya kemampuanmu.@02524,YES,Entry10 s5 batch A idx2488-2647
 10,5,2525,0x2F386,80,"A fine display of skill! But against me, you do not stand a chance alone!@02525","Kemampuan bagus! Tapi melawanku, sendirian kau tak punya peluang!@02525",YES,Entry10 s5 batch A idx2488-2647
 10,5,2526,0x2F3D6,42,Hold up! I shall stop your rampage!@02526,Tunggu! Kuhentikan amukanmu!@02526,YES,Entry10 s5 batch A idx2488-2647
-10,5,2527,0x2F400,53,"As commander of these forces, I will face you!@02527","komkaun pasukan, aku bakal menghadapimu! @02527",YES,Entry10 s5 batch A idx2488-2647
+10,5,2527,0x2F400,53,"As commander of these forces, I will face you!@02527","Komkaun pasukan, aku akan menghadapimu! @02527",YES,Entry10 s5 batch A idx2488-2647
 10,5,2528,0x2F435,80,"Hah... I shall pull back for now. However, we shall meet in battle again!@02528",Hah... Aku mundur dulu. Tapi kita akan bertemu lagi di perang!@02528,YES,Entry10 s5 batch A idx2488-2647
 10,5,2529,0x2F485,52,Is this where the path of the warrior ends...@02529,Apakah tempat dimana jalan prajurit @02529,YES,Entry10 s5 batch A idx2488-2647
 10,5,2530,0x2F4B9,62,Master <ESC>C1Guan Yu<ESC>R! I would challenge you to fight me!@02530,Tuan <ESC>C1Guan Yu<ESC>R! Aku menantangmu bertarung!@02530,YES,Entry10 s5 batch A idx2488-2647
@@ -57,7 +57,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2543,0x2F7F4,50,The new world... It should have been now...@02543,Dunia baru... Seharusnya sekarang...@02543,YES,Entry10 s5 batch A idx2488-2647
 10,5,2544,0x2F826,56,"So you would surpass me, would you, <ESC>C1Sima Yi<ESC>R?@02544","Jadi kau akan melampauiku, kan? <ESC>C1Sima Yi<ESC>R?@02544",YES,Entry10 s5 batch A idx2488-2647
 10,5,2545,0x2F85E,89,"You who pride yourself on cunning, rides alone. Have you a plan, or a wish to die?@02545","Kau yang bangga pada kelicikan, sendiri. Kau punya rencana, atau mau mati?@02545",YES,Entry10 s5 batch A idx2488-2647
-10,5,2546,0x2F8B7,109,"<ESC>C1Sima Yi<ESC>R, have you done what you set out to do? Then be glad of that, for you shall go no further!@02546","<ESC>C1Sima Yi<ESC>R, kau lakukan apa yang kau rencanakan? Maka bergembiralah, sebab kalian tak bakal pergi @02546",YES,Entry10 s5 batch A idx2488-2647
+10,5,2546,0x2F8B7,109,"<ESC>C1Sima Yi<ESC>R, have you done what you set out to do? Then be glad of that, for you shall go no further!@02546","<ESC>C1Sima Yi<ESC>R, kau lakukan apa yang kau rencanakan? Maka bergembiralah, sebab kalian tak akan pergi @02546",YES,Entry10 s5 batch A idx2488-2647
 10,5,2547,0x2F924,89,To find myself chasing you on the battlefield. <ESC>C1Sima Yi<ESC>R! Are you ready to die?@02547,Aku mengejarmu di medan perang. <ESC>C1Sima Yi<ESC>R! Siap mati?@02547,YES,Entry10 s5 batch A idx2488-2647
 10,5,2548,0x2F97D,95,"You know what it means to stand against me. Then, <ESC>C1Sima Yi<ESC>R, I accept your challenge!@02548","Kau tahu apa artinya untuk melawan saya. Lalu, <ESC>C1Sima Yi<ESC>R Aku menerima tantanganmu!@02548",YES,Entry10 s5 batch A idx2488-2647
 10,5,2549,0x2F9DC,54,"Well done, <ESC>C1Sima Yi<ESC>R! You have surpassed me.@02549","Bagus, <ESC>C1Sima Yi<ESC>R! Kau telah melampauiku.@02549",YES,Entry10 s5 batch A idx2488-2647
@@ -85,19 +85,19 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2571,0x30010,76,I hope the future you see is worth the future you have just killed...@02571,Aku harap masa depan kau lihat bernilai masa depan yang kau bunuh... @02571,YES,Entry10 s5 batch A idx2488-2647
 10,5,2572,0x3005C,69,<ESC>C1Yuan Shao<ESC>R! I can show you no quarter for past friendship.@02572,<ESC>C1Yuan Shao<ESC>R! Tak ada ampun demi persahabatan lama.@02572,YES,Entry10 s5 batch A idx2488-2647
 10,5,2573,0x300A1,67,<ESC>C1Yuan Shao<ESC>R? Where are those armies you are so proud of? @02573,<ESC>C1Yuan Shao<ESC>R? Di mana pasukan yang sangat kau banggakan?@02573,YES,Entry10 s5 batch A idx2488-2647
-10,5,2574,0x300E4,104,"You are stronger than I had known. Then I shall not underestimate you! Face this, <ESC>C1Yuan Shao<ESC>R!@02574","Engkau kuat dari yang aku ketahui. Kalau aku tak bakal meremehkanmu! Wajah ini, <ESC>C1Yuan Shao<ESC>R!@02574",YES,Entry10 s5 batch A idx2488-2647
+10,5,2574,0x300E4,104,"You are stronger than I had known. Then I shall not underestimate you! Face this, <ESC>C1Yuan Shao<ESC>R!@02574","Engkau kuat dari yang aku ketahui. Kalau aku tak akan meremehkanmu! Wajah ini, <ESC>C1Yuan Shao<ESC>R!@02574",YES,Entry10 s5 batch A idx2488-2647
 10,5,2575,0x3014C,76,"Halt, <ESC>C1Yuan Shao<ESC>R! Out of friendship, I shall end this personally!@02575","Berhenti, <ESC>C1Yuan Shao<ESC>R! Demi persahabatan, kuakhiri ini sendiri!@02575",YES,Entry10 s5 batch A idx2488-2647
 10,5,2576,0x30198,99,"You think to stand against me with your antiquated values? <ESC>C1Yuan Shao<ESC>R, the past is dead!@02576",Kau pikir bisa melawanku dengan nilai kunomu? <ESC>C1Yuan Shao<ESC>R Masa lalu sudah mati!@02576,YES,Entry10 s5 batch A idx2488-2647
 10,5,2577,0x301FB,65,You have bested me. You are different than you once were. @02577,Kau telah mengalahkanku. Kau berbeda dari sebelumnya.@02577,YES,Entry10 s5 batch A idx2488-2647
 10,5,2578,0x3023C,64,<ESC>C1Yuan Shao<ESC>R! A world for nobles will change nothing...@02578,<ESC>C1Yuan Shao<ESC>R! Dunia bangsawan tak ubah apa pun...@02578,YES,Entry10 s5 batch A idx2488-2647
-10,5,2579,0x3027C,36,Stop and face me if you dare!@02579,stop hadapi aku kau berani! @02579,YES,Entry10 s5 batch A idx2488-2647
+10,5,2579,0x3027C,36,Stop and face me if you dare!@02579,Stop hadapi aku kau berani! @02579,YES,Entry10 s5 batch A idx2488-2647
 10,5,2580,0x302A0,47,You come before me alone? Ignorant fool.@02580,Kau datang sendiri? Dasar bodoh.@02580,YES,Entry10 s5 batch A idx2488-2647
 10,5,2581,0x302CF,46,You shall not decide this battle alone!@02581,Kau tak boleh memutuskan tempur @02581,YES,Entry10 s5 batch A idx2488-2647
 10,5,2582,0x302FD,21,You must fall!@02582,Kau jatuh! @02582,YES,Entry10 s5 batch A idx2488-2647
 10,5,2583,0x30312,54,My friends are depending on me. I cannot fail. @02583,Kawan kaulkan aku. Aku tak boleh gagal.@02583,YES,Entry10 s5 batch A idx2488-2647
-10,5,2584,0x30348,51,I shall someday repay this disgrace in kind!@02584,hari nanti aku bakal membalas aib baik! @02584,YES,Entry10 s5 batch A idx2488-2647
+10,5,2584,0x30348,51,I shall someday repay this disgrace in kind!@02584,Hari nanti aku akan membalas aib baik! @02584,YES,Entry10 s5 batch A idx2488-2647
 10,5,2585,0x3037B,61,"This is my fate? Farewell friends. Farewell, my love. @02585","Ini takdirku? Selamat tinggal, kekasihku.@02585",YES,Entry10 s5 batch A idx2488-2647
-10,5,2586,0x303B8,48,"<ESC>C1Zhuge Liang<ESC>R, I shall bring you down!@02586","<ESC>C1Zhuge Liang<ESC>R, Aku bakal membawa kau @02586",YES,Entry10 s5 batch A idx2488-2647
+10,5,2586,0x303B8,48,"<ESC>C1Zhuge Liang<ESC>R, I shall bring you down!@02586","<ESC>C1Zhuge Liang<ESC>R, Aku akan membawa kau @02586",YES,Entry10 s5 batch A idx2488-2647
 10,5,2587,0x303E8,83,"<ESC>C1Zhuge Liang<ESC>R, you have come alone? Or do you have troops hidden nearby? @02587","<ESC>C1Zhuge Liang<ESC>R, kau datang sendiri? Atau ada pasukan tersembunyi?@02587",YES,Entry10 s5 batch A idx2488-2647
 10,5,2588,0x3043B,75,"You have done too much already! But that ends now, <ESC>C1Zhuge Liang<ESC>R!@02588","Kau lakukan terlalu banyak! Tapi itu berakhir, <ESC>C1Zhuge Liang<ESC>R!@02588",YES,Entry10 s5 batch A idx2488-2647
 10,5,2589,0x30486,56,"Wait, <ESC>C1Zhuge Liang<ESC>R! I cannot let you go free!@02589","Tunggu, <ESC>C1Zhuge Liang<ESC>R! Tak boleh kau bebas!@02589",YES,Entry10 s5 batch A idx2488-2647
@@ -116,7 +116,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2602,0x3078E,89,That's far enough! Maybe it's time some one taught you the importance of patience!@02602,Cukup sampai di situ! Saatnya seseorang mengajarkanmu pentingnya kesabaran!@02602,YES,Entry10 s5 batch A idx2488-2647
 10,5,2603,0x307E7,50,I've finally caught you! Now you'll get it!@02603,Akhirnya kutangkap kau! Terimalah!@02603,YES,Entry10 s5 batch A idx2488-2647
 10,5,2604,0x30819,63,Everyone is looking to me for leadership! I cannot lose!@02604,Semua orang ingin aku memimpin! Aku tidak bisa kalah!@02604,YES,Entry10 s5 batch A idx2488-2647
-10,5,2605,0x30858,27,I won't forget this!@02605,Aku tak bakal @02605,YES,Entry10 s5 batch A idx2488-2647
+10,5,2605,0x30858,27,I won't forget this!@02605,Aku tak akan @02605,YES,Entry10 s5 batch A idx2488-2647
 10,5,2606,0x30873,42,There was so much I wanted to do...@02606,Ada banyak yang ingin kulakukan...@02606,YES,Entry10 s5 batch A idx2488-2647
 10,5,2607,0x308C0,28,Face me if you dare! @02607,Hadapi aku kau @02607,YES,Entry10 s5 batch A idx2488-2647
 10,5,2608,0x308DC,49,Fighting alone?! A man after my own heart!@02608,Bertarung?! Seorang pria setelah hatiku @02608,YES,Entry10 s5 batch A idx2488-2647
@@ -135,23 +135,23 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2621,0x30BAF,41,<ESC>C1Cao Cao<ESC>R! Face me if you dare!@02621,<ESC>C1Cao Cao<ESC>R! Hadapi aku!@02621,YES,Entry10 s5 batch A idx2488-2647
 10,5,2622,0x30BD8,35,Alone? That is not like you.@02622,Sendiri? Aneh bagimu.@02622,YES,Entry10 s5 batch A idx2488-2647
 10,5,2623,0x30BFB,94,"I did not know you were so skilled in combat. Then, let us see how you fare against me!@02623","Aku tak tahu kau terampil dalam tempur. Kalau, mari kita lihat bagaimana kau melawanku!@02623",YES,Entry10 s5 batch A idx2488-2647
-10,5,2624,0x30C59,82,"You shall not escape, <ESC>C1Cao Cao<ESC>R! You must die so that the land may live!@02624",Kamu tak bakal dapat selamatkan diri dari siksaan. <ESC>C1Cao Cao<ESC>R! @02624,YES,Entry10 s5 batch A idx2488-2647
+10,5,2624,0x30C59,82,"You shall not escape, <ESC>C1Cao Cao<ESC>R! You must die so that the land may live!@02624",Kamu tak akan dapat selamatkan diri dari siksaan. <ESC>C1Cao Cao<ESC>R! @02624,YES,Entry10 s5 batch A idx2488-2647
 10,5,2625,0x30CAB,71,"Face me, <ESC>C1Cao Cao<ESC>R! I shall crush both you and your ambition!@02625","Hadapi aku, <ESC>C1Cao Cao<ESC>R! Aku hancurkan kau dan ambisimu!@02625",YES,Entry10 s5 batch A idx2488-2647
-10,5,2626,0x30CF2,47,The next time we meet will be your last!@02626,"Lain kali kita bertemu, bakal menjadi @02626",YES,Entry10 s5 batch A idx2488-2647
-10,5,2627,0x30D21,64,Unbelievable... Has this age chosen <ESC>C1Cao Cao<ESC>R over me?@02627,Tak bisa dipercaya... memilih usia <ESC>C1Cao Cao<ESC>R aku? @02627,YES,Entry10 s5 batch A idx2488-2647
-10,5,2628,0x30D7D,24,I will fight you!@02628,Aku bakal @02628,YES,Entry10 s5 batch A idx2488-2647
+10,5,2626,0x30CF2,47,The next time we meet will be your last!@02626,"Lain kali kita bertemu, akan menjadi @02626",YES,Entry10 s5 batch A idx2488-2647
+10,5,2627,0x30D21,64,Unbelievable... Has this age chosen <ESC>C1Cao Cao<ESC>R over me?@02627,Tak bisa dipercaya... Memilih usia <ESC>C1Cao Cao<ESC>R aku? @02627,YES,Entry10 s5 batch A idx2488-2647
+10,5,2628,0x30D7D,24,I will fight you!@02628,Aku akan @02628,YES,Entry10 s5 batch A idx2488-2647
 10,5,2629,0x30D95,42,You thought you could do it alone? @02629,Kau pikir kau bisa melakukannya @02629,YES,Entry10 s5 batch A idx2488-2647
-10,5,2630,0x30DBF,46,I shall defeat you and end this battle!@02630,Aku bakal mengalahkanmu mengakhiri @02630,YES,Entry10 s5 batch A idx2488-2647
+10,5,2630,0x30DBF,46,I shall defeat you and end this battle!@02630,Aku akan mengalahkanmu mengakhiri @02630,YES,Entry10 s5 batch A idx2488-2647
 10,5,2631,0x30DED,42,Stop! I will let you go no further!@02631,Berhenti! Jangan lewat!@02631,YES,Entry10 s5 batch A idx2488-2647
 10,5,2632,0x30E17,42,Others depend on me! I cannot lose!@02632,Kaulku! Aku tak boleh kalah!@02632,YES,Entry10 s5 batch A idx2488-2647
 10,5,2633,0x30E41,70,Neither my heart nor my spear have broken! We shall meet again!@02633,Hatiku dan tombakku tak pernah patah! Kita akan bertemu lagi!@02633,YES,Entry10 s5 batch A idx2488-2647
-10,5,2634,0x30E87,28,It cannot end here...@02634,tak berakhir sini... @02634,YES,Entry10 s5 batch A idx2488-2647
+10,5,2634,0x30E87,28,It cannot end here...@02634,Tak berakhir sini... @02634,YES,Entry10 s5 batch A idx2488-2647
 10,5,2635,0x30EC6,30,Face the blade of duty!@02635,Hadapi pedang tugas!@02635,YES,Entry10 s5 batch A idx2488-2647
 10,5,2636,0x30EE4,47,You come alone? Then you will die alone!@02636,Kau datang sendiri? Matilah sendiri!@02636,YES,Entry10 s5 batch A idx2488-2647
-10,5,2637,0x30F13,33,It is my duty to stop you!@02637,tugasku buat @02637,YES,Entry10 s5 batch A idx2488-2647
+10,5,2637,0x30F13,33,It is my duty to stop you!@02637,Tugasku buat @02637,YES,Entry10 s5 batch A idx2488-2647
 10,5,2638,0x30F34,34,Halt! Fight me if you dare!@02638,Berhenti! Lawan aku!@02638,YES,Entry10 s5 batch A idx2488-2647
-10,5,2639,0x30F56,96,This blade is the symbol of my duty to the entire army. It shall never fall or be broken!@02639,Pedang ini simbol tugasku buat seluruh tentara. Ini tak bakal pernah jatuh atau rusak!@02639,YES,Entry10 s5 batch A idx2488-2647
-10,5,2640,0x30FB6,39,I have failed. I will leave now!@02640,Aku gagal. Aku bakal pergi @02640,YES,Entry10 s5 batch A idx2488-2647
+10,5,2639,0x30F56,96,This blade is the symbol of my duty to the entire army. It shall never fall or be broken!@02639,Pedang ini simbol tugasku buat seluruh tentara. Ini tak akan pernah jatuh atau rusak!@02639,YES,Entry10 s5 batch A idx2488-2647
+10,5,2640,0x30FB6,39,I have failed. I will leave now!@02640,Aku gagal. Aku akan pergi @02640,YES,Entry10 s5 batch A idx2488-2647
 10,5,2641,0x30FDD,39,You fought well! I salute you...@02641,Kau hebat! Kuhormati...@02641,YES,Entry10 s5 batch A idx2488-2647
 10,5,2642,0x31004,32,"<ESC>C1Xiahou Dun<ESC>R, face me!@02642","<ESC>C1Xiahou Dun<ESC>R, hadapi @02642",YES,Entry10 s5 batch A idx2488-2647
 10,5,2643,0x31024,75,"Alone? What has forced you to such a desperate act, <ESC>C1Xiahou Dun<ESC>R?@02643",Sendirian? Apa memaksa kau buat tindakan putus <ESC>C1Xiahou Dun<ESC>R? @02643,YES,Entry10 s5 batch A idx2488-2647

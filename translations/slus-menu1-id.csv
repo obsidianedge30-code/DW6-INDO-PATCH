@@ -66,7 +66,7 @@ SLUS,0,63,0x2B7AD0,26,Interim Saves remaining: ,Interim Save tersisa:,YES,Menu S
 SLUS,0,64,0x2B7B00,65,The battle will be saved at this point. Do you wish to continue?,Perang disimpan di sini. Lanjut?,YES,Menu SLUS batch1
 SLUS,0,65,0x2B7B50,47,Leave the battle and return to the Title Menu?,Tinggalkan perang ke Menu Judul?,YES,Menu SLUS batch1
 SLUS,0,66,0x2B7B80,97,All data will be lost if there is no Interim Save. Quit the battle and return to the Title Menu?,Tanpa Interim Save semua data hilang. Keluar ke Menu Judul?,YES,Menu SLUS batch1
-SLUS,0,67,0x2B7BE8,6,Bases,Basis,YES,Menu SLUS batch1
+SLUS,0,67,0x2B7BE8,6,Bases,Marka,YES,Menu SLUS batch1
 SLUS,0,68,0x2B7BF0,21,Restart this battle?,Ulang perang ini?,YES,Menu SLUS batch1
 SLUS,0,69,0x2B7C10,62,Quit the battle and return to the Character Selection screen?,Keluar ke layar Pilih Karakter?,YES,Menu SLUS batch1
 SLUS,0,70,0x2B7C50,46,Quit the battle and return to the Title Menu?,Keluar ke Menu Judul?,YES,Menu SLUS batch1

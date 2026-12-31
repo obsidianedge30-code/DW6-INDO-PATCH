@@ -156,7 +156,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1588,0x1ED9E,63,My dream... is for the banner of Wu to fly all over this land.,Mimpiku... Panji Wu berkibar di seluruh negeri ini.,YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1589,0x1EDDD,52,"With our strength, I am sure that we will not fail.","Dengan kekuatan kita, yakin takkan gagal.",YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1590,0x1EE13,71,I don't intend to stop with just Jiang Dong. Now comes the real fight.,Tak berhenti di Jiang Dong saja. Pertarungan asli mulai.,YES,Batch9 sec4 lanjutan idx 1584-1733
-35,4,1591,0x1EE5A,62,"First, Xia Pi. Then, with it as a base we'll target Xu Chang.",Pertama Xia Pi. Lalu jadikan basis serang Xu Chang.,YES,Batch9 sec4 lanjutan idx 1584-1733
+35,4,1591,0x1EE5A,62,"First, Xia Pi. Then, with it as a base we'll target Xu Chang.",Pertama Xia Pi. Lalu jadikan markas serang Xu Chang.,YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1592,0x1EE98,62,"Yeah, the name of the Little Conqueror, will be known by all.","Ya, nama Little Conqueror dikenal semua.",YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1593,0x1EED6,31,"Everyone, I'm counting on you!","Semua, andalkan kalian!",YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1594,0x1EEF5,61,"Thank you. We wouldn't be here today, if it weren't for you.",Terima kasih. Tanpa kau tak ada kami hari ini.,YES,Batch9 sec4 lanjutan idx 1584-1733
@@ -265,7 +265,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1697,0x200DD,19,What do you mean!?,Maksudmu apa!?,YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1698,0x200F0,50,He won't have to deal with your boasting anymore.,Tak perlu hadapi sombongmu lagi dia.,YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1699,0x20122,32,"Ling Tong, I'm not in the mood.","Ling Tong, tak mood aku.",YES,Batch9 sec4 lanjutan idx 1584-1733
-35,4,1700,0x20142,28,Old man? Stop it! Old man! ,Pak Tua? stop! Pak Tua!,YES,Batch9 sec4 lanjutan idx 1584-1733
+35,4,1700,0x20142,28,Old man? Stop it! Old man! ,Pak Tua? Stop! Pak Tua!,YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1701,0x2015E,45,These troubled times'll soon come to an end.,Zaman susah ini segera berakhir.,YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1702,0x2018B,69,In the event of victory... I'd like you to make peace with Gan Ning.,Kalau menang... Damailah dengan Gan Ning ya.,YES,Batch9 sec4 lanjutan idx 1584-1733
 35,4,1703,0x201D0,41,"Hey, there's nothing to make peace over.","Hei, tak ada yang perlu didamaikan.",YES,Batch9 sec4 lanjutan idx 1584-1733

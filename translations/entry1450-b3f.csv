@@ -183,7 +183,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5502,0x38694,9,C1Cao Pi,C1Cao Pi,YES,Entry1450 ensik cepat
 1450,0,5503,0x3869D,29,"R, who was also his brother.","R, saudaranya.",YES,Entry1450 ensik cepat
 1450,0,5504,0x3870E,21,Ma Chao the Splendid,Ma Chao si Hebat,YES,Entry1450 ensik cepat
-1450,0,5505,0x38724,21,A nickname praising ,julukan memuji,YES,Entry1450 ensik cepat
+1450,0,5505,0x38724,21,A nickname praising ,Julukan memuji,YES,Entry1450 ensik cepat
 1450,0,5506,0x38739,10,C1Ma Chao,C1Ma Chao,YES,Entry1450 ensik cepat
 1450,0,5507,0x38743,269,"R, hero of Xi Liang. In battle, he would wear a lion-shaped helm, a belt with the faces of various beasts, and armor made of silver over a white robe. Seeing his majestic figure, people began calling him ""Ma Chao the Splendid."" It is said that even the great warriors ","R, pahlawan Xi Liang. Dalam tempur, ia akan memakai helm berbentuk singa, sabuk wajah berbagai binatang, dan baju besi terbuat dari perak atas jubah putih. Melihat sosok megah nya, orang mulai memanggilnya ""Ma Chao Splendid"". Dikatakan bahwa bahkan prajurit besar",YES,Entry1450 ensik cepat
 1450,0,5508,0x38850,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -741,7 +741,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,6060,0x3ED4E,80,"R's youngest son, names himself successor and rises against his elder brother, ","Anak bungsu R, namanya sendiri penerus dan bangkit melawan kakaknya,",YES,Entry1450 ensik cepat
 1450,0,6061,0x3ED9E,11,C1Yuan Tan,C1Yuan Tan,YES,Entry1450 ensik cepat
 1450,0,6062,0x3EDD9,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,6063,0x3EDE3,19,R captures Ye and ,tangkap R Ye dan,YES,Entry1450 ensik cepat
+1450,0,6063,0x3EDE3,19,R captures Ye and ,Tangkap R Ye dan,YES,Entry1450 ensik cepat
 1450,0,6064,0x3EDF6,9,C1Cao Pi,C1Cao Pi,YES,Entry1450 ensik cepat
 1450,0,6065,0x3EDFF,9,R takes ,R ambil,YES,Entry1450 ensik cepat
 1450,0,6066,0x3EE08,10,C1Yuan Xi,C1Yuan Xi,YES,Entry1450 ensik cepat
