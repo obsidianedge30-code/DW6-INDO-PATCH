@@ -1,7 +1,7 @@
 Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,150,0x7043,61,"I was worried, that I wouldn't be able to catch up with you.","Aku khawatir, aku takkan bisa menyusulmu.",YES,Batch2 pool idx 150-299
 35,4,151,0x7080,41,"Dian Wei, why have you followed me here?","Dian Wei, kenapa kau ikut ke sini?",YES,Batch2 pool idx 150-299
-35,4,152,0x70A9,76,I heard from Lord Xiahou. He told me that you were going off on a journey. ,"Kudengar dari Tuan Xiahou, kau akan pergi jauh.",YES,Batch2 pool idx 150-299
+35,4,152,0x70A9,76,I heard from Lord Xiahou. He told me that you were going off on a journey. ,Kudengar dari Tuan Xiahou. Katanya kau akan pergi dalam perjalanan jauh.,YES,Batch2 pool idx 150-299
 35,4,153,0x70F5,69,And what of the job that I ordered you to do for me? Did you forget?,Lalu bagaimana tugas yang kuperintahkan padamu? Kau lupa?,YES,Batch2 pool idx 150-299
 35,4,154,0x713A,79,"Ohh... uhh... Well, there are other people who can take care of that for you. ","Ohh... Eeh... Yah, ada orang lain yang bisa mengurusnya untukmu.",YES,Batch2 pool idx 150-299
 35,4,155,0x7189,63,But me? I'm doing something no one in the world can do better!,Tapi aku? Tak ada yang bisa melakukan ini lebih baik dariku!,YES,Batch2 pool idx 150-299
@@ -20,7 +20,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,168,0x7534,103,Hmph. Even they have their uses. That was not the reason that this victory was bought at such a cost. ,Hmph. Mereka pun ada gunanya. Bukan itu sebab kemenangan ini dibayar mahal.,YES,Batch2 pool idx 150-299
 35,4,169,0x759B,111,"Our opponents fought well, too well. You were very close to the battle. Did you not find that to be the case? ","Lawan kita bertarung hebat, terlalu hebat. Kau dekat dengan pertempuran. Bukankah begitu?",YES,Batch2 pool idx 150-299
 35,4,170,0x760A,94,"Too well? Indeed. Yes, I can only conclude that whoever planned this has exceptional talent. ",Terlalu hebat? Memang. Hanya bisa kusimpulkan siapa pun perencananya berbakat luar biasa.,YES,Batch2 pool idx 150-299
-35,4,171,0x7668,70,"So, tell me. Do you still find this chaotic world of ours to be dull?","Jadi katakan, apa dunia kacau ini masih membosankan bagimu?",YES,Batch2 pool idx 150-299
+35,4,171,0x7668,70,"So, tell me. Do you still find this chaotic world of ours to be dull?","Jadi, katakan. Apa dunia kacau kita ini masih membosankan bagimu?",YES,Batch2 pool idx 150-299
 35,4,172,0x76AE,88,The one behind Liu Bei.. The great Zhuge Liang. What other tricks do you have in store?,Orang di balik Liu Bei.. Zhuge Liang yang agung. Trik apa lagi yang kau siapkan?,YES,Batch2 pool idx 150-299
 35,4,173,0x7706,88,Foolishness! You're saying that... the land can survive without the Han or the Emperor?,Omong kosong! Kau bilang... Negeri ini bisa bertahan tanpa Han atau Kaisar?,YES,Batch2 pool idx 150-299
 35,4,174,0x775E,100,What good does your knowledge do you? Have you never questioned the antique structures of the past?,Apa gunanya pengetahuanmu? Tak pernahkah kau pertanyakan struktur kuno masa lalu?,YES,Batch2 pool idx 150-299
@@ -137,7 +137,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,285,0x9795,90,I am a better warrior. I'm free of all doubt. I can give all I have to achieve our goals.,"Aku kesatria lebih baik, bebas keraguan. Kuberikan semua demi tujuan kita.",YES,Batch2 pool idx 150-299
 35,4,286,0x97EF,43,"Hmph. You've done well, perhaps too well. ","Hmph. Bagus sekali, mungkin terlalu bagus",YES,Batch2 pool idx 150-299
 35,4,287,0x981A,81,"It may soon be you, Zhang Liao, standing at the forefront of the armies of Wei. ","Mungkin segera kau, Zhang Liao, yang berdiri di garda depan pasukan Wei.",YES,Batch2 pool idx 150-299
-35,4,288,0x986B,70,"Ohh... So, it will change all the land? This principle that you seek?",Ohh... Prinsip yang kau cari mengubah seluruh negeri?,YES,Batch2 pool idx 150-299
+35,4,288,0x986B,70,"Ohh... So, it will change all the land? This principle that you seek?",Ohh... Jadi prinsip yang kau cari itu akan mengubah seluruh negeri?,YES,Batch2 pool idx 150-299
 35,4,289,0x98B1,89,"Tell me, what will happen with the common people? Is this principal just for the strong?","Katakan, apa yang terjadi pada rakyat biasa? Apa prinsip ini cuma untuk yang kuat?",YES,Batch2 pool idx 150-299
 35,4,290,0x990A,77,Don't you see? Most of us believe that the common people lack any strength. ,"Tidakkah kau sadar, kita anggap rakyat biasa tak punya kekuatan?",YES,Batch2 pool idx 150-299
 35,4,291,0x9957,99,What would happen if the idea that common people are without strength was overturned? Think of it.,Apa yang terjadi bila gagasan rakyat biasa tanpa kekuatan itu runtuh? Pikirkan.,YES,Batch2 pool idx 150-299

@@ -29,7 +29,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,327,0xA425,25,"Are you certain, Cousin?","Kau yakin, Sepupu?",YES,Batch3 pool idx 300-449
 35,4,328,0xA43E,80,You once called Yuan Shao a dear friend. Do you still intend to fight with him?,Dulu kau sebut Yuan Shao teman dekat. Apa kau masih bermaksud melawannya?,YES,Batch3 pool idx 300-449
 35,4,329,0xA48E,47,"That seems to bother you. Does it, Xiahou Dun?","Itu sepertinya mengganggumu. Ya, Xiahou Dun?",YES,Batch3 pool idx 300-449
-35,4,330,0xA4BD,88,"Aah... My feelings aren't important. I've always done my duty in battle, you know that.","Perasaanku tak penting. Selalu kulakukan tugasku dalam perang, kau tahu.",YES,Batch3 pool idx 300-449
+35,4,330,0xA4BD,88,"Aah... My feelings aren't important. I've always done my duty in battle, you know that.","Aah... Perasaanku tak penting. Aku selalu menjalankan tugasku di medan perang, kau tahu",YES,Batch3 pool idx 300-449
 35,4,331,0xA515,96,Preparations are almost finished. I would ask you to say a word to these men who fight for you.,Persiapan hampir selesai. Kuminta kau berkata sepatah kata pada pasukan yang bertarung untukmu.,YES,Batch3 pool idx 300-449
 35,4,332,0xA575,41,"You knew this day would come, Yuan Shao.","Kau tahu hari ini akan tiba, Yuan Shao.",YES,Batch3 pool idx 300-449
 35,4,333,0xA59E,117,It is my destiny to travel far beyond the broken remains of a dying empire that has already been spurned by heaven. ,"Takdirku melampaui jauh sisa-sisa kekaisaran yang sekarat, yang sudah ditolak Langit.",YES,Batch3 pool idx 300-449
@@ -58,7 +58,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,356,0xACD0,114,"Even my death cannot prevent all this from happening. When I'm merely dust, this great vision of mine will go on.","Bahkan kematianku tak bisa mencegah semua ini. Saat aku hanya debu, visi besarku ini akan terus berjalan.",YES,Batch3 pool idx 300-449
 35,4,357,0xAD42,105,"So, you would build a new way? Such a thing is unthinkable. Truly, Cao Cao, you are a man to be feared. ","Jadi kau bangun jalan baru? Itu tak terbayangkan. Sungguh, Cao Cao, kau pria yang harus ditakuti.",YES,Batch3 pool idx 300-449
 35,4,358,0xADAB,58,"So Liu Bei, you will not be defeated so easily, will you?","Jadi kau, Liu Bei, takkan mudah dikalahkan, ya?",YES,Batch3 pool idx 300-449
-35,4,359,0xADE5,107,"My son, I will leave Han Zhong in your care for now. I cannot stay. I shall finish the battle against Wu. ","Anakku, kuserahkan Han Zhong padamu. Aku harus pergi selesaikan perang melawan Wu.",YES,Batch3 pool idx 300-449
+35,4,359,0xADE5,107,"My son, I will leave Han Zhong in your care for now. I cannot stay. I shall finish the battle against Wu. ","Anakku, buat sementara Han Zhong kuserahkan padamu. Aku harus pergi.",YES,Batch3 pool idx 300-449
 35,4,360,0xAE50,98,"I understand. Don't worry, Father. I know that even alone I can cut down this rootless wanderer. ","Aku paham. Jangan khawatir, Ayah. Aku tahu sendiri pun bisa kuhabisi pengembara tak berakar ini.",YES,Batch3 pool idx 300-449
 35,4,361,0xAEB2,68,Don't misjudge him. Your foe is much more than a rootless wanderer.,Jangan remehkan dia. Lawanmu lebih dari pengembara tak berakar.,YES,Batch3 pool idx 300-449
 35,4,362,0xAEF6,105,"In fact, Liu Bei is more like a quickly growing weed that has been planted in the hearts of the people. ","Sebenarnya, Liu Bei lebih seperti gulma tumbuh cepat yang ditanam di hati rakyat.",YES,Batch3 pool idx 300-449

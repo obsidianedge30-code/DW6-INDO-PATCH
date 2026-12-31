@@ -47,7 +47,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,495,0xD3ED,72,"For now, Guan Yu holds the Jing Province. He was once Cao Cao's vassal.",Kini Guan Yu memegang Provinsi Jing. Ia dulu bawahan Cao Cao.,YES,Batch4 pool idx 450-517 (akhir run1)
 35,4,496,0xD435,118,"Thanks to him and the untrustworthy Liu Bei, the situation is even less favorable for us in Wu.                      ","Berkat dia dan Liu Bei tak terpercaya itu, keadaan di Wu makin buruk untuk kita.",YES,Batch4 pool idx 450-517 (akhir run1)
 35,4,497,0xD4AB,86,"And yet, the time for quietly watching has past. We must retake the province of Jing.","Namun, masa mengamati diam sudah lewat. Kita harus rebut kembali provinsi Jing.",YES,Batch4 pool idx 450-517 (akhir run1)
-35,4,498,0xD501,64,"Ah. Lu Xun, you have returned. And how did things go with you? ","Ah, Lu Xun, kau pulang. Bagaimana di sana?",YES,Batch4 pool idx 450-517 (akhir run1)
+35,4,498,0xD501,64,"Ah. Lu Xun, you have returned. And how did things go with you? ","Ah. Lu Xun, kau sudah kembali. Bagaimana hasilnya di sana?",YES,Batch4 pool idx 450-517 (akhir run1)
 35,4,499,0xD541,106,It went well. I have convinced the barbarians to join us. I have changed our strategies to reflect this. ,Baik-baik saja. Aku meyakinkan kaum barbar bergabung dengan kita. Strategi kita kuubah sesuai itu.,YES,Batch4 pool idx 450-517 (akhir run1)
 35,4,500,0xD5AB,61,"Hmm... Then Lu Xun, may I leave this in your capable hands? ","Hmm... Lu Xun, kuserahkan ini pada tangan andalmu?",YES,Batch4 pool idx 450-517 (akhir run1)
 35,4,501,0xD5E8,53,Yes. That is in fact what I came here to ask of you.,Ya. Memang itu yang kuminta darimu di sini.,YES,Batch4 pool idx 450-517 (akhir run1)

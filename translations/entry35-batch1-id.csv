@@ -30,7 +30,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,28,0x4EB8,102,"Well, I guess I'll just have to end this chaos. That should help to get everything out into the open.","Baiklah, kurasa aku harus mengakhiri kekacauan ini. Itu akan membuka semuanya.",YES,Batch1 pool idx 0-149
 35,4,29,0x4F1E,90,And so Liu Bei stands against you. I wish we had destroyed both Lu Bu and him at Xia Pi. ,Jadi Liu Bei melawanmu. Seharusnya kita musnahkan Lu Bu dan dia di Xia Pi.,YES,Batch1 pool idx 0-149
 35,4,30,0x4F78,103,We made a decision. It was the right one. I do not have any regrets whatsoever in what we chose to do.,Kita sudah memutuskan. Itu keputusan yang benar. Aku sama sekali tak menyesali pilihan kita.,YES,Batch1 pool idx 0-149
-35,4,31,0x4FDF,108,"He attracts people to him, that is Liu Bei's gift. It is a skill to be envied. It is also one to be feared.","Dia menarik orang padanya, itulah kelebihan Liu Bei. Keterampilan yang patut dicemburui, juga ditakuti.",YES,Batch1 pool idx 0-149
+35,4,31,0x4FDF,108,"He attracts people to him, that is Liu Bei's gift. It is a skill to be envied. It is also one to be feared.","Dia menarik orang pada dirinya, itulah bakat Liu Bei. Kemampuan yang patut dicemburui, juga ditakuti.",YES,Batch1 pool idx 0-149
 35,4,32,0x504B,109,Compassion alone will not remedy this chaotic world. Things will just repeat themselves over and over again.,Belas kasihan saja takkan memperbaiki dunia kacau ini. Keadaan hanya akan berulang terus.,YES,Batch1 pool idx 0-149
 35,4,33,0x50B8,50,"As usual, talking about this makes my head hurt. ","Seperti biasa, bicara ini bikin kepalaku sakit.",YES,Batch1 pool idx 0-149
 35,4,34,0x50EA,107,"Anyway, all that matters to me is knowing that he's interfering with your plans. Nothing else concerns me.","Pokoknya, yang penting bagiku adalah dia mengganggu rencanamu. Tak ada lain yang kupedulikan.",YES,Batch1 pool idx 0-149
@@ -52,7 +52,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,50,0x5532,103,"And yet, whether he accepts the throne or not, I believe that he will remain himself. He won't change.","Namun, menerima takhta atau tidak, kurasa ia tetap dirinya. Ia takkan berubah.",YES,Batch1 pool idx 0-149
 35,4,51,0x5599,85,That is why we too must not change. As commanding officers we'll fulfill our duties.,"Karena itu kita pun tak boleh berubah. Sebagai perwira, kita penuhi tugas kita.",YES,Batch1 pool idx 0-149
 35,4,52,0x55EE,75,The enemy will bring its main force against us. Your duty is to stop them.,Musuh akan datang dengan kekuatan utama. Tugasmu menghentikan mereka.,YES,Batch1 pool idx 0-149
-35,4,53,0x5639,71,Indeed it is. I can see why our lord has kept you by his side so long.,Pantasan tuan kita mempertahankanmu di sisinya sekian lama.,YES,Batch1 pool idx 0-149
+35,4,53,0x5639,71,Indeed it is. I can see why our lord has kept you by his side so long.,Memang. Aku paham kenapa tuan kita menyimpanmu di sisinya selama ini.,YES,Batch1 pool idx 0-149
 35,4,54,0x5680,91,"Even the feared one-eyed general is but a child before me. It is your turn Xiahou Dun, go.","Jenderal bermata satu yang ditakuti pun bagai anak di hadapanku. Giliranmu, Xiahou Dun.",YES,Batch1 pool idx 0-149
 35,4,55,0x56DB,50,I have no chance of winning against your cunning.,Aku takkan menang melawan kelicikanmu.,YES,Batch1 pool idx 0-149
 35,4,56,0x570D,42,I have heard that you refused the throne.,Kudengar kau menolak takhta.,YES,Batch1 pool idx 0-149
@@ -94,7 +94,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,92,0x6050,9,My lord.,Tuanku.,YES,Batch1 pool idx 0-149
 35,4,93,0x6059,73,Cao Cao chose this path himself. It's not ours to question his decision.,Cao Cao sendiri yang memilih jalan ini. Bukan urusan kita.,YES,Batch1 pool idx 0-149
 35,4,94,0x60A2,31,Go. Cao Cao will be right out.,Pergilah. Cao Cao akan keluar.,YES,Batch1 pool idx 0-149
-35,4,95,0x60C1,84,We're outnumbered. We must protect him. There's a good chance they'll push us back.,"Kita kalah jumlah, harus melindunginya. Mereka bisa saja mendesak kita mundur.",YES,Batch1 pool idx 0-149
+35,4,95,0x60C1,84,We're outnumbered. We must protect him. There's a good chance they'll push us back.,Kita kalah jumlah. Kita harus melindunginya. Mereka bisa mendesak kita mundur.,YES,Batch1 pool idx 0-149
 35,4,96,0x6115,90,Imagine being on a path that forces you to cut down a friend from your lost childhood... ,Bayangkan jalan yang memaksamu menghabisi teman masa kecilmu...,YES,Batch1 pool idx 0-149
 35,4,97,0x616F,67,Being a great commander must put a heavy weight on your shoulders.,Jadi komandan besar itu beban berat di pundakmu.,YES,Batch1 pool idx 0-149
 35,4,98,0x61B2,72,"My lord. Being forced to destroy an old friend bothered you, didn't it?","Tuanku. Terpaksa menghancurkan teman lama itu mengganggumu, bukan?",YES,Batch1 pool idx 0-149

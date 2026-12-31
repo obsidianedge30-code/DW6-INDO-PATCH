@@ -84,7 +84,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,750,0x1166F,65,Oooh! Is that not the great Seal of the ancient Imperial House? ,Oooh! Bukankah itu Imperial Seal Kuno yang agung?,YES,Batch6 pool idx 668-817 run2
 35,4,751,0x116B0,91,"It is said the one holding the seal, is destined one day be seated on the Imperial throne.",Katanya pemegang segel ditakdirkan duduk di takhta kekaisaran.,YES,Batch6 pool idx 668-817 run2
 35,4,752,0x1170B,47,Foolishness! That's merely an old wives' tale.,Omong kosong! Cuma dongeng nenek tua.,YES,Batch6 pool idx 668-817 run2
-35,4,753,0x1173A,83,It's superstition. Do you think the fate of a country depends on who finds a seal?,Kira nasib negeri tergantung penemu segel?,YES,Batch6 pool idx 668-817 run2
+35,4,753,0x1173A,83,It's superstition. Do you think the fate of a country depends on who finds a seal?,Itu takhayul. Kau kira nasib negeri tergantung siapa yang menemukan segel?,YES,Batch6 pool idx 668-817 run2
 35,4,754,0x1178D,107,"And yet, my lord, if I may speak? Although it is superstition, people believe it possesses power, my lord.","Namun Tuan, boleh kubilang? Walau takhayul, orang percaya segel berkuasa.",YES,Batch6 pool idx 668-817 run2
 35,4,755,0x117F8,32,"Yes, I see. It might be useful.","Ya, kupaham. Mungkin berguna.",YES,Batch6 pool idx 668-817 run2
 35,4,756,0x11818,119,Spread the news to all the men! The Imperial Seal is here! It has come into the hands of the Tiger of Jiang Dong!     ,Sebarkan ke pasukan! Imperial Seal di sini! Di tangan Harimau Jiang Dong!,YES,Batch6 pool idx 668-817 run2
@@ -101,7 +101,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,767,0x11B25,66,"Besides, there's nothing special about hunting down a wild beast.",Lagi pula tak istimewa berburu binatang buas.,YES,Batch6 pool idx 668-817 run2
 35,4,768,0x11B67,57,It was something I should have done at the Hu Lao Gate. ,Harusnya kulakukan di Gerbang Hu Lao.,YES,Batch6 pool idx 668-817 run2
 35,4,769,0x11BA0,100,"Hmm... You know, I really think that the time has come when you should be calling yourself Emperor.",Hmm... Kurasa waktunya kau sebut diri Kaisar.,YES,Batch6 pool idx 668-817 run2
-35,4,770,0x11C04,59,Cause after all! You're brave as can be and really strong!,Karena kau sangat berani dan kuat!,YES,Batch6 pool idx 668-817 run2
+35,4,770,0x11C04,59,Cause after all! You're brave as can be and really strong!,Lagi pula! Kau paling berani dan benar-benar kuat!,YES,Batch6 pool idx 668-817 run2
 35,4,771,0x11C3F,67,"Shang Xiang, there are more kinds of strength than of that in war.","Shang Xiang, kekuatan lebih dari sekadar perang.",YES,Batch6 pool idx 668-817 run2
 35,4,772,0x11C82,28,"See, I feel quite content. ","Kulihat, aku cukup puas.",YES,Batch6 pool idx 668-817 run2
 35,4,773,0x11C9E,33,Being loyal is enough for me.   ,Setia saja cukup bagiku.,YES,Batch6 pool idx 668-817 run2

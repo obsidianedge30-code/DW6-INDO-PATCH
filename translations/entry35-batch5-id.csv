@@ -9,7 +9,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,525,0xDCBA,70,"Such as the one we face with Liu Bei. Lu Xun, will you fight with me?","Seperti menghadapi Liu Bei. Lu Xun, maukah bertarung bersamaku?",YES,Batch5 pool idx 518-667 run2
 35,4,526,0xDD00,28,I will. I give you my word.,Akan. Kuberikan janjiku.,YES,Batch5 pool idx 518-667 run2
 35,4,527,0xDD1C,32,What thoughts are in your mind?,Apa isi pikiranmu?,YES,Batch5 pool idx 518-667 run2
-35,4,528,0xDD3C,77,I had a goal at first. I would restore my family's influence and prominence.,Dulu tujuanku memulihkan pengaruh dan nama keluargaku.,YES,Batch5 pool idx 518-667 run2
+35,4,528,0xDD3C,77,I had a goal at first. I would restore my family's influence and prominence.,Awalnya aku punya tujuan: memulihkan pengaruh dan kebesaran keluargaku.,YES,Batch5 pool idx 518-667 run2
 35,4,529,0xDD89,83,"Just like Liu Bei, I was desperately holding onto a dream founded in a past glory.","Sama seperti Liu Bei, aku berpegang mimpi dari kejayaan lalu.",YES,Batch5 pool idx 518-667 run2
 35,4,530,0xDDDC,88,"But our lord, he has a vision of an entirely new type of land. A vision of the future. ",Tapi tuan kita punya visi negeri yang benar-benar baru. Visi masa depan.,YES,Batch5 pool idx 518-667 run2
 35,4,531,0xDE34,66,"So, you are to depart from us then? Will your path verge from Wu?",Jadi kau berpisah dari kami? Jalanmu menyimpang dari Wu?,YES,Batch5 pool idx 518-667 run2
@@ -56,9 +56,9 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,572,0xEA1E,74,"He is a strange one. It may sound silly, but he reminded me a lot of you.","Dia aneh. Lucu kedengarannya, tapi dia mengingatkanku padamu.",YES,Batch5 pool idx 518-667 run2
 35,4,573,0xEA68,45,Is that so? I can't imagine why he would... ,Begitu? Kenapa dia begitu...,YES,Batch5 pool idx 518-667 run2
 35,4,574,0xEA95,89,"Hmm... I'm not really sure either. But, still, you know, I would like to meet him again.",Hmm... Aku juga tak yakin. Tapi aku ingin bertemu dia lagi.,YES,Batch5 pool idx 518-667 run2
-35,4,575,0xEAEE,39,Right! We won again! Victory is our...,Kita menang lagi! Kemenangan milik...,YES,Batch5 pool idx 518-667 run2
+35,4,575,0xEAEE,39,Right! We won again! Victory is our...,Benar! Kita menang lagi! Kemenangan...,YES,Batch5 pool idx 518-667 run2
 35,4,576,0xEB15,9,Brother!,Kakak!,YES,Batch5 pool idx 518-667 run2
-35,4,577,0xEB1E,42,Everyone! Pull back to the main position!,Semua mundur ke posisi utama!,YES,Batch5 pool idx 518-667 run2
+35,4,577,0xEB1E,42,Everyone! Pull back to the main position!,Semua! Mundur ke posisi utama!,YES,Batch5 pool idx 518-667 run2
 35,4,578,0xEB48,14,Brother Quan!,Kakak Quan!,YES,Batch5 pool idx 518-667 run2
 35,4,579,0xEB56,92,"What are you doing, Sun Quan?! How can you just forget about Ce? Don't you care about him?!","Apa-apaan, Sun Quan?! Kau lupakan Ce? Tak peduli padanya?!",YES,Batch5 pool idx 518-667 run2
 35,4,580,0xEBB2,73,"What are you thinking?! Yes, but Wu needs a calm leader to take control.",Pikirmu apa?! Wu butuh pemimpin tenang memegang kendali.,YES,Batch5 pool idx 518-667 run2
@@ -88,7 +88,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,604,0xF20A,100,Ugh... When we go into battle I hope you don't plan on leading your men with such a sad expression.,Ugh... Di perang kuharap tak pimpin pasukan bermuka sedih.,YES,Batch5 pool idx 518-667 run2
 35,4,605,0xF26E,62,"Battle? Lady Shang Xiang, do you intend to ride into battle?!","Perang? Lady Shang Xiang, mau ikut ke medan perang?!",YES,Batch5 pool idx 518-667 run2
 35,4,606,0xF2AC,74,Of course! That's why I came here. To love you forever and see the world!,Tentu! Makanya ku di sini. Cintai selamanya dan lihat dunia!,YES,Batch5 pool idx 518-667 run2
-35,4,607,0xF2F6,87,Those blackhearts of Wu! They'll pay for this. I shall avenge their murder of Guan Yu!,Wu berhati hitam! Akan kubalas pembunuhan Guan Yu!,YES,Batch5 pool idx 518-667 run2
+35,4,607,0xF2F6,87,Those blackhearts of Wu! They'll pay for this. I shall avenge their murder of Guan Yu!,Dasar Wu berhati hitam! Mereka akan membayar. Aku akan membalas pembunuhan Guan Yu!,YES,Batch5 pool idx 518-667 run2
 35,4,608,0xF34D,16,Lord Liu Bei...,Tuan Liu Bei...,YES,Batch5 pool idx 518-667 run2
 35,4,609,0xF35D,19,Sun Shang Xiang...,Sun Shang Xiang...,YES,Batch5 pool idx 518-667 run2
 35,4,610,0xF370,37,"I understand. Go, do what you must. ",Baik. Lakukan tugasmu.,YES,Batch5 pool idx 518-667 run2

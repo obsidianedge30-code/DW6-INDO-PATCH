@@ -13,7 +13,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1445,0x1D32A,59,"Your beauty, General... will be quite difficult to divine.","Keindahanmu, Jenderal... Sulit ditebak.",YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1446,0x1D365,48,"Huh? Why do you keep staring at me, you weirdo?","Huh? Kenapa menatapku terus, aneh?",YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1447,0x1D395,40,"If you're gonna stare, do it in battle.","Mau tatap, lakukan di perang.",YES,Batch9 sec4 lanjutan idx 1434-1583
-35,4,1448,0x1D3BD,32,That's... where I really shine.,Di sana aku bersinar.,YES,Batch9 sec4 lanjutan idx 1434-1583
+35,4,1448,0x1D3BD,32,That's... where I really shine.,Di situlah aku bersinar.,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1449,0x1D3DD,47,"Aaah, the path of beauty is a difficult one...","Aaah, jalan keindahan itu sulit...",YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1450,0x1D40C,37,Alright! That... takes care of them.,Baik! Mereka... Selesai.,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1451,0x1D431,23,Aaah... How beautiful!,Aaah... Indah sekali!,YES,Batch9 sec4 lanjutan idx 1434-1583
@@ -27,7 +27,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1459,0x1D646,69,"The next world Master Cao Pi, how exactly do you intend to shape it?","Dunia berikutnya Tuan Cao Pi, bagaimana kau bentuk?",YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1460,0x1D68D,64,I want a world of order... where each person has their place...,Kuingin dunia tertib... Tiap orang pada tempatnya...,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1461,0x1D6CD,61,Where everyone has the chance to live up to their potential.,Semua punya kesempatan wujudkan potensi.,YES,Batch9 sec4 lanjutan idx 1434-1583
-35,4,1462,0x1D70A,68,Now I see... Then we will be the ones... to forge such a new world?,Kini paham... Maka kita yang tempa dunia baru itu?,YES,Batch9 sec4 lanjutan idx 1434-1583
+35,4,1462,0x1D70A,68,Now I see... Then we will be the ones... to forge such a new world?,Kini kulihat... Jadi kitalah yang akan menempa dunia baru itu?,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1463,0x1D74E,11,Of course.,Tentu.,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1464,0x1D759,29,"Ah, what a beautiful vision!","Ah, visi indah sekali!",YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1465,0x1D776,65,"I, Zhang He, with grace and elegance, will help lead us forward!","Aku, Zhang He, dengan anggun elegan, bantu pimpin maju!",YES,Batch9 sec4 lanjutan idx 1434-1583

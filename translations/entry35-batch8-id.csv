@@ -38,7 +38,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1004,0x15FCB,17,Are you alright?,Baik saja?,YES,Batch8 pool idx 968-1117
 35,4,1005,0x15FDC,61,Ooooh! Lord Liu Bei! It's you! You have returned to save us!,Ooooh! Tuan Liu Bei! Kau! Kembali selamatkan kami!,YES,Batch8 pool idx 968-1117
 35,4,1006,0x16019,124,They're in the town! Lu Bu and his men are doing whatsoever they please. We are afraid that they will kill every one of us!,Di kota! Lu Bu dan pasukannya berbuat seenaknya. Takut kami dibunuh semua!,YES,Batch8 pool idx 968-1117
-35,4,1007,0x16095,94,Lord Liu Bei! I beg of you! We need your help badly. Please save Xia Pi from those monsters. ,Tuan Liu Bei! Kumohon! Tolong Xia Pi dari monster itu!,YES,Batch8 pool idx 968-1117
+35,4,1007,0x16095,94,Lord Liu Bei! I beg of you! We need your help badly. Please save Xia Pi from those monsters. ,Tuan Liu Bei! Kumohon! Kami butuh bantuanmu. Tolong selamatkan Xia Pi dari monster itu.,YES,Batch8 pool idx 968-1117
 35,4,1008,0x160F3,76,"That makes me mad! It's my fault, I let that fool Lu Bu get the best of me!","Marah aku! Salahku, kubiarkan Lu Bu bodoh itu kalahkanku!",YES,Batch8 pool idx 968-1117
 35,4,1009,0x1613F,81,Well it won't happen again! This time I 'm ready for him! Lu Bu will be crushed!,Takkan lagi! Kali ini siap! Lu Bu kuhancurkan!,YES,Batch8 pool idx 968-1117
 35,4,1010,0x16190,87,Do you think he's alright? Even a guy like Yu will have problems dealing with Cao Cao.,Kau pikir dia baik? Yu pun akan kesulitan hadapi Cao Cao.,YES,Batch8 pool idx 968-1117
@@ -182,7 +182,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1148,0x18744,59,"It's not for much longer... Then I can go, when we've won.","Tak lama lagi... Lalu bisa pergi, saat menang.",YES,Batch8 pool idx 1118-1267
 35,4,1149,0x1877F,82,"Now, we have our victory and it's all thanks to you! I wanted to tell you that...",Kita menang berkat kau! Itu yang mau kubilang...,YES,Batch8 pool idx 1118-1267
 35,4,1150,0x187D1,91,"Forgive me... For what I've done... Master Guan Yu, Master Pang Tong, please forgive me...","Maafkan... Untuk kulakukan... Tuan Guan Yu, Pang Tong, maafkan...",YES,Batch8 pool idx 1118-1267
-35,4,1151,0x1882C,61,Stay! You can't leave! You can't go and die on me like this!,Jangan pergi! Tak bisa mati begini padaku!,YES,Batch8 pool idx 1118-1267
+35,4,1151,0x1882C,61,Stay! You can't leave! You can't go and die on me like this!,Tetaplah! Kau tak boleh pergi! Kau tak boleh mati begini!,YES,Batch8 pool idx 1118-1267
 35,4,1152,0x18869,68,"You must live. I have no more need for your strategies, it's true. ","Kau harus hidup. Tak butuh strategimu lagi, benar.",YES,Batch8 pool idx 1118-1267
 35,4,1153,0x188AD,82,"After all that you've done, you must live in the land, that you helped to create.","Setelah semua kaulakukan, hidup di negeri yang kau bantu ciptakan.",YES,Batch8 pool idx 1118-1267
 35,4,1154,0x188FF,11,My lord...,Tuanku...,YES,Batch8 pool idx 1118-1267
@@ -275,7 +275,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1241,0x1A226,45,It's a vision that could please the people. ,Visi yang bisa senangkan rakyat.,YES,Batch8 pool idx 1118-1267
 35,4,1242,0x1A253,30,Ha! He's nothing but hot air!,Ha! Dia cuma omong kosong!,YES,Batch8 pool idx 1118-1267
 35,4,1243,0x1A271,87,"Even without the guy's leadership, the people can learn to grow without anyone's help!",Tanpa pimpinan dia pun rakyat bisa tumbuh tanpa bantuan siapa pun!,YES,Batch8 pool idx 1118-1267
-35,4,1244,0x1A2C8,88,"Right. That is correct. By working together, they can teach themselves the proper path.","Benar. Dengan kerja sama, mereka ajari diri jalan benar.",YES,Batch8 pool idx 1118-1267
+35,4,1244,0x1A2C8,88,"Right. That is correct. By working together, they can teach themselves the proper path.","Benar. Tepat sekali. Dengan bekerja sama, mereka bisa mengajari diri jalan yang benar.",YES,Batch8 pool idx 1118-1267
 35,4,1245,0x1A320,73,And yet... It assumes that they know what to do. But nothing is certain.,Tapi... Asumsi mereka tau berbuat apa. Tak ada yang pasti.,YES,Batch8 pool idx 1118-1267
 35,4,1246,0x1A369,103,"But giving them hope and guidance is Brother Bei's task. That's why we're here, isn't it, to help him?","Beri harapan dan bimbingan tugas Kakak Bei. Makanya kita di sini, bantu dia kan?",YES,Batch8 pool idx 1118-1267
 35,4,1247,0x1A3D0,94,"I fear we have no choice but a battle. Cao Cao... Neither of us will bend, so one must break.","Tak ada pilihan selain perang. Cao Cao... Tak ada yang mengalah, satu harus patah.",YES,Batch8 pool idx 1118-1267
