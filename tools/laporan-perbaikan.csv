@@ -3685,7 +3685,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,611,0xF395,109,107,77,muat-slot,tidak,,"If your path demands that you avenge the death of your sworn brother, then I shall walk that path with you. ","Kalau jalanmu menuntut balas kematian saudara angkatmu, aku tempuh bersamamu."
 35,4,612,0xF402,47,45,26,muat-slot,tidak,,I'm sorry. It must be hard for you to choose. ,Maaf. Pasti berat memilih.
 35,4,613,0xF431,73,72,64,muat-slot,tidak,,"It was by my choice that I left Wu and joined my life to yours, my love.","Pilihanku meninggalkan Wu dan satukan hidupku denganmu, cintaku."
-35,4,614,0xF47A,87,86,43,muat-slot,tidak,,"How strange, that you would be the one who would put an end to my dreams, Shang Xiang.","Aneh, kau yang akhiri mimpiku, Shang Xiang."
+35,4,614,0xF47A,87,86,57,muat-slot,ya,koreksi-manual,"How strange, that you would be the one who would put an end to my dreams, Shang Xiang.","Aneh, justru kaulah yang mengakhiri mimpiku, Shang Xiang."
 35,4,615,0xF4D1,29,28,20,muat-slot,tidak,,Shang Xiang! Stay your hand!,Shang Xiang! Tunggu!
 35,4,616,0xF4EE,27,26,19,muat-slot,tidak,,"What? It's you, my lord...","Apa? Kau, Tuanku..."
 35,4,617,0xF509,78,77,59,muat-slot,tidak,,Liu Bei! Finish it! I am not so enamored of my life! You insult me with pity!,Liu Bei! Habisi! Aku tak cinta hidupku! Kasihanmu menghina!
@@ -3730,7 +3730,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,656,0xFFF2,46,45,26,muat-slot,tidak,,I wonder if we should let him be for a while.,"Biar dia sebentar, kurasa."
 35,4,657,0x10020,95,93,57,muat-slot,tidak,,"And now, I believe I've come up with a plan to effectively deal with the Shan Yue barbarians. ",Kini kupikir ada rencana efektif tangani barbar Shan Yue.
 35,4,658,0x1007F,35,33,27,muat-slot,tidak,,"Master Gan Ning, am I boring you? ","Tuan Gan Ning, membosankan?"
-35,4,659,0x100A2,103,102,53,muat-slot,tidak,,All of this yammering away isn't going to solve anything. I am going to fight the way I like to fight!,Bacotan ini tak selesaikan apa-apa. Bertarung caraku!
+35,4,659,0x100A2,103,102,67,muat-slot,ya,koreksi-manual,All of this yammering away isn't going to solve anything. I am going to fight the way I like to fight!,Bacotan ini tak menyelesaikan apa-apa. Aku bertarung dengan caraku!
 35,4,660,0x10109,53,51,35,muat-slot,tidak,,We know that you have your own way of doing things. ,Kami tahu kau punya caramu sendiri.
 35,4,661,0x1013E,89,87,59,muat-slot,tidak,,But that does not mean that you can ignore everything that those around you are saying. ,Tapi bukan berarti kau abaikan semua kata orang sekeliling.
 35,4,662,0x10197,69,68,53,muat-slot,tidak,,"We fight together on the battlefield. So, we all learn to cooperate.",Kita bertarung bersama. Jadi belajarlah bekerja sama.
@@ -3766,7 +3766,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,692,0x10955,19,17,17,muat-slot,tidak,,Old man? Old man! ,Pak Tua? Pak Tua!
 35,4,693,0x10968,9,8,8,muat-slot,tidak,,Lu Meng!,Lu Meng!
 35,4,694,0x10971,44,43,32,muat-slot,tidak,,"We were looking for you, but you were gone.","Kami mencarimu, tapi kau hilang."
-35,4,695,0x1099D,62,61,30,muat-slot,tidak,,And? What little tricks do you have up your sleeve this time?,Lalu? Trik kecil apa kali ini?
+35,4,695,0x1099D,62,61,46,muat-slot,ya,koreksi-manual,And? What little tricks do you have up your sleeve this time?,Lalu? Trik kecil apa yang kau simpan kali ini?
 35,4,696,0x109DB,35,34,21,muat-slot,tidak,,Tch. He's still got that attitude.,Tch. Masih sikap itu.
 35,4,697,0x109FE,51,50,35,muat-slot,tidak,,"Your plan, Lu Xun. Tell me what you want me to do.","Rencanamu, Lu Xun. Katakan tugasku."
 35,4,698,0x10A31,83,81,58,muat-slot,tidak,,"Master Gan Ning, I ask only that you go to the front lines and fight as you like. ","Tuan Gan Ning, kumohon ke garis depan, bertarung sesukamu."
@@ -3810,7 +3810,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,736,0x1134B,20,19,18,muat-slot,tidak,,Our powerful fangs!,Taring tajam kita!
 35,4,737,0x1135F,65,64,55,muat-slot,tidak,,Right! This is a land at war! Soon we'll tear out their hearts!!,Benar! Ini negeri perang! Segera robek jantung mereka!!
 35,4,738,0x113A0,45,44,33,muat-slot,tidak,,"Zhou Yu, what do you think of the Coalition?","Zhou Yu, pendapatmu soal Koalisi?"
-35,4,739,0x113CD,39,38,19,muat-slot,tidak,,"Not a great deal at a glance, my lord.","Tak banyak, Tuanku."
+35,4,739,0x113CD,39,38,35,muat-slot,ya,koreksi-manual,"Not a great deal at a glance, my lord.","Tak banyak sekilas pandang, Tuanku."
 35,4,740,0x113F4,104,103,61,muat-slot,tidak,,"Men without honor, lacking in courage. I'm sure that Dong Zhuo is quaking in his boots right about now.",Tanpa kehormatan dan nyali. Dong Zhuo pasti gemetar sekarang.
 35,4,741,0x1145C,60,59,41,muat-slot,tidak,,"Hahaha... I don't trust any of them. Now, can you blame me?",Hahaha... Tak percaya mereka. Salahkanku?
 35,4,742,0x11498,67,66,49,muat-slot,tidak,,"I have only myself to trust, and the great strength of Jiang Dong!",Aku percaya diri sendiri dan kekuatan Jiang Dong!
@@ -3858,13 +3858,13 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,784,0x11F9C,81,80,58,muat-slot,tidak,,"And yet, my lord, I wonder if they will truly come here in time to give him aid?","Namun Tuan, akankah mereka datang tepat waktu membantunya?"
 35,4,785,0x11FED,89,88,65,muat-slot,tidak,,They know we have the Imperial Seal and that they must take it from me. Be sure of this.,Mereka tau Imperial Seal padaku dan harus rebut dariku. Yakinlah.
 35,4,786,0x12046,81,80,47,muat-slot,tidak,,"They will attack. We must be prepared to meet them in battle, close to Xu Chang.",Mereka serang. Kita siap hadapi dekat Xu Chang.
-35,4,787,0x12097,97,96,50,muat-slot,tidak,,"I believe that they are merely using Liu Bei as a decoy,  to see whether I will take any action.","Kurasa mereka pakai Liu Bei umpan, lihat reaksiku."
+35,4,787,0x12097,97,96,71,muat-slot,ya,koreksi-manual,"I believe that they are merely using Liu Bei as a decoy,  to see whether I will take any action.","Kurasa mereka cuma pakai Liu Bei sebagai umpan, untuk melihat reaksiku."
 35,4,788,0x120F8,90,88,54,muat-slot,ya,koreksi-manual,My lord! The armies of Cao Cao have departed Xin Ye and are on the march for Fan Castle. ,Tuanku! Pasukan Cao Cao dari Xin Ye menuju Kastel Fan.
 35,4,789,0x12152,29,28,22,muat-slot,tidak,,Hmm. They are on their way..,Hmm. Mereka di jalan..
 35,4,790,0x1216F,69,68,50,muat-slot,tidak,,"Now, my tigers. We will meet the enemy! The time has come to fight!!","Kini, harimauku. Hadapi musuh! Saatnya bertarung!!"
 35,4,791,0x121B4,74,72,55,muat-slot,tidak,,We have beaten Lu Bu and Liu Bei. The only one not destroyed is Cao Cao. ,Kita kalahkan Lu Bu dan Liu Bei. Hanya Cao Cao tersisa.
 35,4,792,0x121FE,91,90,56,muat-slot,tidak,,"Father. Cao Cao controls the Imperial Court. We shouldn't attack, though I hate to say it!","Ayah. Cao Cao kuasai Istana. Jangan serang, walau benci!"
-35,4,793,0x12259,83,82,41,muat-slot,tidak,,"So, I suppose that we should just ignore him and then keep our heads down. Listen.",Jadi abaikan dia dan tunduk saja. Dengar.
+35,4,793,0x12259,83,82,56,muat-slot,ya,koreksi-manual,"So, I suppose that we should just ignore him and then keep our heads down. Listen.",Jadi sebaiknya kita abaikan dia dan tunduk saja. Dengar.
 35,4,794,0x122AC,67,66,52,muat-slot,tidak,,"I believe that he has no patriotism, and is loyal only to himself.","Kurasa tak patriotis, setia hanya pada diri sendiri."
 35,4,795,0x122EF,23,22,18,muat-slot,ya,,"He's a traitor, is he?","Pembelot, katanya?"
 35,4,796,0x12306,44,43,34,muat-slot,tidak,,"I believe so. I do not trust that man, son.","Kurasa ya. Tak kupercaya dia, Nak."
@@ -3926,7 +3926,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,852,0x13387,61,59,49,muat-slot,tidak,,"My lord, you must believe in yourself as we believe in you. ","Tuanku, percayalah pada diri seperti kami padamu."
 35,4,853,0x133C4,109,108,75,muat-slot,tidak,,Han Zhong. The land where the founder of the Han lived. Where he first declared his intentions for the land.,Han Zhong. Negeri pendiri Han hidup. Di sana ia nyatakan niat untuk negeri.
 35,4,854,0x13431,83,82,51,muat-slot,tidak,,All of that is in the past. What will our lord and his title of King mean today...,Itu masa lalu. Apa arti tuan dan gelar Raja kini...
-35,4,855,0x13484,100,98,51,muat-slot,tidak,,"As one gets older and older, we tend to walk through the halls of memory more and more frequently. ","Semakin tua, makin sering jalan di lorong kenangan."
+35,4,855,0x13484,100,98,57,muat-slot,ya,koreksi-manual,"As one gets older and older, we tend to walk through the halls of memory more and more frequently. ","Semakin tua, kita makin sering menyusuri lorong kenangan."
 35,4,856,0x134E8,105,104,63,muat-slot,tidak,,You can look at the past with great clarity. But you must also consider the current times as they occur.,Lihat masa lalu jelas. Tapi pertimbangkan masa kini apa adanya.
 35,4,857,0x13551,66,65,53,muat-slot,tidak,,"And so the present day, and the past merge and become our future.",Jadi kini dan masa lalu menyatu jadi masa depan kita.
 35,4,858,0x13593,72,71,59,muat-slot,tidak,,That makes sense! We link Liu Bei to the Founder in the people's minds.,Masuk akal! Kaitkan Liu Bei pada Pendiri di pikiran rakyat.
@@ -4108,7 +4108,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1034,0x168B4,71,70,44,muat-slot,tidak,,I just can't stand it! I refuse to continue showing the enemy my back!,Tak tahan! Tak mau lagi punggungku ke musuh!
 35,4,1035,0x168FB,86,85,56,muat-slot,tidak,,"Go, and cross your river! I'll make sure that no one prevents you from getting there!",Pergi seberangi sungai! Kupastikan tak ada yang halangi!
 35,4,1036,0x16951,83,82,56,muat-slot,tidak,,"Stop it, Zhang Fei! I'm telling you, there is no purpose in fighting at this time!","Berhenti, Zhang Fei! Bertarung sekarang tak ada gunanya!"
-35,4,1037,0x169A4,98,97,48,muat-slot,tidak,,Who cares about a purpose! The only thing that matters is that I refuse to run away from a fight!,Peduli tujuan apa! Aku menolak lari dari perang!
+35,4,1037,0x169A4,98,97,66,muat-slot,ya,koreksi-manual,Who cares about a purpose! The only thing that matters is that I refuse to run away from a fight!,Peduli apa tujuan! Yang penting aku menolak lari dari pertarungan!
 35,4,1038,0x16A06,81,80,62,muat-slot,tidak,,"Worry about the enemy, not me! Thinking about a good fight's improving my mood!!","Khawatir musuh, bukan aku! Pikirkan perang bagus moodku naik!!"
 35,4,1039,0x16A57,20,19,12,muat-slot,tidak,,Stay outta the way!,Minggir kau!
 35,4,1040,0x16A6B,100,99,63,muat-slot,tidak,,Brother Yu has been killed! What kind of world is it if you can't avenge the death of your brother!,Kakak Yu mati! Dunia apa kalau tak bisa balas kematian saudara!
@@ -4130,7 +4130,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1056,0x16E6F,73,71,45,muat-slot,tidak,,Nothing is over yet. Those of us who are still alive can never give up. ,Belum selesai. Yang hidup tak boleh menyerah.
 35,4,1057,0x16EB8,31,29,24,muat-slot,tidak,,"True. You are right, Brother. ","Benar. Kau benar, Kakak."
 35,4,1058,0x16ED7,107,106,77,muat-slot,tidak,,"We will never forget him. And Yu, watch over us in our struggle. We will complete the path we three began.","Takkan lupakan dia. Yu, awasi perjuangan kami. Selesaikan jalan kami bertiga."
-35,4,1059,0x16F42,75,74,37,muat-slot,tidak,,So the final battle is going to be fought right here in these mountains...,Jadi perang terakhir di gunung ini...
+35,4,1059,0x16F42,75,74,62,muat-slot,ya,koreksi-manual,So the final battle is going to be fought right here in these mountains...,Jadi pertempuran terakhir akan terjadi di gunung-gunung ini...
 35,4,1060,0x16F8D,72,71,46,muat-slot,tidak,,I figured that we would be marching on Xu Chang or someplace like that.,Kupikir kita maju ke Xu Chang atau semacamnya.
 35,4,1061,0x16FD5,103,102,64,muat-slot,tidak,,We must not fight where there are people. The townspeople are innocent. To fight there would be wrong.,Tak boleh bertarung di keramaian. Warga tak bersalah. Itu salah.
 35,4,1062,0x1703C,81,79,58,muat-slot,tidak,,Heh. Gentle as ever. That's why people follow you around praising your virtues. ,Heh. Lembut selalu. Makanya orang ikutimu puji kebaikanmu.
@@ -4163,7 +4163,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1089,0x1782B,87,86,51,muat-slot,tidak,,"My lord, we are now at the start. We have allied with Wu and stand opposed to Cao Cao.","Tuanku, kita di awal. Bersekutu Wu melawan Cao Cao."
 35,4,1090,0x17882,129,128,84,muat-slot,tidak,,"From this point on I shall make use of all my skills so that we may remove all uncertainty from your dream, and make it reality.","Mulai kini pakai semua kemampuanku hilangkan ketidakpastian mimpimu, wujudkan nyata."
 35,4,1091,0x17903,75,74,47,muat-slot,tidak,,"Yes, I will depend on you. We can have no success without your helping us.","Ya, andalkan kau. Tanpa bantuanmu tak berhasil."
-35,4,1092,0x1794E,60,59,30,muat-slot,tidak,,Then the time has come. You must begin to head to the west.,Maka waktunya. Mulai ke barat.
+35,4,1092,0x1794E,60,59,54,muat-slot,ya,koreksi-manual,Then the time has come. You must begin to head to the west.,Maka waktunya tiba. Kau harus mulai bergerak ke barat.
 35,4,1093,0x1798A,7,5,5,muat-slot,ya,,West? ,Barat
 35,4,1094,0x17991,46,44,28,muat-slot,tidak,,My lord will not find his victory at Chi Bi. ,Tuanku tak menang di Chi Bi.
 35,4,1095,0x179BF,112,110,75,muat-slot,tidak,,I have already sent Master Zhang Fei and Master Zhao Yun to grasp the victory that awaits my lord in the west. ,Kukirim Tuan Zhang Fei dan Zhao Yun rebut kemenangan di barat untuk tuanku.
@@ -4173,7 +4173,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1099,0x17AAF,75,74,41,muat-slot,tidak,,"You have arrived. Now, we will meet with our lord first, then on to Jiang.","Kau tiba. Jumpa tuan dulu, lalu ke Jiang."
 35,4,1100,0x17AFA,32,30,22,muat-slot,tidak,,"We go to Jiang Province, then? ","Ke Provinsi Jiang, ya?"
 35,4,1101,0x17B1A,91,90,51,muat-slot,tidak,,"During the battle at Chi Bi, we took the province of Jing. Jiang is now in our possession.",Saat Chi Bi kita rebut Jing. Jiang kini milik kita.
-35,4,1102,0x17B75,78,77,39,muat-slot,tidak,,"All this is a stepping stone, so that we might gain control over Yi Province.",Semua batu loncatan kuasai Provinsi Yi.
+35,4,1102,0x17B75,78,77,58,muat-slot,ya,koreksi-manual,"All this is a stepping stone, so that we might gain control over Yi Province.",Semua ini batu loncatan agar kita bisa kuasai Provinsi Yi.
 35,4,1103,0x17BC3,83,82,54,muat-slot,tidak,,Now I see. Quite clever. We need to grow in strength and Yi is where we can do it.,Kini paham. Cerdik. Kita tumbuh kuat dan Yi tempatnya.
 35,4,1104,0x17C16,32,31,31,muat-slot,tidak,,But to do it with such guile...,Tapi dengan kelicikan begitu...
 35,4,1105,0x17C36,79,78,58,muat-slot,tidak,,Even guile is of use. Conventional fighting will not achieve our lord's goals.,Kelicikan pun berguna. Perang biasa tak capai tujuan tuan.
@@ -4253,7 +4253,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1179,0x1905E,96,95,75,muat-slot,tidak,,I must grow in strength to fulfill my dream of peace. That is how to save the world from chaos!,Harus tumbuh kuat wujudkan mimpi damai. Begitu selamatkan dunia dari kacau!
 35,4,1180,0x190BE,64,63,37,muat-slot,tidak,,"Tell me, are you acquainted with a man by the name of Yuan Shu?","Katakan, kenal pria bernama Yuan Shu?"
 35,4,1181,0x190FE,113,112,82,muat-slot,tidak,,"Yes, by name. Though I never actually met him. At the battle against Dong Zhuo, I think I saw him at a distance.","Ya, nama saja. Tak pernah jumpa. Di perang lawan Dong Zhuo kurasa lihat dari jauh."
-35,4,1182,0x1916F,88,87,41,muat-slot,ya,koreksi-manual,"Truly. Some rumors have come to my ears, saying he has possession of the Imperial Seal.",Benar. Ada rumor dia pegang Segel Kaisar.
+35,4,1182,0x1916F,88,87,76,muat-slot,ya,koreksi-manual,"Truly. Some rumors have come to my ears, saying he has possession of the Imperial Seal.","Benar. Ada rumor yang sampai ke telingaku, katanya ia memegang Segel Kaisar."
 35,4,1183,0x191C7,62,60,42,muat-slot,tidak,,I hope that he has no plans to do anything disloyal with it. ,Kuharap tak ada rencana khianat dengannya.
 35,4,1184,0x19205,81,80,58,muat-slot,tidak,,"Master Cao Cao, could you lend, for a short time - a few of your horsemen to me?","Tuan Cao Cao, pinjamkan sebentar beberapa kavaleri padaku?"
 35,4,1185,0x19256,80,79,60,muat-slot,tidak,,"So, you require horsemen, eh? I would not refuse you, not when you need my aid.","Butuh kavaleri, ya? Takkan kutolak saat kau butuh bantuanku."
@@ -4426,10 +4426,10 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1352,0x1BBEE,73,71,48,muat-slot,tidak,,Will you not pursue them? They'll come back and try to attack us again. ,Tak kejar mereka? Mereka balik serang kita lagi.
 35,4,1353,0x1BC37,84,83,52,muat-slot,tidak,,Let them come back and try to better us! I don't care about what such weaklings do.,Biar balik coba kalahkan kita! Tak peduli lemah itu.
 35,4,1354,0x1BC8B,71,70,50,muat-slot,tidak,,"Tell me, what do you think of this land being the one we talked about?","Katakan, negeri ini yang kita bicarakan bagaimana?"
-35,4,1355,0x1BCD2,30,28,13,muat-slot,tidak,,I believe it should suffice. ,Kurasa cukup.
+35,4,1355,0x1BCD2,30,28,26,muat-slot,ya,koreksi-manual,I believe it should suffice. ,Aku yakin itu sudah cukup.
 35,4,1356,0x1BCF0,59,58,41,muat-slot,tidak,,There's no need to wait! I believe this is the right time!,Tak perlu tunggu! Ini waktu tepat kurasa!
 35,4,1357,0x1BD2B,65,63,52,muat-slot,tidak,,We shall make war upon the chaos that brings war into our land. ,Perang melawan kekacauan yang bawa perang ke negeri.
-35,4,1358,0x1BD6C,76,75,35,muat-slot,tidak,,My lord! We received word that the forces of Lu Bu have entered the battle.,Tuanku! Pasukan Lu Bu masuk perang!
+35,4,1358,0x1BD6C,76,75,75,muat-slot,ya,koreksi-manual,My lord! We received word that the forces of Lu Bu have entered the battle.,Tuanku! Kami menerima kabar bahwa pasukan Lu Bu telah memasuki pertempuran.
 35,4,1359,0x1BDB8,23,22,15,muat-slot,tidak,,What?! What was that?!,Apa?! Apa itu?!
 35,4,1360,0x1BDCF,48,47,30,muat-slot,tidak,,"Wait! You're absolutely sure, there's no doubt?","Tunggu! Yakin benar, tak ragu?"
 35,4,1361,0x1BDFF,57,56,44,muat-slot,tidak,,"Ohh...  No need to panic, just get him to join our side!","Ohh... Tak panik, ajak dia gabung kita saja!"
@@ -4438,10 +4438,10 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1364,0x1BEBC,94,93,64,muat-slot,tidak,,"Still, I guess that compared to Yuan Shao, he might well be a harder opponent to face. Hmm...","Tetap, dibanding Yuan Shao dia mungkin lawan lebih berat. Hmm..."
 35,4,1365,0x1BF1A,66,65,42,muat-slot,tidak,,This looks like an interesting fight! Anybody mind if I join in?!,Perang menarik ini! Boleh ikut bergabung?!
 35,4,1366,0x1BF5C,44,43,34,muat-slot,tidak,,"Liu Yong? Wang Lang? Who are they, exactly?",Liu Yong? Wang Lang? Siapa mereka?
-35,4,1367,0x1BF88,116,114,55,muat-slot,tidak,,They're no one of any real importance. Just some of the clans who until recently had lived in the Jiang Dong area. ,Tak penting. Cuma klan yang dulu tinggal di Jiang Dong.
+35,4,1367,0x1BF88,116,114,87,muat-slot,ya,koreksi-manual,They're no one of any real importance. Just some of the clans who until recently had lived in the Jiang Dong area. ,Mereka tak penting. Cuma sebagian klan yang sampai baru-baru ini tinggal di Jiang Dong.
 35,4,1368,0x1BFFC,94,93,51,muat-slot,tidak,,It's nothing you need to concern yourself about. I have no doubt they're merely an annoyance.,Tak perlu khawatir. Mereka cuma ganggu saja kurasa.
 35,4,1369,0x1C05A,104,103,76,muat-slot,tidak,,"An annoyance! Chen Gong,  Zhang Liao, I'll be busy, make sure the forces are ready for the next battle.","Ganggu! Chen Gong, Zhang Liao, aku sibuk, siapkan pasukan perang berikutnya."
-35,4,1370,0x1C0C2,56,55,27,muat-slot,tidak,,You mean to...? You're going to fight them by yourself?,Maksudmu...? Lawan sendiri?
+35,4,1370,0x1C0C2,56,55,45,muat-slot,ya,koreksi-manual,You mean to...? You're going to fight them by yourself?,Maksudmu...? Kau akan lawan mereka sendirian?
 35,4,1371,0x1C0FA,55,54,35,muat-slot,tidak,,Do you think I'll need your help to squash some bugs?!,Kira butuh bantuan remas serangga?!
 35,4,1372,0x1C131,20,19,19,muat-slot,tidak,,We can't let him...,Tak bisa biarkan...
 35,4,1373,0x1C145,82,81,54,muat-slot,tidak,,No need to worry yourself. I shall send our lord's personal guards to follow him.,Jangan khawatir. Kirim pengawal pribadi tuan ikut dia.
@@ -4575,7 +4575,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1501,0x1DE26,43,42,29,muat-slot,tidak,,I need to get going now. Please excuse me.,Harus pergi kini. Permisi ya.
 35,4,1502,0x1DE51,84,83,67,muat-slot,tidak,,"My quest for beauty is never-ending. And of course, I will dance all along the way!",Pencarian keindahan tak berakhir. Dan menari sepanjang jalan tentu!
 35,4,1503,0x1DEA5,30,29,28,muat-slot,tidak,,"Son, I entrust Xia Pi to you.","Anakku, Xia Pi kupercayakan."
-35,4,1504,0x1DEC3,40,39,20,muat-slot,tidak,,Understood. I will put an end to Lu Bu.,Paham. Akhiri Lu Bu.
+35,4,1504,0x1DEC3,40,39,27,muat-slot,ya,koreksi-manual,Understood. I will put an end to Lu Bu.,Paham. Akan kuhabisi Lu Bu.
 35,4,1505,0x1DEEB,74,73,59,muat-slot,tidak,,"To be considered the greatest, requires strength, wisdom and above all...","Jadi terhebat butuh kekuatan, kebijaksanaan dan terutama..."
 35,4,1506,0x1DF35,38,37,27,muat-slot,tidak,,One needs the power to lead people...,Butuh kuasa pimpin orang...
 35,4,1507,0x1DF5B,65,64,47,muat-slot,tidak,,"If the way can be shown, the one to lead may not even be needed.","Bila jalan ditunjukkan, pemimpin pun tak perlu."
@@ -4887,7 +4887,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,1813,0x2152A,49,48,39,muat-slot,tidak,,I could not say it was entirely against my will.,Tak sepenuhnya bertentangan kehendakku.
 35,4,1814,0x2155B,75,74,49,muat-slot,tidak,,"In this battle, I will watch over Shu, no, I will watch over you yourself.","Perang ini kujaga Shu, tidak, kujaga kau sendiri."
 35,4,1815,0x215A6,33,32,22,muat-slot,tidak,,"I, would be honored. Now then...",Aku terhormat. Kini...
-35,4,1816,0x215C7,46,45,23,muat-slot,tidak,,"Can you feel it, the wind from the southeast?",Rasakan angin tenggara?
+35,4,1816,0x215C7,46,45,43,muat-slot,ya,koreksi-manual,"Can you feel it, the wind from the southeast?","Kau bisa merasakannya, angin dari tenggara?"
 35,4,1817,0x215F5,19,18,16,muat-slot,tidak,,"Hmm... Yes, I can.","Hmm... Ya, bisa."
 35,4,1818,0x21608,29,28,19,muat-slot,tidak,,The moon is quite beautiful.,Bulan sangat indah.
 35,4,1819,0x21625,36,35,31,muat-slot,tidak,,"Yes, a stark contrast to the chaos.","Ya, kontras tajam dengan kacau."

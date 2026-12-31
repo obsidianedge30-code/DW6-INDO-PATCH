@@ -69,7 +69,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1501,0x1DE26,43,I need to get going now. Please excuse me.,Harus pergi kini. Permisi ya.,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1502,0x1DE51,84,"My quest for beauty is never-ending. And of course, I will dance all along the way!",Pencarian keindahan tak berakhir. Dan menari sepanjang jalan tentu!,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1503,0x1DEA5,30,"Son, I entrust Xia Pi to you.","Anakku, Xia Pi kupercayakan.",YES,Batch9 sec4 lanjutan idx 1434-1583
-35,4,1504,0x1DEC3,40,Understood. I will put an end to Lu Bu.,Paham. Akhiri Lu Bu.,YES,Batch9 sec4 lanjutan idx 1434-1583
+35,4,1504,0x1DEC3,40,Understood. I will put an end to Lu Bu.,Paham. Akan kuhabisi Lu Bu.,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1505,0x1DEEB,74,"To be considered the greatest, requires strength, wisdom and above all...","Jadi terhebat butuh kekuatan, kebijaksanaan dan terutama...",YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1506,0x1DF35,38,One needs the power to lead people...,Butuh kuasa pimpin orang...,YES,Batch9 sec4 lanjutan idx 1434-1583
 35,4,1507,0x1DF5B,65,"If the way can be shown, the one to lead may not even be needed.","Bila jalan ditunjukkan, pemimpin pun tak perlu.",YES,Batch9 sec4 lanjutan idx 1434-1583
@@ -381,7 +381,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1813,0x2152A,49,I could not say it was entirely against my will.,Tak sepenuhnya bertentangan kehendakku.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1814,0x2155B,75,"In this battle, I will watch over Shu, no, I will watch over you yourself.","Perang ini kujaga Shu, tidak, kujaga kau sendiri.",YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1815,0x215A6,33,"I, would be honored. Now then...",Aku terhormat. Kini...,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
-35,4,1816,0x215C7,46,"Can you feel it, the wind from the southeast?",Rasakan angin tenggara?,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
+35,4,1816,0x215C7,46,"Can you feel it, the wind from the southeast?","Kau bisa merasakannya, angin dari tenggara?",YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1817,0x215F5,19,"Hmm... Yes, I can.","Hmm... Ya, bisa.",YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1818,0x21608,29,The moon is quite beautiful.,Bulan sangat indah.,YES,Batch9 sec4 lanjutan akhir idx 1734-1869
 35,4,1819,0x21625,36,"Yes, a stark contrast to the chaos.","Ya, kontras tajam dengan kacau.",YES,Batch9 sec4 lanjutan akhir idx 1734-1869

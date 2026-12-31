@@ -26,7 +26,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,692,0x10955,19,Old man? Old man! ,Pak Tua? Pak Tua!,YES,Batch6 pool idx 668-817 run2
 35,4,693,0x10968,9,Lu Meng!,Lu Meng!,YES,Batch6 pool idx 668-817 run2
 35,4,694,0x10971,44,"We were looking for you, but you were gone.","Kami mencarimu, tapi kau hilang.",YES,Batch6 pool idx 668-817 run2
-35,4,695,0x1099D,62,And? What little tricks do you have up your sleeve this time?,Lalu? Trik kecil apa kali ini?,YES,Batch6 pool idx 668-817 run2
+35,4,695,0x1099D,62,And? What little tricks do you have up your sleeve this time?,Lalu? Trik kecil apa yang kau simpan kali ini?,YES,Batch6 pool idx 668-817 run2
 35,4,696,0x109DB,35,Tch. He's still got that attitude.,Tch. Masih sikap itu.,YES,Batch6 pool idx 668-817 run2
 35,4,697,0x109FE,51,"Your plan, Lu Xun. Tell me what you want me to do.","Rencanamu, Lu Xun. Katakan tugasku.",YES,Batch6 pool idx 668-817 run2
 35,4,698,0x10A31,83,"Master Gan Ning, I ask only that you go to the front lines and fight as you like. ","Tuan Gan Ning, kumohon ke garis depan, bertarung sesukamu.",YES,Batch6 pool idx 668-817 run2
@@ -70,7 +70,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,736,0x1134B,20,Our powerful fangs!,Taring tajam kita!,YES,Batch6 pool idx 668-817 run2
 35,4,737,0x1135F,65,Right! This is a land at war! Soon we'll tear out their hearts!!,Benar! Ini negeri perang! Segera robek jantung mereka!!,YES,Batch6 pool idx 668-817 run2
 35,4,738,0x113A0,45,"Zhou Yu, what do you think of the Coalition?","Zhou Yu, pendapatmu soal Koalisi?",YES,Batch6 pool idx 668-817 run2
-35,4,739,0x113CD,39,"Not a great deal at a glance, my lord.","Tak banyak, Tuanku.",YES,Batch6 pool idx 668-817 run2
+35,4,739,0x113CD,39,"Not a great deal at a glance, my lord.","Tak banyak sekilas pandang, Tuanku.",YES,Batch6 pool idx 668-817 run2
 35,4,740,0x113F4,104,"Men without honor, lacking in courage. I'm sure that Dong Zhuo is quaking in his boots right about now.",Tanpa kehormatan dan nyali. Dong Zhuo pasti gemetar sekarang.,YES,Batch6 pool idx 668-817 run2
 35,4,741,0x1145C,60,"Hahaha... I don't trust any of them. Now, can you blame me?",Hahaha... Tak percaya mereka. Salahkanku?,YES,Batch6 pool idx 668-817 run2
 35,4,742,0x11498,67,"I have only myself to trust, and the great strength of Jiang Dong!",Aku percaya diri sendiri dan kekuatan Jiang Dong!,YES,Batch6 pool idx 668-817 run2
@@ -118,13 +118,13 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,784,0x11F9C,81,"And yet, my lord, I wonder if they will truly come here in time to give him aid?","Namun Tuan, akankah mereka datang tepat waktu membantunya?",YES,Batch6 pool idx 668-817 run2
 35,4,785,0x11FED,89,They know we have the Imperial Seal and that they must take it from me. Be sure of this.,Mereka tau Imperial Seal padaku dan harus rebut dariku. Yakinlah.,YES,Batch6 pool idx 668-817 run2
 35,4,786,0x12046,81,"They will attack. We must be prepared to meet them in battle, close to Xu Chang.",Mereka serang. Kita siap hadapi dekat Xu Chang.,YES,Batch6 pool idx 668-817 run2
-35,4,787,0x12097,97,"I believe that they are merely using Liu Bei as a decoy,  to see whether I will take any action.","Kurasa mereka pakai Liu Bei umpan, lihat reaksiku.",YES,Batch6 pool idx 668-817 run2
+35,4,787,0x12097,97,"I believe that they are merely using Liu Bei as a decoy,  to see whether I will take any action.","Kurasa mereka cuma pakai Liu Bei sebagai umpan, untuk melihat reaksiku.",YES,Batch6 pool idx 668-817 run2
 35,4,788,0x120F8,90,My lord! The armies of Cao Cao have departed Xin Ye and are on the march for Fan Castle. ,Tuanku! Pasukan Cao Cao dari Xin Ye menuju Kastel Fan.,YES,Batch6 pool idx 668-817 run2
 35,4,789,0x12152,29,Hmm. They are on their way..,Hmm. Mereka di jalan..,YES,Batch6 pool idx 668-817 run2
 35,4,790,0x1216F,69,"Now, my tigers. We will meet the enemy! The time has come to fight!!","Kini, harimauku. Hadapi musuh! Saatnya bertarung!!",YES,Batch6 pool idx 668-817 run2
 35,4,791,0x121B4,74,We have beaten Lu Bu and Liu Bei. The only one not destroyed is Cao Cao. ,Kita kalahkan Lu Bu dan Liu Bei. Hanya Cao Cao tersisa.,YES,Batch6 pool idx 668-817 run2
 35,4,792,0x121FE,91,"Father. Cao Cao controls the Imperial Court. We shouldn't attack, though I hate to say it!","Ayah. Cao Cao kuasai Istana. Jangan serang, walau benci!",YES,Batch6 pool idx 668-817 run2
-35,4,793,0x12259,83,"So, I suppose that we should just ignore him and then keep our heads down. Listen.",Jadi abaikan dia dan tunduk saja. Dengar.,YES,Batch6 pool idx 668-817 run2
+35,4,793,0x12259,83,"So, I suppose that we should just ignore him and then keep our heads down. Listen.",Jadi sebaiknya kita abaikan dia dan tunduk saja. Dengar.,YES,Batch6 pool idx 668-817 run2
 35,4,794,0x122AC,67,"I believe that he has no patriotism, and is loyal only to himself.","Kurasa tak patriotis, setia hanya pada diri sendiri.",YES,Batch6 pool idx 668-817 run2
 35,4,795,0x122EF,23,"He's a traitor, is he?","Pembelot, katanya?",YES,Batch6 pool idx 668-817 run2
 35,4,796,0x12306,44,"I believe so. I do not trust that man, son.","Kurasa ya. Tak kupercaya dia, Nak.",YES,Batch6 pool idx 668-817 run2

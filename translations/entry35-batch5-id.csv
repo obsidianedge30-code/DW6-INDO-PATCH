@@ -95,7 +95,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,611,0xF395,109,"If your path demands that you avenge the death of your sworn brother, then I shall walk that path with you. ","Kalau jalanmu menuntut balas kematian saudara angkatmu, aku tempuh bersamamu.",YES,Batch5 pool idx 518-667 run2
 35,4,612,0xF402,47,I'm sorry. It must be hard for you to choose. ,Maaf. Pasti berat memilih.,YES,Batch5 pool idx 518-667 run2
 35,4,613,0xF431,73,"It was by my choice that I left Wu and joined my life to yours, my love.","Pilihanku meninggalkan Wu dan satukan hidupku denganmu, cintaku.",YES,Batch5 pool idx 518-667 run2
-35,4,614,0xF47A,87,"How strange, that you would be the one who would put an end to my dreams, Shang Xiang.","Aneh, kau yang akhiri mimpiku, Shang Xiang.",YES,Batch5 pool idx 518-667 run2
+35,4,614,0xF47A,87,"How strange, that you would be the one who would put an end to my dreams, Shang Xiang.","Aneh, justru kaulah yang mengakhiri mimpiku, Shang Xiang.",YES,Batch5 pool idx 518-667 run2
 35,4,615,0xF4D1,29,Shang Xiang! Stay your hand!,Shang Xiang! Tunggu!,YES,Batch5 pool idx 518-667 run2
 35,4,616,0xF4EE,27,"What? It's you, my lord...","Apa? Kau, Tuanku...",YES,Batch5 pool idx 518-667 run2
 35,4,617,0xF509,78,Liu Bei! Finish it! I am not so enamored of my life! You insult me with pity!,Liu Bei! Habisi! Aku tak cinta hidupku! Kasihanmu menghina!,YES,Batch5 pool idx 518-667 run2
@@ -140,7 +140,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,656,0xFFF2,46,I wonder if we should let him be for a while.,"Biar dia sebentar, kurasa.",YES,Batch5 pool idx 518-667 run2
 35,4,657,0x10020,95,"And now, I believe I've come up with a plan to effectively deal with the Shan Yue barbarians. ",Kini kupikir ada rencana efektif tangani barbar Shan Yue.,YES,Batch5 pool idx 518-667 run2
 35,4,658,0x1007F,35,"Master Gan Ning, am I boring you? ","Tuan Gan Ning, membosankan?",YES,Batch5 pool idx 518-667 run2
-35,4,659,0x100A2,103,All of this yammering away isn't going to solve anything. I am going to fight the way I like to fight!,Bacotan ini tak selesaikan apa-apa. Bertarung caraku!,YES,Batch5 pool idx 518-667 run2
+35,4,659,0x100A2,103,All of this yammering away isn't going to solve anything. I am going to fight the way I like to fight!,Bacotan ini tak menyelesaikan apa-apa. Aku bertarung dengan caraku!,YES,Batch5 pool idx 518-667 run2
 35,4,660,0x10109,53,We know that you have your own way of doing things. ,Kami tahu kau punya caramu sendiri.,YES,Batch5 pool idx 518-667 run2
 35,4,661,0x1013E,89,But that does not mean that you can ignore everything that those around you are saying. ,Tapi bukan berarti kau abaikan semua kata orang sekeliling.,YES,Batch5 pool idx 518-667 run2
 35,4,662,0x10197,69,"We fight together on the battlefield. So, we all learn to cooperate.",Kita bertarung bersama. Jadi belajarlah bekerja sama.,YES,Batch5 pool idx 518-667 run2

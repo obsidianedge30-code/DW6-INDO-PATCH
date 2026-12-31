@@ -534,3 +534,25 @@ satu per satu. 11 baris diperbaiki:
 Yang dibiarkan dengan alasan teknis: nama titik peta `North Fort`/`East Fort`/
 `South Fort` (`81#0/2/4`) tetap singkat (`Benteng U`/`Benteng T`/`Benteng S`)
 karena `SlotLen` hanya 10-11 byte, sedangkan `Benteng Utara` butuh 13 byte.
+
+## Lapis keenam belas: dialog entri 35 dipulihkan maknanya
+
+Dari 173 baris dialog cerita (`35`) yang terjemahannya jauh lebih pendek dari
+aslinya, 18 baris diperbaiki karena maknanya hilang atau tata bahasanya rusak:
+
+| Baris | Sebelum | Sesudah |
+|---|---|---|
+| `35#1102` | `Semua batu loncatan kuasai Provinsi Yi.` | `Semua ini batu loncatan agar kita bisa kuasai Provinsi Yi.` |
+| `35#1092` | `Maka waktunya. Mulai ke barat.` | `Maka waktunya tiba. Kau harus mulai bergerak ke barat.` |
+| `35#1182` | `Benar. Ada rumor dia pegang Segel Kaisar.` | `Benar. Ada rumor yang sampai ke telingaku, katanya ia memegang Segel Kaisar.` |
+| `35#1358` | `Tuanku! Pasukan Lu Bu masuk perang!` | `Tuanku! Kami menerima kabar bahwa pasukan Lu Bu telah memasuki pertempuran.` |
+| `35#787` | `Kurasa mereka pakai Liu Bei umpan, lihat reaksiku.` | `Kurasa mereka cuma pakai Liu Bei sebagai umpan, untuk melihat reaksiku.` |
+| `35#659` | `Bacotan ini tak selesaikan apa-apa. Bertarung caraku!` | `Bacotan ini tak menyelesaikan apa-apa. Aku bertarung dengan caraku!` |
+| `35#1370` | `Maksudmu...? Lawan sendiri?` | `Maksudmu...? Kau akan lawan mereka sendirian?` |
+| `35#1037` | `Peduli tujuan apa! Aku menolak lari dari perang!` | `Peduli apa tujuan! Yang penting aku menolak lari dari pertarungan!` |
+| `35#1504` | `Paham. Akhiri Lu Bu.` | `Paham. Akan kuhabisi Lu Bu.` |
+| `35#1816` | `Rasakan angin tenggara?` | `Kau bisa merasakannya, angin dari tenggara?` |
+| `35#1355` | `Kurasa cukup.` | `Aku yakin itu sudah cukup.` |
+| `35#695` | `Lalu? Trik kecil apa kali ini?` | `Lalu? Trik kecil apa yang kau simpan kali ini?` |
+
+Sisanya (`739`, `793`, `614`, `855`, `1059`, `1367`) juga dirapikan tanpa mengubah maksud.

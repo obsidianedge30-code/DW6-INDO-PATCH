@@ -68,7 +68,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1034,0x168B4,71,I just can't stand it! I refuse to continue showing the enemy my back!,Tak tahan! Tak mau lagi punggungku ke musuh!,YES,Batch8 pool idx 968-1117
 35,4,1035,0x168FB,86,"Go, and cross your river! I'll make sure that no one prevents you from getting there!",Pergi seberangi sungai! Kupastikan tak ada yang halangi!,YES,Batch8 pool idx 968-1117
 35,4,1036,0x16951,83,"Stop it, Zhang Fei! I'm telling you, there is no purpose in fighting at this time!","Berhenti, Zhang Fei! Bertarung sekarang tak ada gunanya!",YES,Batch8 pool idx 968-1117
-35,4,1037,0x169A4,98,Who cares about a purpose! The only thing that matters is that I refuse to run away from a fight!,Peduli tujuan apa! Aku menolak lari dari perang!,YES,Batch8 pool idx 968-1117
+35,4,1037,0x169A4,98,Who cares about a purpose! The only thing that matters is that I refuse to run away from a fight!,Peduli apa tujuan! Yang penting aku menolak lari dari pertarungan!,YES,Batch8 pool idx 968-1117
 35,4,1038,0x16A06,81,"Worry about the enemy, not me! Thinking about a good fight's improving my mood!!","Khawatir musuh, bukan aku! Pikirkan perang bagus moodku naik!!",YES,Batch8 pool idx 968-1117
 35,4,1039,0x16A57,20,Stay outta the way!,Minggir kau!,YES,Batch8 pool idx 968-1117
 35,4,1040,0x16A6B,100,Brother Yu has been killed! What kind of world is it if you can't avenge the death of your brother!,Kakak Yu mati! Dunia apa kalau tak bisa balas kematian saudara!,YES,Batch8 pool idx 968-1117
@@ -90,7 +90,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1056,0x16E6F,73,Nothing is over yet. Those of us who are still alive can never give up. ,Belum selesai. Yang hidup tak boleh menyerah.,YES,Batch8 pool idx 968-1117
 35,4,1057,0x16EB8,31,"True. You are right, Brother. ","Benar. Kau benar, Kakak.",YES,Batch8 pool idx 968-1117
 35,4,1058,0x16ED7,107,"We will never forget him. And Yu, watch over us in our struggle. We will complete the path we three began.","Takkan lupakan dia. Yu, awasi perjuangan kami. Selesaikan jalan kami bertiga.",YES,Batch8 pool idx 968-1117
-35,4,1059,0x16F42,75,So the final battle is going to be fought right here in these mountains...,Jadi perang terakhir di gunung ini...,YES,Batch8 pool idx 968-1117
+35,4,1059,0x16F42,75,So the final battle is going to be fought right here in these mountains...,Jadi pertempuran terakhir akan terjadi di gunung-gunung ini...,YES,Batch8 pool idx 968-1117
 35,4,1060,0x16F8D,72,I figured that we would be marching on Xu Chang or someplace like that.,Kupikir kita maju ke Xu Chang atau semacamnya.,YES,Batch8 pool idx 968-1117
 35,4,1061,0x16FD5,103,We must not fight where there are people. The townspeople are innocent. To fight there would be wrong.,Tak boleh bertarung di keramaian. Warga tak bersalah. Itu salah.,YES,Batch8 pool idx 968-1117
 35,4,1062,0x1703C,81,Heh. Gentle as ever. That's why people follow you around praising your virtues. ,Heh. Lembut selalu. Makanya orang ikutimu puji kebaikanmu.,YES,Batch8 pool idx 968-1117
@@ -123,7 +123,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1089,0x1782B,87,"My lord, we are now at the start. We have allied with Wu and stand opposed to Cao Cao.","Tuanku, kita di awal. Bersekutu Wu melawan Cao Cao.",YES,Batch8 pool idx 968-1117
 35,4,1090,0x17882,129,"From this point on I shall make use of all my skills so that we may remove all uncertainty from your dream, and make it reality.","Mulai kini pakai semua kemampuanku hilangkan ketidakpastian mimpimu, wujudkan nyata.",YES,Batch8 pool idx 968-1117
 35,4,1091,0x17903,75,"Yes, I will depend on you. We can have no success without your helping us.","Ya, andalkan kau. Tanpa bantuanmu tak berhasil.",YES,Batch8 pool idx 968-1117
-35,4,1092,0x1794E,60,Then the time has come. You must begin to head to the west.,Maka waktunya. Mulai ke barat.,YES,Batch8 pool idx 968-1117
+35,4,1092,0x1794E,60,Then the time has come. You must begin to head to the west.,Maka waktunya tiba. Kau harus mulai bergerak ke barat.,YES,Batch8 pool idx 968-1117
 35,4,1093,0x1798A,7,West? ,Barat,YES,Batch8 pool idx 968-1117
 35,4,1094,0x17991,46,My lord will not find his victory at Chi Bi. ,Tuanku tak menang di Chi Bi.,YES,Batch8 pool idx 968-1117
 35,4,1095,0x179BF,112,I have already sent Master Zhang Fei and Master Zhao Yun to grasp the victory that awaits my lord in the west. ,Kukirim Tuan Zhang Fei dan Zhao Yun rebut kemenangan di barat untuk tuanku.,YES,Batch8 pool idx 968-1117
@@ -133,7 +133,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1099,0x17AAF,75,"You have arrived. Now, we will meet with our lord first, then on to Jiang.","Kau tiba. Jumpa tuan dulu, lalu ke Jiang.",YES,Batch8 pool idx 968-1117
 35,4,1100,0x17AFA,32,"We go to Jiang Province, then? ","Ke Provinsi Jiang, ya?",YES,Batch8 pool idx 968-1117
 35,4,1101,0x17B1A,91,"During the battle at Chi Bi, we took the province of Jing. Jiang is now in our possession.",Saat Chi Bi kita rebut Jing. Jiang kini milik kita.,YES,Batch8 pool idx 968-1117
-35,4,1102,0x17B75,78,"All this is a stepping stone, so that we might gain control over Yi Province.",Semua batu loncatan kuasai Provinsi Yi.,YES,Batch8 pool idx 968-1117
+35,4,1102,0x17B75,78,"All this is a stepping stone, so that we might gain control over Yi Province.",Semua ini batu loncatan agar kita bisa kuasai Provinsi Yi.,YES,Batch8 pool idx 968-1117
 35,4,1103,0x17BC3,83,Now I see. Quite clever. We need to grow in strength and Yi is where we can do it.,Kini paham. Cerdik. Kita tumbuh kuat dan Yi tempatnya.,YES,Batch8 pool idx 968-1117
 35,4,1104,0x17C16,32,But to do it with such guile...,Tapi dengan kelicikan begitu...,YES,Batch8 pool idx 968-1117
 35,4,1105,0x17C36,79,Even guile is of use. Conventional fighting will not achieve our lord's goals.,Kelicikan pun berguna. Perang biasa tak capai tujuan tuan.,YES,Batch8 pool idx 968-1117
@@ -213,7 +213,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1179,0x1905E,96,I must grow in strength to fulfill my dream of peace. That is how to save the world from chaos!,Harus tumbuh kuat wujudkan mimpi damai. Begitu selamatkan dunia dari kacau!,YES,Batch8 pool idx 1118-1267
 35,4,1180,0x190BE,64,"Tell me, are you acquainted with a man by the name of Yuan Shu?","Katakan, kenal pria bernama Yuan Shu?",YES,Batch8 pool idx 1118-1267
 35,4,1181,0x190FE,113,"Yes, by name. Though I never actually met him. At the battle against Dong Zhuo, I think I saw him at a distance.","Ya, nama saja. Tak pernah jumpa. Di perang lawan Dong Zhuo kurasa lihat dari jauh.",YES,Batch8 pool idx 1118-1267
-35,4,1182,0x1916F,88,"Truly. Some rumors have come to my ears, saying he has possession of the Imperial Seal.",Benar. Ada rumor dia pegang Segel Kaisar.,YES,Batch8 pool idx 1118-1267
+35,4,1182,0x1916F,88,"Truly. Some rumors have come to my ears, saying he has possession of the Imperial Seal.","Benar. Ada rumor yang sampai ke telingaku, katanya ia memegang Segel Kaisar.",YES,Batch8 pool idx 1118-1267
 35,4,1183,0x191C7,62,I hope that he has no plans to do anything disloyal with it. ,Kuharap tak ada rencana khianat dengannya.,YES,Batch8 pool idx 1118-1267
 35,4,1184,0x19205,81,"Master Cao Cao, could you lend, for a short time - a few of your horsemen to me?","Tuan Cao Cao, pinjamkan sebentar beberapa kavaleri padaku?",YES,Batch8 pool idx 1118-1267
 35,4,1185,0x19256,80,"So, you require horsemen, eh? I would not refuse you, not when you need my aid.","Butuh kavaleri, ya? Takkan kutolak saat kau butuh bantuanku.",YES,Batch8 pool idx 1118-1267
@@ -386,10 +386,10 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1352,0x1BBEE,73,Will you not pursue them? They'll come back and try to attack us again. ,Tak kejar mereka? Mereka balik serang kita lagi.,YES,Batch8 pool idx 1268-1417
 35,4,1353,0x1BC37,84,Let them come back and try to better us! I don't care about what such weaklings do.,Biar balik coba kalahkan kita! Tak peduli lemah itu.,YES,Batch8 pool idx 1268-1417
 35,4,1354,0x1BC8B,71,"Tell me, what do you think of this land being the one we talked about?","Katakan, negeri ini yang kita bicarakan bagaimana?",YES,Batch8 pool idx 1268-1417
-35,4,1355,0x1BCD2,30,I believe it should suffice. ,Kurasa cukup.,YES,Batch8 pool idx 1268-1417
+35,4,1355,0x1BCD2,30,I believe it should suffice. ,Aku yakin itu sudah cukup.,YES,Batch8 pool idx 1268-1417
 35,4,1356,0x1BCF0,59,There's no need to wait! I believe this is the right time!,Tak perlu tunggu! Ini waktu tepat kurasa!,YES,Batch8 pool idx 1268-1417
 35,4,1357,0x1BD2B,65,We shall make war upon the chaos that brings war into our land. ,Perang melawan kekacauan yang bawa perang ke negeri.,YES,Batch8 pool idx 1268-1417
-35,4,1358,0x1BD6C,76,My lord! We received word that the forces of Lu Bu have entered the battle.,Tuanku! Pasukan Lu Bu masuk perang!,YES,Batch8 pool idx 1268-1417
+35,4,1358,0x1BD6C,76,My lord! We received word that the forces of Lu Bu have entered the battle.,Tuanku! Kami menerima kabar bahwa pasukan Lu Bu telah memasuki pertempuran.,YES,Batch8 pool idx 1268-1417
 35,4,1359,0x1BDB8,23,What?! What was that?!,Apa?! Apa itu?!,YES,Batch8 pool idx 1268-1417
 35,4,1360,0x1BDCF,48,"Wait! You're absolutely sure, there's no doubt?","Tunggu! Yakin benar, tak ragu?",YES,Batch8 pool idx 1268-1417
 35,4,1361,0x1BDFF,57,"Ohh...  No need to panic, just get him to join our side!","Ohh... Tak panik, ajak dia gabung kita saja!",YES,Batch8 pool idx 1268-1417
@@ -398,10 +398,10 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,1364,0x1BEBC,94,"Still, I guess that compared to Yuan Shao, he might well be a harder opponent to face. Hmm...","Tetap, dibanding Yuan Shao dia mungkin lawan lebih berat. Hmm...",YES,Batch8 pool idx 1268-1417
 35,4,1365,0x1BF1A,66,This looks like an interesting fight! Anybody mind if I join in?!,Perang menarik ini! Boleh ikut bergabung?!,YES,Batch8 pool idx 1268-1417
 35,4,1366,0x1BF5C,44,"Liu Yong? Wang Lang? Who are they, exactly?",Liu Yong? Wang Lang? Siapa mereka?,YES,Batch8 pool idx 1268-1417
-35,4,1367,0x1BF88,116,They're no one of any real importance. Just some of the clans who until recently had lived in the Jiang Dong area. ,Tak penting. Cuma klan yang dulu tinggal di Jiang Dong.,YES,Batch8 pool idx 1268-1417
+35,4,1367,0x1BF88,116,They're no one of any real importance. Just some of the clans who until recently had lived in the Jiang Dong area. ,Mereka tak penting. Cuma sebagian klan yang sampai baru-baru ini tinggal di Jiang Dong.,YES,Batch8 pool idx 1268-1417
 35,4,1368,0x1BFFC,94,It's nothing you need to concern yourself about. I have no doubt they're merely an annoyance.,Tak perlu khawatir. Mereka cuma ganggu saja kurasa.,YES,Batch8 pool idx 1268-1417
 35,4,1369,0x1C05A,104,"An annoyance! Chen Gong,  Zhang Liao, I'll be busy, make sure the forces are ready for the next battle.","Ganggu! Chen Gong, Zhang Liao, aku sibuk, siapkan pasukan perang berikutnya.",YES,Batch8 pool idx 1268-1417
-35,4,1370,0x1C0C2,56,You mean to...? You're going to fight them by yourself?,Maksudmu...? Lawan sendiri?,YES,Batch8 pool idx 1268-1417
+35,4,1370,0x1C0C2,56,You mean to...? You're going to fight them by yourself?,Maksudmu...? Kau akan lawan mereka sendirian?,YES,Batch8 pool idx 1268-1417
 35,4,1371,0x1C0FA,55,Do you think I'll need your help to squash some bugs?!,Kira butuh bantuan remas serangga?!,YES,Batch8 pool idx 1268-1417
 35,4,1372,0x1C131,20,We can't let him...,Tak bisa biarkan...,YES,Batch8 pool idx 1268-1417
 35,4,1373,0x1C145,82,No need to worry yourself. I shall send our lord's personal guards to follow him.,Jangan khawatir. Kirim pengawal pribadi tuan ikut dia.,YES,Batch8 pool idx 1268-1417
