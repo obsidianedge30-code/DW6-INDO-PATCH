@@ -457,3 +457,34 @@ Sisanya kata Inggris asli atau kalimat kacau terjemahan mesin, 12 baris diperbai
 
 Pemindaian ulang: kata Inggris berakhiran (`quelled`, `ennobled`, `subduing`,
 `studious`, `posting`, `stocking`, `clubbing`, `faring`) = **0**.
+
+## Lapis ketiga belas: bio perwira (entri 1459) ditulis ulang
+
+Entri `1459` (23 baris, teks bio perwira di layar profil) sebelumnya **0 baris
+diubah** — semuanya hasil mesin apa adanya, jadi banyak yang rancu atau masih
+Inggris. Seluruh 23 baris kini ditulis ulang agar mengalir sebagai bahasa Indonesia.
+
+| Index | Sebelum | Sesudah |
+|---|---|---|
+| `7` | `Juga dikenal Bow Princess` | `Dikenal juga sebagai Putri Busur` |
+| `6` | `Kecerdasan cepat dan intelejensi susun strategi teliti ia punya.` | `Ia berwawasan cepat dan mampu menyusun strategi yang teliti.` |
+| `20` | `selalu siap nyawa taruhannya demi komandannya ia pertaruhkan.` | `ia selalu siap mempertaruhkan nyawa demi komandannya.` |
+| `21` | `keyakinannya keadilan di atas segalanya diragukan tak pernah bisa.` | `kepercayaannya bahwa keadilan di atas segalanya tak pernah bisa diragukan.` |
+| `16` | `Keliling negeri tanpa akhir dahaga perang puaskan coba ia.` | `Ia keliling negeri tanpa henti demi memuaskan dahaga pertempuran.` |
+| `19` | `Suka berperan humoris tak puas walau, saat bertarung ... inte` (terpotong) | `Meski suka berperan sebagai humoris acuh, saat tiba waktunya bertarung demi Wu tercinta, ia menjelma semangat membara.` |
+| `22` | `Nilai di medan perang jangan remehkan.` | `Nilainya di medan perang tak boleh diremehkan.` |
+
+## Perbaikan alat: pencegah override tergabung
+
+Ditemukan bug proses (bukan bug terjemahan): beberapa blok override baru ditulis
+tanpa newline di akhir sehingga **dua override menempel jadi satu baris** dan
+nilai entri pertama ikut terpotong. Akibatnya `1450#813` (`Demis Zhang Fei`),
+`1450#6255` (`C1Nanman`), `36#11` (`Wei Field General`), dan 2 baris bio sempat
+salah. Semua sudah dipulihkan, dan ditambahkan `tools/cek-overrides.py`:
+
+```
+python tools/cek-overrides.py     # memeriksa format, baris tergabung, kunci ganda
+```
+
+Skrip keluar dengan kode 1 bila ada baris tidak valid, jadi masalah ini tidak bisa
+terulang tanpa ketahuan.

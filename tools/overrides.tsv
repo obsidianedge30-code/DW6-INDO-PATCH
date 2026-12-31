@@ -2808,7 +2808,8 @@ SLUS|0|94|0x2B6990|Buka Peringkat Renbu tertinggi.
 1450|0|4433|0x2E067|C1Nanman
 1450|0|5518|0x389D0|C1Nanman
 1450|0|5642|0x3A64C|C1Nanman
-1450|0|6255|0x40491|C1Nanman10|4|2080|0x261A1|Mengesankan@02080
+1450|0|6255|0x40491|C1Nanman
+10|4|2080|0x261A1|Mengesankan@02080
 10|4|2079|0x26190|Kerja baik@02079
 10|4|2080|0x261A1|Keren!@02080
 # --- lapis kesembilan b: label/nama yang terpotong ---
@@ -2929,7 +2930,8 @@ SLUS|0|79|0x2B7EA0|Berkas kosong. Batalkan pilihan?
 35|5|137|0x22CD1|Jend. Medan Wu
 35|5|138|0x22CE2|Jend. Wu
 36|5|9|0xF24|Jend. Timur Wei
-36|5|11|0xF4D|Jend. Medan Wei1450|0|813|0x8F3E|Kematian Zhang Fei
+36|5|11|0xF4D|Jend. Medan Wei
+1450|0|813|0x8F3E|Kematian Zhang Fei
 # --- lapis kedua belas: sisa kata Inggris & kalimat kacau hasil MT ---
 1450|0|923|0xAA5C|Taktik R dan seimbang dengan 
 1450|0|988|0xB67F|R tak tergoda, dan ia tenangkan perwira yang gelisah dengan titah Kaisar sendiri yang memerintahkan tak menyerang.
@@ -2942,4 +2944,27 @@ SLUS|0|79|0x2B7EA0|Berkas kosong. Batalkan pilihan?
 1450|0|5862|0x3D63C|R ditunjuk Administrator Besar Chang Sha dan ditugaskan menumpas pemberontak.
 1450|0|5881|0x3D901|R singkirkan Kaisar Shao dan menaikkan Kaisar Xian.
 35|4|723|0x11054|Pikiran itu bikin merinding. Kalau ada uang untukku, berikan pada anak buahku.
-1450|0|5695|0x3B00E|Nama kolektif untuk tiga jabatan eksekutif tertinggi dari Dinasti Han: Menteri Dalam Negeri, Menteri Luar Negeri, dan Komandan Besar. Menteri Dalam Negeri mengawasi negara dan rakyatnya, Menteri Luar Negeri bertanggung jawab untuk pekerjaan publik dan pasokan air, dan Komandan Besar ambil alih urusan militer. Di lalu Han, mereka jabatan kehormatan setelah kekuasaan bergantian disita oleh
+1450|0|5695|0x3B00E|Nama kolektif untuk tiga jabatan eksekutif tertinggi dari Dinasti Han: Menteri Dalam Negeri, Menteri Luar Negeri, dan Komandan Besar. Menteri Dalam Negeri mengawasi negara dan rakyatnya, Menteri Luar Negeri bertanggung jawab untuk pekerjaan publik dan pasokan air, dan Komandan Besar ambil alih urusan militer. Di lalu Han, mereka jabatan kehormatan setelah kekuasaan bergantian disita oleh# --- lapis ketiga belas: bio perwira (entri 1459) ditulis ulang ---
+1459|0|0|0x60|Jenderal bermata satu yang heroik. Ia setia melayani tuan sekaligus sepupunya, Cao Cao, di medan perang.
+1459|0|1|0xC9|Kesatria pemberani yang mudah mengayun bola besi raksasa. Tampak galak dan kasar, tapi setia tanpa batas. Berjuang keras demi Cao Cao dengan kekuatan luar biasa.
+1459|0|2|0x175|Kecerdikan adalah senjatanya. Melihat potensinya, Cao Cao memintanya jadi ahli strategi. Ia kadang pakai taktik kejam demi ambisinya bagi negeri ini.
+1459|0|4|0x2CF|Pria agung yang dikenal sebagai Pahlawan Kekacauan. Pemikir maju yang percaya orang bertalenta berharga apa pun asal-usulnya. Ia ingin menaklukkan seluruh negeri.
+1459|0|5|0x385|Komandan Wu tanpa tanding. Terkenal wajah tampannya. Ia layani ambisi Wu dengan semangat garang di balik tata krama elegannya.
+1459|0|6|0x416|Perwira muda cemerlang. Ia berwawasan cepat dan mampu menyusun strategi yang teliti. Ia terjun ke perang demi memulihkan nama keluarganya.
+1459|0|7|0x4C5|Putri Sun Jian serta adik Sun Ce dan Sun Quan, ia enerjik dan benci kalah. Dikenal juga sebagai Putri Busur, ia menyerbu barisan musuh tanpa takut.
+1459|0|8|0x56D|Mantan pemimpin kelompok bajak laut, pemuda garang yang cepat marah dan cepat main kasar, namun berjiwa ksatria. Ia terjun ke tengah perang dengan bunyi loncengnya berdenting.
+1459|0|9|0x63B|Dijuluki Macan Jiang Dong karena semangatnya yang garang, ia dikenal penguasa bijak, jenderal gagah, dan ayah penyayang. Ia memimpin keluarga Sun menaklukkan negeri.
+1459|0|10|0x6F0|Kesatria muda tak tertaklukkan. Biasanya lembut, tapi semangat juangnya kadang mendorongnya masuk barisan musuh sendirian. Tombaknya jadi bukti kesetiaannya.
+1459|0|11|0x7A1|Pahlawan tiada tanding yang junjung kehormatan di atas segalanya. Terkenal janggut megahnya. Ia maju ke perang seperti dewa dengan pedang perkasa di tangan.
+1459|0|14|0x97A|Penguasa welas asih dengan rasa keadilan yang kuat. Ia keturunan Liu Sheng, Raja Zhongshan. Tersentuh derita rakyat, ia ingin memulihkan Dinasti Han.
+1459|0|15|0xA33|Wanita bertampilan tiada banding yang unggul dalam nyanyi dan tari. Di balik paras indahnya tersimpan kemauan kuat. Ia berencana diam-diam menggagalkan mereka yang berambisi atas Dinasti Han.
+1459|0|16|0xAF8|Kesatria garang yang bangga akan penguasaan bela diri tiada tanding. Ia keliling negeri tanpa henti demi memuaskan dahaga pertempuran. Di medan perang ia kekuatan nyaris seperti dewa.
+1459|0|17|0xBCB|Sebagai pewaris Cao Cao, ia memikul beban harapan seumur hidup, tapi tak pernah tunduk di bawahnya. Ia mengabdi untuk membantu ayahnya agar suatu hari siap memimpin menggantikannya.
+1459|0|19|0xD20|Kesatria muda penuh semangat, dengan kehormatan dan kesetiaan yang tak terpatahkan. Meski suka berperan sebagai humoris acuh, saat tiba waktunya bertarung demi Wu tercinta, ia menjelma semangat membara.
+1459|0|20|0xDFB|Pria berwibawa memukau sekaligus kesatria sangat terampil. Jujur tak gentar dan setia, ia selalu siap mempertaruhkan nyawa demi komandannya.
+1459|0|21|0xE91|Pria dengan keyakinan teguh; kepercayaannya bahwa keadilan di atas segalanya tak pernah bisa diragukan. Kesatria mulia dan garang yang akan bertarung sampai mati demi keyakinannya.
+1459|0|22|0xF4A|Wanita sangat terpelajar, pengetahuannya soal astronomi dan strategi militer amat mendalam. Nilainya di medan perang tak boleh diremehkan.
+1459|0|3|0x21A|Perwira militer yang bertarung tanpa pamrih. Tenang, terkendali, selalu sopan, ia mengabdi pada Cao Cao setelah bertempur keliling negeri. Ia mencari makna sejati kesatria.
+1459|0|13|0x8E0|Ahli taktik paling berbakat di zamannya. Ia juga dikenal sebagai Naga Tidur. Ia ingin membantu Liu Bei wujudkan cita-citanya dan akhiri zaman kacau.
+1459|0|18|0xC99|Kesatria anggun yang menilai keindahan pertempuran di atas segalanya. Gerakan lembut seperti balet menyembunyikan kematiannya.
+1459|0|12|0x83F|Pria berhati terbuka yang lahir jadi prajurit; tak ada yang lebih suka perang dan minum darinya. Ia jelajahi negeri kacau ini dengan keberanian 10.000 orang.
