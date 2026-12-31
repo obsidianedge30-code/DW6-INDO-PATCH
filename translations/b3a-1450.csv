@@ -62,7 +62,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,381,0x4440,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
 1450,0,382,0x444C,92,"R changed his tactics to tunneling under the walls, but this was also thwarted by trenches.","R mengubah taktiknya jadi menggali terowongan di bawah tembok, tapi upaya digagalkan parit.",YES,Entry1450 ensik cepat
 1450,0,383,0x44FE,8,Wu Chao,Wu Chao,YES,Entry1450 ensik cepat
-1450,0,384,0x4506,121,"As the battle continued, food and supplies became scarce, and desertion was common in both camps. One such defector was ","Seiring berlanjutnya tempur, makanan dan persediaan jadi langka, dan pembelotan marak terjadi di kedua kubu.",YES,Entry1450 ensik cepat
+1450,0,384,0x4506,121,"As the battle continued, food and supplies became scarce, and desertion was common in both camps. One such defector was ","Saat perang berlanjut, pangan dan perbekalan menipis, dan desersi umum di kedua kubu. Salah satu pembelot itu adalah",YES,Entry1450 ensik cepat
 1450,0,385,0x457F,9,C1Xu You,C1Xu You,YES,Entry1450 ensik cepat
 1450,0,386,0x4588,31,"R, a high-ranking official in ","R, seorang pejabat tinggi di",YES,Entry1450 ensik cepat
 1450,0,387,0x45A7,12,C1Yuan Shao,C1Yuan Shao,YES,Entry1450 ensik cepat
@@ -117,7 +117,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,436,0x4E86,21,The Cornered Liu Bei,Liu Bei Terpojok,YES,Entry1450 ensik cepat
 1450,0,437,0x4E9B,12,"In 208 AD, ","Thn 208 M,",YES,Entry1450 ensik cepat
 1450,0,438,0x4EA7,11,C1Liu Biao,C1Liu Biao,YES,Entry1450 ensik cepat
-1450,0,439,0x4EB2,141,"R succumbed to illness, and after a bitter feud over succession, his second son Liu Zong was given control of Jing. However, in the face of ","R meninggal karena sakit, dan setelah perselisihan sengit mengenai suksesi, putra keduanya, Liu Zong, diberi kendali atas Jing.",YES,Entry1450 ensik cepat
+1450,0,439,0x4EB2,141,"R succumbed to illness, and after a bitter feud over succession, his second son Liu Zong was given control of Jing. However, in the face of ","R jatuh sakit, dan setelah perebutan suksesi, putra keduanya Liu Zong menguasai Jing. Namun, menghadapi",YES,Entry1450 ensik cepat
 1450,0,440,0x4F3F,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,441,0x4F49,71,"R's massive invasion force, Liu Zong immediately surrendered, leaving ","R, Liu Zong segera menyerah, meninggalkan",YES,Entry1450 ensik cepat
 1450,0,442,0x4F90,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
@@ -319,7 +319,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,638,0x74B8,10,C1Ma Chao,C1Ma Chao,YES,Entry1450 ensik cepat
 1450,0,639,0x74C2,33,"R, who had aligned himself with ","R, selaras sendiri dengan",YES,Entry1450 ensik cepat
 1450,0,640,0x74E3,11,C1Zhang Lu,C1Zhang Lu,YES,Entry1450 ensik cepat
-1450,0,641,0x74EE,24,"R. In the end, through ",R.,YES,Entry1450 ensik cepat
+1450,0,641,0x74EE,24,"R. In the end, through ","R. di akhirnya, lewat",YES,Entry1450 ensik cepat
 1450,0,642,0x7506,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,643,0x7514,19,"R's maneuverings, ","Pergerakan R,",YES,Entry1450 ensik cepat
 1450,0,644,0x7527,10,C1Ma Chao,C1Ma Chao,YES,Entry1450 ensik cepat
@@ -846,7 +846,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1165,0xE486,16,Sun Chen's Fall,Musim Gugur Sun,YES,Entry1450 ensik cepat
 1450,0,1166,0xE496,318,"By placing Sun Xiu on the throne, Sun Chen's power grew even greater, and his abuse of this power grew uncontrollable. Eventually, even Sun Xiu grew tired of Sun Chen's selfishness, and he placed suspicion of treason upon him. After being invited to an official function, Sun Chen was accosted and summarily executed.","Dengan tempatkan Sun Xiu di atas takhta, kekuatan Sun Chen tumbuh lebih besar, dan penyalahgunaan kekuasaan ini tumbuh tak terkendali. Akhirnya, bahkan Sun Xiu mulai bosan keegoisan Sun Chen, dan ia tempatkan kecurigaan pengkhianatan kepadanya. Setelah diundang ke acara resmi, Sun Chen dieksekusi dan dieksekusi.",YES,Entry1450 ensik cepat
 1450,0,1167,0xE62A,18,Sun Xiu falls ill,Sun Xiu jatuh,YES,Entry1450 ensik cepat
-1450,0,1168,0xE63C,349,"While Wu continued to suffer from internal disputes, reports of Shu's surrender to Wei reached the ears of Sun Xiu. The Wu Emperor then began preparing against a potential Wei attack. Then, news of Sima Yan usurping Wei's Mandate and creating the Jin Dynasty reached Wu. With the world changing quickly before his eyes, Sun Xiu eventually fell ill.","Sementara Wu terus menderita perselisihan internal, laporan Shu menyerah ke Wei mencapai telinga Sun Xiu. Wu Kaisar lalu mulai mempersiapkan diri melawan potensi serangan Wei. Kemudian, berita tentang Sima Yan merebut Mandat Wei dan menciptakan Dinasti Jin mencapai Wu dengan dunia berubah cepat di depan matanya, Sun Xiu akhirnya jatuh sakit.",YES,Entry1450 ensik cepat
+1450,0,1168,0xE63C,349,"While Wu continued to suffer from internal disputes, reports of Shu's surrender to Wei reached the ears of Sun Xiu. The Wu Emperor then began preparing against a potential Wei attack. Then, news of Sima Yan usurping Wei's Mandate and creating the Jin Dynasty reached Wu. With the world changing quickly before his eyes, Sun Xiu eventually fell ill.","Saat Wu terus dilanda perselisihan internal, kabar Shu menyerah pada Wei sampai ke telinga Sun Xiu. Kaisar Wu lalu bersiap menghadapi kemungkinan serangan Wei. Lalu kabar Sima Yan merebut Mandat Wei dan mendirikan Dinasti Jin sampai ke Wu. Dengan dunia berubah cepat di depannya, Sun Xiu akhirnya jatuh sakit.",YES,Entry1450 ensik cepat
 1450,0,1169,0xE7F2,19,The Fourth Emperor,Kaisar Keempat,YES,Entry1450 ensik cepat
 1450,0,1170,0xE805,71,"After Sun Xiu succumbed to his illness, Wu's Mandate passed to one of ","Setelah Sun Xiu meninggal penyakitnya, Mandate Wu meninggal dunia",YES,Entry1450 ensik cepat
 1450,0,1171,0xE84C,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
@@ -980,7 +980,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1299,0x11940,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1300,0x1194A,45,R at Pu Yang but was ultimately thwarted by ,R at Pu tapi akhirnya digagalkan oleh,YES,Entry1450 ensik cepat
 1450,0,1301,0x11977,11,C1Dian Wei,C1Dian Wei,YES,Entry1450 ensik cepat
-1450,0,1302,0x11982,20,R. He later helped ,R.,YES,Entry1450 ensik cepat
+1450,0,1302,0x11982,20,R. He later helped ,R. Kelak ia bantu,YES,Entry1450 ensik cepat
 1450,0,1303,0x11996,11,C1Gao Shun,C1Gao Shun,YES,Entry1450 ensik cepat
 1450,0,1304,0x119A1,15,R escape from ,R kabur dari,YES,Entry1450 ensik cepat
 1450,0,1305,0x119B0,13,C1Xiahou Dun,C1Xiahou Dun,YES,Entry1450 ensik cepat
