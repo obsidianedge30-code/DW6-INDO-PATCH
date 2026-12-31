@@ -559,9 +559,9 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,878,0x9C77,97,"R officers betrayed Meng Huo and handed him over to the Shu Army. Still, Meng Huo did not yield.","Petugas R mengkhianati Meng Huo dan menyerahkannya di pasukan Shu. Tetap, Meng Huo tak menyerah.",YES,Entry1450 ensik cepat
 1450,0,879,0x9D2E,17,The Third Battle,Tempur Ketiga,YES,Entry1450 ensik cepat
 1450,0,880,0x9D40,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
-1450,0,881,0x9D4E,256,"R gave Meng Huo a tour of the Shu encampment before releasing him a second time. Meng Huo, excited about his knowledge of the enemy camp, sent in his brother Meng You on a false defection ploy, but it was easily discovered and both brothers were captured.","R memberi Meng Huo tur perkemahan Shu sebelum melepaskan dia kedua kalinya. Meng Huo, bersemangat tentang pengetahuan tentang kamp musuh, dikirim dalam saudaranya Meng Anda pada taktik pembelotan palsu, tapi mudah ditemukan dan kedua saudara ditangkap.",YES,Entry1450 ensik cepat
+1450,0,881,0x9D4E,256,"R gave Meng Huo a tour of the Shu encampment before releasing him a second time. Meng Huo, excited about his knowledge of the enemy camp, sent in his brother Meng You on a false defection ploy, but it was easily discovered and both brothers were captured.","R memberi Meng Huo tur markas Shu sebelum melepaskan dia kedua kalinya. Meng Huo, bersemangat tentang pengetahuan tentang kamp musuh, dikirim dalam saudaranya Meng Anda pada taktik pembelotan palsu, tapi mudah ditemukan dan kedua saudara ditangkap.",YES,Entry1450 ensik cepat
 1450,0,882,0x9EA6,18,The Fourth Battle,Tempur Keempat,YES,Entry1450 ensik cepat
-1450,0,883,0x9EB8,112,"Released once again, and very angry, Meng Huo gathered a force of 100,000 and attacked the Shu Camp, whereupon ","Dibebaskan sekali lagi, dan marah, Meng Huo mengumpulkan 100.000 pasukan dan serang perkemahan Shu, dimana",YES,Entry1450 ensik cepat
+1450,0,883,0x9EB8,112,"Released once again, and very angry, Meng Huo gathered a force of 100,000 and attacked the Shu Camp, whereupon ","Dibebaskan sekali lagi, dan marah, Meng Huo mengumpulkan 100.000 pasukan dan serang markas Shu, dimana",YES,Entry1450 ensik cepat
 1450,0,884,0x9F28,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,885,0x9F36,197,"R immediately evacuated his entire force. Of course, this was yet another ploy, and Meng Huo's army fell into the numerous pits that had been dug within the camp. Meng Huo was captured once again.","R segera mengevakuasi seluruh pasukannya. Tentu saja, ini belum taktik lain, dan tentara Meng Huo jatuh ke banyak lubang digali dalam kamp. Meng Huo tertangkap sekali lagi.",YES,Entry1450 ensik cepat
 1450,0,886,0xA052,17,The Fifth Battle,Tempur Kelima,YES,Entry1450 ensik cepat
@@ -697,7 +697,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1016,0xBC3E,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
 1450,0,1017,0xBC48,27,R observed the remains of ,R mengamati sisa-sisa,YES,Entry1450 ensik cepat
 1450,0,1018,0xBC63,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
-1450,0,1019,0xBC71,74,"R's encampment, and declared him to be the ""Greatest Mind under Heaven."" ","R 's perkemahan, menyatakan dia jadi ""Pikiran Terhebat di bawah Surga"".",YES,Entry1450 ensik cepat
+1450,0,1019,0xBC71,74,"R's encampment, and declared him to be the ""Greatest Mind under Heaven."" ","R 's markas, dan menyatakan dia jadi ""Pikiran Terhebat di bawah Surga"".",YES,Entry1450 ensik cepat
 1450,0,1020,0xBCBB,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
 1450,0,1021,0xBCC5,56,"R then returned to Chang An, marking the end of an era.","R lalu kembali ke Chang An, menandai akhir era.",YES,Entry1450 ensik cepat
 1450,0,1022,0xBD56,28,After the Northern Campaign,Setelah Kampanye Utara,YES,Entry1450 ensik cepat
@@ -1593,7 +1593,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1912,0x172CC,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
 1450,0,1913,0x172D4,35,R. A brave general who fought for ,R.,YES,Entry1450 ensik cepat
 1450,0,1914,0x172F7,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
-1450,0,1915,0x172FF,70,R and was well-known for his ability of attacking enemy camps. After ,R dan dikenal karena kemampuannya serang perkemahan musuh. Setelah,YES,Entry1450 ensik cepat
+1450,0,1915,0x172FF,70,R and was well-known for his ability of attacking enemy camps. After ,R dan dikenal karena kemampuannya serang markas musuh. Setelah,YES,Entry1450 ensik cepat
 1450,0,1916,0x17345,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
 1450,0,1917,0x1734D,35,"R's defeat, he was brought before ","Kekalahan R, dia dibawa sebelum",YES,Entry1450 ensik cepat
 1450,0,1918,0x17370,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -2592,7 +2592,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2911,0x20530,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
 1450,0,2912,0x2053A,41,R with domestic affairs in Jing. At the ,R dengan urusan domestik di Jing. Di,YES,Entry1450 ensik cepat
 1450,0,2913,0x20563,20,C1Battle of Yi Ling,C1Battle of Yi Ling,YES,Entry1450 ensik cepat
-1450,0,2914,0x20577,37,"R, he delivered encampment plans to ","R, dia mengantarkan rencana",YES,Entry1450 ensik cepat
+1450,0,2914,0x20577,37,"R, he delivered encampment plans to ","R, dia mengantarkan rencana markas",YES,Entry1450 ensik cepat
 1450,0,2915,0x2059C,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,2916,0x20608,11,Ma Ri Chan,Ma Ri Chan,YES,Entry1450 ensik cepat
 1450,0,2917,0x20614,141,An officer of the Later Han. Son of the famous scholar Ma Rong. His talents were recognized and was given a good position. He is ordered by ,Seorang perwira Han lalu. Anak dari sarjana terkenal Ma Rong. Bakatnya diakui dan diberikan posisi baik. Dia diperintahkan oleh,YES,Entry1450 ensik cepat
@@ -4780,7 +4780,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5099,0x337BC,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,5100,0x337C6,111,"R escaped the scorching heat by spreading his forces in a long line along the Chang Jiang River. Seeing this, ","R lolos dari panas panas menyebarkan pasukannya dalam garis panjang sepanjang Sungai Chang Jiang. lihat ini,",YES,Entry1450 ensik cepat
 1450,0,5101,0x33835,9,C1Lu Xun,C1Lu Xun,YES,Entry1450 ensik cepat
-1450,0,5102,0x3383E,90,R waited until nightfall to set the Shu encampments ablaze and launch incessant attacks. ,R menunggu sampai malam mengatur perkemahan Shu terbakar meluncurkan serangan tak,YES,Entry1450 ensik cepat
+1450,0,5102,0x3383E,90,R waited until nightfall to set the Shu encampments ablaze and launch incessant attacks. ,R menunggu sampai malam mengatur markas Shu terbakar meluncurkan serangan tak,YES,Entry1450 ensik cepat
 1450,0,5103,0x33898,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,5104,0x338A2,99,R was forced to flee to Bai Di Castle after losing more than half of his men in the ensuing chaos.,R dipaksa kabur ke Bai Di Castle setelah kehilangan setengah anak buahnya kekacauan berikutnya.,YES,Entry1450 ensik cepat
 1450,0,5105,0x33959,21,bBattle of Han Zhong,BBattle of Han Zhong,YES,Entry1450 ensik cepat

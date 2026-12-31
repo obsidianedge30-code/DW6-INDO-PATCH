@@ -145,7 +145,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 81,0,143,0xA1AD,27,R regret ever coming here! ,R menyesal pernah datang,YES,65-127
 81,0,144,0xA1C9,10,C1Zhou Yu,C1Zhou Yu,YES,65-127
 81,0,145,0xA1D3,35,R! Tell us what the plan is!@03280,R! Katakan apa rencananya!@03280,YES,65-127
-81,0,146,0xA1F6,5,Lord ,Tuha,YES,65-127
+81,0,146,0xA1F6,5,Lord ,Tuan,YES,65-127
 81,0,147,0xA1FC,10,C1Zhou Yu,C1Zhou Yu,YES,65-127
 81,0,148,0xA206,43,"R is doing his best! I have to, too!@03281",R beri yang terbaik! Aku pun harus!@03281,YES,65-127
 81,0,149,0xA231,76,I failed without carrying out my plan. Never have I known such shame!@03282,Aku gagal melaksanakan rencanaku. Tak pernah aku malu begini!@03282,YES,65-127
@@ -186,7 +186,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 81,0,184,0xAA8A,11,C1Yue Ying,C1Yue Ying,YES,65-127
 81,0,185,0xAA95,41,"R, may I leave its defense to you?@03777","R, pertahanannya serahkan padamu?@03777",YES,65-127
 81,0,186,0xAABE,114,"I have reached the limits of what I can accomplish on my own. My lady, will you not fight together with me?@03778","Aku sudah mencapai batas kemampuanku sendiri. Nyonya, maukah kau bertarung bersamaku?@03778",YES,65-127
-81,0,187,0xAB30,5,Lord ,Tuha,YES,65-127
+81,0,187,0xAB30,5,Lord ,Tuan,YES,65-127
 81,0,188,0xAB36,14,C1Zhuge Liang,C1Zhuge Liang,YES,65-127
 81,0,189,0xAB44,96,"R, I am moved by your words. Yes, I would be delighted to fight alongside you to victory!@03779","R, aku tersentuh kata-katamu. Ya, aku ikut bertarung sampai menang!@03779",YES,65-127
 81,0,190,0xABA4,42,The success of this plan hinges on Master ,Keberhasilan rencana bergantung di Guru,YES,65-127

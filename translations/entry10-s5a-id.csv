@@ -41,10 +41,10 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,5,2527,0x2F400,53,"As commander of these forces, I will face you!@02527","komkaun pasukan, aku bakal menghadapimu! @02527",YES,Entry10 s5 batch A idx2488-2647
 10,5,2528,0x2F435,80,"Hah... I shall pull back for now. However, we shall meet in battle again!@02528",Hah... Aku bakal mundur buat saat ini. @02528,YES,Entry10 s5 batch A idx2488-2647
 10,5,2529,0x2F485,52,Is this where the path of the warrior ends...@02529,Apakah tempat dimana jalan prajurit @02529,YES,Entry10 s5 batch A idx2488-2647
-10,5,2530,0x2F4B9,62,Master <ESC>C1Guan Yu<ESC>R! I would challenge you to fight me!@02530,Guru <ESC>C1Guan Yu<ESC>R! @02530,YES,Entry10 s5 batch A idx2488-2647
+10,5,2530,0x2F4B9,62,Master <ESC>C1Guan Yu<ESC>R! I would challenge you to fight me!@02530,Tuan <ESC>C1Guan Yu<ESC>R! @02530,YES,Entry10 s5 batch A idx2488-2647
 10,5,2531,0x2F4F7,46,"Alone? You are confident, are you not? @02531","Apa kau sendirian? Kau yakin, bukan?@02531",YES,Entry10 s5 batch A idx2488-2647
 10,5,2532,0x2F525,66,"Well done, Master <ESC>C1Guan Yu<ESC>R! Now let us see you face me!@02532","Bagus, Master <ESC>C1Guan Yu<ESC>R! Mari kita lihat wajah kau saya!@02532",YES,Entry10 s5 batch A idx2488-2647
-10,5,2533,0x2F567,45,"I shall stop you, Master <ESC>C1Guan Yu<ESC>R!@02533",Guru. <ESC>C1Guan Yu<ESC>R!@02533,YES,Entry10 s5 batch A idx2488-2647
+10,5,2533,0x2F567,45,"I shall stop you, Master <ESC>C1Guan Yu<ESC>R!@02533",Tuan. <ESC>C1Guan Yu<ESC>R!@02533,YES,Entry10 s5 batch A idx2488-2647
 10,5,2534,0x2F594,94,"Though I may be the commander, as one warrior to another I challenge you, <ESC>C1Guan Yu<ESC>R!@02534","Meskipun aku komkaun, sebagai salah satu prajurit lain Aku menantang kau, <ESC>C1Guan Yu<ESC>R!@02534",YES,Entry10 s5 batch A idx2488-2647
 10,5,2535,0x2F5F2,42,A grand fight. We shall meet again!@02535,Pertarungan besar. @02535,YES,Entry10 s5 batch A idx2488-2647
 10,5,2536,0x2F61C,44,I had thought my skills sufficient...@02536,Aku sudah cukup berpikir...@02536,YES,Entry10 s5 batch A idx2488-2647

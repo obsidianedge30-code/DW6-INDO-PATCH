@@ -11,8 +11,8 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,9,0x23A2,47,Focus on the enemy and run them through!@00009,Fokus di musuh jalankan mereka melalui! @00009,YES,Entry10 s3 awal idx0-149
 10,3,10,0x23D1,58,Tighten our ranks! We are the last line of defense!@00010,Kencangkan barisan kita! @00010,YES,Entry10 s3 awal idx0-149
 10,3,11,0x240B,64,It looks like I will have to deal with this one myself...@00011,Sepertinya aku harus berurusan dengan yang satu ini @00011,YES,Entry10 s3 awal idx0-149
-10,3,12,0x244B,79,Strengthen the base's defenses! We can use the terrain to our advantage!@00012,Perkuat pertahanan dasar! @00012,YES,Entry10 s3 awal idx0-149
-10,3,13,0x249A,67,"This is our chance... Everybody, charge the enemy main camp!@00013",Ini kesempatan kita... @00013,YES,Entry10 s3 awal idx0-149
+10,3,12,0x244B,79,Strengthen the base's defenses! We can use the terrain to our advantage!@00012,Perkuat pertahanan markas! @00012,YES,Entry10 s3 awal idx0-149
+10,3,13,0x249A,67,"This is our chance... Everybody, charge the enemy main camp!@00013","Ini kesempatan kita... Orang, serbu markas utama musuh!@00013",YES,Entry10 s3 awal idx0-149
 10,3,14,0x24DD,99,"There is no point in pressing the attack... All units, huddle together and focus on defense!@00014","Tidak ada gunanya menekan serangan itu... Semua unit, berkumpul dan fokus pada pertahanan!@00014",YES,Entry10 s3 awal idx0-149
 10,3,15,0x2540,65,"It's an enemy trap! Everybody, stay alert and keep moving!@00015",Ini jebakan musuh! @00015,YES,Entry10 s3 awal idx0-149
 10,3,16,0x2581,61,Hmph! Did you really think that you could get past me?@00016,Hmph! Apa kau berpikir kau bisa melewatiku?@00016,YES,Entry10 s3 awal idx0-149
@@ -72,7 +72,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,70,0x3250,96,"If we lose this position, then the battle will be lost... Defend it with your very lives!@00070","Jika kita kehilangan posisi ini, maka tempur bakal kalah... tahan dengan nyawa kalian!@00070",YES,Entry10 s3 awal idx0-149
 10,3,71,0x32B0,98,So one exists who can see through my strategies... I must ensure that this one is the last!@00071,Jadi ada satu orang yang dapat lihat melalui strategi saya... @00071,YES,Entry10 s3 awal idx0-149
 10,3,72,0x3312,86,Bases are a key element of any strategy! We must protect this one at all costs!@00072,Basis elemen kunci dari strategi apapun! @00072,YES,Entry10 s3 awal idx0-149
-10,3,73,0x3368,90,"Everything is riding on this battle! All units, go and lay waste to the enemy camp!@00073","Semuanya naik di tempur ini! Unit, pergi dan buang sampah ke perkemahan musuh!@00073",YES,Entry10 s3 awal idx0-149
+10,3,73,0x3368,90,"Everything is riding on this battle! All units, go and lay waste to the enemy camp!@00073","Semuanya naik di tempur ini! Semua unit, pergi dan buang sampah ke markas musuh!@00073",YES,Entry10 s3 awal idx0-149
 10,3,74,0x33C2,116,"We must focus on defense and wear out the enemy. Everybody, take up defensive positions around the main camp!@00074","Kita harus fokus pada pertahanan dan membuang musuh. Semuanya, ambil posisi bertahan di sekitar kamp utama!@00074",YES,Entry10 s3 awal idx0-149
 10,3,75,0x3436,89,"Wha?! I see... However, it will take more than this to gain the advantage over me.@00075",Wha?! Aku lihat... @00075,YES,Entry10 s3 awal idx0-149
 10,3,76,0x348F,59,Is this supposed to be some sort of surprise attack?@00076,Apa ini semacam serangan kejutan?@00076,YES,Entry10 s3 awal idx0-149
@@ -147,5 +147,5 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,145,0x4739,83,"All units, halt! Patrol the area and begin setting up a defensive perimeter.@00145","Semua unit, stop! Patroli daerah dan mulai menyiapkan perimeter pertahanan.@00145",YES,Entry10 s3 awal idx0-149
 10,3,146,0x478C,98,Battles cannot be fought when one's troops are exhausted. We must retreat for now and rest.@00146,tempur tak bisa diperjuangkan ketika pasukan seseorang kelelahan. @00146,YES,Entry10 s3 awal idx0-149
 10,3,147,0x47EE,71,Chase them down! Show them what happens to those that oppose us!@00147,Kejar mereka! @00147,YES,Entry10 s3 awal idx0-149
-10,3,148,0x4835,70,"We can surprise the enemy camp from here! Everybody, follow me!@00148",Kita bisa mengejutkan perkemahan musuh dari sini! @00148,YES,Entry10 s3 awal idx0-149
+10,3,148,0x4835,70,"We can surprise the enemy camp from here! Everybody, follow me!@00148",Kita bisa mengejutkan markas musuh dari sini! @00148,YES,Entry10 s3 awal idx0-149
 10,3,149,0x487B,96,My orders exist to be followed. I have no need for those that think they can go it alone.@00149,Perintah-Ku buat ikuti mereka. @00149,YES,Entry10 s3 awal idx0-149

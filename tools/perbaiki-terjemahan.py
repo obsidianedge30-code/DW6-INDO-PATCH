@@ -95,12 +95,18 @@ GLOSSARY = [
     ('Eyebrows Putih', 'Alis Putih'), ('pelanggaran Anda', 'seranganmu'),
     ('pelanggaran', 'serangan'), ('Pengkhianat', 'Pembelot'),
     ('petugas', 'perwira'), ('Orang-orang ', 'Orang '), ('orang-orang ', 'orang '),
-    ('dasar itu', 'markas itu'), ('dasar musuh', 'markas musuh'),
-    ('Dasar itu', 'Markas itu'), ('menyerang dasar', 'menyerang markas'),
-    ('pangkalan', 'markas'), ('pertunjukan', 'peragaan'),
+    ('mengisi perkemahan utama musuh', 'serbu markas utama musuh'),
+    ('mengisi perkemahan', 'serbu markas'), ('mengisi kamp', 'serbu kamp'),
+    ('perkemahan', 'markas'), ('pangkalan', 'markas'),
+    ('pertahanan dasar', 'pertahanan markas'), ('dasar musuh', 'markas musuh'),
+    ('dasar itu', 'markas itu'), ('Dasar itu', 'Markas itu'),
+    ('menyerang dasar', 'menyerang markas'), ('pertunjukan', 'peragaan'),
     ('membawa kemuliaan', 'membawa kejayaan'), ('Taruhan', 'Bertaruh'),
+    ('menarik napas', 'ambil napas'), ('Tuhan', 'Tuan'),
 ]
-DIALOG_GLOSSARY = [('Anda', 'kau'), ('anda', 'kau'), ('apakah kau', 'apa kau')]
+DIALOG_GLOSSARY = [('Anda', 'kau'), ('anda', 'kau'), ('apakah kau', 'apa kau'),
+                   ('Guru ', 'Tuan '), ('Guru,', 'Tuan,'), ('Guru!', 'Tuan!'),
+                   ('Guru.', 'Tuan.'), ('Guru', 'Tuan')]
 
 def recapitalize(t):
     t = re.sub(r'(^|[.!?]\s+)([a-z])', lambda m: m.group(1) + m.group(2).upper(), t)
