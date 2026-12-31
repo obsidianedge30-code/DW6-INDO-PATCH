@@ -3794,7 +3794,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,720,0x10F91,39,Make way! No power can stop Gan Ning!!,Minggir! Gan Ning tak terhenti!!,YES,
 35,4,721,0x10FB8,62,You won't grow up. Selfish and irresponsible to the very end.,Kau tak dewasa. Egois tak bertanggung jawab sampai akhir.,YES,
 35,4,722,0x10FF6,94,"I like adventure, that's the way I am and always will be. Taking my ease in a world of peace?","Suka petualangan, begitu aku selamanya. Bersantai di dunia damai?",YES,
-35,4,723,0x11054,90,"The thought puts shivers down my spine. If there's money coming to me, give it to my men.","Pikirkan saja merinding. Ada uang untukku, beri anak buahku.",YES,
+35,4,723,0x11054,90,"The thought puts shivers down my spine. If there's money coming to me, give it to my men.","Pikiran itu bikin merinding. Kalau ada uang untukku, berikan pada anak buahku.",YES,koreksi-manual
 35,4,724,0x110AE,44,Be seeing ya. It was all kinda interesting.,Sampai jumpa. Menarik juga.,YES,
 35,4,725,0x110DA,11,What's up?,Ada apa?,YES,
 35,4,726,0x110E5,92,"We don't need money or stupid stuff like that! We just want adventures, the same as you do!","Uang dan hal bodoh tak perlu! Kami mau petualangan, sama sepertimu!",YES,
@@ -5307,7 +5307,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 36,5,8,0xF0F,21,Wu Lt. Tiger General,Jenderal Harimau Wu,YES,
 36,5,9,0xF24,17,Wei East General,Jend. Timur Wei,YES,koreksi-manual
 36,5,10,0xF35,24,Shu 3rd Assault General,Jenderal Serbu ke-3 Shu,YES,
-36,5,11,0xF4D,18,Wei Field General,Jend. Medan Wei,YES,koreksi-manual
+36,5,11,0xF4D,18,Wei Field General,Jend.,YES,koreksi-manual
 36,5,12,0xF5F,12,Wei Emperor,Kaisar Wei,YES,
 36,6,0,0xFA4,11,Zhang Jiao,Zhang Jiao,YES,
 36,6,1,0xFAF,9,Sun Quan,Sun Quan,YES,
@@ -5563,7 +5563,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,18,0xF52,28,The Yellow Turban Rebellion,Pemberontakan Serban Kuning,YES,koreksi-manual
 1450,0,19,0xF6E,20,All soldiers under ,Prajurit di bawah,YES,
 1450,0,20,0xF82,13,C1Zhang Jiao,C1Zhang Jiao,YES,
-1450,0,21,0xF8F,183,"R wore yellow scarves around their heads as a tribute to their master. Thus, these soldiers came to be known as the ""Yellow Turbans,"" and their movement would go down in history as ""","R pakai syal kuning kepala hormat pemimpin. Prajurit ini dikenal ""Serban Kuning"", gerakan tercatat sejarah sebagai """,YES,koreksi-manual
+1450,0,21,0xF8F,183,"R wore yellow scarves around their heads as a tribute to their master. Thus, these soldiers came to be known as the ""Yellow Turbans,"" and their movement would go down in history as ""","R pakai syal kuning di kepala sebagai tanda hormat pada guru mereka. Maka prajurit ini dikenal sebagai ""Serban Kuning"", dan gerakan mereka tercatat dalam sejarah sebagai """,YES,koreksi-manual
 1450,0,22,0x1046,30,C1The Yellow Turban Rebellion,C1Pemberontakan Serban Kuning,YES,koreksi-manual
 1450,0,23,0x1064,112,"R."" Their unity made them seem unstoppable as they tore through the Imperial Forces in regions across the land.","R."" Kesatuan buat mereka tak terbendung saat terobos Pasukan Kekaisaran berbagai wilayah negeri.",YES,
 1450,0,24,0x112A,20,The Han's Offensive,Serangan Han,YES,
@@ -6465,7 +6465,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,920,0xA9BB,11,C1Zhao Yun,C1Zhao Yun,YES,
 1450,0,921,0xA9C6,136,"R, initially won many victories. However, at Tian Shui, Wei officer Jiang Wei made an impression upon the Shu forces by seeing through ","R, awalnya memenangkan banyak kemenangan. Namun, di Tian Shui, perwira Wei Jiang Wei membuat kesan pada pasukan Shu melihat melalui",YES,
 1450,0,922,0xAA4E,14,C1Zhuge Liang,C1Zhuge Liang,YES,
-1450,0,923,0xAA5C,34,R's ploys and faring evenly with ,R 's taktik dan faring merata,YES,
+1450,0,923,0xAA5C,34,R's ploys and faring evenly with ,Taktik R dan seimbang dengan,YES,koreksi-manual
 1450,0,924,0xAA7E,11,C1Zhao Yun,C1Zhao Yun,YES,
 1450,0,925,0xAA89,25,"R. Admiring his skills, ","R. Kagum akan bakatnya,",YES,koreksi-manual
 1450,0,926,0xAAA2,14,C1Zhuge Liang,C1Zhuge Liang,YES,
@@ -6530,7 +6530,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,985,0xB61D,10,C1Sima Yi,C1Sima Yi,YES,
 1450,0,986,0xB627,78,"R by sending him women's clothes and accessories, baiting him to attack. But ","R dengan mengirimnya pakaian dan aksesoris wanita, memancing dia serang.",YES,
 1450,0,987,0xB675,10,C1Sima Yi,C1Sima Yi,YES,
-1450,0,988,0xB67F,120,"R did not bite, and quelled his more agitated officers with decrees from the Emperor himself instructing not to attack.","R tak menggigit, dan quelled nya lebih perwira gelisah keputusan dari Kaisar sendiri menginstruksikan tak serang.",YES,
+1450,0,988,0xB67F,120,"R did not bite, and quelled his more agitated officers with decrees from the Emperor himself instructing not to attack.","R tak tergoda, dan ia tenangkan perwira yang gelisah dengan titah Kaisar sendiri yang memerintahkan tak menyerang.",YES,koreksi-manual
 1450,0,989,0xB74E,17,The Falling Star,Bintang Jatuh,YES,
 1450,0,990,0xB760,10,C1Sima Yi,C1Sima Yi,YES,
 1450,0,991,0xB76A,22,R had predicted from ,R diramalkan dari,YES,
@@ -6797,7 +6797,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,1252,0x111B0,10,C1Liu Bei,C1Liu Bei,YES,
 1450,0,1253,0x111BA,5,R's ,R,YES,
 1450,0,1254,0x111BF,11,C1Zhao Yun,C1Zhao Yun,YES,
-1450,0,1255,0x111CA,79,R. Historically was very studious and greatly respected scholars and teachers.,R. Historical studious dan dihormati ulama dan guru.,YES,
+1450,0,1255,0x111CA,79,R. Historically was very studious and greatly respected scholars and teachers.,R. Sejarahwan tekun dan sangat dihormati para ulama dan guru.,YES,koreksi-manual
 1450,0,1256,0x11274,9,Cao Hong,Cao Hong,YES,
 1450,0,1257,0x1127E,29,A Wei officer and cousin of ,Seorang perwira Wei sepupu,YES,
 1450,0,1258,0x1129B,10,C1Cao Cao,C1Cao Cao,YES,
@@ -8015,7 +8015,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,2470,0x1C648,8,Li Feng,Li Feng,YES,
 1450,0,2471,0x1C651,30,An officer of Shu and son of ,Seorang perwira Shu putra,YES,
 1450,0,2472,0x1C66F,9,C1Li Yan,C1Li Yan,YES,
-1450,0,2473,0x1C678,174,"R. When his father failed to deliver provisions and was consequently dismissed, Li Feng took his father's place as Vice-minister and was responsible for stocking provisions.","R. Ketika ayahnya gagal untuk beri ketentuan dan karena dipecat, Li Feng ambil tempat ayahnya sebagai Menteri dan bertanggung jawab untuk persediaan stocking.",YES,
+1450,0,2473,0x1C678,174,"R. When his father failed to deliver provisions and was consequently dismissed, Li Feng took his father's place as Vice-minister and was responsible for stocking provisions.","R. Saat ayahnya gagal memasok perbekalan dan dipecat, Li Feng ambil alih posisi ayahnya sebagai Wakil Menteri dan bertanggung jawab atas persediaan.",YES,koreksi-manual
 1450,0,2474,0x1C780,7,Li Jue,Li Jue,YES,
 1450,0,2475,0x1C788,23,An officer who served ,Perwira melayani,YES,
 1450,0,2476,0x1C79F,12,C1Dong Zhuo,C1Dong Zhuo,YES,
@@ -9568,7 +9568,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,4023,0x2A1E6,10,C1Han Sui,C1Han Sui,YES,
 1450,0,4024,0x2A1F0,22,R's surrender. After ,R menyerah. Setelah,YES,
 1450,0,4025,0x2A206,10,C1Ma Chao,C1Ma Chao,YES,
-1450,0,4026,0x2A210,45,"R fled, he was ennobled and granted land by ","R kabur, ia ennoxied dan diberikan tanah",YES,
+1450,0,4026,0x2A210,45,"R fled, he was ennobled and granted land by ","R kabur, ia diberi gelar dan tanah oleh",YES,koreksi-manual
 1450,0,4027,0x2A23D,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,4028,0x2A2A4,9,Yang Xiu,Yang Xiu,YES,koreksi-manual
 1450,0,4029,0x2A2AE,105,"A Wei officer and the son of Captain Yang Biao of the Later Han. Although talented, he was neglected by ","Seorang perwira Wei dan anak Kapten Biao dari Han Kemudian. Meskipun berbakat, ia diabaikan oleh",YES,
@@ -10070,7 +10070,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,4525,0x2F01B,10,C1Cao Xiu,C1Cao Xiu,YES,
 1450,0,4526,0x2F025,63,"R, and even cut his beloved hair to earn his trust. He guided ","R, bahkan memotong rambutnya tercinta mendapatkan",YES,
 1450,0,4527,0x2F064,10,C1Cao Xiu,C1Cao Xiu,YES,
-1450,0,4528,0x2F06E,94,"R's army to You Ting, where the Wu army was lying in wait, leading to a great victory for Wu.","Tentara R kau Ting, mana tentara Wu berbaring di menunggu, menyebabkan menang besar bagi Wu.",YES,
+1450,0,4528,0x2F06E,94,"R's army to You Ting, where the Wu army was lying in wait, leading to a great victory for Wu.","Tentara R ke You Ting, tempat tentara Wu menyergap, hingga kemenangan besar bagi Wu.",YES,koreksi-manual
 1450,0,4529,0x2F124,9,Zhou Tai,Zhou Tai,YES,
 1450,0,4530,0x2F12E,31,A Wu officer. Zhou Tai joined ,Perwira Wu. Zhou Tai gabung,YES,koreksi-manual
 1450,0,4531,0x2F14D,9,C1Sun Ce,C1Sun Ce,YES,
@@ -10878,7 +10878,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5333,0x36682,166,"R of the inner palace would often take political matters into their own hands, and by the Later Han Dynasty, there was frequent rivalry between the consort clan and ","R dari istana bagian dalam sering membawa masalah politik ke tangan mereka sendiri, dan oleh Dinasti Han Kemudian, sering ada persaingan antara klan permaisuri dan",YES,
 1450,0,5334,0x36728,10,C1eunuchs,C1kasim,YES,
 1450,0,5335,0x3678A,17,Desperate scheme,Skema putus asa,YES,
-1450,0,5336,0x3679C,216,Strategy in which you injure yourself just enough to deceive the enemy into thinking you are no longer a serious threat or that a rift has developed among allies. A famous example is the violent clubbing Wu general ,Strategi di mana kau melukai diri sendiri cukup untuk menipu musuh untuk berpikir kau tak lagi ancaman serius atau bahwa keretakan dikembangkan antara sekutu. Sebuah contoh terkenal kekerasan jenderal Wu clubbing,YES,
+1450,0,5336,0x3679C,216,Strategy in which you injure yourself just enough to deceive the enemy into thinking you are no longer a serious threat or that a rift has developed among allies. A famous example is the violent clubbing Wu general ,Strategi melukai diri sendiri secukupnya untuk mengelabui musuh agar kau dianggap bukan ancaman serius atau ada keretakan di antara sekutu. Contoh terkenal: jenderal Wu yang memukul keras,YES,koreksi-manual
 1450,0,5337,0x36874,10,C1Zhou Yu,C1Zhou Yu,YES,
 1450,0,5338,0x3687E,8,R gave ,R,YES,
 1450,0,5339,0x36886,12,C1Huang Gai,C1Huang Gai,YES,
@@ -11237,7 +11237,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5692,0x3AF2B,9,C1Sun Ce,C1Sun Ce,YES,
 1450,0,5693,0x3AF34,115,"R personally paid them a visit. Both were extremely adept in political matters, helping the Sun family to prosper.","R pribadi mengunjungi mereka. Keduanya mahir dalam hal-hal politik, membantu keluarga Sun untuk makmur.",YES,
 1450,0,5694,0x3AFFA,19,Three Excellencies,Tiga Excellency,YES,
-1450,0,5695,0x3B00E,418,"Collective name for the three highest executive posts of the Han Dynasty: Minister of Interior, Minister of Exterior, and Grand Commander. The Minister of Interior oversaw the nation and its people, the Minister of Exterior was responsible for public works and the water supply, and the Grand Commander took charge of military affairs. In Later Han, they were honorary posts after power was alternately seized by the ","Nama kolektif untuk tiga posting eksekutif tertinggi dari Dinasti Han: Menteri Dalam Negeri, Menteri Luar Negeri, dan Komandan Besar. Menteri Dalam Negeri mengawasi negara dan rakyatnya, Menteri Luar Negeri bertanggung jawab untuk pekerjaan publik dan pasokan air, dan Komandan Besar ambil alih urusan militer. Di lalu Han, mereka posting kehormatan setelah kekuasaan bergantian disita oleh",YES,
+1450,0,5695,0x3B00E,418,"Collective name for the three highest executive posts of the Han Dynasty: Minister of Interior, Minister of Exterior, and Grand Commander. The Minister of Interior oversaw the nation and its people, the Minister of Exterior was responsible for public works and the water supply, and the Grand Commander took charge of military affairs. In Later Han, they were honorary posts after power was alternately seized by the ","Nama kolektif untuk tiga jabatan eksekutif tertinggi dari Dinasti Han: Menteri Dalam Negeri, Menteri Luar Negeri, dan Komandan Besar. Menteri Dalam Negeri mengawasi negara dan rakyatnya, Menteri Luar Negeri bertanggung jawab untuk pekerjaan publik dan pasokan air, dan Komandan Besar ambil alih urusan militer. Di lalu Han, mereka jabatan kehormatan setelah kekuasaan bergantian disita oleh",YES,koreksi-manual
 1450,0,5696,0x3B1B0,15,C1consort clan,C1enas clan,YES,
 1450,0,5697,0x3B1BF,11,R and the ,R dan,YES,
 1450,0,5698,0x3B1CA,10,C1eunuchs,C1kasim,YES,
@@ -11404,7 +11404,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5859,0x3D5B9,30,C1The Yellow Turban Rebellion,C1Pemberontakan Serban Kuning,YES,koreksi-manual
 1450,0,5860,0x3D5D7,44,R quelled after defeat of main rebel force.,R pingsan kalahkan pasukan pemberontak.,YES,koreksi-manual
 1450,0,5861,0x3D631,11,C1Sun Jian,C1Sun Jian,YES,
-1450,0,5862,0x3D63C,78,R appointed Grand Administrator of Chang Sha and tasked with subduing rebels.,R ditunjuk Administrator Besar Chang Sha dan ditugaskan pemberontak subduing.,YES,
+1450,0,5862,0x3D63C,78,R appointed Grand Administrator of Chang Sha and tasked with subduing rebels.,R ditunjuk Administrator Besar Chang Sha dan ditugaskan menumpas pemberontak.,YES,koreksi-manual
 1450,0,5863,0x3D6B9,9,C1Cao Pi,C1Cao Pi,YES,
 1450,0,5864,0x3D6C2,8,R born.,R lahir,YES,
 1450,0,5865,0x3D6F8,52,Emperor Ling dies and is succeeded by Emperor Shao.,Kaisar Ling mati dan berhasil oleh Kaisar Shao.,YES,
@@ -11423,7 +11423,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel,YES,
 1450,0,5878,0x3D87D,57,R slays his adoptive father Ding Yuan and is adopted by ,R membunuh ayah angkatnya Ding Yuan dan diadopsi oleh,YES,
 1450,0,5879,0x3D8B6,12,C1Dong Zhuo,C1Dong Zhuo,YES,
 1450,0,5880,0x3D8F5,12,C1Dong Zhuo,C1Dong Zhuo,YES,
-1450,0,5881,0x3D901,56,R disposes Emperor Shao and has Emperor Xian enthroned.,R disposes Kaisar Shao dan Kaisar Xian enthroned.,YES,
+1450,0,5881,0x3D901,56,R disposes Emperor Shao and has Emperor Xian enthroned.,R singkirkan Kaisar Shao dan menaikkan Kaisar Xian.,YES,koreksi-manual
 1450,0,5882,0x3D969,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,5883,0x3D973,74,R raises an army at Chen Liu and urges the other governors to bring down ,R angkat pasukan di Chen Liu dan mendesak gubernur lain buat menjatuhkan,YES,
 1450,0,5884,0x3D9BD,12,C1Dong Zhuo,C1Dong Zhuo,YES,

@@ -601,7 +601,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,920,0xA9BB,11,C1Zhao Yun,C1Zhao Yun,YES,Entry1450 ensik cepat
 1450,0,921,0xA9C6,136,"R, initially won many victories. However, at Tian Shui, Wei officer Jiang Wei made an impression upon the Shu forces by seeing through ","R, awalnya memenangkan banyak kemenangan. Namun, di Tian Shui, perwira Wei Jiang Wei membuat kesan pada pasukan Shu melihat melalui",YES,Entry1450 ensik cepat
 1450,0,922,0xAA4E,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
-1450,0,923,0xAA5C,34,R's ploys and faring evenly with ,R 's taktik dan faring merata,YES,Entry1450 ensik cepat
+1450,0,923,0xAA5C,34,R's ploys and faring evenly with ,Taktik R dan seimbang dengan,YES,Entry1450 ensik cepat
 1450,0,924,0xAA7E,11,C1Zhao Yun,C1Zhao Yun,YES,Entry1450 ensik cepat
 1450,0,925,0xAA89,25,"R. Admiring his skills, ","R. Kagum akan bakatnya,",YES,Entry1450 ensik cepat
 1450,0,926,0xAAA2,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
@@ -666,7 +666,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,985,0xB61D,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
 1450,0,986,0xB627,78,"R by sending him women's clothes and accessories, baiting him to attack. But ","R dengan mengirimnya pakaian dan aksesoris wanita, memancing dia serang.",YES,Entry1450 ensik cepat
 1450,0,987,0xB675,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
-1450,0,988,0xB67F,120,"R did not bite, and quelled his more agitated officers with decrees from the Emperor himself instructing not to attack.","R tak menggigit, dan quelled nya lebih perwira gelisah keputusan dari Kaisar sendiri menginstruksikan tak serang.",YES,Entry1450 ensik cepat
+1450,0,988,0xB67F,120,"R did not bite, and quelled his more agitated officers with decrees from the Emperor himself instructing not to attack.","R tak tergoda, dan ia tenangkan perwira yang gelisah dengan titah Kaisar sendiri yang memerintahkan tak menyerang.",YES,Entry1450 ensik cepat
 1450,0,989,0xB74E,17,The Falling Star,Bintang Jatuh,YES,Entry1450 ensik cepat
 1450,0,990,0xB760,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
 1450,0,991,0xB76A,22,R had predicted from ,R diramalkan dari,YES,Entry1450 ensik cepat
@@ -933,7 +933,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1252,0x111B0,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,1253,0x111BA,5,R's ,R,YES,Entry1450 ensik cepat
 1450,0,1254,0x111BF,11,C1Zhao Yun,C1Zhao Yun,YES,Entry1450 ensik cepat
-1450,0,1255,0x111CA,79,R. Historically was very studious and greatly respected scholars and teachers.,R. Historical studious dan dihormati ulama dan guru.,YES,Entry1450 ensik cepat
+1450,0,1255,0x111CA,79,R. Historically was very studious and greatly respected scholars and teachers.,R. Sejarahwan tekun dan sangat dihormati para ulama dan guru.,YES,Entry1450 ensik cepat
 1450,0,1256,0x11274,9,Cao Hong,Cao Hong,YES,Entry1450 ensik cepat
 1450,0,1257,0x1127E,29,A Wei officer and cousin of ,Seorang perwira Wei sepupu,YES,Entry1450 ensik cepat
 1450,0,1258,0x1129B,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat

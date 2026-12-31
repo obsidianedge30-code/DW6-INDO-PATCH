@@ -431,3 +431,29 @@ Istilah lain sudah konsisten: `lord`→`tuan/tuanku` (191/200), `emperor`→`kai
 (127/129), `army`→`pasukan` (296/399), `attack`→`serang` (275/337),
 `strategy`→`strategi` (64/68), `battle`→`perang/tempur` (pilihan sadar mengikuti
 irama kalimat, bukan sinonim acak).
+
+## Lapis kedua belas: sisa kata Inggris & kalimat kacau hasil mesin
+
+Pemindaian baru: kata berakhiran khas Inggris (`-tion, -ing, -ed, -ly, -ous,
+-sion, -ment`) di dalam teks Indonesia. 45 kemunculan; 40 sah (kata Indonesia
+memang berakhiran begitu: `penting`, `paling`, `sering`, `dinding`, `kuning`).
+Sisanya kata Inggris asli atau kalimat kacau terjemahan mesin, 12 baris diperbaiki:
+
+| Entry | Sebelum | Sesudah |
+|---|---|---|
+| `1450#988` | `R tak menggigit, dan quelled nya lebih perwira gelisah ...` | `R tak tergoda, dan ia tenangkan perwira yang gelisah dengan titah Kaisar sendiri yang memerintahkan tak menyerang.` |
+| `1450#1255` | `R. Historical studious dan dihormati ulama dan guru.` | `R. Sejarahwan tekun dan sangat dihormati para ulama dan guru.` |
+| `1450#923` | `R 's taktik dan faring merata` | `Taktik R dan seimbang dengan` |
+| `1450#4528` | `Tentara R kau Ting, mana tentara Wu berbaring di menunggu ...` | `Tentara R ke You Ting, tempat tentara Wu menyergap, hingga kemenangan besar bagi Wu.` |
+| `1450#4026` | `R kabur, ia ennoxied dan diberikan tanah` | `R kabur, ia diberi gelar dan tanah oleh` |
+| `1450#5881` | `R disposes Kaisar Shao dan Kaisar Xian enthroned.` | `R singkirkan Kaisar Shao dan menaikkan Kaisar Xian.` |
+| `1450#5862` | `... ditugaskan pemberontak subduing.` | `... ditugaskan menumpas pemberontak.` |
+| `1450#5336` | `... kekerasan jenderal Wu clubbing` | `... jenderal Wu yang memukul keras` |
+| `1450#2473` | `... persediaan stocking.` | `... bertanggung jawab atas persediaan.` |
+| `1450#5695` | `tiga posting eksekutif`, `mereka posting kehormatan` | `tiga jabatan eksekutif`, `mereka jabatan kehormatan` |
+| `1450#21` | `R pakai syal kuning kepala hormat pemimpin.` | `R pakai syal kuning di kepala sebagai tanda hormat pada guru mereka. Maka prajurit ini dikenal sebagai "Serban Kuning", dan gerakan mereka tercatat dalam sejarah sebagai "` |
+| `1450#813` | `Demis Zhang Fei` | `Kematian Zhang Fei` |
+| `35#723` | `Pikirkan saja merinding. Ada uang untukku, beri anak buahku.` | `Pikiran itu bikin merinding. Kalau ada uang untukku, berikan pada anak buahku.` |
+
+Pemindaian ulang: kata Inggris berakhiran (`quelled`, `ennobled`, `subduing`,
+`studious`, `posting`, `stocking`, `clubbing`, `faring`) = **0**.

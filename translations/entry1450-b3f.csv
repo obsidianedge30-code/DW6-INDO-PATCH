@@ -14,7 +14,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5333,0x36682,166,"R of the inner palace would often take political matters into their own hands, and by the Later Han Dynasty, there was frequent rivalry between the consort clan and ","R dari istana bagian dalam sering membawa masalah politik ke tangan mereka sendiri, dan oleh Dinasti Han Kemudian, sering ada persaingan antara klan permaisuri dan",YES,Entry1450 ensik cepat
 1450,0,5334,0x36728,10,C1eunuchs,C1kasim,YES,Entry1450 ensik cepat
 1450,0,5335,0x3678A,17,Desperate scheme,Skema putus asa,YES,Entry1450 ensik cepat
-1450,0,5336,0x3679C,216,Strategy in which you injure yourself just enough to deceive the enemy into thinking you are no longer a serious threat or that a rift has developed among allies. A famous example is the violent clubbing Wu general ,Strategi di mana kau melukai diri sendiri cukup untuk menipu musuh untuk berpikir kau tak lagi ancaman serius atau bahwa keretakan dikembangkan antara sekutu. Sebuah contoh terkenal kekerasan jenderal Wu clubbing,YES,Entry1450 ensik cepat
+1450,0,5336,0x3679C,216,Strategy in which you injure yourself just enough to deceive the enemy into thinking you are no longer a serious threat or that a rift has developed among allies. A famous example is the violent clubbing Wu general ,Strategi melukai diri sendiri secukupnya untuk mengelabui musuh agar kau dianggap bukan ancaman serius atau ada keretakan di antara sekutu. Contoh terkenal: jenderal Wu yang memukul keras,YES,Entry1450 ensik cepat
 1450,0,5337,0x36874,10,C1Zhou Yu,C1Zhou Yu,YES,Entry1450 ensik cepat
 1450,0,5338,0x3687E,8,R gave ,R,YES,Entry1450 ensik cepat
 1450,0,5339,0x36886,12,C1Huang Gai,C1Huang Gai,YES,Entry1450 ensik cepat
@@ -373,7 +373,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5692,0x3AF2B,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
 1450,0,5693,0x3AF34,115,"R personally paid them a visit. Both were extremely adept in political matters, helping the Sun family to prosper.","R pribadi mengunjungi mereka. Keduanya mahir dalam hal-hal politik, membantu keluarga Sun untuk makmur.",YES,Entry1450 ensik cepat
 1450,0,5694,0x3AFFA,19,Three Excellencies,Tiga Excellency,YES,Entry1450 ensik cepat
-1450,0,5695,0x3B00E,418,"Collective name for the three highest executive posts of the Han Dynasty: Minister of Interior, Minister of Exterior, and Grand Commander. The Minister of Interior oversaw the nation and its people, the Minister of Exterior was responsible for public works and the water supply, and the Grand Commander took charge of military affairs. In Later Han, they were honorary posts after power was alternately seized by the ","Nama kolektif untuk tiga posting eksekutif tertinggi dari Dinasti Han: Menteri Dalam Negeri, Menteri Luar Negeri, dan Komandan Besar. Menteri Dalam Negeri mengawasi negara dan rakyatnya, Menteri Luar Negeri bertanggung jawab untuk pekerjaan publik dan pasokan air, dan Komandan Besar ambil alih urusan militer. Di lalu Han, mereka posting kehormatan setelah kekuasaan bergantian disita oleh",YES,Entry1450 ensik cepat
+1450,0,5695,0x3B00E,418,"Collective name for the three highest executive posts of the Han Dynasty: Minister of Interior, Minister of Exterior, and Grand Commander. The Minister of Interior oversaw the nation and its people, the Minister of Exterior was responsible for public works and the water supply, and the Grand Commander took charge of military affairs. In Later Han, they were honorary posts after power was alternately seized by the ","Nama kolektif untuk tiga jabatan eksekutif tertinggi dari Dinasti Han: Menteri Dalam Negeri, Menteri Luar Negeri, dan Komandan Besar. Menteri Dalam Negeri mengawasi negara dan rakyatnya, Menteri Luar Negeri bertanggung jawab untuk pekerjaan publik dan pasokan air, dan Komandan Besar ambil alih urusan militer. Di lalu Han, mereka jabatan kehormatan setelah kekuasaan bergantian disita oleh",YES,Entry1450 ensik cepat
 1450,0,5696,0x3B1B0,15,C1consort clan,C1enas clan,YES,Entry1450 ensik cepat
 1450,0,5697,0x3B1BF,11,R and the ,R dan,YES,Entry1450 ensik cepat
 1450,0,5698,0x3B1CA,10,C1eunuchs,C1kasim,YES,Entry1450 ensik cepat
@@ -540,7 +540,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5859,0x3D5B9,30,C1The Yellow Turban Rebellion,C1Pemberontakan Serban Kuning,YES,Entry1450 ensik cepat
 1450,0,5860,0x3D5D7,44,R quelled after defeat of main rebel force.,R pingsan kalahkan pasukan pemberontak.,YES,Entry1450 ensik cepat
 1450,0,5861,0x3D631,11,C1Sun Jian,C1Sun Jian,YES,Entry1450 ensik cepat
-1450,0,5862,0x3D63C,78,R appointed Grand Administrator of Chang Sha and tasked with subduing rebels.,R ditunjuk Administrator Besar Chang Sha dan ditugaskan pemberontak subduing.,YES,Entry1450 ensik cepat
+1450,0,5862,0x3D63C,78,R appointed Grand Administrator of Chang Sha and tasked with subduing rebels.,R ditunjuk Administrator Besar Chang Sha dan ditugaskan menumpas pemberontak.,YES,Entry1450 ensik cepat
 1450,0,5863,0x3D6B9,9,C1Cao Pi,C1Cao Pi,YES,Entry1450 ensik cepat
 1450,0,5864,0x3D6C2,8,R born.,R lahir,YES,Entry1450 ensik cepat
 1450,0,5865,0x3D6F8,52,Emperor Ling dies and is succeeded by Emperor Shao.,Kaisar Ling mati dan berhasil oleh Kaisar Shao.,YES,Entry1450 ensik cepat
@@ -559,7 +559,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5878,0x3D87D,57,R slays his adoptive father Ding Yuan and is adopted by ,R membunuh ayah angkatnya Ding Yuan dan diadopsi oleh,YES,Entry1450 ensik cepat
 1450,0,5879,0x3D8B6,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik cepat
 1450,0,5880,0x3D8F5,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik cepat
-1450,0,5881,0x3D901,56,R disposes Emperor Shao and has Emperor Xian enthroned.,R disposes Kaisar Shao dan Kaisar Xian enthroned.,YES,Entry1450 ensik cepat
+1450,0,5881,0x3D901,56,R disposes Emperor Shao and has Emperor Xian enthroned.,R singkirkan Kaisar Shao dan menaikkan Kaisar Xian.,YES,Entry1450 ensik cepat
 1450,0,5882,0x3D969,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,5883,0x3D973,74,R raises an army at Chen Liu and urges the other governors to bring down ,R angkat pasukan di Chen Liu dan mendesak gubernur lain buat menjatuhkan,YES,Entry1450 ensik cepat
 1450,0,5884,0x3D9BD,12,C1Dong Zhuo,C1Dong Zhuo,YES,Entry1450 ensik cepat

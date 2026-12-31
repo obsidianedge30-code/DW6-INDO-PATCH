@@ -3794,7 +3794,7 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 35,4,720,0x10F91,39,38,32,muat-slot,tidak,,Make way! No power can stop Gan Ning!!,Minggir! Gan Ning tak terhenti!!
 35,4,721,0x10FB8,62,61,57,muat-slot,tidak,,You won't grow up. Selfish and irresponsible to the very end.,Kau tak dewasa. Egois tak bertanggung jawab sampai akhir.
 35,4,722,0x10FF6,94,93,65,muat-slot,tidak,,"I like adventure, that's the way I am and always will be. Taking my ease in a world of peace?","Suka petualangan, begitu aku selamanya. Bersantai di dunia damai?"
-35,4,723,0x11054,90,89,60,muat-slot,tidak,,"The thought puts shivers down my spine. If there's money coming to me, give it to my men.","Pikirkan saja merinding. Ada uang untukku, beri anak buahku."
+35,4,723,0x11054,90,89,78,muat-slot,ya,koreksi-manual,"The thought puts shivers down my spine. If there's money coming to me, give it to my men.","Pikiran itu bikin merinding. Kalau ada uang untukku, berikan pada anak buahku."
 35,4,724,0x110AE,44,43,27,muat-slot,tidak,,Be seeing ya. It was all kinda interesting.,Sampai jumpa. Menarik juga.
 35,4,725,0x110DA,11,10,8,muat-slot,tidak,,What's up?,Ada apa?
 35,4,726,0x110E5,92,91,67,muat-slot,tidak,,"We don't need money or stupid stuff like that! We just want adventures, the same as you do!","Uang dan hal bodoh tak perlu! Kami mau petualangan, sama sepertimu!"
@@ -5307,7 +5307,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 36,5,8,0xF0F,21,20,19,muat-slot,tidak,,Wu Lt. Tiger General,Jenderal Harimau Wu
 36,5,9,0xF24,17,16,15,muat-slot,ya,koreksi-manual,Wei East General,Jend. Timur Wei
 36,5,10,0xF35,24,23,23,muat-slot,tidak,,Shu 3rd Assault General,Jenderal Serbu ke-3 Shu
-36,5,11,0xF4D,18,17,15,muat-slot,ya,koreksi-manual,Wei Field General,Jend. Medan Wei
+36,5,11,0xF4D,18,17,5,muat-slot,ya,koreksi-manual,Wei Field General,Jend.
 36,5,12,0xF5F,12,11,10,muat-slot,tidak,,Wei Emperor,Kaisar Wei
 36,6,0,0xFA4,11,10,10,muat-slot,tidak,,Zhang Jiao,Zhang Jiao
 36,6,1,0xFAF,9,8,8,muat-slot,tidak,,Sun Quan,Sun Quan
@@ -5563,7 +5563,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,18,0xF52,28,27,27,muat-slot,ya,koreksi-manual,The Yellow Turban Rebellion,Pemberontakan Serban Kuning
 1450,0,19,0xF6E,20,18,17,muat-slot,tidak,,All soldiers under ,Prajurit di bawah
 1450,0,20,0xF82,13,12,12,muat-slot,tidak,,C1Zhang Jiao,C1Zhang Jiao
-1450,0,21,0xF8F,183,182,116,muat-slot,ya,koreksi-manual,"R wore yellow scarves around their heads as a tribute to their master. Thus, these soldiers came to be known as the ""Yellow Turbans,"" and their movement would go down in history as ""","R pakai syal kuning kepala hormat pemimpin. Prajurit ini dikenal ""Serban Kuning"", gerakan tercatat sejarah sebagai """
+1450,0,21,0xF8F,183,182,171,muat-slot,ya,koreksi-manual,"R wore yellow scarves around their heads as a tribute to their master. Thus, these soldiers came to be known as the ""Yellow Turbans,"" and their movement would go down in history as ""","R pakai syal kuning di kepala sebagai tanda hormat pada guru mereka. Maka prajurit ini dikenal sebagai ""Serban Kuning"", dan gerakan mereka tercatat dalam sejarah sebagai """
 1450,0,22,0x1046,30,29,29,muat-slot,ya,koreksi-manual,C1The Yellow Turban Rebellion,C1Pemberontakan Serban Kuning
 1450,0,23,0x1064,112,111,96,muat-slot,tidak,,"R."" Their unity made them seem unstoppable as they tore through the Imperial Forces in regions across the land.","R."" Kesatuan buat mereka tak terbendung saat terobos Pasukan Kekaisaran berbagai wilayah negeri."
 1450,0,24,0x112A,20,19,12,muat-slot,tidak,,The Han's Offensive,Serangan Han
@@ -6465,7 +6465,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,920,0xA9BB,11,10,10,muat-slot,tidak,,C1Zhao Yun,C1Zhao Yun
 1450,0,921,0xA9C6,136,134,131,muat-slot,ya,,"R, initially won many victories. However, at Tian Shui, Wei officer Jiang Wei made an impression upon the Shu forces by seeing through ","R, awalnya memenangkan banyak kemenangan. Namun, di Tian Shui, perwira Wei Jiang Wei membuat kesan pada pasukan Shu melihat melalui"
 1450,0,922,0xAA4E,14,13,13,muat-slot,ya,,C1Zhuge Liang,C1Zhuge Liang
-1450,0,923,0xAA5C,34,32,29,muat-slot,ya,,R's ploys and faring evenly with ,R 's taktik dan faring merata
+1450,0,923,0xAA5C,34,32,28,muat-slot,ya,koreksi-manual,R's ploys and faring evenly with ,Taktik R dan seimbang dengan
 1450,0,924,0xAA7E,11,10,10,muat-slot,tidak,,C1Zhao Yun,C1Zhao Yun
 1450,0,925,0xAA89,25,23,23,muat-slot,ya,koreksi-manual,"R. Admiring his skills, ","R. Kagum akan bakatnya,"
 1450,0,926,0xAAA2,14,13,13,muat-slot,ya,,C1Zhuge Liang,C1Zhuge Liang
@@ -6530,7 +6530,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,985,0xB61D,10,9,9,muat-slot,tidak,,C1Sima Yi,C1Sima Yi
 1450,0,986,0xB627,78,76,72,muat-slot,ya,,"R by sending him women's clothes and accessories, baiting him to attack. But ","R dengan mengirimnya pakaian dan aksesoris wanita, memancing dia serang."
 1450,0,987,0xB675,10,9,9,muat-slot,tidak,,C1Sima Yi,C1Sima Yi
-1450,0,988,0xB67F,120,119,113,muat-slot,ya,,"R did not bite, and quelled his more agitated officers with decrees from the Emperor himself instructing not to attack.","R tak menggigit, dan quelled nya lebih perwira gelisah keputusan dari Kaisar sendiri menginstruksikan tak serang."
+1450,0,988,0xB67F,120,119,114,muat-slot,ya,koreksi-manual,"R did not bite, and quelled his more agitated officers with decrees from the Emperor himself instructing not to attack.","R tak tergoda, dan ia tenangkan perwira yang gelisah dengan titah Kaisar sendiri yang memerintahkan tak menyerang."
 1450,0,989,0xB74E,17,16,13,muat-slot,tidak,,The Falling Star,Bintang Jatuh
 1450,0,990,0xB760,10,9,9,muat-slot,tidak,,C1Sima Yi,C1Sima Yi
 1450,0,991,0xB76A,22,20,17,muat-slot,tidak,,R had predicted from ,R diramalkan dari
@@ -6797,7 +6797,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,1252,0x111B0,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
 1450,0,1253,0x111BA,5,3,1,muat-slot,tidak,,R's ,R
 1450,0,1254,0x111BF,11,10,10,muat-slot,tidak,,C1Zhao Yun,C1Zhao Yun
-1450,0,1255,0x111CA,79,78,52,muat-slot,tidak,,R. Historically was very studious and greatly respected scholars and teachers.,R. Historical studious dan dihormati ulama dan guru.
+1450,0,1255,0x111CA,79,78,61,muat-slot,ya,koreksi-manual,R. Historically was very studious and greatly respected scholars and teachers.,R. Sejarahwan tekun dan sangat dihormati para ulama dan guru.
 1450,0,1256,0x11274,9,8,8,muat-slot,tidak,,Cao Hong,Cao Hong
 1450,0,1257,0x1127E,29,27,26,muat-slot,ya,,A Wei officer and cousin of ,Seorang perwira Wei sepupu
 1450,0,1258,0x1129B,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
@@ -8015,7 +8015,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,2470,0x1C648,8,7,7,muat-slot,tidak,,Li Feng,Li Feng
 1450,0,2471,0x1C651,30,28,25,muat-slot,ya,,An officer of Shu and son of ,Seorang perwira Shu putra
 1450,0,2472,0x1C66F,9,8,8,muat-slot,tidak,,C1Li Yan,C1Li Yan
-1450,0,2473,0x1C678,174,173,158,muat-slot,tidak,,"R. When his father failed to deliver provisions and was consequently dismissed, Li Feng took his father's place as Vice-minister and was responsible for stocking provisions.","R. Ketika ayahnya gagal untuk beri ketentuan dan karena dipecat, Li Feng ambil tempat ayahnya sebagai Menteri dan bertanggung jawab untuk persediaan stocking."
+1450,0,2473,0x1C678,174,173,148,muat-slot,ya,koreksi-manual,"R. When his father failed to deliver provisions and was consequently dismissed, Li Feng took his father's place as Vice-minister and was responsible for stocking provisions.","R. Saat ayahnya gagal memasok perbekalan dan dipecat, Li Feng ambil alih posisi ayahnya sebagai Wakil Menteri dan bertanggung jawab atas persediaan."
 1450,0,2474,0x1C780,7,6,6,muat-slot,tidak,,Li Jue,Li Jue
 1450,0,2475,0x1C788,23,21,16,muat-slot,ya,,An officer who served ,Perwira melayani
 1450,0,2476,0x1C79F,12,11,11,muat-slot,tidak,,C1Dong Zhuo,C1Dong Zhuo
@@ -9568,7 +9568,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,4023,0x2A1E6,10,9,9,muat-slot,tidak,,C1Han Sui,C1Han Sui
 1450,0,4024,0x2A1F0,22,20,19,muat-slot,tidak,,R's surrender. After ,R menyerah. Setelah
 1450,0,4025,0x2A206,10,9,9,muat-slot,tidak,,C1Ma Chao,C1Ma Chao
-1450,0,4026,0x2A210,45,43,40,muat-slot,ya,,"R fled, he was ennobled and granted land by ","R kabur, ia ennoxied dan diberikan tanah"
+1450,0,4026,0x2A210,45,43,39,muat-slot,ya,koreksi-manual,"R fled, he was ennobled and granted land by ","R kabur, ia diberi gelar dan tanah oleh"
 1450,0,4027,0x2A23D,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
 1450,0,4028,0x2A2A4,9,8,8,muat-slot,ya,koreksi-manual,Yang Xiu,Yang Xiu
 1450,0,4029,0x2A2AE,105,103,96,muat-slot,tidak,,"A Wei officer and the son of Captain Yang Biao of the Later Han. Although talented, he was neglected by ","Seorang perwira Wei dan anak Kapten Biao dari Han Kemudian. Meskipun berbakat, ia diabaikan oleh"
@@ -10070,7 +10070,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,4525,0x2F01B,10,9,9,muat-slot,tidak,,C1Cao Xiu,C1Cao Xiu
 1450,0,4526,0x2F025,63,61,49,muat-slot,ya,,"R, and even cut his beloved hair to earn his trust. He guided ","R, bahkan memotong rambutnya tercinta mendapatkan"
 1450,0,4527,0x2F064,10,9,9,muat-slot,tidak,,C1Cao Xiu,C1Cao Xiu
-1450,0,4528,0x2F06E,94,93,92,muat-slot,ya,,"R's army to You Ting, where the Wu army was lying in wait, leading to a great victory for Wu.","Tentara R kau Ting, mana tentara Wu berbaring di menunggu, menyebabkan menang besar bagi Wu."
+1450,0,4528,0x2F06E,94,93,84,muat-slot,ya,koreksi-manual,"R's army to You Ting, where the Wu army was lying in wait, leading to a great victory for Wu.","Tentara R ke You Ting, tempat tentara Wu menyergap, hingga kemenangan besar bagi Wu."
 1450,0,4529,0x2F124,9,8,8,muat-slot,tidak,,Zhou Tai,Zhou Tai
 1450,0,4530,0x2F12E,31,29,27,muat-slot,ya,koreksi-manual,A Wu officer. Zhou Tai joined ,Perwira Wu. Zhou Tai gabung
 1450,0,4531,0x2F14D,9,8,8,muat-slot,tidak,,C1Sun Ce,C1Sun Ce
@@ -10878,7 +10878,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,5333,0x36682,166,164,163,muat-slot,tidak,,"R of the inner palace would often take political matters into their own hands, and by the Later Han Dynasty, there was frequent rivalry between the consort clan and ","R dari istana bagian dalam sering membawa masalah politik ke tangan mereka sendiri, dan oleh Dinasti Han Kemudian, sering ada persaingan antara klan permaisuri dan"
 1450,0,5334,0x36728,10,9,7,muat-slot,tidak,,C1eunuchs,C1kasim
 1450,0,5335,0x3678A,17,16,15,muat-slot,tidak,,Desperate scheme,Skema putus asa
-1450,0,5336,0x3679C,216,214,212,muat-slot,ya,,Strategy in which you injure yourself just enough to deceive the enemy into thinking you are no longer a serious threat or that a rift has developed among allies. A famous example is the violent clubbing Wu general ,Strategi di mana kau melukai diri sendiri cukup untuk menipu musuh untuk berpikir kau tak lagi ancaman serius atau bahwa keretakan dikembangkan antara sekutu. Sebuah contoh terkenal kekerasan jenderal Wu clubbing
+1450,0,5336,0x3679C,216,214,187,muat-slot,ya,koreksi-manual,Strategy in which you injure yourself just enough to deceive the enemy into thinking you are no longer a serious threat or that a rift has developed among allies. A famous example is the violent clubbing Wu general ,Strategi melukai diri sendiri secukupnya untuk mengelabui musuh agar kau dianggap bukan ancaman serius atau ada keretakan di antara sekutu. Contoh terkenal: jenderal Wu yang memukul keras
 1450,0,5337,0x36874,10,9,9,muat-slot,tidak,,C1Zhou Yu,C1Zhou Yu
 1450,0,5338,0x3687E,8,6,1,muat-slot,ya,,R gave ,R
 1450,0,5339,0x36886,12,11,11,muat-slot,tidak,,C1Huang Gai,C1Huang Gai
@@ -11237,7 +11237,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,5692,0x3AF2B,9,8,8,muat-slot,tidak,,C1Sun Ce,C1Sun Ce
 1450,0,5693,0x3AF34,115,114,103,muat-slot,tidak,,"R personally paid them a visit. Both were extremely adept in political matters, helping the Sun family to prosper.","R pribadi mengunjungi mereka. Keduanya mahir dalam hal-hal politik, membantu keluarga Sun untuk makmur."
 1450,0,5694,0x3AFFA,19,18,15,muat-slot,tidak,,Three Excellencies,Tiga Excellency
-1450,0,5695,0x3B00E,418,416,390,muat-slot,tidak,,"Collective name for the three highest executive posts of the Han Dynasty: Minister of Interior, Minister of Exterior, and Grand Commander. The Minister of Interior oversaw the nation and its people, the Minister of Exterior was responsible for public works and the water supply, and the Grand Commander took charge of military affairs. In Later Han, they were honorary posts after power was alternately seized by the ","Nama kolektif untuk tiga posting eksekutif tertinggi dari Dinasti Han: Menteri Dalam Negeri, Menteri Luar Negeri, dan Komandan Besar. Menteri Dalam Negeri mengawasi negara dan rakyatnya, Menteri Luar Negeri bertanggung jawab untuk pekerjaan publik dan pasokan air, dan Komandan Besar ambil alih urusan militer. Di lalu Han, mereka posting kehormatan setelah kekuasaan bergantian disita oleh"
+1450,0,5695,0x3B00E,418,416,390,muat-slot,ya,koreksi-manual,"Collective name for the three highest executive posts of the Han Dynasty: Minister of Interior, Minister of Exterior, and Grand Commander. The Minister of Interior oversaw the nation and its people, the Minister of Exterior was responsible for public works and the water supply, and the Grand Commander took charge of military affairs. In Later Han, they were honorary posts after power was alternately seized by the ","Nama kolektif untuk tiga jabatan eksekutif tertinggi dari Dinasti Han: Menteri Dalam Negeri, Menteri Luar Negeri, dan Komandan Besar. Menteri Dalam Negeri mengawasi negara dan rakyatnya, Menteri Luar Negeri bertanggung jawab untuk pekerjaan publik dan pasokan air, dan Komandan Besar ambil alih urusan militer. Di lalu Han, mereka jabatan kehormatan setelah kekuasaan bergantian disita oleh"
 1450,0,5696,0x3B1B0,15,14,11,muat-slot,tidak,,C1consort clan,C1enas clan
 1450,0,5697,0x3B1BF,11,9,5,muat-slot,tidak,,R and the ,R dan
 1450,0,5698,0x3B1CA,10,9,7,muat-slot,tidak,,C1eunuchs,C1kasim
@@ -11404,7 +11404,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,5859,0x3D5B9,30,29,29,muat-slot,ya,koreksi-manual,C1The Yellow Turban Rebellion,C1Pemberontakan Serban Kuning
 1450,0,5860,0x3D5D7,44,43,39,muat-slot,ya,koreksi-manual,R quelled after defeat of main rebel force.,R pingsan kalahkan pasukan pemberontak.
 1450,0,5861,0x3D631,11,10,10,muat-slot,tidak,,C1Sun Jian,C1Sun Jian
-1450,0,5862,0x3D63C,78,77,77,muat-slot,ya,,R appointed Grand Administrator of Chang Sha and tasked with subduing rebels.,R ditunjuk Administrator Besar Chang Sha dan ditugaskan pemberontak subduing.
+1450,0,5862,0x3D63C,78,77,77,muat-slot,ya,koreksi-manual,R appointed Grand Administrator of Chang Sha and tasked with subduing rebels.,R ditunjuk Administrator Besar Chang Sha dan ditugaskan menumpas pemberontak.
 1450,0,5863,0x3D6B9,9,8,8,muat-slot,tidak,,C1Cao Pi,C1Cao Pi
 1450,0,5864,0x3D6C2,8,7,7,muat-slot,ya,,R born.,R lahir
 1450,0,5865,0x3D6F8,52,51,47,muat-slot,tidak,,Emperor Ling dies and is succeeded by Emperor Shao.,Kaisar Ling mati dan berhasil oleh Kaisar Shao.
@@ -11423,7 +11423,7 @@ Lieutenant Colonel",Cao Cao Letnan Kolonel
 1450,0,5878,0x3D87D,57,55,53,muat-slot,tidak,,R slays his adoptive father Ding Yuan and is adopted by ,R membunuh ayah angkatnya Ding Yuan dan diadopsi oleh
 1450,0,5879,0x3D8B6,12,11,11,muat-slot,tidak,,C1Dong Zhuo,C1Dong Zhuo
 1450,0,5880,0x3D8F5,12,11,11,muat-slot,tidak,,C1Dong Zhuo,C1Dong Zhuo
-1450,0,5881,0x3D901,56,55,49,muat-slot,tidak,,R disposes Emperor Shao and has Emperor Xian enthroned.,R disposes Kaisar Shao dan Kaisar Xian enthroned.
+1450,0,5881,0x3D901,56,55,51,muat-slot,ya,koreksi-manual,R disposes Emperor Shao and has Emperor Xian enthroned.,R singkirkan Kaisar Shao dan menaikkan Kaisar Xian.
 1450,0,5882,0x3D969,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
 1450,0,5883,0x3D973,74,72,72,muat-slot,ya,,R raises an army at Chen Liu and urges the other governors to bring down ,R angkat pasukan di Chen Liu dan mendesak gubernur lain buat menjatuhkan
 1450,0,5884,0x3D9BD,12,11,11,muat-slot,tidak,,C1Dong Zhuo,C1Dong Zhuo
