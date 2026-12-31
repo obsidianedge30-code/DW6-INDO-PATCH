@@ -1576,23 +1576,23 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,4,1515,0x1C963,68,75,72,muat-slot,ya,terjemahan-ulang-model,"Well done, <ESC>C1Dian Wei<ESC>R! Your spirit has enflamed my troops!@01515","Bagus, <ESC>C1Dian Wei<ESC>R! Semangatmu telah meradang pasukanku!@01515"
 10,4,1516,0x1C9A7,62,69,51,muat-slot,ya,koreksi-manual,<ESC>C1Dian Wei<ESC>R! You have come to aid me in my troubles? @01516,<ESC>C1Dian Wei<ESC>R! Kau datang membantuku?@01516
 10,4,1517,0x1C9E5,86,85,79,muat-slot,ya,koreksi-manual,"As always, an impressive display! Now, come with me and we will fight together!@01517","Seperti biasa, mengesankan! Sekarang ikut aku dan kita bertarung bersama!@01517"
-10,4,1518,0x1CA3B,87,94,78,muat-slot,ya,terjemahan-ulang-model,"I had not expected this of you, <ESC>C1Dian Wei<ESC>R. But very well. Leave them to me. @01518","Aku tak menyangka ini terjadi padamu, <ESC>C1Dian Wei<ESC>R. Tapi baik. @01518"
+10,4,1518,0x1CA3B,87,94,90,muat-slot,ya,koreksi-manual,"I had not expected this of you, <ESC>C1Dian Wei<ESC>R. But very well. Leave them to me. @01518","Aku tak menduga ini darimu, <ESC>C1Dian Wei<ESC>R. Tapi baiklah. Serahkan pada kita.@01518"
 10,4,1519,0x1CA92,35,42,32,muat-slot,ya,terjemahan-ulang-model,"<ESC>C1Dian Wei<ESC>R, you did well!@01519",<ESC>C1Dian Wei<ESC>R Kau @01519
 10,4,1520,0x1CAB5,69,76,72,muat-slot,ya,terjemahan-ulang-model,"Well done, <ESC>C1Dian Wei<ESC>R. A deed worthy of the legends of old!@01520","Bagus, <ESC>C1Dian Wei<ESC>R. Sebuah perbuatan layak legenda kuno!@01520"
 10,4,1521,0x1CAFA,77,84,82,muat-slot,ya,terjemahan-ulang-model,"Let us go on. With <ESC>C1Dian Wei<ESC>R at my side, there is nothing to fear!@01521","Mari kita pergi. <ESC>C1Dian Wei<ESC>R Di sisiku, tak ada perlu ditakutkan! @01521"
-10,4,1522,0x1CB47,65,64,20,muat-slot,ya,terjemahan-ulang-model,"That was you, son? Well I cannot allow you to outshine me!@01522","Itu kau, nak? @01522"
-10,4,1523,0x1CB88,62,61,45,muat-slot,ya,terjemahan-ulang-model,My thanks! I must be getting old to be aided by my son!@01523,(aku berterima kasih) berterima kasih. @01523
+10,4,1522,0x1CB47,65,64,52,muat-slot,ya,koreksi-manual,"That was you, son? Well I cannot allow you to outshine me!@01522","Itu kau, Anakku? Aku tak boleh kalah bersinar!@01522"
+10,4,1523,0x1CB88,62,61,54,muat-slot,ya,koreksi-manual,My thanks! I must be getting old to be aided by my son!@01523,Terima kasih! Aku sudah tua bila dibantu anakku!@01523
 10,4,1524,0x1CBC6,70,69,63,muat-slot,ya,terjemahan-ulang-model,"You cut open your own path, relying on no one else. I am proud!@01524","Kau membuka jalanmu sendiri, tak mengkaulkan orang lain. @01524"
-10,4,1525,0x1CC0C,70,69,40,muat-slot,ya,terjemahan-ulang-model,"You have people following you? As your father, I must aid you. @01525",Kau punya orang yang mengikutimu? @01525
-10,4,1526,0x1CC52,55,54,37,muat-slot,ya,terjemahan-ulang-model,"We worked well together. I am proud of you, son.@01526",Kami bekerja sama dengan baik. @01526
+10,4,1525,0x1CC0C,70,69,64,muat-slot,ya,koreksi-manual,"You have people following you? As your father, I must aid you. @01525","Ada orang mengikutimu? Sebagai ayahmu, aku harus membantu.@01525"
+10,4,1526,0x1CC52,55,54,47,muat-slot,ya,koreksi-manual,"We worked well together. I am proud of you, son.@01526",Kerja sama kita bagus. Aku bangga padamu.@01526
 10,4,1527,0x1CC89,22,21,17,muat-slot,ya,terjemahan-ulang-model,"Well done, son!@01527","Bagus, Nak!@01527"
-10,4,1528,0x1CC9F,64,63,26,muat-slot,ya,terjemahan-ulang-model,"Come with me, son! I shall show you the path of conquest!@01528","Ikut denganku, Nak! @01528"
+10,4,1528,0x1CC9F,64,63,53,muat-slot,ya,koreksi-manual,"Come with me, son! I shall show you the path of conquest!@01528","Ikut aku, Anakku! Kutunjukkan jalan penaklukan!@01528"
 10,4,1529,0x1CCE6,59,58,53,muat-slot,ya,terjemahan-ulang-model,We must not allow them to have all the glory! Fight!@01529,Kita tak boleh biarkan mereka punya kemuliaan! @01529
 10,4,1530,0x1CD21,32,31,27,muat-slot,ya,terjemahan-ulang-model,You have come? My thanks!@01530,Kau datang?(Aku Maha @01530
-10,4,1531,0x1CD41,75,74,48,muat-slot,ya,terjemahan-ulang-model,"Fighting alone. That is a bad habit. However, the result was superb!@01531",Bertarung sendirian. Itu kebiasaan buruk. @01531
+10,4,1531,0x1CD41,75,74,70,muat-slot,ya,koreksi-manual,"Fighting alone. That is a bad habit. However, the result was superb!@01531",Bertarung sendiri itu kebiasaan buruk. Tapi hasilnya luar biasa!@01531
 10,4,1532,0x1CD8C,57,56,52,muat-slot,ya,terjemahan-ulang-model,"You have brought the foe here. Now, it is my turn.@01532","Kau membawa musuh kemari. Sekarang, giliranku.@01532"
 10,4,1533,0x1CDC5,66,65,61,muat-slot,ya,terjemahan-ulang-model,I believe they now realize the stupidity of their actions. @01533,Aku percaya mereka menyadari kebodohan tindakan mereka.@01533
-10,4,1534,0x1CE07,42,41,13,muat-slot,ya,terjemahan-ulang-model,Well done! You performed admirably!@01534,Bagus! @01534
+10,4,1534,0x1CE07,42,41,38,muat-slot,ya,koreksi-manual,Well done! You performed admirably!@01534,Kerja bagus! Kau tampil memukau!@01534
 10,4,1535,0x1CE31,56,55,53,muat-slot,ya,terjemahan-ulang-model,"Now, forward! I would ask that you accompany us. @01535",", maju! Aku bakal memintamu buat menemani kami.@01535"
 10,4,1536,0x1CE69,40,39,39,muat-slot,ya,terjemahan-ulang-model,Fight on! We must not fall short!@01536,Teruskan! Kita tidak boleh jatuh!@01536
 10,4,1537,0x1CE91,65,64,60,muat-slot,ya,terjemahan-ulang-model,This was not according to plan. I thank you for your aid. @01537,Ini tak sesuai dengan rencana. makasih atas bantuanmu.@01537
@@ -1604,206 +1604,206 @@ Entry,Section,Index,OffsetHex,SlotLen,OrigLen,NewLen,Status,Diubah,Notes,Origina
 10,4,1543,0x1CFB7,45,52,49,muat-slot,ya,terjemahan-ulang-model,We must not be outdone by <ESC>C1Sun Ce<ESC>R!@01543,Kita tidak boleh kalah <ESC>C1Sun Ce<ESC>R!@01543
 10,4,1544,0x1CFE4,42,49,46,muat-slot,ya,terjemahan-ulang-model,"I knew you would come, <ESC>C1Sun Ce<ESC>R!@01544",Aku tahu kau bakal <ESC>C1Sun Ce<ESC>R! @01544
 10,4,1545,0x1D00E,65,64,53,muat-slot,ya,terjemahan-ulang-model,You appear to be having fun. You truly do shine in battle.@01545,Kau terlihat senang. Kau bersinar dalam tempur.@01545
-10,4,1546,0x1D04F,73,80,48,muat-slot,ya,terjemahan-ulang-model,"This is not like you, <ESC>C1Sun Ce<ESC>R. But fine, let me deal with it. @01546","Ini tak seperti kau, <ESC>C1Sun Ce<ESC>R. @01546"
+10,4,1546,0x1D04F,73,80,72,muat-slot,ya,koreksi-manual,"This is not like you, <ESC>C1Sun Ce<ESC>R. But fine, let me deal with it. @01546","Ini tak seperti dirimu, <ESC>C1Sun Ce<ESC>R. Baiklah, biar kuurus.@01546"
 10,4,1547,0x1D098,51,50,50,muat-slot,ya,terjemahan-ulang-model,There is no one who can withstand you and I!@01547,tak ada orang yang bisa menahan kau dan aku!@01547
 10,4,1548,0x1D0CB,32,39,31,muat-slot,ya,terjemahan-ulang-model,"Well fought, <ESC>C1Sun Ce<ESC>R!@01548",Nah <ESC>C1Sun Ce<ESC>R! @01548
 10,4,1549,0x1D0EB,45,44,42,muat-slot,ya,terjemahan-ulang-model,Let us go! Our victory lies yet ahead!@01549,Biarkan kami pergi! Menang kita ada!@01549
 10,4,1550,0x1D118,60,67,64,muat-slot,ya,terjemahan-ulang-model,"The sight of you always inspires me, <ESC>C1Xiao Qiao<ESC>R. @01550","Pkaunganmu selalu menginspirasiku, <ESC>C1Xiao Qiao<ESC>R.@01550"
 10,4,1551,0x1D154,60,67,66,muat-slot,ya,terjemahan-ulang-model,<ESC>C1Xiao Qiao<ESC>R! I cannot lose while you are watching!@01551,<ESC>C1Xiao Qiao<ESC>R! Aku tak bisa kalah saat kau melihat!@01551
-10,4,1552,0x1D190,92,99,75,muat-slot,ya,terjemahan-ulang-model,"I had no idea you could fight so well, <ESC>C1Xiao Qiao<ESC>R! But, I beg you to be careful. @01552","Aku tak tahu kau bisa bertarung dengan baik, <ESC>C1Xiao Qiao<ESC>R! @01552"
-10,4,1553,0x1D1EC,52,51,14,muat-slot,ya,terjemahan-ulang-model,Vermin! You shall pay for chasing my beloved!@01553,Vermin! @01553
+10,4,1552,0x1D190,92,99,86,muat-slot,ya,koreksi-manual,"I had no idea you could fight so well, <ESC>C1Xiao Qiao<ESC>R! But, I beg you to be careful. @01552","Tak kusangka kau jago bertarung, <ESC>C1Xiao Qiao<ESC>R! Tapi kumohon hati-hati.@01552"
+10,4,1553,0x1D1EC,52,51,47,muat-slot,ya,koreksi-manual,Vermin! You shall pay for chasing my beloved!@01553,Keparat! Kau menyesal mengejar kekasihku!@01553
 10,4,1554,0x1D220,53,60,59,muat-slot,ya,terjemahan-ulang-model,"I enjoy fighting at your side, <ESC>C1Xiao Qiao<ESC>R!@01554","Aku menikmati tempur sisimu, <ESC>C1Xiao Qiao<ESC>R! @01554"
 10,4,1555,0x1D255,33,40,36,muat-slot,tidak,terjemahan-ulang-model,"Well done, <ESC>C1Xiao Qiao<ESC>R!@01555","Bagus, <ESC>C1Xiao Qiao<ESC>R!@01555"
-10,4,1556,0x1D276,39,38,26,muat-slot,ya,terjemahan-ulang-model,Let us go. Do not leave my side!@01556,Biarkan kami pergi. @01556
-10,4,1557,0x1D2AB,48,47,26,muat-slot,ya,terjemahan-ulang-model,I cannot lose! We must also fight harder!@01557,Aku tak bisa kalah! @01557
+10,4,1556,0x1D276,39,38,36,muat-slot,ya,koreksi-manual,Let us go. Do not leave my side!@01556,Ayo. Jangan lepas dari sisiku!@01556
+10,4,1557,0x1D2AB,48,47,46,muat-slot,ya,koreksi-manual,I cannot lose! We must also fight harder!@01557,Tak boleh kalah! Kita harus lebih gigih!@01557
 10,4,1558,0x1D2DB,51,50,49,muat-slot,ya,terjemahan-ulang-model,I was being pressed. Thank you for your aid!@01558,Aku sedang ditekan. makasih atas bantuanmu!@01558
 10,4,1559,0x1D30E,69,68,65,muat-slot,ya,terjemahan-ulang-model,"It is dangerous to fight alone, no matter how strong you are. @01559","Berbahaya buat melawan sendirian, tak peduli seberapa kuat @01559"
 10,4,1560,0x1D353,71,70,70,muat-slot,ya,terjemahan-ulang-model,I see... Lure the enemy in and destroy them. An excellent idea. @01560,Aku lihat... Pancing musuh dan hancurkan mereka. Ide yang bagus.@01560
 10,4,1561,0x1D39A,32,31,30,muat-slot,ya,terjemahan-ulang-model,We worked well together! @01561,Kita bekerja sama baik! @01561
 10,4,1562,0x1D3BA,74,73,71,muat-slot,ya,terjemahan-ulang-model,You were magnificent! It is you who will make our victory possible!@01562,Kau luar biasa! Kaulah yang akan membuat kemenangan kita mungkin!@01562
-10,4,1563,0x1D404,49,48,26,muat-slot,ya,terjemahan-ulang-model,Let us go. We shall gain victory together!@01563,Biarkan kami pergi. @01563
-10,4,1564,0x1D435,63,62,35,muat-slot,ya,terjemahan-ulang-model,Everyone is fighting well. It seems I must fight harder!@01564,orang bertarung dengan baik. @01564
-10,4,1565,0x1D474,54,53,19,muat-slot,ya,terjemahan-ulang-model,Forgive me. I had not meant to trouble you so. @01565,Maafkan aku. @01565
-10,4,1566,0x1D4AA,56,55,31,muat-slot,ya,terjemahan-ulang-model,It is dangerous alone. Allow me to accompany you!@01566,Ini berbahaya sendirian. @01566
-10,4,1567,0x1D4E2,81,80,61,muat-slot,ya,terjemahan-ulang-model,You have risked your life to bring them here. Now allow me to finish them!@01567,Kau mempertaruhkan hidupmu buat membawa mereka kemari. @01567
+10,4,1563,0x1D404,49,48,41,muat-slot,ya,koreksi-manual,Let us go. We shall gain victory together!@01563,Ayo. Kita rebut kemenangan bersama!@01563
+10,4,1564,0x1D435,63,62,61,muat-slot,ya,koreksi-manual,Everyone is fighting well. It seems I must fight harder!@01564,Semua bertarung baik. Sepertinya aku harus lebih gigih!@01564
+10,4,1565,0x1D474,54,53,49,muat-slot,ya,koreksi-manual,Forgive me. I had not meant to trouble you so. @01565,Maafkan aku. Aku tak berniat menyusahkanmu.@01565
+10,4,1566,0x1D4AA,56,55,47,muat-slot,ya,koreksi-manual,It is dangerous alone. Allow me to accompany you!@01566,Berbahaya sendirian. Biar aku menemanimu!@01566
+10,4,1567,0x1D4E2,81,80,69,muat-slot,ya,koreksi-manual,You have risked your life to bring them here. Now allow me to finish them!@01567,Kau pertaruhkan nyawa memancing mereka. Sekarang biar kuhabisi!@01567
 10,4,1568,0x1D533,57,56,56,muat-slot,ya,terjemahan-ulang-model,Thank you! I have learned much from watching you. @01568,makasih! Aku telah belajar banyak dari menontonmu.@01568
 10,4,1569,0x1D56C,47,46,41,muat-slot,ya,terjemahan-ulang-model,Excellent! You are an inspiration to me!@01569,Bagus! Kau adalah inspirasi bagiku!@01569
-10,4,1570,0x1D59B,78,77,67,muat-slot,ya,terjemahan-ulang-model,I shall use the next battle to learn even more. Will you accompany me? @01570,Aku bakal menggunakan tempur berikutnya buat belajar banyak. @01570
-10,4,1571,0x1D5E9,62,61,57,muat-slot,ya,terjemahan-ulang-model,"Magnificent, Master Lu! Now, allow me to fight as well!@01571","Luar biasa, Master Lu!, izinkan aku buat bertarung @01571"
+10,4,1570,0x1D59B,78,77,61,muat-slot,ya,koreksi-manual,I shall use the next battle to learn even more. Will you accompany me? @01570,Aku akan belajar lagi di pertarungan berikut. Mau ikut?@01570
+10,4,1571,0x1D5E9,62,61,55,muat-slot,ya,koreksi-manual,"Magnificent, Master Lu! Now, allow me to fight as well!@01571","Hebat, Tuan Lu! Sekarang biar aku bertarung juga!@01571"
 10,4,1572,0x1D627,64,63,37,muat-slot,ya,terjemahan-ulang-model,"I do not know what happened. But, I thank you for coming!@01572",Aku tak tahu apa yang terjadi. @01572
-10,4,1573,0x1D667,74,73,41,muat-slot,ya,terjemahan-ulang-model,You are masterful even alone. Allow me to learn more at your side. @01573,Kau bahkan menguasai seorang diri. @01573
-10,4,1574,0x1D6B1,82,81,53,muat-slot,ya,terjemahan-ulang-model,Master Lu? Ahh... You have lured them here. Then allow me to aid your plan!@01574,Master Lu? Ahh... Kau memancing mereka kemari. @01574
+10,4,1573,0x1D667,74,73,60,muat-slot,ya,koreksi-manual,You are masterful even alone. Allow me to learn more at your side. @01573,Kau hebat walau sendirian. Biar aku belajar di sisimu.@01573
+10,4,1574,0x1D6B1,82,81,75,muat-slot,ya,koreksi-manual,Master Lu? Ahh... You have lured them here. Then allow me to aid your plan!@01574,Tuan Lu? Ahh... Kau memancing mereka ke sini. Biar kubantu rencanamu!@01574
 10,4,1575,0x1D703,52,51,24,muat-slot,ya,terjemahan-ulang-model,"Thank you , Master Lu! We work well together!@01575","makasih, Tuan Lu! @01575"
 10,4,1576,0x1D737,44,43,39,muat-slot,ya,terjemahan-ulang-model,"Your example is inspiring, Master Lu!@01576","Teladanmu menginspirasi, Tuan Lu!@01576"
 10,4,1577,0x1D763,67,66,65,muat-slot,ya,terjemahan-ulang-model,"Let us go, Master Lu! I shall gain victory with these hands!@01577","Mari kita pergi, Master Lu! Aku bakal menang dengan tangan @01577"
 10,4,1578,0x1D7BB,64,63,59,muat-slot,ya,terjemahan-ulang-model,That's incredible! Alright! I'm not going to lose to you!@01578,Itu luar biasa! Baiklah! Aku tidak akan kalah darimu!@01578
 10,4,1579,0x1D7FB,55,54,53,muat-slot,ya,terjemahan-ulang-model,You came just in time! Could you help me please?@01579,Kau datang tepat waktu! Bisakah kau membantuku?@01579
-10,4,1580,0x1D832,84,83,52,muat-slot,ya,terjemahan-ulang-model,I have to admit you fight well! But you better leave some for the rest of us!@01580,Aku harus mengakui kau bertarung dengan baik! @01580
-10,4,1581,0x1D886,70,69,43,muat-slot,ya,terjemahan-ulang-model,"You can't take them all by yourself? Well then, sure I'll help!@01581",Kau tak bisa membawa mereka sendiri? @01581
-10,4,1582,0x1D8CC,45,44,20,muat-slot,ya,terjemahan-ulang-model,That did it! I like fighting with you!@01582,Itu berhasil! @01582
-10,4,1583,0x1D8F9,37,36,11,muat-slot,ya,terjemahan-ulang-model,Wow! I must say I'm impressed!@01583,Wow! @01583
-10,4,1584,0x1D91E,54,53,35,muat-slot,ya,terjemahan-ulang-model,Alright! Let's move on! Will you come with me? @01584,Baiklah! Ayo kita lanjutkan! @01584
+10,4,1580,0x1D832,84,83,52,muat-slot,ya,koreksi-manual,I have to admit you fight well! But you better leave some for the rest of us!@01580,Kuakui kau jago! Tapi sisakan juga untuk kami!@01580
+10,4,1581,0x1D886,70,69,61,muat-slot,ya,koreksi-manual,"You can't take them all by yourself? Well then, sure I'll help!@01581","Kau tak bisa tangani semua sendiri? Baiklah, aku bantu!@01581"
+10,4,1582,0x1D8CC,45,44,39,muat-slot,ya,koreksi-manual,That did it! I like fighting with you!@01582,Itu dia! Suka bertarung denganmu!@01582
+10,4,1583,0x1D8F9,37,36,24,muat-slot,ya,koreksi-manual,Wow! I must say I'm impressed!@01583,Wah! Aku terkesan!@01583
+10,4,1584,0x1D91E,54,53,40,muat-slot,ya,koreksi-manual,Alright! Let's move on! Will you come with me? @01584,Baiklah! Ayo lanjut! Kau ikut aku?@01584
 10,4,1585,0x1D954,49,48,48,muat-slot,ya,terjemahan-ulang-model,Incredible! I'm gonna have to work harder!@01585,Luar biasa! Aku harus bekerja lebih keras!@01585
 10,4,1586,0x1D985,34,33,26,muat-slot,ya,terjemahan-ulang-model,You came for me! Thank you!@01586,Kau datang untukku! @01586
-10,4,1587,0x1D9A7,66,65,41,muat-slot,ya,terjemahan-ulang-model,You shouldn't be fighting all alone! I will fight with you!@01587,Kau tak boleh bertarung sendirian! @01587
-10,4,1588,0x1D9E9,57,56,45,muat-slot,ya,terjemahan-ulang-model,You want me to take them? Alright! Leave it to me.@01588,Kau ingin aku membawa mereka? Baiklah! @01588
+10,4,1587,0x1D9A7,66,65,58,muat-slot,ya,koreksi-manual,You shouldn't be fighting all alone! I will fight with you!@01587,Kau tak boleh bertarung sendiri! Aku ikut bertarung!@01587
+10,4,1588,0x1D9E9,57,56,49,muat-slot,ya,koreksi-manual,You want me to take them? Alright! Leave it to me.@01588,Kau mau aku urus mereka? Baiklah! Serahkan!@01588
 10,4,1589,0x1DA22,47,46,42,muat-slot,ya,terjemahan-ulang-model,"Yeah! We did that just right, didn't we?@01589","Ya! Kita melakukannya dengan, bukan?@01589"
 10,4,1590,0x1DA51,50,49,49,muat-slot,ya,terjemahan-ulang-model,You're incredible! A true hero of the land!@01590,Kau luar biasa! Pahlawan sejati negeri ini!@01590
 10,4,1591,0x1DA83,62,61,57,muat-slot,ya,terjemahan-ulang-model,"Let us move on. You will be coming with me, won't you? @01591","Mari kita lanjutkan. Kau akan ikut denganku, bukan?@01591"
 10,4,1592,0x1DAC1,65,64,63,muat-slot,ya,terjemahan-ulang-model,"Nice work, Father! I guess I will just have to try harder!@01592","Kerja bagus, Ayah! Kurasa aku harus berusaha lebih keras!@01592"
 10,4,1593,0x1DB02,52,51,51,muat-slot,ya,terjemahan-ulang-model,"Thank you, Father. I was kind of in trouble. @01593","Terima kasih, Bapa. Aku sedang dalam masalah.@01593"
 10,4,1594,0x1DB36,74,73,72,muat-slot,ya,terjemahan-ulang-model,Father! Why are you fighting by yourself! I want to fight with you!@01594,Ayah! Kenapa kau berjuang sendirian! Aku ingin bertarung denganmu!@01594
-10,4,1595,0x1DB80,84,83,67,muat-slot,ya,terjemahan-ulang-model,"I never thought you would use this trick, Father. Well, I get to finish them!@01595","Aku tak pernah mengira kau bakal menggunakan trik ini, Ayah. @01595"
-10,4,1596,0x1DBD4,51,50,27,muat-slot,ya,terjemahan-ulang-model,"We did it, Father! We work so well together!@01596","Kita berhasil, Ayah! @01596"
+10,4,1595,0x1DB80,84,83,71,muat-slot,ya,koreksi-manual,"I never thought you would use this trick, Father. Well, I get to finish them!@01595","Tak kusangka kau pakai tipuan ini, Ayah. Baiklah, sisanya kuurus!@01595"
+10,4,1596,0x1DBD4,51,50,49,muat-slot,ya,koreksi-manual,"We did it, Father! We work so well together!@01596","Kita berhasil, Ayah! Kerja sama kita hebat!@01596"
 10,4,1597,0x1DC07,43,42,39,muat-slot,ya,terjemahan-ulang-model,"I expected no less from you, Father!@01597","Aku mengharapkan tak kurang kau, @01597"
-10,4,1598,0x1DC32,57,56,20,muat-slot,ya,terjemahan-ulang-model,"Father, come on! I want to show you what I can do!@01598","Ayah, ayolah! @01598"
+10,4,1598,0x1DC32,57,56,47,muat-slot,ya,koreksi-manual,"Father, come on! I want to show you what I can do!@01598","Ayah, ayo! Aku mau tunjukkan kemampuanku!@01598"
 10,4,1599,0x1DC6B,40,39,31,muat-slot,ya,terjemahan-ulang-model,"Well done, my lord! Now watch me!@01599","Bagus, Tuanku! Lihat aku!@01599"
 10,4,1600,0x1DC93,51,50,44,muat-slot,ya,koreksi-manual,You've come to save me? How can I thank you?@01600,Kau datang selamatkanku? Terima kasih!@01600
-10,4,1601,0x1DCC6,79,78,60,muat-slot,ya,terjemahan-ulang-model,"I had no idea you were such a good fighter, my lord! May I watch closer?@01601","Aku tak tahu kau seorang petarung yang hebat, Tuanku! @01601"
+10,4,1601,0x1DCC6,79,78,75,muat-slot,ya,koreksi-manual,"I had no idea you were such a good fighter, my lord! May I watch closer?@01601","Tak kusangka kau petarung hebat, Tuan! Boleh aku melihat lebih dekat?@01601"
 10,4,1602,0x1DD15,59,58,55,muat-slot,ya,terjemahan-ulang-model,How dare you?! You will not lay a finger on my lord!@01602,Beraninya kau?! Kau tidak boleh menyentuh tuanku!@01602
 10,4,1603,0x1DD50,69,68,66,muat-slot,ya,terjemahan-ulang-model,"We did it, my lord! We do work well together, don't you think?@01603","Kita berhasil, Tuanku! Kita bekerja sama dengan baik, bukan @01603"
 10,4,1604,0x1DD95,24,23,19,muat-slot,ya,terjemahan-ulang-model,I'm so impressed!@01604,Aku terkesan!@01604
-10,4,1605,0x1DDAD,56,55,41,muat-slot,ya,terjemahan-ulang-model,"We must win this battle! Let us move on, my lord!@01605",Kita harus memenangkan tempur ini! @01605
-10,4,1606,0x1DDE5,49,48,41,muat-slot,ya,terjemahan-ulang-model,"Brother Ce, well fought! Now it's my turn!@01606","Saudara Ce, bertarung dengan baik! @01606"
+10,4,1605,0x1DDAD,56,55,40,muat-slot,ya,koreksi-manual,"We must win this battle! Let us move on, my lord!@01605","Kita harus menang! Ayo maju, Tuan!@01605"
+10,4,1606,0x1DDE5,49,48,42,muat-slot,ya,koreksi-manual,"Brother Ce, well fought! Now it's my turn!@01606","Kakak Ce, bagus! Sekarang giliranku!@01606"
 10,4,1607,0x1DE16,69,68,67,muat-slot,ya,terjemahan-ulang-model,"Brother Ce, you've come! I'm sorry to have been such a burden!@01607","Saudara Ce, kau datang! Maaf aku telah menjadi beban seperti @01607"
-10,4,1608,0x1DE5B,54,53,34,muat-slot,ya,terjemahan-ulang-model,Would you calm down a bit? I want to fight too!@01608,Bisakah kau tenang sedikit? @01608
+10,4,1608,0x1DE5B,54,53,48,muat-slot,ya,koreksi-manual,Would you calm down a bit? I want to fight too!@01608,Bisa lebih tenang? Aku juga mau bertarung!@01608
 10,4,1609,0x1DE91,62,61,57,muat-slot,ya,terjemahan-ulang-model,"Brother Ce, you have people after you? Then watch this!@01609","Saudara Ce, ada orang yang mengejarmu? Kalau lihat @01609"
-10,4,1610,0x1DECF,59,58,33,muat-slot,ya,terjemahan-ulang-model,"Did you see that, Brother Ce? I'm not too bad, am I?@01610","Kau lihat itu, Saudara Ce? @01610"
+10,4,1610,0x1DECF,59,58,48,muat-slot,ya,koreksi-manual,"Did you see that, Brother Ce? I'm not too bad, am I?@01610","Kau lihat itu, Kakak Ce? Aku lumayan, kan?@01610"
 10,4,1611,0x1DF0A,23,22,19,muat-slot,ya,terjemahan-ulang-model,You're the best!@01611,Kau terbaik! @01611
 10,4,1612,0x1DF21,51,50,46,muat-slot,ya,terjemahan-ulang-model,Let's go! Hurry up or I'll leave you behind!@01612,Ayo! Cepat atau aku akan meninggalkanmu!@01612
-10,4,1613,0x1DF54,63,62,29,muat-slot,ya,terjemahan-ulang-model,"Incredible, brother! Okay, now it's my turn to show you!@01613","Luar biasa, saudaraku! @01613"
+10,4,1613,0x1DF54,63,62,56,muat-slot,ya,koreksi-manual,"Incredible, brother! Okay, now it's my turn to show you!@01613","Luar biasa, Kakak! Sekarang giliranku menunjukkan!@01613"
 10,4,1614,0x1DF93,67,66,65,muat-slot,ya,terjemahan-ulang-model,"Brother Quan, you've come for me? Thanks. I needed the help!@01614","Kakak Quan, kau datang untukku? makasih. Aku butuh bantuan!@01614"
-10,4,1615,0x1DFD6,90,89,76,muat-slot,ya,terjemahan-ulang-model,Wow! When did you learn to fight like that? But don't overdo it. Leave some for me!@01615,Wow! Kapan kau belajar bertarung seperti itu? Tapi jangan berlebihan. @01615
+10,4,1615,0x1DFD6,90,89,75,muat-slot,ya,koreksi-manual,Wow! When did you learn to fight like that? But don't overdo it. Leave some for me!@01615,Wah! Sejak kapan kau bisa begitu? Jangan berlebihan. Sisakan untukku!@01615
 10,4,1616,0x1E030,81,80,77,muat-slot,ya,terjemahan-ulang-model,"Why are you being the bait, Brother Quan? Hold on! I'll take care of them!@01616","Kenapa kau menjadi umpan, Kakak Quan? Tunggu! Aku akan mengurus mereka!@01616"
 10,4,1617,0x1E081,57,56,56,muat-slot,ya,terjemahan-ulang-model,"We did it, Brother Quan! We timed that just right!@01617","Kita berhasil, Kakak Quan! Kami sudah tepat waktu!@01617"
 10,4,1618,0x1E0BA,51,50,50,muat-slot,ya,terjemahan-ulang-model,Wow! I never knew you could fight like that!@01618,Wow! Aku tak pernah tahu kau bisa bertarung @01618
-10,4,1619,0x1E0ED,62,61,28,muat-slot,ya,terjemahan-ulang-model,"Okay, let's be going! It's time for us to win this war!@01619","Oke, mari kita pergi! @01619"
+10,4,1619,0x1E0ED,62,61,52,muat-slot,ya,koreksi-manual,"Okay, let's be going! It's time for us to win this war!@01619",Ayo bergerak! Saatnya kita menangi perang ini!@01619
 10,4,1620,0x1E12B,86,85,84,muat-slot,ya,terjemahan-ulang-model,"Well, well, aren't you a tough one! Now it's time for me to kick it up a notch!@01620","Wah, wah, wah, bukankah kau yang sulit! Sekarang saatnya bagiku untuk memulai!@01620"
 10,4,1621,0x1E181,85,84,79,muat-slot,ya,terjemahan-ulang-model,"Wha?! We were doing fine! Whatever, you're here now, so let's go wipe 'em out!@01621","Wha?! Kami baik-baik! Terserah, kau di sini, jadi ayo kita habisi mereka!@01621"
-10,4,1622,0x1E1D6,60,59,40,muat-slot,ya,terjemahan-ulang-model,"Well, aren't you all fired up? Lemme get a piece too!@01622","Nah, bukankah kalian bersemangat? @01622"
-10,4,1623,0x1E212,77,76,53,muat-slot,ya,terjemahan-ulang-model,"Huh? You can't even beat these jokers? Whatever, leave the rest to me!@01623",Huh? Kau bahkan tak bisa kalahkan pelawak ini? @01623
-10,4,1624,0x1E25F,35,34,15,muat-slot,ya,terjemahan-ulang-model,"Oh yeah! We did it, partner!@01624",Oh yeah! @01624
-10,4,1625,0x1E282,51,50,26,muat-slot,ya,terjemahan-ulang-model,Yeah! Go crazy on 'em! I know you can do it!@01625,Yeah! Gilai mereka! @01625
-10,4,1626,0x1E2B5,88,87,59,muat-slot,ya,terjemahan-ulang-model,"Hey, we've gotta keep moving. Come with us. I know you haven't had enough action.@01626","Hei, kita harus terus bergerak. Ikutlah dengan kami. @01626"
+10,4,1622,0x1E1D6,60,59,49,muat-slot,ya,koreksi-manual,"Well, aren't you all fired up? Lemme get a piece too!@01622","Wah, semangat sekali? Beri aku bagian juga!@01622"
+10,4,1623,0x1E212,77,76,59,muat-slot,ya,koreksi-manual,"Huh? You can't even beat these jokers? Whatever, leave the rest to me!@01623","Huh? Kau kalah oleh mereka? Sudahlah, sisanya kuurus!@01623"
+10,4,1624,0x1E25F,35,34,31,muat-slot,ya,koreksi-manual,"Oh yeah! We did it, partner!@01624","Ya! Kita berhasil, Kawan!@01624"
+10,4,1625,0x1E282,51,50,43,muat-slot,ya,koreksi-manual,Yeah! Go crazy on 'em! I know you can do it!@01625,Ya! Hantam mereka! Aku tahu kau bisa!@01625
+10,4,1626,0x1E2B5,88,87,78,muat-slot,ya,koreksi-manual,"Hey, we've gotta keep moving. Come with us. I know you haven't had enough action.@01626","Hei, kita harus terus bergerak. Ikut. Aku tahu kau belum puas bertarung.@01626"
 10,4,1627,0x1E30D,50,49,41,muat-slot,ya,terjemahan-ulang-model,That was great! You've got my blood racing!@01627,Itu hebat! Kau punya balap darahku!@01627
 10,4,1628,0x1E33F,61,60,60,muat-slot,ya,terjemahan-ulang-model,These guys are no pushovers... I appreciate your help.@01628,Orang ini tidak pushovers... Aku menghargai bantuanmu.@01628
 10,4,1629,0x1E37C,97,96,79,muat-slot,ya,terjemahan-ulang-model,"Whew... You're really taking this serious, huh! Okay, but lemme get a piece of the action!@01629","Wah... Kau benar-benar serius, huh! Oke, tapi biar aku saja yang beraksi!@01629"
 10,4,1630,0x1E3DD,38,37,35,muat-slot,ya,terjemahan-ulang-model,Why don't you leave this to me?@01630,Mengapa kau tak meninggalkan @01630
-10,4,1631,0x1E403,77,76,48,muat-slot,ya,terjemahan-ulang-model,Oh yeah! Now this is how it's done! I'm grateful for your cooperation.@01631,Oh yeah! ini bagaimana hal itu dilakukan! @01631
+10,4,1631,0x1E403,77,76,61,muat-slot,ya,koreksi-manual,Oh yeah! Now this is how it's done! I'm grateful for your cooperation.@01631,Oh ya! Begini caranya! Terima kasih atas kerja samanya.@01631
 10,4,1632,0x1E450,35,34,31,muat-slot,ya,terjemahan-ulang-model,Whoa! How awesome was that?!@01632,Whoa! Betapa mengagumkan @01632
-10,4,1633,0x1E473,56,55,27,muat-slot,ya,terjemahan-ulang-model,"Hey, let's go already. Put your life in my hands!@01633","Hei, ayo kita pergi. @01633"
-10,4,1634,0x1E4AB,83,82,22,muat-slot,ya,terjemahan-ulang-model,"That's it, old man! I'll give you a head start, but I won't let you beat me!@01634","Itu, orang tua! @01634"
+10,4,1633,0x1E473,56,55,49,muat-slot,ya,koreksi-manual,"Hey, let's go already. Put your life in my hands!@01633","Hei, ayo bergerak. Serahkan nyawamu padaku!@01633"
+10,4,1634,0x1E4AB,83,82,76,muat-slot,ya,koreksi-manual,"That's it, old man! I'll give you a head start, but I won't let you beat me!@01634","Itu dia, Orang Tua! Kukasih kau awalan, tapi tak kan kubiarkan menang!@01634"
 10,4,1635,0x1E4FE,41,40,40,muat-slot,ya,terjemahan-ulang-model,"Hahaha... My bad, old man. Thanks.@01635","Hahaha... Kesalahanku, orang tua. @01635"
-10,4,1636,0x1E527,52,51,18,muat-slot,ya,terjemahan-ulang-model,Old man?! I didn't know you had a gutsy side!@01636,Orang tua?! @01636
+10,4,1636,0x1E527,52,51,47,muat-slot,ya,koreksi-manual,Old man?! I didn't know you had a gutsy side!@01636,Orang Tua?! Tak kusangka kau punya nyali!@01636
 10,4,1637,0x1E55B,74,73,71,muat-slot,ya,terjemahan-ulang-model,"Hahaha! Forget about it, old man. Let me take care of those jokers!@01637","Hahaha! Lupakan saja, orang tua. Biar aku yang urus para pelawak @01637"
-10,4,1638,0x1E5A5,48,47,30,muat-slot,ya,terjemahan-ulang-model,"We did it, old man! We did it flawlessly!@01638","Kami berhasil, Pak Tua! @01638"
+10,4,1638,0x1E5A5,48,47,43,muat-slot,ya,koreksi-manual,"We did it, old man! We did it flawlessly!@01638","Kita berhasil, Orang Tua! Tanpa cela!@01638"
 10,4,1639,0x1E5D5,30,29,26,muat-slot,ya,terjemahan-ulang-model,"I'm impressed, old man!@01639","Aku terkesan, orang @01639"
-10,4,1640,0x1E5F3,94,93,22,muat-slot,ya,terjemahan-ulang-model,"Let's go, old man. For some reason, I feel like cracking some heads when you're around.@01640","Ayo, orang tua. @01640"
-10,4,1641,0x1E651,81,88,61,muat-slot,ya,terjemahan-ulang-model,"Hmph! <ESC>C1Ling Tong<ESC>R is all worked up! Well, I better not let him beat me.@01641",- Aku tak tahu. <ESC>C1Ling Tong<ESC>R bekerja sampai! @01641
+10,4,1640,0x1E5F3,94,93,78,muat-slot,ya,koreksi-manual,"Let's go, old man. For some reason, I feel like cracking some heads when you're around.@01640","Ayo, Orang Tua. Entah kenapa aku mau memecahkan kepala bila kau di sini.@01640"
+10,4,1641,0x1E651,81,88,77,muat-slot,ya,koreksi-manual,"Hmph! <ESC>C1Ling Tong<ESC>R is all worked up! Well, I better not let him beat me.@01641","Hmph! <ESC>C1Ling Tong<ESC>R sudah panas! Baiklah, aku tak boleh kalah.@01641"
 10,4,1642,0x1E6A2,51,50,50,muat-slot,ya,terjemahan-ulang-model,Whaddaya want?! You come to make fun of me?!@01642,Whaddaya mau?! Kau datang untuk mengejekku?!@01642
-10,4,1643,0x1E6D5,82,89,52,muat-slot,ya,terjemahan-ulang-model,"Don't get ahead of yourself, <ESC>C1Ling Tong<ESC>R. Let me show you how it's done.@01643","Jangan terlalu cepat, <ESC>C1Ling Tong<ESC>R. @01643"
+10,4,1643,0x1E6D5,82,89,77,muat-slot,ya,koreksi-manual,"Don't get ahead of yourself, <ESC>C1Ling Tong<ESC>R. Let me show you how it's done.@01643","Jangan terlalu muluk, <ESC>C1Ling Tong<ESC>R. Biar kutunjukkan caranya.@01643"
 10,4,1644,0x1E727,80,87,87,muat-slot,ya,terjemahan-ulang-model,"Oh? You brought the enemy to me? That's using your brain, <ESC>C1Ling Tong<ESC>R.@01644","Oh? Kau membawa musuh kepadaku? Itu menggunakan otak kau, <ESC>C1Ling Tong<ESC>R.@01644"
 10,4,1645,0x1E777,68,75,73,muat-slot,ya,terjemahan-ulang-model,"I never thought we'd work this well together, <ESC>C1Ling Tong<ESC>R!@01645",Aku tak pernah berpikir kita bakal bekerja <ESC>C1Ling Tong<ESC>R! @01645
-10,4,1646,0x1E7BB,56,63,53,muat-slot,ya,terjemahan-ulang-model,"Don't let up, <ESC>C1Ling Tong<ESC>R! You're doing great!@01646","Jangan biarkan sampai, <ESC>C1Ling Tong<ESC>R! @01646"
+10,4,1646,0x1E7BB,56,63,57,muat-slot,ya,koreksi-manual,"Don't let up, <ESC>C1Ling Tong<ESC>R! You're doing great!@01646","Jangan berhenti, <ESC>C1Ling Tong<ESC>R! Kau hebat!@01646"
 10,4,1647,0x1E7F3,64,71,67,muat-slot,ya,terjemahan-ulang-model,"Let's go already! And don't slow me down, <ESC>C1Ling Tong<ESC>R.@01647","Ayo pergi! Dan jangan memperlambatku, <ESC>C1Ling Tong<ESC>R.@01647"
 10,4,1648,0x1E841,75,74,70,muat-slot,ya,terjemahan-ulang-model,"Yes, good work. I will repay your efforts by working as hard myself.@01648","Ya, kerja bagus. Aku akan membalas usahamu dengan bekerja keras.@01648"
-10,4,1649,0x1E88C,64,63,24,muat-slot,ya,terjemahan-ulang-model,Oh! You made it! I'm afraid I must rely on your strength.@01649,Oh! Kau berhasil! @01649
+10,4,1649,0x1E88C,64,63,50,muat-slot,ya,koreksi-manual,Oh! You made it! I'm afraid I must rely on your strength.@01649,Oh! Kau berhasil! Aku harus berskaur padamu.@01649
 10,4,1650,0x1E8CC,70,69,65,muat-slot,ya,terjemahan-ulang-model,You are a real go-getter! I think I will see what that is like.@01650,Kau ahli sihir! Kurasa aku bakal lihat seperti apa rasanya.@01650
-10,4,1651,0x1E912,89,88,69,muat-slot,ya,terjemahan-ulang-model,What're you doing? You cannot handle them all on your own. I will lend you a hand!@01651,Apa yang kau lakukan? Kau tak bisa menangani mereka sendirian. @01651
+10,4,1651,0x1E912,89,88,60,muat-slot,ya,koreksi-manual,What're you doing? You cannot handle them all on your own. I will lend you a hand!@01651,Apa yang kau lakukan? Kau tak bisa sendiri. Aku bantu!@01651
 10,4,1652,0x1E96B,74,73,71,muat-slot,ya,terjemahan-ulang-model,Good job. I'm glad to know we've got officers like you on our side.@01652,Kerja bagus. Aku senang tahu ada perwira sepertimu di pihak kami.@01652
-10,4,1653,0x1E9B5,46,45,13,muat-slot,ya,terjemahan-ulang-model,Well done! I couldn't do better myself!@01653,Bagus! @01653
+10,4,1653,0x1E9B5,46,45,43,muat-slot,ya,koreksi-manual,Well done! I couldn't do better myself!@01653,Kerja bagus! Aku tak bisa lebih baik!@01653
 10,4,1654,0x1E9E3,40,39,39,muat-slot,ya,terjemahan-ulang-model,Let us advance. Please follow me.@01654,Mari kita maju. Tolong ikuti aku.@01654
 10,4,1655,0x1EA0B,79,78,77,muat-slot,ya,terjemahan-ulang-model,Excellent! Your heroism serves as an example to every man in our forces!@01655,Bagus! Kepahlawananmu menjadi contoh bagi setiap orang di pasukan kita!@01655
 10,4,1656,0x1EA5A,87,86,76,muat-slot,ya,terjemahan-ulang-model,"I wish you hadn't seen me in such a desperate state, but I appreciate your help.@01656","Aku berharap kau tak melihatku keadaan putus asa, tapi aku menghargai @01656"
 10,4,1657,0x1EAB1,88,87,81,muat-slot,ya,terjemahan-ulang-model,"I admire your bravery, but you endanger us all when you break off to fight alone.@01657","Aku mengagumi keberanianmu, tapi kau membahayakan kami kau pergi bertarung @01657"
-10,4,1658,0x1EB09,95,94,71,muat-slot,ya,terjemahan-ulang-model,"We defeat this lot, and we still need to press the attack? Haha! You push your men hard!@01658","Kita kalahkan mereka, dan kita harus menekan serangan itu? Haha! @01658"
+10,4,1658,0x1EB09,95,94,79,muat-slot,ya,koreksi-manual,"We defeat this lot, and we still need to press the attack? Haha! You push your men hard!@01658","Kita kalahkan mereka, lalu terus menekan? Haha! Kau keras pada pasukanmu!@01658"
 10,4,1659,0x1EB68,120,119,119,muat-slot,ya,terjemahan-ulang-model,"If you can stand shoulder to shoulder with the Tiger of Jiang Dong, you are indeed a soldier of uncommon quality.@01659","Jika kau bisa berdiri bahu-membahu dengan Harimau Jiang Dong, kau memang prajurit dengan kualitas yang tak biasa.@01659"
-10,4,1660,0x1EBE0,45,44,20,muat-slot,ya,terjemahan-ulang-model,Ohh! That's it! Show us how it's done!@01660,Ohh! Itu dia! @01660
+10,4,1660,0x1EBE0,45,44,38,muat-slot,ya,koreksi-manual,Ohh! That's it! Show us how it's done!@01660,Ohh! Itu dia! Tunjukkan caranya!@01660
 10,4,1661,0x1EC0D,59,58,55,muat-slot,ya,terjemahan-ulang-model,Let us move forward. Allow the Tiger to open a path.@01661,Mari kita lanjutkan. Biarkan Tiger membuka jalan.@01661
-10,4,1662,0x1EC48,91,90,48,muat-slot,ya,terjemahan-ulang-model,"Haha! You fight vigorously, daughter. And I will fight with increased vigor as well!@01662","Haha! Kau bertarung dengan semangat, nak. @01662"
+10,4,1662,0x1EC48,91,90,67,muat-slot,ya,koreksi-manual,"Haha! You fight vigorously, daughter. And I will fight with increased vigor as well!@01662","Haha! Kau bertarung gigih, Putriku. Aku pun akan lebih gigih!@01662"
 10,4,1663,0x1ECA3,74,73,73,muat-slot,ya,terjemahan-ulang-model,"Shang Xiang, I know you are concerned for me, but I am glad for it.@01663","Shang Xiang, aku tahu kau peduli padaku, tapi aku senang untuk itu.@01663"
 10,4,1664,0x1ECED,79,78,73,muat-slot,ya,terjemahan-ulang-model,"Shang Xiang, you have charged in too far! I suppose it is in your blood.@01664","Shang Xiang, kau serang terlalu jauh! Kurasa itu ada dalam darahmu.@01664"
-10,4,1665,0x1ED3C,74,73,73,muat-slot,ya,terjemahan-ulang-model,"Withdraw, Shang Xiang. I won't leave a single one of them standing!@01665","Shang Xiang, mundurAku tak bakal meninggalkan satu mereka berdiri! @01665"
-10,4,1666,0x1ED86,65,64,26,muat-slot,ya,terjemahan-ulang-model,"Excellent, Shang Xiang! I never thought I'd see the day...@01666","Hebat, Shang Xiang! @01666"
+10,4,1665,0x1ED3C,74,73,63,muat-slot,ya,koreksi-manual,"Withdraw, Shang Xiang. I won't leave a single one of them standing!@01665","Mundur, Shang Xiang. Tak akan kubiarkan satu pun berdiri!@01665"
+10,4,1666,0x1ED86,65,64,58,muat-slot,ya,koreksi-manual,"Excellent, Shang Xiang! I never thought I'd see the day...@01666","Hebat, Shang Xiang! Tak kusangka melihat hari ini...@01666"
 10,4,1667,0x1EDC7,35,34,22,muat-slot,ya,terjemahan-ulang-model,"Yes! Brilliant, Shang Xiang!@01667",Ya! Shang Xiang!@01667
-10,4,1668,0x1EDEA,67,66,28,muat-slot,ya,terjemahan-ulang-model,"Shall we be off? Shang Xiang, I want you to stay at my side.@01668",Apa kita bakal pergi? @01668
+10,4,1668,0x1EDEA,67,66,50,muat-slot,ya,koreksi-manual,"Shall we be off? Shang Xiang, I want you to stay at my side.@01668","Kita pergi? Shang Xiang, tetaplah di sisiku.@01668"
 10,4,1669,0x1EE2D,62,61,61,muat-slot,ya,koreksi-manual,"Good work, Ce! Let's see if your old man can keep pace!@01669","Bagus, Ce! Coba lihat apakah ayahmu bisa mengimbangimu!@01669"
-10,4,1670,0x1EE6B,91,90,24,muat-slot,ya,terjemahan-ulang-model,"You made it, Ce! With you here, a full battalion wouldn't be enough to scare me off.@01670","Kau berhasil, Ce! @01670"
+10,4,1670,0x1EE6B,91,90,65,muat-slot,ya,koreksi-manual,"You made it, Ce! With you here, a full battalion wouldn't be enough to scare me off.@01670","Kau datang, Ce! Denganmu, satu batalion pun tak menakutiku.@01670"
 10,4,1671,0x1EEC6,86,85,84,muat-slot,ya,terjemahan-ulang-model,"That's just like you Ce, trying to push back the entire enemy unit by yourself!@01671","Itu sama sepertimu Ce, mencoba mendorong kembali seluruh musuh unit sendirian!@01671"
-10,4,1672,0x1EF1C,70,69,32,muat-slot,ya,terjemahan-ulang-model,"What are you doing, Ce? You cannot defeat them all on your own.@01672","Apa yang kau lakukan, Ce? @01672"
-10,4,1673,0x1EF62,63,62,19,muat-slot,ya,terjemahan-ulang-model,"That's it, Ce! I dare say you might outstrip me someday.@01673","Itu dia, Ce! @01673"
+10,4,1672,0x1EF1C,70,69,53,muat-slot,ya,koreksi-manual,"What are you doing, Ce? You cannot defeat them all on your own.@01672","Apa yang kau lakukan, Ce? Kau tak bisa sendiri.@01672"
+10,4,1673,0x1EF62,63,62,58,muat-slot,ya,koreksi-manual,"That's it, Ce! I dare say you might outstrip me someday.@01673","Itu dia, Ce! Mungkin suatu hari kau akan melebihiku.@01673"
 10,4,1674,0x1EFA1,22,21,16,muat-slot,tidak,terjemahan-ulang-model,"Good going, Ce!@01674","Bagus, Ce!@01674"
 10,4,1675,0x1EFB7,37,36,33,muat-slot,ya,terjemahan-ulang-model,"Ce, we must advance. Let's go.@01675",Kita harus maju. Ayo pergi.@01675
-10,4,1676,0x1EFDC,64,63,25,muat-slot,ya,terjemahan-ulang-model,"Good work, Quan! I won't let you get the best of me, son!@01676","Kerja bagus, Quan! @01676"
+10,4,1676,0x1EFDC,64,63,49,muat-slot,ya,koreksi-manual,"Good work, Quan! I won't let you get the best of me, son!@01676","Bagus, Quan! Aku tak mau dikalahkan anakku!@01676"
 10,4,1677,0x1F01C,73,72,71,muat-slot,ya,terjemahan-ulang-model,"You made it, Quan! Okay, help your old man destroy these villains.@01677","Kau berhasil, Quan! Oke, bantu ayahmu menghancurkan penjahat ini.@01677"
 10,4,1678,0x1F065,67,66,62,muat-slot,ya,terjemahan-ulang-model,"You're a tough one Quan, to attack them head on by yourself.@01678","Kau sangat tangguh Quan, untuk menyerang mereka sendiri.@01678"
 10,4,1679,0x1F0A8,86,85,59,muat-slot,ya,terjemahan-ulang-model,"You let yourself get separated, Quan? Of course not, you're too smart for that.@01679","Quan? Tentu saja tidak, kau terlalu pintar untuk itu.@01679"
 10,4,1680,0x1F0FE,76,75,72,muat-slot,ya,terjemahan-ulang-model,"Ohh! You held your own, Quan! I am proud to fight alongside you, son.@01680","Ohh! Kau pegang sendiri, Quan! Aku bangga berjuang bersamamu, Nak.@01680"
 10,4,1681,0x1F14A,56,55,51,muat-slot,ya,terjemahan-ulang-model,"Excellent, Quan! You have the blood of the Tiger!@01681","Bagus sekali, Quan! Kau memiliki darah Tiger!@01681"
 10,4,1682,0x1F182,47,46,38,muat-slot,ya,terjemahan-ulang-model,"Now we can only advance, Quan. Let's go.@01682","Kita bisa maju, Quan. Ayo pergi.@01682"
-10,4,1683,0x1F1B8,65,64,24,muat-slot,ya,terjemahan-ulang-model,Hey! Good job. I can't let myself fall too far behind you!@01683,Hei! Kerja bagus. @01683
+10,4,1683,0x1F1B8,65,64,61,muat-slot,ya,koreksi-manual,Hey! Good job. I can't let myself fall too far behind you!@01683,Hei! Kerja bagus. Aku tak boleh jauh tertinggal darimu!@01683
 10,4,1684,0x1F1F9,93,92,91,muat-slot,ya,terjemahan-ulang-model,"Oh, are you going to lend a hand? We need the help. Let's cut down the enemy together!@01684","Oh, apa kau akan membantu? Kami butuh bantuan. Mari kita turunkan musuh bersama-sama!@01684"
-10,4,1685,0x1F256,109,108,89,muat-slot,ya,terjemahan-ulang-model,I can hardly believe you could do that alone! But do not overextend yourself. I will cover your flank.@01685,Aku hampir tak percaya kau bisa melakukannya sendiri! Tapi jangan memaksakan diri. @01685
+10,4,1685,0x1F256,109,108,83,muat-slot,ya,koreksi-manual,I can hardly believe you could do that alone! But do not overextend yourself. I will cover your flank.@01685,Sulit kupercaya kau bisa sendiri! Tapi jangan terlalu jauh. Aku jaga sayapmu.@01685
 10,4,1686,0x1F2C3,67,66,63,muat-slot,ya,terjemahan-ulang-model,"You drew the enemy out here? Good, now leave the rest to me!@01686","Kau menarik musuh kemari? Bagus, serahkan sisanya padaku!@01686"
 10,4,1687,0x1F306,40,39,37,muat-slot,ya,terjemahan-ulang-model,"Yes! Together, we were brilliant!@01687","Ya! Bersama-sama, kami brilian!@01687"
 10,4,1688,0x1F32E,39,38,34,muat-slot,ya,terjemahan-ulang-model,You are a truly amazing warrior!@01688,Kau pejuang yang luar biasa!@01688
 10,4,1689,0x1F355,74,73,69,muat-slot,ya,terjemahan-ulang-model,I am going to move ahead. It would really help if you came with me.@01689,Aku bakal bergerak maju. bakal membantu jika kau ikut denganku.@01689
-10,4,1690,0x1F39F,71,70,44,muat-slot,ya,terjemahan-ulang-model,What a stunning display of strength! You have earned my respect!@01690,- peragaan kekuatan yang menakjubkan! @01690
-10,4,1691,0x1F3E6,70,69,30,muat-slot,ya,terjemahan-ulang-model,"Thank you for your help. Together, let us annihilate the enemy!@01691",makasih atas bantuanmu. @01691
+10,4,1690,0x1F39F,71,70,55,muat-slot,ya,koreksi-manual,What a stunning display of strength! You have earned my respect!@01690,Kekuatan yang menakjubkan! Kau mendapat hormatku!@01690
+10,4,1691,0x1F3E6,70,69,60,muat-slot,ya,koreksi-manual,"Thank you for your help. Together, let us annihilate the enemy!@01691","Terima kasih bantuanmu. Bersama, kita hancurkan musuh!@01691"
 10,4,1692,0x1F42C,77,76,69,muat-slot,ya,terjemahan-ulang-model,What a ferocious warrior! It seems you may not need my help after all.@01692,Sungguh pejuang yang ganas! Sepertinya kau tak butuh bantuanku.@01692
 10,4,1693,0x1F479,86,85,81,muat-slot,ya,terjemahan-ulang-model,"This is what they call the hit and run? Then run, and leave the hitting to me! @01693","Ini yang mereka sebut tabrak lari? Lalu lari, dan biarkan aku yang memukul!@01693"
-10,4,1694,0x1F4CF,81,80,34,muat-slot,ya,terjemahan-ulang-model,Thank you for your cooperation! We cannot be beaten when we work together!@01694,makasih atas kerja samanya! @01694
-10,4,1695,0x1F520,37,36,12,muat-slot,ya,terjemahan-ulang-model,Whoa! What an amazing fighter!@01695,Whoa! @01695
+10,4,1694,0x1F4CF,81,80,68,muat-slot,ya,koreksi-manual,Thank you for your cooperation! We cannot be beaten when we work together!@01694,Terima kasih kerja samanya! Kita tak terkalahkan bila bersama!@01694
+10,4,1695,0x1F520,37,36,26,muat-slot,ya,koreksi-manual,Whoa! What an amazing fighter!@01695,Wah! Petarung hebat!@01695
 10,4,1696,0x1F545,80,79,75,muat-slot,ya,terjemahan-ulang-model,"There is only one path to victory, and the only way is forward! Let's go!@01696","Hanya ada satu jalan menuju menang, dan satu-satunya jalan maju! Ayo!@01696"
 10,4,1697,0x1F595,76,83,75,muat-slot,ya,terjemahan-ulang-model,"Most impressive, Master <ESC>C1Liu Bei<ESC>R! Now I must follow your example!@01697","Mengesankan, Master <ESC>C1Liu Bei<ESC>R! Aku harus ikuti contoh kau!@01697"
-10,4,1698,0x1F5E1,97,104,100,muat-slot,ya,terjemahan-ulang-model,"It pains me to have troubled you, Master <ESC>C1Liu Bei<ESC>R... though I thank you for your help.@01698","menyakitkan bagiku menyusahkanmu, Tuan <ESC>C1Liu Bei<ESC>R Meskipun aku berterima kasih atas @01698"
-10,4,1699,0x1F642,83,90,74,muat-slot,ya,terjemahan-ulang-model,Master <ESC>C1Liu Bei<ESC>R! It is too risky to fight alone! I will join your fight!@01699,Tuan <ESC>C1Liu Bei<ESC>R! Terlalu berisiko buat melawan sendirian! @01699
-10,4,1700,0x1F695,111,118,63,muat-slot,ya,terjemahan-ulang-model,"Master <ESC>C1Liu Bei<ESC>R, what you do is reckless! Leave the enemy to me and quickly get to a safer position.@01700",Tuan <ESC>C1Liu Bei<ESC>R Apa yang kau lakukan sembrono! @01700
+10,4,1698,0x1F5E1,97,104,81,muat-slot,ya,koreksi-manual,"It pains me to have troubled you, Master <ESC>C1Liu Bei<ESC>R... though I thank you for your help.@01698","Aku menyesal menyusahkanmu, Tuan <ESC>C1Liu Bei<ESC>R... Tapi terima kasih.@01698"
+10,4,1699,0x1F642,83,90,79,muat-slot,ya,koreksi-manual,Master <ESC>C1Liu Bei<ESC>R! It is too risky to fight alone! I will join your fight!@01699,Tuan <ESC>C1Liu Bei<ESC>R! Terlalu berbahaya bertarung sendiri! Aku ikut!@01699
+10,4,1700,0x1F695,111,118,98,muat-slot,ya,koreksi-manual,"Master <ESC>C1Liu Bei<ESC>R, what you do is reckless! Leave the enemy to me and quickly get to a safer position.@01700","Tuan <ESC>C1Liu Bei<ESC>R, itu nekat! Serahkan musuh padaku dan cepat mundur ke posisi aman.@01700"
 10,4,1701,0x1F704,97,104,82,muat-slot,ya,terjemahan-ulang-model,"I am honored to fight with you, Master <ESC>C1Liu Bei<ESC>R! It is more than I could ever ask for.@01701","Aku merasa terhormat bisa bertarung denganmu, Master. <ESC>C1Liu Bei<ESC>R! @01701"
 10,4,1702,0x1F765,60,67,56,muat-slot,ya,terjemahan-ulang-model,"Master <ESC>C1Liu Bei<ESC>R, your swordsmanship is unrivaled!@01702","Tuan <ESC>C1Liu Bei<ESC>R""Kemampuan Pedang-mu Tak @01702"
 10,4,1703,0x1F7A1,57,56,52,muat-slot,ya,terjemahan-ulang-model,"Let's go, Master! I will defend you with my spear!@01703","Ayo, Tuan! Aku akan membelamu dengan tombakku!@01703"
-10,4,1704,0x1F7EF,54,53,23,muat-slot,ya,terjemahan-ulang-model,Yes! Spectacular! I will try hard to match you!@01704,Ya! Spektakuler! @01704
+10,4,1704,0x1F7EF,54,53,51,muat-slot,ya,koreksi-manual,Yes! Spectacular! I will try hard to match you!@01704,Ya! Luar biasa! Aku akan berusaha menyamaimu!@01704
 10,4,1705,0x1F825,72,71,67,muat-slot,ya,terjemahan-ulang-model,Thank you for coming. Together we will annihilate these villains.@01705,Makasih datang. Bersama-sama kita bakal memusnahkan penjahat @01705
 10,4,1706,0x1F86D,82,81,80,muat-slot,ya,terjemahan-ulang-model,I am impressed. It takes courage to fight off so many opponents by oneself.@01706,Aku terkesan. Dibutuhkan keberanian buat melawan banyak lawan dengan diri @01706
-10,4,1707,0x1F8BF,51,50,13,muat-slot,ya,terjemahan-ulang-model,Good. I'll deal with whoever you can't beat.@01707,Bagus. @01707
-10,4,1708,0x1F8F2,75,74,72,muat-slot,ya,terjemahan-ulang-model,We balance each other well. Your strength is enough to balance mine.@01708,Dan Kami seimbangkan sebahagian kamu dengan sebahagian yang lain. @01708
-10,4,1709,0x1F93D,46,45,10,muat-slot,ya,terjemahan-ulang-model,Yes! Your deeds will go down in legend!@01709,Ya! @01709
+10,4,1707,0x1F8BF,51,50,49,muat-slot,ya,koreksi-manual,Good. I'll deal with whoever you can't beat.@01707,Bagus. Aku urus yang tak bisa kau kalahkan.@01707
+10,4,1708,0x1F8F2,75,74,64,muat-slot,ya,koreksi-manual,We balance each other well. Your strength is enough to balance mine.@01708,Kita saling melengkapi. Kekuatanmu menyeimbangkan milikku.@01708
+10,4,1709,0x1F93D,46,45,36,muat-slot,ya,koreksi-manual,Yes! Your deeds will go down in legend!@01709,Ya! Namamu akan masuk legenda!@01709
 10,4,1710,0x1F96B,55,54,51,muat-slot,ya,terjemahan-ulang-model,We are going to begin the advance. Come with us.@01710,Kita akan mulai majunya. Ikutlah dengan kami.@01710
 10,4,1711,0x1F9A2,57,56,56,muat-slot,ya,terjemahan-ulang-model,Excellent! I need to score more victories as well!@01711,Bagus sekali! Aku juga harus mencetak menang lagi!@01711
-10,4,1712,0x1F9DB,71,70,36,muat-slot,ya,terjemahan-ulang-model,Your help is more than welcome! Together we shall run them down!@01712,Bantuanmu sangatlah diterima! @01712
-10,4,1713,0x1FA22,122,121,82,muat-slot,ya,terjemahan-ulang-model,"Exalted one, you must cease putting yourself at such needless risk! If you insist, I shall not let you fight alone!@01713","Yang tertinggi, kau harus stop menempatkan dirimu di resiko yang tak perlu! @01713"
-10,4,1714,0x1FA9C,93,92,51,muat-slot,ya,terjemahan-ulang-model,"So, you ask this of me as a favor? Then stand back and keep a careful eye on my blade!@01714","Jadi, kau meminta bantuanku sebagai bantuan? @01714"
+10,4,1712,0x1F9DB,71,70,60,muat-slot,ya,koreksi-manual,Your help is more than welcome! Together we shall run them down!@01712,Bantuanmu sangat diterima! Bersama kita habisi mereka!@01712
+10,4,1713,0x1FA22,122,121,104,muat-slot,ya,koreksi-manual,"Exalted one, you must cease putting yourself at such needless risk! If you insist, I shall not let you fight alone!@01713","Yang Mulia, jangan pertaruhkan dirimu begitu! Bila kau bersikeras, aku takkan biarkan kau sendiri!@01713"
+10,4,1714,0x1FA9C,93,92,83,muat-slot,ya,koreksi-manual,"So, you ask this of me as a favor? Then stand back and keep a careful eye on my blade!@01714",Jadi kau minta ini sebagai bantuan? Mundur dan perhatikan pedangku baik-baik!@01714
 10,4,1715,0x1FAF9,74,73,69,muat-slot,ya,terjemahan-ulang-model,Keeping up with me is something to be proud of. You were brilliant!@01715,Menjaga dengan saya sesuatu yang bisa dibanggakan. Kau brilian!@01715
 10,4,1716,0x1FB43,42,41,37,muat-slot,ya,terjemahan-ulang-model,Excellent! I marvel at your skills.@01716,Bagus! Aku kagum di keahlianmu.@01716
 10,4,1717,0x1FB6D,80,79,67,muat-slot,ya,terjemahan-ulang-model,Let's go. We must be the tip of the spear that pierces the enemy's lines.@01717,Ayo pergi. Kita harus ujung tombak yang menembus garis musuh.@01717
 10,4,1718,0x1FBBD,100,107,103,muat-slot,ya,terjemahan-ulang-model,"That's it, <ESC>C1Zhang Fei<ESC>R! No less than what I expect from you. I shall have to fight harder.@01718","Itu, <ESC>C1Zhang Fei<ESC>R! Sama seperti apa yang aku harapkan darimu. Aku harus berjuang keras.@01718"
-10,4,1719,0x1FC21,61,68,34,muat-slot,ya,terjemahan-ulang-model,"Oh, <ESC>C1Zhang Fei<ESC>R? Let us take on the enemy together!@01719","Oh, <ESC>C1Zhang Fei<ESC>R? @01719"
-10,4,1720,0x1FC5E,78,77,68,muat-slot,ya,terjemahan-ulang-model,"You always were one to go charging in, Brother. I will guard your back!@01720","Kau selalu menjadi orang yang bakal dikenai denda, Saudaraku. @01720"
-10,4,1721,0x1FCAC,98,105,74,muat-slot,ya,terjemahan-ulang-model,"You thought to draw the enemy out, didn't you, <ESC>C1Zhang Fei<ESC>R? We shall face them together.@01721","Kau pikir buat menarik musuh keluar, bukan, <ESC>C1Zhang Fei<ESC>R? @01721"
-10,4,1722,0x1FD0E,110,117,68,muat-slot,ya,terjemahan-ulang-model,"A satisfying bit of teamwork, eh, <ESC>C1Zhang Fei<ESC>R. Alone, we are strong, but together we are unbeatable!@01722","Sedikit memuaskan kerja sama tim, eh, <ESC>C1Zhang Fei<ESC>R. @01722"
+10,4,1719,0x1FC21,61,68,59,muat-slot,ya,koreksi-manual,"Oh, <ESC>C1Zhang Fei<ESC>R? Let us take on the enemy together!@01719","Oh, <ESC>C1Zhang Fei<ESC>R? Ayo hadapi musuh bersama!@01719"
+10,4,1720,0x1FC5E,78,77,59,muat-slot,ya,koreksi-manual,"You always were one to go charging in, Brother. I will guard your back!@01720","Kau selalu menyerbu dulu, Kakak. Aku jaga punggungmu!@01720"
+10,4,1721,0x1FCAC,98,105,90,muat-slot,ya,koreksi-manual,"You thought to draw the enemy out, didn't you, <ESC>C1Zhang Fei<ESC>R? We shall face them together.@01721","Kau ingin memancing mereka keluar, kan, <ESC>C1Zhang Fei<ESC>R? Kita hadapi bersama.@01721"
+10,4,1722,0x1FD0E,110,117,100,muat-slot,ya,koreksi-manual,"A satisfying bit of teamwork, eh, <ESC>C1Zhang Fei<ESC>R. Alone, we are strong, but together we are unbeatable!@01722","Kerja sama yang memuaskan, <ESC>C1Zhang Fei<ESC>R. Sendiri kita kuat, bersama tak terkalahkan!@01722"
 10,4,1723,0x1FD7C,64,63,61,muat-slot,ya,terjemahan-ulang-model,"Sometimes I forget you are mere flesh and blood, Brother.@01723","Kadang-kadang aku lupa kau daging dan darah, Saudaraku.@01723"
-10,4,1724,0x1FDBC,95,102,56,muat-slot,ya,terjemahan-ulang-model,"Let us continue moving, <ESC>C1Zhang Fei<ESC>R. Together we will fight for our brother's vision.@01724","Mari kita terus bergerak, <ESC>C1Zhang Fei<ESC>R. @01724"
-10,4,1725,0x1FE1B,74,73,24,muat-slot,ya,terjemahan-ulang-model,"Excellent, Brother! I won't let you get too far ahead of me though!@01725","Bagus, Saudaraku! @01725"
-10,4,1726,0x1FE65,116,115,89,muat-slot,ya,terjemahan-ulang-model,"Thank you, Brother. I cannot let my shame get the best of me in this battle. Let us turn the tides of battle!@01726","makasih, Saudaraku. Aku tak bisa biarkan rasa maluku menguasaiku dalam tempur ini. @01726"
-10,4,1727,0x1FED9,75,74,45,muat-slot,ya,terjemahan-ulang-model,"Think of the risk to yourself, Brother! Leave the front lines to me!@01727","Pikirkan resiko yang kau ambil, Kakak! @01727"
-10,4,1728,0x1FF24,120,119,87,muat-slot,ya,terjemahan-ulang-model,Putting yourself out there as bait... what a foolhardy thing to do... I will quickly do away with these villains.@01728,Menempatkan diri kau di luar sana sebagai umpan... Apa hal bodoh buat lakukan... @01728
-10,4,1729,0x1FF9C,81,80,27,muat-slot,ya,terjemahan-ulang-model,"Brother, you are quite the fighter! You can hold your own against even me!@01729","Kakak, kau petarung! @01729"
-10,4,1730,0x1FFED,33,32,11,muat-slot,ya,terjemahan-ulang-model,"Ohh! What a show, Brother!@01730",Ohh! @01730
-10,4,1731,0x2000E,96,95,32,muat-slot,ya,terjemahan-ulang-model,"Let us go, Brother. We must defeat the enemy before us, but never lose sight of our goal!@01731","Mari kita pergi, Saudara. @01731"
-10,4,1732,0x2006E,60,59,24,muat-slot,ya,terjemahan-ulang-model,"Good work, son! You're almost as good as your father!@01732","Kerja bagus, nak! @01732"
+10,4,1724,0x1FDBC,95,102,94,muat-slot,ya,koreksi-manual,"Let us continue moving, <ESC>C1Zhang Fei<ESC>R. Together we will fight for our brother's vision.@01724","Ayo lanjut bergerak, <ESC>C1Zhang Fei<ESC>R. Bersama kita perjuangkan visi saudara kita.@01724"
+10,4,1725,0x1FE1B,74,73,56,muat-slot,ya,koreksi-manual,"Excellent, Brother! I won't let you get too far ahead of me though!@01725","Hebat, Kakak! Aku tak biarkan kau jauh di depanku!@01725"
+10,4,1726,0x1FE65,116,115,79,muat-slot,ya,koreksi-manual,"Thank you, Brother. I cannot let my shame get the best of me in this battle. Let us turn the tides of battle!@01726","Terima kasih, Kakak. Aku tak boleh dikuasai rasa malu. Ayo balik keadaan!@01726"
+10,4,1727,0x1FED9,75,74,61,muat-slot,ya,koreksi-manual,"Think of the risk to yourself, Brother! Leave the front lines to me!@01727","Pikirkan risikonya, Kakak! Serahkan garis depan padaku!@01727"
+10,4,1728,0x1FF24,120,119,86,muat-slot,ya,koreksi-manual,Putting yourself out there as bait... what a foolhardy thing to do... I will quickly do away with these villains.@01728,Memakai dirimu sebagai umpan... Nekat sekali... Aku cepat bereskan penjahat ini.@01728
+10,4,1729,0x1FF9C,81,80,55,muat-slot,ya,koreksi-manual,"Brother, you are quite the fighter! You can hold your own against even me!@01729","Kakak, kau petarung hebat! Kau sanggup melawanku!@01729"
+10,4,1730,0x1FFED,33,32,24,muat-slot,ya,koreksi-manual,"Ohh! What a show, Brother!@01730","Ohh! Hebat, Kakak!@01730"
+10,4,1731,0x2000E,96,95,74,muat-slot,ya,koreksi-manual,"Let us go, Brother. We must defeat the enemy before us, but never lose sight of our goal!@01731","Ayo, Kakak. Kita harus kalahkan musuh, tapi jangan lupa tujuan kita!@01731"
+10,4,1732,0x2006E,60,59,53,muat-slot,ya,koreksi-manual,"Good work, son! You're almost as good as your father!@01732","Kerja bagus, Anakku! Kau hampir sehebat ayahmu!@01732"
 10,4,1733,0x200AA,97,96,96,muat-slot,ya,terjemahan-ulang-model,"Ohh! Son, I'm glad you are here! I want to show you what your father is really capable of!@01733","Ohh! Nak, aku senang kau di sini! Aku ingin menunjukkan apa yang ayahmu benar-benar mampu!@01733"
 10,4,1734,0x2010B,134,133,130,muat-slot,ya,terjemahan-ulang-model,"Excellent, my son! You've nearly overwhelmed them all on your own! I want you to know that you make me proud to be your father!@01734","Bagus sekali, anakku! Kau hampir mengalahkan mereka sendirian! Aku ingin kau tahu bahwa kau membuatku bangga menjadi ayahmu!@01734"
 10,4,1735,0x20191,112,111,103,muat-slot,ya,terjemahan-ulang-model,"That is good, son. Draw out the enemy and then turn and face him. That is the best way to fight a battle.@01735","Itu bagus, nak. Keluarkan musuh lalu berbalik dan menghadapnya. Itu cara terbaik untuk bertempur.@01735"
-10,4,1736,0x20201,96,95,58,muat-slot,ya,terjemahan-ulang-model,"My son, you have improved tremendously! I am often surprised at how strong you've become.@01736","Wahai anakku, kebaikan dan keburukan anakku banyak. @01736"
+10,4,1736,0x20201,96,95,75,muat-slot,ya,koreksi-manual,"My son, you have improved tremendously! I am often surprised at how strong you've become.@01736","Anakku, kau berkembang pesat! Aku sering terkejut melihat kekuatanmu.@01736"
 10,4,1737,0x20261,62,61,61,muat-slot,ya,terjemahan-ulang-model,"Well done, Ping! My son has become a brilliant soldier!@01737","Bagus, Ping! Anakku telah menjadi tentara yang brilian!@01737"
-10,4,1738,0x2029F,70,69,26,muat-slot,ya,terjemahan-ulang-model,"We move, son. We must be the dragon that rules the battlefield.@01738","Kita bergerak, Nak. @01738"
-10,4,1739,0x202EC,52,51,19,muat-slot,ya,terjemahan-ulang-model,Nice job! But still not quite up to my level.@01739,Kerja bagus! @01739
+10,4,1738,0x2029F,70,69,61,muat-slot,ya,koreksi-manual,"We move, son. We must be the dragon that rules the battlefield.@01738","Kita bergerak, Anakku. Kita naga penguasa medan perang.@01738"
+10,4,1739,0x202EC,52,51,47,muat-slot,ya,koreksi-manual,Nice job! But still not quite up to my level.@01739,Kerja bagus! Tapi belum selevel denganku.@01739
 10,4,1740,0x20320,99,98,82,muat-slot,ya,terjemahan-ulang-model,Aww man.. It was just getting interesting. You didn't need to bring me any reinforcements...@01740,Aww man.. Itu hanya semakin menarik. Kau tak perlu memberiku bala bantuan...@01740
 10,4,1741,0x20383,70,69,66,muat-slot,ya,terjemahan-ulang-model,You pushed this far in on your own? Really? You're pretty good!@01741,Kau memaksa sejauh ini sendirian? Benarkah? Kau cukup bagus!@01741
-10,4,1742,0x203C9,74,73,40,muat-slot,ya,terjemahan-ulang-model,Look at the mess you've made. I guess I'll have to clean it all up!@01742,Lihatlah kekacauan yang kau buat. @01742
-10,4,1743,0x20413,79,78,13,muat-slot,ya,terjemahan-ulang-model,Hmm... I guess you're stronger than you look if you can keep up with me!@01743,Hmm... @01743
+10,4,1742,0x203C9,74,73,61,muat-slot,ya,koreksi-manual,Look at the mess you've made. I guess I'll have to clean it all up!@01742,Lihat kekacauan ini. Sepertinya harus kubereskan semua.@01742
+10,4,1743,0x20413,79,78,66,muat-slot,ya,koreksi-manual,Hmm... I guess you're stronger than you look if you can keep up with me!@01743,"Hmm... Kau lebih kuat dari penampilanmu, bisa mengimbangiku!@01743"
 10,4,1744,0x20462,26,25,19,muat-slot,ya,terjemahan-ulang-model,Awesome! That's it!@01744,Mengagumkan! @01744
-10,4,1745,0x2047C,86,85,39,muat-slot,ya,terjemahan-ulang-model,"Hey, we're going. You should come with. At least I know we won't trip over you.@01745","Hei, kita pergi. Kau harus ikut. @01745"
+10,4,1745,0x2047C,86,85,71,muat-slot,ya,koreksi-manual,"Hey, we're going. You should come with. At least I know we won't trip over you.@01745","Hei, kita pergi. Ikutlah. Setidaknya aku tahu kau tak jadi beban.@01745"
 10,4,1746,0x204D2,59,58,26,muat-slot,ya,terjemahan-ulang-model,"Hey, you're not bad! I can't let you beat me though.@01746","Hei, kau tak buruk! @01746"
 10,4,1747,0x2050D,107,114,108,muat-slot,ya,terjemahan-ulang-model,This many enemies? Hmph... No problem. Think about who you're talking to. I'm <ESC>C1Zhang Fei<ESC>R of Yan!@01747,Apakah sebanyak musuh? Hmph... tak masalah. Pikirkan siapa kau bicara. Aku <ESC>C1Zhang Fei<ESC>R Ya! @01747
 10,4,1748,0x20578,118,117,110,muat-slot,ya,terjemahan-ulang-model,"You've held out on your own? You've got guts. Well now that I'm here, we won't have much trouble with this lot.@01748","Kau bertahan sendirian? Kau punya nyali. Aku di sini, kita tak bakal punya banyak masalah dengan banyak @01748"

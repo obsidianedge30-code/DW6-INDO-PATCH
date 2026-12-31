@@ -1,20 +1,20 @@
 Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
-10,4,1730,0x1FFED,33,"Ohh! What a show, Brother!@01730",Ohh! @01730,YES,Entry10 s4 batch B idx1730-2049
-10,4,1731,0x2000E,96,"Let us go, Brother. We must defeat the enemy before us, but never lose sight of our goal!@01731","Mari kita pergi, Saudara. @01731",YES,Entry10 s4 batch B idx1730-2049
-10,4,1732,0x2006E,60,"Good work, son! You're almost as good as your father!@01732","Kerja bagus, nak! @01732",YES,Entry10 s4 batch B idx1730-2049
+10,4,1730,0x1FFED,33,"Ohh! What a show, Brother!@01730","Ohh! Hebat, Kakak!@01730",YES,Entry10 s4 batch B idx1730-2049
+10,4,1731,0x2000E,96,"Let us go, Brother. We must defeat the enemy before us, but never lose sight of our goal!@01731","Ayo, Kakak. Kita harus kalahkan musuh, tapi jangan lupa tujuan kita!@01731",YES,Entry10 s4 batch B idx1730-2049
+10,4,1732,0x2006E,60,"Good work, son! You're almost as good as your father!@01732","Kerja bagus, Anakku! Kau hampir sehebat ayahmu!@01732",YES,Entry10 s4 batch B idx1730-2049
 10,4,1733,0x200AA,97,"Ohh! Son, I'm glad you are here! I want to show you what your father is really capable of!@01733","Ohh! Nak, aku senang kau di sini! Aku ingin menunjukkan apa yang ayahmu benar-benar mampu!@01733",YES,Entry10 s4 batch B idx1730-2049
 10,4,1734,0x2010B,134,"Excellent, my son! You've nearly overwhelmed them all on your own! I want you to know that you make me proud to be your father!@01734","Bagus sekali, anakku! Kau hampir mengalahkan mereka sendirian! Aku ingin kau tahu bahwa kau membuatku bangga menjadi ayahmu!@01734",YES,Entry10 s4 batch B idx1730-2049
 10,4,1735,0x20191,112,"That is good, son. Draw out the enemy and then turn and face him. That is the best way to fight a battle.@01735","Itu bagus, nak. Keluarkan musuh lalu berbalik dan menghadapnya. Itu cara terbaik untuk bertempur.@01735",YES,Entry10 s4 batch B idx1730-2049
-10,4,1736,0x20201,96,"My son, you have improved tremendously! I am often surprised at how strong you've become.@01736","Wahai anakku, kebaikan dan keburukan anakku banyak. @01736",YES,Entry10 s4 batch B idx1730-2049
+10,4,1736,0x20201,96,"My son, you have improved tremendously! I am often surprised at how strong you've become.@01736","Anakku, kau berkembang pesat! Aku sering terkejut melihat kekuatanmu.@01736",YES,Entry10 s4 batch B idx1730-2049
 10,4,1737,0x20261,62,"Well done, Ping! My son has become a brilliant soldier!@01737","Bagus, Ping! Anakku telah menjadi tentara yang brilian!@01737",YES,Entry10 s4 batch B idx1730-2049
-10,4,1738,0x2029F,70,"We move, son. We must be the dragon that rules the battlefield.@01738","Kita bergerak, Nak. @01738",YES,Entry10 s4 batch B idx1730-2049
-10,4,1739,0x202EC,52,Nice job! But still not quite up to my level.@01739,Kerja bagus! @01739,YES,Entry10 s4 batch B idx1730-2049
+10,4,1738,0x2029F,70,"We move, son. We must be the dragon that rules the battlefield.@01738","Kita bergerak, Anakku. Kita naga penguasa medan perang.@01738",YES,Entry10 s4 batch B idx1730-2049
+10,4,1739,0x202EC,52,Nice job! But still not quite up to my level.@01739,Kerja bagus! Tapi belum selevel denganku.@01739,YES,Entry10 s4 batch B idx1730-2049
 10,4,1740,0x20320,99,Aww man.. It was just getting interesting. You didn't need to bring me any reinforcements...@01740,Aww man.. Itu hanya semakin menarik. Kau tak perlu memberiku bala bantuan...@01740,YES,Entry10 s4 batch B idx1730-2049
 10,4,1741,0x20383,70,You pushed this far in on your own? Really? You're pretty good!@01741,Kau memaksa sejauh ini sendirian? Benarkah? Kau cukup bagus!@01741,YES,Entry10 s4 batch B idx1730-2049
-10,4,1742,0x203C9,74,Look at the mess you've made. I guess I'll have to clean it all up!@01742,Lihatlah kekacauan yang kau buat. @01742,YES,Entry10 s4 batch B idx1730-2049
-10,4,1743,0x20413,79,Hmm... I guess you're stronger than you look if you can keep up with me!@01743,Hmm... @01743,YES,Entry10 s4 batch B idx1730-2049
+10,4,1742,0x203C9,74,Look at the mess you've made. I guess I'll have to clean it all up!@01742,Lihat kekacauan ini. Sepertinya harus kubereskan semua.@01742,YES,Entry10 s4 batch B idx1730-2049
+10,4,1743,0x20413,79,Hmm... I guess you're stronger than you look if you can keep up with me!@01743,"Hmm... Kau lebih kuat dari penampilanmu, bisa mengimbangiku!@01743",YES,Entry10 s4 batch B idx1730-2049
 10,4,1744,0x20462,26,Awesome! That's it!@01744,Mengagumkan! @01744,YES,Entry10 s4 batch B idx1730-2049
-10,4,1745,0x2047C,86,"Hey, we're going. You should come with. At least I know we won't trip over you.@01745","Hei, kita pergi. Kau harus ikut. @01745",YES,Entry10 s4 batch B idx1730-2049
+10,4,1745,0x2047C,86,"Hey, we're going. You should come with. At least I know we won't trip over you.@01745","Hei, kita pergi. Ikutlah. Setidaknya aku tahu kau tak jadi beban.@01745",YES,Entry10 s4 batch B idx1730-2049
 10,4,1746,0x204D2,59,"Hey, you're not bad! I can't let you beat me though.@01746","Hei, kau tak buruk! @01746",YES,Entry10 s4 batch B idx1730-2049
 10,4,1747,0x2050D,107,This many enemies? Hmph... No problem. Think about who you're talking to. I'm <ESC>C1Zhang Fei<ESC>R of Yan!@01747,Apakah sebanyak musuh? Hmph... tak masalah. Pikirkan siapa kau bicara. Aku <ESC>C1Zhang Fei<ESC>R Ya! @01747,YES,Entry10 s4 batch B idx1730-2049
 10,4,1748,0x20578,118,"You've held out on your own? You've got guts. Well now that I'm here, we won't have much trouble with this lot.@01748","Kau bertahan sendirian? Kau punya nyali. Aku di sini, kita tak bakal punya banyak masalah dengan banyak @01748",YES,Entry10 s4 batch B idx1730-2049
