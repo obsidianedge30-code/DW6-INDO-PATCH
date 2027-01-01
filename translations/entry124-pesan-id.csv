@@ -1,0 +1,108 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+124,0,0,0x132c,20,Sima Yi's Main Camp,Kemah Ut. Sima Yi,YES,Entry 124 pesan stage
+124,0,1,0x1340,15,Southeast Camp,Kemah TG,YES,Entry 124 pesan stage
+124,0,2,0x134f,16,North Wall Post,Pos Tembok Ut.,YES,Entry 124 pesan stage
+124,0,3,0x135f,17,Palace West Post,Pos Barat Istana,YES,Entry 124 pesan stage
+124,0,4,0x1370,17,Palace East Post,Pos Timur Istana,YES,Entry 124 pesan stage
+124,0,5,0x1381,16,West Inner Post,Pos Dalam Bar.,YES,Entry 124 pesan stage
+124,0,6,0x1391,16,East Inner Post,Pos Dalam Tim.,YES,Entry 124 pesan stage
+124,0,7,0x13a1,10,West Fort,Benteng B,YES,Entry 124 pesan stage
+124,0,8,0x13ab,21,West Inner Watchpost,Pos Jaga Dalam Bar.,YES,Entry 124 pesan stage
+124,0,9,0x13c0,21,East Inner Watchpost,Pos Jaga Dalam Tim.,YES,Entry 124 pesan stage
+124,0,10,0x13d5,20,West Wall Watchpost,Pos Jaga Tmbk Bar.,YES,Entry 124 pesan stage
+124,0,11,0x13e9,20,East Wall Watchpost,Pos Jaga Tmbk Tim.,YES,Entry 124 pesan stage
+124,0,12,0x13fd,14,Wei Main Camp,Kemah Ut. Wei,YES,Entry 124 pesan stage
+124,0,13,0x140b,17,South Fort,Benteng S.,YES,Entry 124 pesan stage
+124,0,14,0x141c,19,Xu Chang Main Gate,Gerbang Utama XC,YES,Entry 124 pesan stage
+124,0,15,0x142f,12857,Xu Chang Inner Gate,Gerbang Dalam XC,YES,Entry 124 pesan stage
+124,0,16,0x4668,7,00The,00,YES,Entry 124 pesan stage
+124,0,17,0x466f,13,C1Wei Forces,C1Pas. Wei,YES,Entry 124 pesan stage
+124,0,18,0x467c,37,R are advancing via the west byroad!,R maju lewat jalan kecil barat!,YES,Entry 124 pesan stage
+124,0,19,0x46a1,21,00The main gates of,00Gerbang utama,YES,Entry 124 pesan stage
+124,0,20,0x46b6,11,C4Xu Chang,C4Xu Chang,YES,Entry 124 pesan stage
+124,0,21,0x46c1,19,R are firmly shut!,R tertutup rapat!,YES,Entry 124 pesan stage
+124,0,22,0x46d4,11,23More of,23Sisanya,YES,Entry 124 pesan stage
+124,0,23,0x46df,19,C2Sima Yi's Forces,C2Pas. Sima Yi,YES,Entry 124 pesan stage
+124,0,24,0x46f2,30,R have come out of hiding!,R keluar dari sembunyi!,YES,Entry 124 pesan stage
+124,0,25,0x4710,19,C2Sima Yi's forces,C2Pas. Sima Yi,YES,Entry 124 pesan stage
+124,0,26,0x4723,17,R are advancing!,R maju!,YES,Entry 124 pesan stage
+124,0,27,0x4734,7,23The,23,YES,Entry 124 pesan stage
+124,0,28,0x473b,13,C3Shu Forces,C3Pas. Shu,YES,Entry 124 pesan stage
+124,0,29,0x4748,19,R have arrived!,R sudah tiba!,YES,Entry 124 pesan stage
+124,0,30,0x475b,11,C1Cao Zhen,C1Cao Zhen,YES,Entry 124 pesan stage
+124,0,31,0x4766,28,R is moving to prevent the,R bergerak mencegah,YES,Entry 124 pesan stage
+124,0,32,0x4782,13,C3Shu Forces,C3Pas. Shu,YES,Entry 124 pesan stage
+124,0,33,0x478f,17,R from arriving!,R Agar tak tiba!,YES,Entry 124 pesan stage
+124,0,34,0x47a0,16,23Archers from,23Pemanah dari,YES,Entry 124 pesan stage
+124,0,35,0x47b0,19,C2Sima Yi's Forces,C2Pas. Sima Yi,YES,Entry 124 pesan stage
+124,0,36,0x47c3,17,R have appeared!,R muncul!,YES,Entry 124 pesan stage
+124,0,37,0x47d4,7,23The,23,YES,Entry 124 pesan stage
+124,0,38,0x47db,12,C3Wu Forces,C3Pas. Wu,YES,Entry 124 pesan stage
+124,0,39,0x47e7,16,R have arrived!,R sudah tiba!,YES,Entry 124 pesan stage
+124,0,40,0x47f7,21,00The main gates of,00Gerbang utama,YES,Entry 124 pesan stage
+124,0,41,0x480c,11,C4Xu Chang,C4Xu Chang,YES,Entry 124 pesan stage
+124,0,42,0x4817,18,R have opened!,R sudah buka!,YES,Entry 124 pesan stage
+124,0,43,0x4829,10,C2Sima Yi,C2Sima Yi,YES,Entry 124 pesan stage
+124,0,44,0x4833,26,R's Forces are advancing!,Pas. R bergerak maju!,YES,Entry 124 pesan stage
+124,0,45,0x484d,24,11The rearguard of the,11Garda belakang,YES,Entry 124 pesan stage
+124,0,46,0x4865,13,C1Wei Forces,C1Pas. Wei,YES,Entry 124 pesan stage
+124,0,47,0x4872,19,R has appeared!,R muncul!,YES,Entry 124 pesan stage
+124,0,48,0x4885,9,C1Cao Pi,C1Cao Pi,YES,Entry 124 pesan stage
+124,0,49,0x488e,143,R is advancing!,R maju!,YES,Entry 124 pesan stage
+124,0,50,0x491d,9,C1Cao Pi,C1Cao Pi,YES,Entry 124 pesan stage
+124,0,51,0x4926,87,R... Let's see if your ability matches the size of your ego. Seal the main gate!@03741,R... Mari lihat apakah kemampuanmu sepadan dengan egomu. Tutup gerbang utama!@03741,YES,Entry 124 pesan stage
+124,0,52,0x497d,118,"So, he's closed the main gate and is trying to lure me into coming from the west. Hah, I'll play along for now.@03742","Jadi, ia menutup gerbang utama dan mencoba memancingku lewat barat. Hah, kuturuti dulu.@03742",YES,Entry 124 pesan stage
+124,0,53,0x49f3,50,"He's coming just as I planned, the fool...@03743","Ia datang seperti rencanaku, si bodoh...@03743",YES,Entry 124 pesan stage
+124,0,54,0x4a25,10,C1Cao Cao,C1Cao Cao,YES,Entry 124 pesan stage
+124,0,55,0x4a2f,103,"R told me to do as I please. Well, it is my will to craft the future according to my own design.@03744",R menyuruhku bertindak sesukaku. Memang kehendakku membentuk masa depan menurut rancanganku.@03744,YES,Entry 124 pesan stage
+124,0,56,0x4a96,65,Now's the time! Give those Wei imbeciles a proper welcome.@03745,Kini saatnya! Sambut layak para bodoh Wei itu.@03745,YES,Entry 124 pesan stage
+124,0,57,0x4ad7,79,Hmph... their numbers are impressive. Time to add some fuel to the fire!@03746,Hmph... Jumlah mereka mengesankan. Waktunya menambah bahan bakar!@03746,YES,Entry 124 pesan stage
+124,0,58,0x4b26,82,"This rebellion is our chance to restore the Shu Kingdom! All units, attack!@03747","Pemberontakan ini kesempatan memulihkan Kerajaan Shu! Semua unit, serang!@03747",YES,Entry 124 pesan stage
+124,0,59,0x4b78,60,"So, he had the foresight to lure the remnants of Shu here.","Jadi, ia cukup cerdik memancing sisa pasukan Shu ke sini.",YES,Entry 124 pesan stage
+124,0,60,0x4bb4,11,C1Cao Zhen,C1Cao Zhen,YES,Entry 124 pesan stage
+124,0,61,0x4bbf,29,"R, take care of them.@03748","R, urus mereka.@03748",YES,Entry 124 pesan stage
+124,0,62,0x4bdc,9,C1Cao Pi,C1Cao Pi,YES,Entry 124 pesan stage
+124,0,63,0x4be5,107,R! We will defeat you and restore the righteous rule of Shu and realize my husband's dream of unity!@03749,"R! Kami akan kalahkan kau, memulihkan kekuasaan Shu, dan mewujudkan mimpi suamiku!@03749",YES,Entry 124 pesan stage
+124,0,64,0x4c50,99,What can a pathetic kingdom that clings to faded dreams of the past ever hope to accomplish?@03750,Apa yang bisa dicapai kerajaan menyedihkan yang bertahan pada mimpi lama?@03750,YES,Entry 124 pesan stage
+124,0,65,0x4cb3,113,"Is this rebellion your way of showing you wish to rule? I can't very well allow you to do that, now can I?@03751","Jadi pemberontakan ini caramu menunjukkan ingin berkuasa? Aku tak bisa membiarkan itu, bukan?@03751",YES,Entry 124 pesan stage
+124,0,66,0x4d24,109,"I have an inexhaustible supply of tricks. The enemy can come all they like, my genius knows no bounds!@03752","Trikku tak ada habisnya. Biar musuh datang sepuasnya, kejeniusanku tanpa batas!@03752",YES,Entry 124 pesan stage
+124,0,67,0x4d91,32,I have waited for this moment!,Aku menunggu saat ini!,YES,Entry 124 pesan stage
+124,0,68,0x4db1,9,C1Cao Pi,C1Cao Pi,YES,Entry 124 pesan stage
+124,0,69,0x4dba,67,"R, I will vanquish you and the Kingdom of Wu will be reborn!@03753","R, kukalahkan kau dan Kerajaan Wu akan lahir kembali!@03753",YES,Entry 124 pesan stage
+124,0,70,0x4dfd,5,"So,","So,",YES,Entry 124 pesan stage
+124,0,71,0x4e02,10,C2Sima Yi,C2Sima Yi,YES,Entry 124 pesan stage
+124,0,72,0x4e0c,100,"R has lured out the dregs of Wu as well... Excellent, I can crush all of my enemies at once.@03754","R juga memancing sisa Wu keluar... Bagus, semua musuhku bisa kuhancurkan sekaligus.@03754",YES,Entry 124 pesan stage
+124,0,73,0x4e70,9,C1Cao Pi,C1Cao Pi,YES,Entry 124 pesan stage
+124,0,74,0x4e79,72,"R, your ashes will fuel the rebirth of Wu and a glorious new age!@03755","R, abumu jadi bahan bakar kebangkitan Wu dan zaman jaya!@03755",YES,Entry 124 pesan stage
+124,0,75,0x4ec1,117,"In a land of chaos, there is no need for logic or reason. It is I who shall usher in a new and prosperous era.@03756","Di negeri kacau, logika tak diperlukan. Akulah yang akan membuka zaman baru yang makmur.@03756",YES,Entry 124 pesan stage
+124,0,76,0x4f36,103,"Finally, they've entered the castle. Everything is going as planned. Now! Seize their main camp!@03757","Akhirnya, mereka masuk istana. Semua sesuai rencana. Sekarang! Rebut kemah utama mereka!@03757",YES,Entry 124 pesan stage
+124,0,77,0x4f9d,102,So he's shown his hand at last. Time to welcome our new guest with a fitting gift... of death.@03758,Jadi ia akhirnya membuka kartunya. Sambut tamu baru kita dengan hadiah... Kematian.@03758,YES,Entry 124 pesan stage
+124,0,78,0x5003,10,C2Sima Yi,C2Sima Yi,YES,Entry 124 pesan stage
+124,0,79,0x500d,97,"R, you have performed admirably. I will give you the honor of putting you to death myself.@03759","R, kau tampil memuaskan. Aku beri kau kehormatan dihabisi olehku sendiri.@03759",YES,Entry 124 pesan stage
+124,0,80,0x506e,105,My ambition for this world exceeds that of even your father. I will stop at nothing to realize it.@03760,Ambisi aku untuk dunia ini melebihi ayahmu. Aku tak akan berhenti untuk mewujudkannya.@03760,YES,Entry 124 pesan stage
+124,0,81,0x50d7,77,"Hmph... I will crush your meager ambitions, thereby realizing my own.@03761","Hmph... Aku remukkan ambisimu yang kecil, dan wujudkan ambisiku.@03761",YES,Entry 124 pesan stage
+124,0,82,0x5124,10,C2Sima Yi,C2Sima Yi,YES,Entry 124 pesan stage
+124,0,83,0x512e,64,"R, enough. You have no choice but to surrender quietly...@03762","R, cukup. Kau hanya bisa menyerah diam-diam...@03762",YES,Entry 124 pesan stage
+124,0,84,0x516e,23,Defeat... you...@04160,Kalahkan... Kau@04160,YES,Entry 124 pesan stage
+124,0,85,0x5185,21,You... weak...@04161,Kau... Lemah@04161,YES,Entry 124 pesan stage
+124,0,86,0x519a,28,Fight me if you dare.@04148,Lawan kalau berani!@04148,YES,Entry 124 pesan stage
+124,0,87,0x51b6,170,I have won this battle.@04149,Aku menang perang ini.@04149,YES,Entry 124 pesan stage
+124,0,88,0x5260,8,Defeat,Kalahi,YES,Entry 124 pesan stage
+124,0,89,0x5268,9,C2%s,C2%s,YES,Entry 124 pesan stage
+124,0,90,0x5271,5,C1%s,C1%s,YES,Entry 124 pesan stage
+124,0,91,0x5276,14,R withdraws.,R mundur.,YES,Entry 124 pesan stage
+124,0,92,0x5284,5,C4%s,C4%s,YES,Entry 124 pesan stage
+124,0,93,0x5289,17,R does not fall.,R tak jatuh.,YES,Entry 124 pesan stage
+124,0,94,0x529a,6,Take,Raih,YES,Entry 124 pesan stage
+124,0,95,0x52a0,5,C4%s,C4%s,YES,Entry 124 pesan stage
+124,0,96,0x52a5,7,R and,R dan,YES,Entry 124 pesan stage
+124,0,97,0x52ac,5,C4%s,C4%s,YES,Entry 124 pesan stage
+124,0,98,0x52b1,18,R within 10 mins.,R 10mnt lagi,YES,Entry 124 pesan stage
+124,0,99,0x52c3,794,None of your units withdraw.,Tak ada unitmu yang mundur.,YES,Entry 124 pesan stage
+124,0,100,0x55dd,10,C2Sima Yi,C2Sima Yi,YES,Entry 124 pesan stage
+124,0,101,0x55e7,23,R has blocked off the,R telah menutup,YES,Entry 124 pesan stage
+124,0,102,0x55fe,12,C4main gate,C4gerbang,YES,Entry 124 pesan stage
+124,0,103,0x560a,85,"R and is lying in wait. The only way into the castle is via the western byroad, but","R dan menunggu. Jalan masuk istana hanya lewat jalan kecil barat, tapi",YES,Entry 124 pesan stage
+124,0,104,0x565f,10,C2Sima Yi,C2Sima Yi,YES,Entry 124 pesan stage
+124,0,105,0x5669,371,"R is certain to have put measures in place to guard against this. To make matters worse, there is news of another army approaching from the distance. Move with haste, but pay close attention to the traps the battlefield may have in store for you.","R pasti sudah memasang penangkalnya. Lebih buruk lagi, ada kabar pasukan lain mendekat dari kejauhan. Bergeraklah cepat, tapi awasi jebakan yang mungkin ada di medan perang.",YES,Entry 124 pesan stage
+124,0,106,0x57dc,24,Xu Chang Main Gate,Gerbang Utama XC,YES,Entry 124 pesan stage

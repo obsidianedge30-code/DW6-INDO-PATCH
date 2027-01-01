@@ -1,0 +1,122 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+123,0,0,0x132c,14,Wei Main Camp,Kemah Ut. Wei,YES,Entry 123 pesan stage
+123,0,1,0x133a,20,Jie Ting North Post,Pos Utara Jie Ting,YES,Entry 123 pesan stage
+123,0,2,0x134e,24,Jie Ting Northwest Post,Pos BL Jie Ting,YES,Entry 123 pesan stage
+123,0,3,0x1366,22,Jie Ting Central Camp,Kemah Pusat Jie Ting,YES,Entry 123 pesan stage
+123,0,4,0x137c,19,Central North Post,Pos Utara Pusat,YES,Entry 123 pesan stage
+123,0,5,0x138f,21,Foothills North Post,Pos Utara K. Bukit,YES,Entry 123 pesan stage
+123,0,6,0x13a4,19,Central South Post,Pos Selatan Pusat,YES,Entry 123 pesan stage
+123,0,7,0x13b7,23,Foothills Central Post,Pos Pusat K. Bukit,YES,Entry 123 pesan stage
+123,0,8,0x13ce,24,Jie Ting Southwest Post,Pos BD Jie Ting,YES,Entry 123 pesan stage
+123,0,9,0x13e6,21,Foothills South Post,Pos Sel. K. Bukit,YES,Entry 123 pesan stage
+123,0,10,0x13fb,24,Jie Ting Southeast Post,Pos TG Jie Ting,YES,Entry 123 pesan stage
+123,0,11,0x1413,14,Shu Main Camp,Kemah Ut. Shu,YES,Entry 123 pesan stage
+123,0,12,0x1421,16007,Jie Ting Watchpost,Pos Jaga Jie Ting,YES,Entry 123 pesan stage
+123,0,13,0x52a8,7,00The,00,YES,Entry 123 pesan stage
+123,0,14,0x52af,13,C2Wei Forces,C2Pas. Wei,YES,Entry 123 pesan stage
+123,0,15,0x52bc,34,R are laying siege to the summit!,R mengepung puncak!,YES,Entry 123 pesan stage
+123,0,16,0x52de,21,00The morale of the,00Semangat,YES,Entry 123 pesan stage
+123,0,17,0x52f3,13,C1Shu Forces,C1Pas. Shu,YES,Entry 123 pesan stage
+123,0,18,0x5300,38,R stationed at the summit has fallen!,R di puncak menurun!,YES,Entry 123 pesan stage
+123,0,19,0x5326,81,00Take back the fortresses at the base of the mountain and keep the summit safe!,00Rebut kembali benteng di kaki gunung dan amankan puncak!,YES,Entry 123 pesan stage
+123,0,20,0x5377,77,00The enemy officers on the front line have been flustered by the defeat of,00Perwira musuh di garis depan panik karena kekalahan,YES,Entry 123 pesan stage
+123,0,21,0x53c4,14,C2Zhang He,C2Zhang He,YES,Entry 123 pesan stage
+123,0,22,0x53d2,7,23The,23,YES,Entry 123 pesan stage
+123,0,23,0x53d9,13,C2Wei Forces,C2Pas. Wei,YES,Entry 123 pesan stage
+123,0,24,0x53e6,46,R have triggered a fire attack on the summit!,R memicu serangan api di puncak!,YES,Entry 123 pesan stage
+123,0,25,0x5414,48,00The fire on the summit has been extinguished!,00Api di puncak telah dipadamkan!,YES,Entry 123 pesan stage
+123,0,26,0x5444,7,00The,00,YES,Entry 123 pesan stage
+123,0,27,0x544b,13,C1Shu Forces,C1Pas. Shu,YES,Entry 123 pesan stage
+123,0,28,0x5458,58,R have seized the fortresses at the base of the mountain!,R telah merebut benteng di kaki gunung!,YES,Entry 123 pesan stage
+123,0,29,0x5492,7,00The,00,YES,Entry 123 pesan stage
+123,0,30,0x5499,14,C1Shu Force's,C1Pas. Shu,YES,Entry 123 pesan stage
+123,0,31,0x54a7,37,R main unit is approaching Jie Ting!,Unit utama R mendekati Jie Ting!,YES,Entry 123 pesan stage
+123,0,32,0x54cc,7,00The,00,YES,Entry 123 pesan stage
+123,0,33,0x54d3,13,C1Shu Forces,C1Pas. Shu,YES,Entry 123 pesan stage
+123,0,34,0x54e0,49,R are plunging down the mountainside toward the,R meluncur turun gunung menuju,YES,Entry 123 pesan stage
+123,0,35,0x5511,19,C4Wei main camp,C4kemah Ut. Wei,YES,Entry 123 pesan stage
+123,0,36,0x5524,7,00The,00,YES,Entry 123 pesan stage
+123,0,37,0x552b,13,C2Wei Forces,C2Pas. Wei,YES,Entry 123 pesan stage
+123,0,38,0x5538,34,R have set up a cavalry blockade!,R memasang blokade kavaleri!,YES,Entry 123 pesan stage
+123,0,39,0x555a,7,23The,23,YES,Entry 123 pesan stage
+123,0,40,0x5561,13,C1Shu Forces,C1Pas. Shu,YES,Entry 123 pesan stage
+123,0,41,0x556e,60,R have been thrown into a panic by the cavalry blockade!,Pasukan R panik karena blokade kavaleri!,YES,Entry 123 pesan stage
+123,0,42,0x55aa,12,C2Sima Zhao,C2Sima Zhao,YES,Entry 123 pesan stage
+123,0,43,0x55b6,7,R and,R dan,YES,Entry 123 pesan stage
+123,0,44,0x55bd,10,C2Cao Rui,C2Cao Rui,YES,Entry 123 pesan stage
+123,0,45,0x55c7,17,R have appeared!,R muncul!,YES,Entry 123 pesan stage
+123,0,46,0x55d8,7,00The,00,YES,Entry 123 pesan stage
+123,0,47,0x55df,13,C2Wei Forces,C2Pas. Wei,YES,Entry 123 pesan stage
+123,0,48,0x55ec,17,R are advancing!,R maju!,YES,Entry 123 pesan stage
+123,0,49,0x55fd,10,00Defeat,00Kalahi,YES,Entry 123 pesan stage
+123,0,50,0x5607,12,C2Sima Zhao,C2Sima Zhao,YES,Entry 123 pesan stage
+123,0,51,0x5613,7,R and,R dan,YES,Entry 123 pesan stage
+123,0,52,0x561a,10,C2Cao Rui,C2Cao Rui,YES,Entry 123 pesan stage
+123,0,53,0x5624,36,R and restore order to your forces!,R dan pulihkan pasukanmu!,YES,Entry 123 pesan stage
+123,0,54,0x5648,38,00Order has been restored within the,00Ketertiban pulih dalam,YES,Entry 123 pesan stage
+123,0,55,0x566e,13,C1Shu Forces,C1Pas. Shu,YES,Entry 123 pesan stage
+123,0,56,0x567b,80,R! They are retreating temporarily to the fortress at the base of the mountain!,R! Mereka mundur sementara ke benteng di kaki gunung!,YES,Entry 123 pesan stage
+123,0,57,0x56cb,7,11The,11,YES,Entry 123 pesan stage
+123,0,58,0x56d2,13,C1Shu Forces,C1Pas. Shu,YES,Entry 123 pesan stage
+123,0,59,0x56df,26,R' main unit has arrived!,Unit utama R sudah tiba!,YES,Entry 123 pesan stage
+123,0,60,0x56f9,7,23The,23,YES,Entry 123 pesan stage
+123,0,61,0x5700,13,C2Wei Forces,C2Pas. Wei,YES,Entry 123 pesan stage
+123,0,62,0x570d,33,R have triggered a rockslide!,R memicu longsor batu!,YES,Entry 123 pesan stage
+123,0,63,0x572e,11,C2Cao Hong,C2Cao Hong,YES,Entry 123 pesan stage
+123,0,64,0x5739,36,R is responsible for the rockslide!,R penyebab longsor batu itu!,YES,Entry 123 pesan stage
+123,0,65,0x575d,37,00The rockslide has been stopped!,00Longsor batu telah dihentikan!,YES,Entry 123 pesan stage
+123,0,66,0x5782,18,C2Cao Pi's Forces,C2Pas. Cao Pi,YES,Entry 123 pesan stage
+123,0,67,0x5794,16,R have arrived!,R sudah tiba!,YES,Entry 123 pesan stage
+123,0,68,0x57a4,7,33The,33,YES,Entry 123 pesan stage
+123,0,69,0x57ab,16,C4Shu main camp,C4kemah Ut. Shu,YES,Entry 123 pesan stage
+123,0,70,0x57bb,137,R has fallen!,R terjatuh!,YES,Entry 123 pesan stage
+123,0,71,0x5844,107,"We must seize control of this area before the main enemy army arrives. All forces, begin the attack!@04076","Kita harus kuasai daerah ini sebelum pasukan utama musuh tiba. Semua, mulai serang!@04076",YES,Entry 123 pesan stage
+123,0,72,0x58af,74,The base of the mountain has been overrun... We have been isolated.@04077,Kaki gunung sudah direbut... Kita terisolasi.@04077,YES,Entry 123 pesan stage
+123,0,73,0x58f9,120,"Do not fear, Master Ma Su! My sword will clear a path through the enemy to you! Hang in there for a while longer!@04078","Jangan takut, Tuan Ma Su! Pedangku akan membuka jalan menembus musuh untukmu! Bertahanlah sedikit lagi!@04078",YES,Entry 123 pesan stage
+123,0,74,0x5971,134,"Charging in alone to rescue your distressed comrade? How dashingly dramatic! But, I cannot allow you to steal the show from me.@04079",Menerjang sendirian untuk menyelamatkan kawanmu? Dramatis sekali! Tapi aku tak boleh kau curi perhatian dariku.@04079,YES,Entry 123 pesan stage
+123,0,75,0x59f7,58,Now! Set fire to the mountain! Burn them all alive!@04062,Sekarang! Bakar gunungnya! Bakar mereka hidup!@04062,YES,Entry 123 pesan stage
+123,0,76,0x5a31,71,A..A fire attack?! Put out the flames or we'll be roasted alive!@04080,A.. Serangan api?! Padamkan apinya atau kita terbakar hidup!@04080,YES,Entry 123 pesan stage
+123,0,77,0x5a78,61,The enemy vanguard has been taken care of for now... Master,Garda depan musuh sudah diurus untuk sekarang... Tuan,YES,Entry 123 pesan stage
+123,0,78,0x5ab5,8,C1Ma Su,C1Ma Su,YES,Entry 123 pesan stage
+123,0,79,0x5abd,64,R should be able to hold out until the main army arrives.@04081,R bisa bertahan sampai pasukan utama tiba.@04081,YES,Entry 123 pesan stage
+123,0,80,0x5afd,117,... I have brought shame to Master Zhuge Liang... Attack the enemy main camp! We must turn this battle around!@04082,... Aku telah memalukan Tuan Zhuge Liang... Serang kemah utama musuh! Kita harus balikkan keadaan!@04082,YES,Entry 123 pesan stage
+123,0,81,0x5b72,117,"Ah, the desperate thrashings of a dying beast. How predictable. The tactics of these charlatans are laughable.@04083","Ah, geliat putus asa binatang sekarat. Mudah ditebak. Taktik para penipu ini menggelikan.@04083",YES,Entry 123 pesan stage
+123,0,82,0x5be7,52,"Hey, stop pushing! Our path is blocked! Argh!@04084","Hei, jangan dorong! Jalan tertutup! Argh!@04084",YES,Entry 123 pesan stage
+123,0,83,0x5c1b,109,"Nothing can save you now! Ambush troops, attack! Put an end to the suffering of these miserable fools!@04085","Tak ada yang bisa menyelamatkanmu! Pasukan sergap, serang! Akhiri penderitaan orang malang ini!@04085",YES,Entry 123 pesan stage
+123,0,84,0x5c88,61,"Curse you, Wei! I will not allow you to have your way!@04086","Kutuk kau, Wei! Aku takkan membiarkan kau berkuasa!@04086",YES,Entry 123 pesan stage
+123,0,85,0x5cc5,103,"Do not give in, brothers! As long as your hearts stand proud and remain true, you will not fail!@04087","Jangan menyerah, saudara! Selama hatimu tetap bangga dan setia, kau tak akan gagal!@04087",YES,Entry 123 pesan stage
+123,0,86,0x5d2c,101,"Y..you saved us. Thank you! Everyone, fall back to the fortresses at the base of the mountain!@04088","K..kau selamatkan kami. Terima kasih! Semua, mundur ke benteng di kaki gunung!@04088",YES,Entry 123 pesan stage
+123,0,87,0x5d91,105,"Everyone, sorry to keep you waiting! Together, we shall drive away these treacherous Wei invaders!@04089","Semua, maaf membuat kalian menunggu! Bersama, kita usir penjajah Wei pengkhianat ini!@04089",YES,Entry 123 pesan stage
+123,0,88,0x5dfa,71,"If we claim victory today, a virtuous world will be within our grasp.","Jika kita menang hari ini, dunia yang berbudi akan dalam genggaman.",YES,Entry 123 pesan stage
+123,0,89,0x5e41,10,C1Ma Chao,C1Ma Chao,YES,Entry 123 pesan stage
+123,0,90,0x5e4b,32,"R, lend me your strength!@04090","R, pinjamkan kekuatanmu!@04090",YES,Entry 123 pesan stage
+123,0,91,0x5e6b,8,Master,Tuan,YES,Entry 123 pesan stage
+123,0,92,0x5e73,10,C1Liu Bei,C1Liu Bei,YES,Entry 123 pesan stage
+123,0,93,0x5e7d,102,"R, with this battle, I will repay the debt I owe you and the land will finally know true peace!@04091","R, dengan perang ini, kubalas budimu dan negeri ini akhirnya akan damai!@04091",YES,Entry 123 pesan stage
+123,0,94,0x5ee3,104,"I am here, father. Now, we can focus on crushing the last remnants of life from these Shu vermin.@04092","Aku di sini, Ayah. Kini kita bisa menghabisi sisa-sisa sampah Shu ini.@04092",YES,Entry 123 pesan stage
+123,0,95,0x5f4b,57,"Since the battle at Tong Gate, I have fought endlessly.","Sejak perang di Tong Gate, aku bertarung tanpa henti.",YES,Entry 123 pesan stage
+123,0,96,0x5f84,10,C2Cao Cao,C2Cao Cao,YES,Entry 123 pesan stage
+123,0,97,0x5f8e,73,"R, here at Jie Ting, I shall finally bring an end to your tyranny!@04093","R, di Jie Ting ini, akhirnya kutumbangkan kezalimanmu!@04093",YES,Entry 123 pesan stage
+123,0,98,0x5fd7,118,"Shu has triumphed this day! In the wake of this victory, we claim peace and forge a new virtuous world for all!@04094","Shu menang hari ini! Setelah kemenangan ini, kita raih damai dan bentuk dunia baru yang berbudi untuk semua!@04094",YES,Entry 123 pesan stage
+123,0,99,0x604d,97,My strength was not sufficient... I could not even repay the debts I owe... All is lost...@04095,Kekuatanku tak cukup... Aku bahkan tak bisa membalas budi... Semua hilang...@04095,YES,Entry 123 pesan stage
+123,0,100,0x60ae,26,I am your opponent!@04138,Aku lawanmu!@04138,YES,Entry 123 pesan stage
+123,0,101,0x60c8,35,"Hmph, you going to run away?@04139","Hmph, kau mau kabur?@04139",YES,Entry 123 pesan stage
+123,0,102,0x60eb,27,I will cut you down.@04140,Aku akan menebasmu.@04140,YES,Entry 123 pesan stage
+123,0,103,0x6106,174,Run like the dog you are!@04141,Kaburlah seperti anjing!@04141,YES,Entry 123 pesan stage
+123,0,104,0x61b4,8,Defeat,Kalahi,YES,Entry 123 pesan stage
+123,0,105,0x61bc,9,C2%s,C2%s,YES,Entry 123 pesan stage
+123,0,106,0x61c5,5,C4%s,C4%s,YES,Entry 123 pesan stage
+123,0,107,0x61ca,9,R falls.,R jatuh.,YES,Entry 123 pesan stage
+123,0,108,0x61d3,8,Defeat,Kalahi,YES,Entry 123 pesan stage
+123,0,109,0x61db,5,C2%s,C2%s,YES,Entry 123 pesan stage
+123,0,110,0x61e0,4,"R,","R,",YES,Entry 123 pesan stage
+123,0,111,0x61e4,5,C2%s,C2%s,YES,Entry 123 pesan stage
+123,0,112,0x61e9,7,R and,R dan,YES,Entry 123 pesan stage
+123,0,113,0x61f0,8,C2%s,C2%s,YES,Entry 123 pesan stage
+123,0,114,0x61f8,45,Secure 7 or more enemy bases within 10 mins.,Rebut 7 markas musuh dalam 10 mnt.,YES,Entry 123 pesan stage
+123,0,115,0x6225,795,None of your units withdraw.,Tak ada unitmu yang mundur.,YES,Entry 123 pesan stage
+123,0,116,0x6540,8,Due to,Karena,YES,Entry 123 pesan stage
+123,0,117,0x6548,8,C1Ma Su,C1Ma Su,YES,Entry 123 pesan stage
+123,0,118,0x6550,146,"R having set up camp at the summit of the mountain, the bases at the foot of the mountain were left vulnerable and have all been captured by the","R berkemah di puncak gunung, markas di kaki gunung jadi rentan dan semuanya sudah direbut",YES,Entry 123 pesan stage
+123,0,119,0x65e2,13,C2Wei Forces,C2Pas. Wei,YES,Entry 123 pesan stage
+123,0,120,0x65ef,353,"R.  Total defeat seems only a matter of time. You must hurry and reclaim the bases at the foot of the mountain, and ensure the safety of your allies. Once your main forces arrive, it will be time to go on the offensive.","R. Kekalahan total tinggal soal waktu. Kau harus cepat merebut kembali markas di kaki gunung, dan memastikan keselamatan sekutumu. Begitu pasukan utamamu tiba, saatnya menyerang.",YES,Entry 123 pesan stage

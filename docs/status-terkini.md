@@ -1,7 +1,7 @@
 # Status terkini terjemahan (snapshot)
 
 Angka di bawah dihasilkan dari `translations/master-id-validated.csv`
-(19.226 baris unik, 67 entry):
+(19.454 baris unik, 69 entry):
 
 | Pemeriksaan | Hasil |
 |---|---|
@@ -13,10 +13,10 @@ Angka di bawah dihasilkan dari `translations/master-id-validated.csv`
 | `warn_slotlen` (muat slot tapi mepet) | 440 |
 | Kalimat utuh yang dipadatkan < 55% panjang asli | 28 (sebagian wajar: teriakan perang, label UI) |
 | Entri tanpa CSV terjemahan | `1462` (tidak memuat teks: 0 string) |
-| Entri stage 65–127 (label peta, objektif, briefing taktis) | 58/63 selesai (entry 65–122); 565 string menunggu (entry 123–127) |
+| Entri stage 65–127 (label peta, objektif, briefing taktis) | 60/63 selesai (entry 65–124); 337 string menunggu (entry 125–127) |
 
 Entry yang sudah diterjemahkan penuh: `10`, `35`, `36`, `81`, `1450`, `1459`,
-`1460`, `1461`, `65`–`122`, dan `SLUS`.
+`1460`, `1461`, `65`–`124`, dan `SLUS`.
 
 ## Cara memverifikasi sendiri
 

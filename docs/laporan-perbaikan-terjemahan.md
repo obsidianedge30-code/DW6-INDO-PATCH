@@ -1143,3 +1143,23 @@ Kata sandang murni (`00The`, `11The`, `23The`) diterjemahkan menjadi token warna
 saja (`00`, `11`, `23`), mengikuti pola yang sudah ada di master.
 Enam baris dipendekkan sebelum CSV ditulis (`@00099`, `@00579`, `@04061`,
 `@04062`, `@04160`, `@04161`).
+
+### Batch kedua puluh delapan: entry 123 (121) + 124 (107) string — selesai
+
+Jie Ting dari sisi Shu (Ma Su berkemah di puncak, blokade kavaleri Sima Zhao/
+Cao Rui, longsor Cao Hong) dan Xu Chang (pemberontakan Sima Yi; Cao Pi, Cao Zhen,
+sisa pasukan Shu & Wu).
+Berkas: `entry123-pesan-id.csv`, `entry124-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `R have set up a cavalry blockade!` | `R memasang blokade kavaleri!` |
+| `00Order has been restored within the` | `00Ketertiban pulih dalam` |
+| `R and is lying in wait. The only way into the castle is via the western byroad, but` | `R dan menunggu. Jalan masuk istana hanya lewat jalan kecil barat, tapi` |
+| `R does not fall.` | `R tak jatuh.` |
+
+`palace` → `Istana`, `inner` → `Dalam`, `wall` → `Tembok`/`Tmbk`,
+`rearguard` → `Garda belakang`, `Xu Chang Main/Inner Gate` → `Gerbang Utama/Dalam XC`
+(singkatan `XC` karena slot hanya 18–19 karakter; nama penuh dipakai di label lain).
+Enam baris dipendekkan sebelum CSV ditulis (`@04084`, `@03755`, `@03761`, `@03762`,
+`@04148`, `R terjatuh!`).
