@@ -1,0 +1,86 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+102,0,0,0x132c,17,Han Zhong Castle,Istana Han Zhong,YES,Entry102 pesan stage Han Zhong
+102,0,1,0x133d,15,Northeast Fort,Benteng TL,YES,Entry102 pesan stage Han Zhong
+102,0,2,0x134c,15,Northeast Post,Pos TL,YES,Entry102 pesan stage Han Zhong
+102,0,3,0x135b,15,West Watchpost,Pos Jaga B,YES,Entry102 pesan stage Han Zhong
+102,0,4,0x136a,13,Central Fort,Benteng Psat,YES,Entry102 pesan stage Han Zhong
+102,0,5,0x1377,15,East Watchpost,Pos Jaga T,YES,Entry102 pesan stage Han Zhong
+102,0,6,0x1386,10,West Fort,Benteng B,YES,Entry102 pesan stage Han Zhong
+102,0,7,0x1390,18,Lu Bu's Main Camp,Kemah Utama Lu Bu,YES,Entry102 pesan stage Han Zhong
+102,0,8,0x13a2,9966,Southeast Camp,Kemah TG,YES,Entry102 pesan stage Han Zhong
+102,0,9,0x3a90,8,02Take,02Raih,YES,Entry102 pesan stage Han Zhong
+102,0,10,0x3a98,25,C4Han Zhong Castle,C4Istana Han Zhong,YES,Entry102 pesan stage Han Zhong
+102,0,11,0x3ab1,8,C1Lu Bu,C1Lu Bu,YES,Entry102 pesan stage Han Zhong
+102,0,12,0x3ab9,18,R is inspired!,R semangat!,YES,Entry102 pesan stage Han Zhong
+102,0,13,0x3acb,21,C2Liu Zhang's Forces,C2Pasukan Liu Zhang,YES,Entry102 pesan stage Han Zhong
+102,0,14,0x3ae0,20,R have appeared!,R muncul!,YES,Entry102 pesan stage Han Zhong
+102,0,15,0x3af4,10,C3Cao Cao,C3Cao Cao,YES,Entry102 pesan stage Han Zhong
+102,0,16,0x3afe,9,R's and,R dan,YES,Entry102 pesan stage Han Zhong
+102,0,17,0x3b07,10,C3Cao Ren,C3Cao Ren,YES,Entry102 pesan stage Han Zhong
+102,0,18,0x3b11,28,R's Forces have arrived!,Pasukan R sudah tiba!,YES,Entry102 pesan stage Han Zhong
+102,0,19,0x3b2d,11,C3Zhang He,C3Zhang He,YES,Entry102 pesan stage Han Zhong
+102,0,20,0x3b38,28,R's Forces have arrived!,Pasukan R sudah tiba!,YES,Entry102 pesan stage Han Zhong
+102,0,21,0x3b54,9,C3Cao Pi,C3Cao Pi,YES,Entry102 pesan stage Han Zhong
+102,0,22,0x3b5d,7,R and,R dan,YES,Entry102 pesan stage Han Zhong
+102,0,23,0x3b64,10,C3Zhen Ji,C3Zhen Ji,YES,Entry102 pesan stage Han Zhong
+102,0,24,0x3b6e,19,R have arrived!,R sudah tiba!,YES,Entry102 pesan stage Han Zhong
+102,0,25,0x3b81,9,C3Cao Pi,C3Cao Pi,YES,Entry102 pesan stage Han Zhong
+102,0,26,0x3b8a,18,R is inspired!,R semangat!,YES,Entry102 pesan stage Han Zhong
+102,0,27,0x3b9c,12,C2Liu Zhang,C2Liu Zhang,YES,Entry102 pesan stage Han Zhong
+102,0,28,0x3ba8,35,R's crossbow unit has appeared!,Unit busur R muncul!,YES,Entry102 pesan stage Han Zhong
+102,0,29,0x3bcb,19,C3Cao Cao's Forces,C3Pasukan Cao Cao,YES,Entry102 pesan stage Han Zhong
+102,0,30,0x3bde,23,R were annihilated!,R dimusnahkan!,YES,Entry102 pesan stage Han Zhong
+102,0,31,0x3bf5,8,C1Lu Bu,C1Lu Bu,YES,Entry102 pesan stage Han Zhong
+102,0,32,0x3bfd,18,R is inspired by,R semangat oleh,YES,Entry102 pesan stage Han Zhong
+102,0,33,0x3c0f,12,C1Diao Chan,C1Diao Chan,YES,Entry102 pesan stage Han Zhong
+102,0,34,0x3c1b,121,R's actions!,Tindakan R!,YES,Entry102 pesan stage Han Zhong
+102,0,35,0x3c94,106,We must shake our pursuers and get some rest! Which means that we'll need that castle over there...@03566,Kita harus lepas dari pengejar dan beristirahat! Berarti kita butuh istana di sana...@03566,YES,Entry102 pesan stage Han Zhong
+102,0,36,0x3cfe,100,I propose we drive out those who control the castle and take refuge in it for the time being.@03567,Kusulkan kita usir yang menguasai istana dan berlindung di sana sementara.@03567,YES,Entry102 pesan stage Han Zhong
+102,0,37,0x3d62,60,"Hmph! Come, you vermin! I will let none harm my lady!@03568","Hmph! Ayo, hama! Tak kubiarkan nonaku terluka!@03568",YES,Entry102 pesan stage Han Zhong
+102,0,38,0x3d9e,41,"First, let us head for the castle. Lord","Pertama, kita menuju istana. Tuan",YES,Entry102 pesan stage Han Zhong
+102,0,39,0x3dc7,8,C1Lu Bu,C1Lu Bu,YES,Entry102 pesan stage Han Zhong
+102,0,40,0x3dcf,20,"R, good luck.@03569","R, hati-hati.@03569",YES,Entry102 pesan stage Han Zhong
+102,0,41,0x3de3,93,"My lord fights boldly, even in a time such as this! He is truly worthy to be my lord!@03570",Tuanku bertarung berani bahkan saat seperti ini! Dia layak jadi tuanku!@03570,YES,Entry102 pesan stage Han Zhong
+102,0,42,0x3e40,8,C1Lu Bu,C1Lu Bu,YES,Entry102 pesan stage Han Zhong
+102,0,43,0x3e48,77,R's forces are headed here? That beast! He shall not have this castle!@03571,Pasukan R menuju ke sini? Dasar binatang! Dia takkan dapat istana ini!@03571,YES,Entry102 pesan stage Han Zhong
+102,0,44,0x3e95,87,"The world will be less chaotic without you in it! Therefore, I shall defeat you!@03572","Dunia lebih damai tanpamu! Karena itu, kukalahkan kau!@03572",YES,Entry102 pesan stage Han Zhong
+102,0,45,0x3eec,54,Ha! More peons marching to their own slaughter!@03573,Ha! Makin banyak yang berjalan ke kematian!@03573,YES,Entry102 pesan stage Han Zhong
+102,0,46,0x3f22,94,Do not run from your fate! At least allow me to make your last days filled with beauty!@03574,Jangan lari dari takdirmu! Biarkan hari terakhirmu dipenuhi keindahan!@03574,YES,Entry102 pesan stage Han Zhong
+102,0,47,0x3f80,88,Where do they dig up these guys?! And where are they getting all of these troops?@03575,Dari mana mereka dapat orang ini?! Dan dari mana semua pasukannya?@03575,YES,Entry102 pesan stage Han Zhong
+102,0,48,0x3fd8,98,Hmph! You beast... All you can do is fight and run. Allow me to put you out of your misery!@03576,Hmph! Binatang... Kau hanya bisa lawan lalu kabur. Biar kuakhiri deritamu!@03576,YES,Entry102 pesan stage Han Zhong
+102,0,49,0x403a,49,What? There's still more of these vermin?!@03577,Apa? Masih ada hama lagi?!@03577,YES,Entry102 pesan stage Han Zhong
+102,0,50,0x406b,86,Hmm... This is interesting. Can this beauty tame even a beast such as that one?@03578,Hmm... Menarik. Bisakah kecantikan ini menjinakkan binatang itu?@03578,YES,Entry102 pesan stage Han Zhong
+102,0,51,0x40c1,71,"Haha... Who knows. But then, perhaps you shall see for yourself.@03579",Haha... Siapa tahu. Mungkin kau akan melihatnya sendiri.@03579,YES,Entry102 pesan stage Han Zhong
+102,0,52,0x4108,81,Do not let that pack of beasts into our castle! Fire! Bring them all down!@03580,Jangan biarkan gerombolan binatang itu masuk istana! Tembak! Habisi semua!@03580,YES,Entry102 pesan stage Han Zhong
+102,0,53,0x4159,11,Even Lord,Tuan pun,YES,Entry102 pesan stage Han Zhong
+102,0,54,0x4164,8,C1Lu Bu,C1Lu Bu,YES,Entry102 pesan stage Han Zhong
+102,0,55,0x416c,108,R cannot stand forever against such numbers. Either we take the castle quickly or move to assist him.@03581,R tak bisa bertahan selamanya lawan sebanyak itu. Cepat rebut istana atau bantu dia.@03581,YES,Entry102 pesan stage Han Zhong
+102,0,56,0x41d8,32,"Alright, move into the castle!","Baik, masuk ke istana!",YES,Entry102 pesan stage Han Zhong
+102,0,57,0x41f8,12,C1Diao Chan,C1Diao Chan,YES,Entry102 pesan stage Han Zhong
+102,0,58,0x4204,45,"R, you must be tired! We can rest now!@03582","R, kau pasti lelah! Kita istirahat!@03582",YES,Entry102 pesan stage Han Zhong
+102,0,59,0x4231,78,We have received word from our scouts. An unknown force is approaching!@03127,Kabar dari pengintai. Ada pasukan tak dikenal mendekat!@03127,YES,Entry102 pesan stage Han Zhong
+102,0,60,0x427f,85,We've received a report from the scouts. Another unknown force is approaching!@03129,Laporan pengintai. Ada pasukan tak dikenal lain mendekat!@03129,YES,Entry102 pesan stage Han Zhong
+102,0,61,0x42d4,42,My lord! More enemy reinforcements!@03671,Tuanku! Bala bantuan musuh lagi!@03671,YES,Entry102 pesan stage Han Zhong
+102,0,62,0x42fe,25,I will handle you.@04136,Biar kuurus kau.@04136,YES,Entry102 pesan stage Han Zhong
+102,0,63,0x4317,173,A bit clumsy aren't you...@04137,"Agak canggung, ya...@04137",YES,Entry102 pesan stage Han Zhong
+102,0,64,0x43c4,6,Take,Raih,YES,Entry102 pesan stage Han Zhong
+102,0,65,0x43ca,9,C4%s,C4%s,YES,Entry102 pesan stage Han Zhong
+102,0,66,0x43d3,5,C1%s,C1%s,YES,Entry102 pesan stage Han Zhong
+102,0,67,0x43d8,13,R withdraws.,R mundur.,YES,Entry102 pesan stage Han Zhong
+102,0,68,0x43e5,6,Take,Raih,YES,Entry102 pesan stage Han Zhong
+102,0,69,0x43eb,5,C4%s,C4%s,YES,Entry102 pesan stage Han Zhong
+102,0,70,0x43f0,7,R and,R dan,YES,Entry102 pesan stage Han Zhong
+102,0,71,0x43f7,5,C4%s,C4%s,YES,Entry102 pesan stage Han Zhong
+102,0,72,0x43fc,13,R in 15 min.,R 15mnt lagi,YES,Entry102 pesan stage Han Zhong
+102,0,73,0x4409,41,Defeat 10 or more enemy units in 20 min.,Habiskan 10+ unit musuh dalam 20mnt.,YES,Entry102 pesan stage Han Zhong
+102,0,74,0x4432,791,Take all bases in 20 min.,"Rebut semua pos, 20mnt.",YES,Entry102 pesan stage Han Zhong
+102,0,75,0x4749,21,C2Liu Zhang's Forces,C2Pasukan Liu Zhang,YES,Entry102 pesan stage Han Zhong
+102,0,76,0x475e,13,R defending,R jaga,YES,Entry102 pesan stage Han Zhong
+102,0,77,0x476b,19,C4Han Zhong Castle,C4Istana Han Zhong,YES,Entry102 pesan stage Han Zhong
+102,0,78,0x477e,169,"R are not that great in number. As long as you keep pace with your allies advancing from the east and west, it should not be too difficult to take the castle. However,","R jumlahnya tak terlalu banyak. Selama kau seiring dengan sekutu yang maju dari timur dan barat, merebut istana tak terlalu sulit. Namun,",YES,Entry102 pesan stage Han Zhong
+102,0,79,0x4827,19,C3Cao Cao's Forces,C3Pasukan Cao Cao,YES,Entry102 pesan stage Han Zhong
+102,0,80,0x483a,52,"R, which would be loath to see Han Zhong fall into","R, yang tak rela Han Zhong jatuh ke",YES,Entry102 pesan stage Han Zhong
+102,0,81,0x486e,8,C1Lu Bu,C1Lu Bu,YES,Entry102 pesan stage Han Zhong
+102,0,82,0x4876,40,"R's hands, are sure to interfere. Take","Tangan R, pasti ikut campur. Rebut",YES,Entry102 pesan stage Han Zhong
+102,0,83,0x489e,19,C4Han Zhong Castle,C4Istana Han Zhong,YES,Entry102 pesan stage Han Zhong
+102,0,84,0x48b1,187,R while keeping an eye out for enemy reinforcements.,R sambil mengawasi bala bantuan musuh.,YES,Entry102 pesan stage Han Zhong

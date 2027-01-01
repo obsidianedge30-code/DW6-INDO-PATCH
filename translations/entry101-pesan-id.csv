@@ -1,0 +1,122 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+101,0,0,0x132c,17,Han Zhong Castle,Istana Han Zhong,YES,Entry101 pesan stage Han Zhong
+101,0,1,0x133d,15,Northeast Fort,Benteng TL,YES,Entry101 pesan stage Han Zhong
+101,0,2,0x134c,15,Northeast Post,Pos TL,YES,Entry101 pesan stage Han Zhong
+101,0,3,0x135b,15,West Watchpost,Pos Jaga B,YES,Entry101 pesan stage Han Zhong
+101,0,4,0x136a,13,Central Fort,Benteng Psat,YES,Entry101 pesan stage Han Zhong
+101,0,5,0x1377,15,East Watchpost,Pos Jaga T,YES,Entry101 pesan stage Han Zhong
+101,0,6,0x1386,10,West Fort,Benteng B,YES,Entry101 pesan stage Han Zhong
+101,0,7,0x1390,15,Southwest Camp,Kemah BD,YES,Entry101 pesan stage Han Zhong
+101,0,8,0x139f,15057,Shu Main Camp,Kemah Shu,YES,Entry101 pesan stage Han Zhong
+101,0,9,0x4e70,7,00The,00,YES,Entry101 pesan stage Han Zhong
+101,0,10,0x4e77,13,C1Shu Forces,C1Pas. Shu,YES,Entry101 pesan stage Han Zhong
+101,0,11,0x4e84,20,R are advancing!,R maju!,YES,Entry101 pesan stage Han Zhong
+101,0,12,0x4e98,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry101 pesan stage Han Zhong
+101,0,13,0x4ea6,32,R suggests wariness concerning,R menyarankan waspada pada,YES,Entry101 pesan stage Han Zhong
+101,0,14,0x4ec6,10,C2Sima Yi,C2Sima Yi,YES,Entry101 pesan stage Han Zhong
+101,0,15,0x4ed0,13,R's tactics!,Taktik R!,YES,Entry101 pesan stage Han Zhong
+101,0,16,0x4edd,7,23The,23,YES,Entry101 pesan stage Han Zhong
+101,0,17,0x4ee4,13,C2Wei Forces,C2Pas. Wei,YES,Entry101 pesan stage Han Zhong
+101,0,18,0x4ef1,20,R have blocked the,R menghalangi,YES,Entry101 pesan stage Han Zhong
+101,0,19,0x4f05,13,C1Shu Forces,C1Pas. Shu,YES,Entry101 pesan stage Han Zhong
+101,0,20,0x4f12,29,R' advance with a rockslide!,Laju R dengan longsor batu!,YES,Entry101 pesan stage Han Zhong
+101,0,21,0x4f2f,7,23The,23,YES,Entry101 pesan stage Han Zhong
+101,0,22,0x4f36,13,C1Shu Forces,C1Pas. Shu,YES,Entry101 pesan stage Han Zhong
+101,0,23,0x4f43,44,R have suffered heavy losses from the trap!,R rugi besar karena jebakan!,YES,Entry101 pesan stage Han Zhong
+101,0,24,0x4f6f,8,23More,23Lagi,YES,Entry101 pesan stage Han Zhong
+101,0,25,0x4f77,6,C2Wei,C2Wei,YES,Entry101 pesan stage Han Zhong
+101,0,26,0x4f7d,36,R soldiers have come out of hiding!,Pasukan R keluar dari sembunyi!,YES,Entry101 pesan stage Han Zhong
+101,0,27,0x4fa1,7,23The,23,YES,Entry101 pesan stage Han Zhong
+101,0,28,0x4fa8,13,C1Shu Forces,C1Pas. Shu,YES,Entry101 pesan stage Han Zhong
+101,0,29,0x4fb5,23,R are unnerved by the,R goyah karena,YES,Entry101 pesan stage Han Zhong
+101,0,30,0x4fcc,13,C2Wei Forces,C2Pas. Wei,YES,Entry101 pesan stage Han Zhong
+101,0,31,0x4fd9,20,R' surprise attack!,Serangan kejutan R!,YES,Entry101 pesan stage Han Zhong
+101,0,32,0x4fed,8,23More,23Lagi,YES,Entry101 pesan stage Han Zhong
+101,0,33,0x4ff5,6,C2Wei,C2Wei,YES,Entry101 pesan stage Han Zhong
+101,0,34,0x4ffb,44,R soldiers have dropped from the cliffs!,Pasukan R turun dari tebing!,YES,Entry101 pesan stage Han Zhong
+101,0,35,0x5027,10,C1Liu Bei,C1Liu Bei,YES,Entry101 pesan stage Han Zhong
+101,0,36,0x5031,29,R's Forces are advancing!,Pasukan R maju!,YES,Entry101 pesan stage Han Zhong
+101,0,37,0x504e,11,C1Yue Ying,C1Yue Ying,YES,Entry101 pesan stage Han Zhong
+101,0,38,0x5059,18,R is inspired!,R semangat!,YES,Entry101 pesan stage Han Zhong
+101,0,39,0x506b,10,C2Zhen Ji,C2Zhen Ji,YES,Entry101 pesan stage Han Zhong
+101,0,40,0x5075,17,R is enraged!,R murka!,YES,Entry101 pesan stage Han Zhong
+101,0,41,0x5086,11,C1Yue Ying,C1Yue Ying,YES,Entry101 pesan stage Han Zhong
+101,0,42,0x5091,18,R is approaching,R mendekati,YES,Entry101 pesan stage Han Zhong
+101,0,43,0x50a3,10,C2Zhen Ji,C2Zhen Ji,YES,Entry101 pesan stage Han Zhong
+101,0,44,0x50ad,25,R! They are quarrelling!,R! Mereka bertengkar!,YES,Entry101 pesan stage Han Zhong
+101,0,45,0x50c6,10,00Defeat,00Kalahi,YES,Entry101 pesan stage Han Zhong
+101,0,46,0x50d0,16,C2Zhen Ji,C2Zhen Ji,YES,Entry101 pesan stage Han Zhong
+101,0,47,0x50e0,9,C2Cao Pi,C2Cao Pi,YES,Entry101 pesan stage Han Zhong
+101,0,48,0x50e9,34,R has retreated with the injured,R mundur membawa yang terluka,YES,Entry101 pesan stage Han Zhong
+101,0,49,0x510b,16,C2Zhen Ji,C2Zhen Ji,YES,Entry101 pesan stage Han Zhong
+101,0,50,0x511b,10,C2Zhen Ji,C2Zhen Ji,YES,Entry101 pesan stage Han Zhong
+101,0,51,0x5125,41,R's defeat has raised the morale of the,Kekalahan R menaikkan semangat,YES,Entry101 pesan stage Han Zhong
+101,0,52,0x514e,146,C2Shu Forces,C2Pas. Shu,YES,Entry101 pesan stage Han Zhong
+101,0,53,0x51e0,64,We must capture Han Zhong in preparation for our fight against,Kita harus rebut Han Zhong sebagai persiapan melawan,YES,Entry101 pesan stage Han Zhong
+101,0,54,0x5220,10,C2Cao Cao,C2Cao Cao,YES,Entry101 pesan stage Han Zhong
+101,0,55,0x522a,18,R! Forward!@03550,R! Maju!@03550,YES,Entry101 pesan stage Han Zhong
+101,0,56,0x523c,87,Our fates will be decided on this land of Han Zhong! A new age is in our reach!@03551,Nasib kita ditentukan di tanah Han Zhong! Zaman baru dalam jangkauan!@03551,YES,Entry101 pesan stage Han Zhong
+101,0,57,0x5293,10,C2Sima Yi,C2Sima Yi,YES,Entry101 pesan stage Han Zhong
+101,0,58,0x529d,99,R is certain to have laid traps. You must keep an eye on the enemy and advance with caution!@03552,R pasti memasang jebakan. Awasi musuh dan maju dengan hati-hati!@03552,YES,Entry101 pesan stage Han Zhong
+101,0,59,0x5300,73,Mwahaha! Fools! You are stuck? Do not worry! It will be over soon!@03553,Mwahaha! Bodoh! Kau macet? Jangan khawatir! Sebentar lagi selesai!@03553,YES,Entry101 pesan stage Han Zhong
+101,0,60,0x5349,94,My lord! An enemy force has appeared behind us! Our rear flank is vulnerable to attack!@03554,Tuanku! Pasukan musuh muncul di belakang! Sisi belakang kita rawan!@03554,YES,Entry101 pesan stage Han Zhong
+101,0,61,0x53a7,110,Rush the Shu main camp from the southeastern cliffs! The elevated land gives you the advantage! Use it!@03555,Serbu kemah utama Shu dari tebing tenggara! Tanah tinggi menguntungkanmu! Pakai itu!@03555,YES,Entry101 pesan stage Han Zhong
+101,0,62,0x5415,41,Yaahh! The enemy is on the cliffs!@03556,Yaahh! Musuh di tebing!@03556,YES,Entry101 pesan stage Han Zhong
+101,0,63,0x543e,43,"Attacking from the cliffs? I applaud you,","Menyerang dari tebing? Aku acungi jempol,",YES,Entry101 pesan stage Han Zhong
+101,0,64,0x5469,10,C2Sima Yi,C2Sima Yi,YES,Entry101 pesan stage Han Zhong
+101,0,65,0x5473,47,R. You are ingenuous in your use of men.@03557,R. Kau cerdik memakai orang.@03557,YES,Entry101 pesan stage Han Zhong
+101,0,66,0x54a2,6,Lord,Tuan,YES,Entry101 pesan stage Han Zhong
+101,0,67,0x54a8,10,C1Liu Bei,C1Liu Bei,YES,Entry101 pesan stage Han Zhong
+101,0,68,0x54b2,103,R will bring an end to the fighting. This will be the last battle we need to fight! Let's move!@03558,R akan mengakhiri perang ini. Ini perang terakhir yang perlu kita jalani! Ayo!@03558,YES,Entry101 pesan stage Han Zhong
+101,0,69,0x5519,11,C1Zhao Yun,C1Zhao Yun,YES,Entry101 pesan stage Han Zhong
+101,0,70,0x5524,59,R! You've come! I'm counting on you! Open me a path!@03559,R! Kau datang! Kuharap padamu! Bukakan jalan!@03559,YES,Entry101 pesan stage Han Zhong
+101,0,71,0x555f,116,"The battle can really get started now that I'm here! And when it's done, I'll share a drink with my brothers!@03560","Perang baru bisa mulai karena aku di sini! Dan setelah selesai, aku minum bersama kakak-kakakku!@03560",YES,Entry101 pesan stage Han Zhong
+101,0,72,0x55d3,9,"Indeed,","Benar,",YES,Entry101 pesan stage Han Zhong
+101,0,73,0x55dc,12,C1Zhang Fei,C1Zhang Fei,YES,Entry101 pesan stage Han Zhong
+101,0,74,0x55e8,68,"R! Once this is over, the three of us will toast our victory!@03561","R! Setelah ini, kita bertiga bersulang kemenangan!@03561",YES,Entry101 pesan stage Han Zhong
+101,0,75,0x562c,97,I pity you as well. Having such a weak husband must leave you unfulfilled I would imagine.@03562,Aku juga kasihan padamu. Suami selemah itu pasti membuatmu tak puas.@03562,YES,Entry101 pesan stage Han Zhong
+101,0,76,0x568d,125,There is none who can compare with my lord's wisdom and integrity. Not that you and your lord would know what that is.@03563,Tak ada yang menandingi kebijaksanaan dan kehormatan tuanku. Bukan hal yang kau dan tuanmu pahami.@03563,YES,Entry101 pesan stage Han Zhong
+101,0,77,0x570a,31,Well fought! Victory is ours!,Kerja bagus! Kita menang!,YES,Entry101 pesan stage Han Zhong
+101,0,78,0x5729,10,C2Cao Cao,C2Cao Cao,YES,Entry101 pesan stage Han Zhong
+101,0,79,0x5733,51,"R, it appears the final battle is before us!@03564","R, perang terakhir ada di depan kita!@03564",YES,Entry101 pesan stage Han Zhong
+101,0,80,0x5766,97,The chaos has ended! Thank you... My friends! I swear to bring charity back to this world!@03565,Kekacauan usai! Terima kasih... Kawan! Aku bersumpah membawa kebaikan ke dunia ini!@03565,YES,Entry101 pesan stage Han Zhong
+101,0,81,0x57c7,102,"The cradle of the Han will not be held by traitors! As King of Han Zhong, I shall take it back!@03542","Buaian Han takkan dikuasai pengkhianat! Sebagai Raja Han Zhong, kurebut kembali!@03542",YES,Entry101 pesan stage Han Zhong
+101,0,82,0x582d,103,"In preparation for the battles to come, we must secure Han Zhong. My dear, I am counting on you.@03897","Sebagai persiapan perang berikutnya, kita harus kuasai Han Zhong. Sayang, kuharap padamu.@03897",YES,Entry101 pesan stage Han Zhong
+101,0,83,0x5894,97,"My strength is but a pittance... But, as your wife I can ill afford to embarrass you, no?@03898","Kekuatanku kecil... Tapi sebagai istrimu, aku tak boleh memalukanmu, bukan?@03898",YES,Entry101 pesan stage Han Zhong
+101,0,84,0x58f5,7,C2Zhen,C2Zhen,YES,Entry101 pesan stage Han Zhong
+101,0,85,0x58fc,104,R cannot keep this up... I will wait until next time for a more enjoyable show. Withdraw for now.@03899,R tak bisa bertahan lama... Kunanti peragaan lebih seru nanti. Mundur dulu.@03899,YES,Entry101 pesan stage Han Zhong
+101,0,86,0x5964,11,"Splendid,","Bagus,",YES,Entry101 pesan stage Han Zhong
+101,0,87,0x596f,11,C1Yue Ying,C1Yue Ying,YES,Entry101 pesan stage Han Zhong
+101,0,88,0x597a,56,R! I am proud to have one such as you as my wife.@03900,R! Aku bangga punya istri sepertimu.@03900,YES,Entry101 pesan stage Han Zhong
+101,0,89,0x59b2,121,"No, my abilities pale in comparison to yours, my dear. It is my love for you that allows me to accomplish so much.@03901","Tidak, kemampuanku jauh di bawahmu, sayang. Cintaku padamu yang membuatku mampu berbuat banyak.@03901",YES,Entry101 pesan stage Han Zhong
+101,0,90,0x5a2b,100,"With this victory, the preparations for the final campaign are set. Thank you for your assistance,","Dengan kemenangan ini, persiapan perang terakhir selesai. Terima kasih atas bantuanmu,",YES,Entry101 pesan stage Han Zhong
+101,0,91,0x5a8f,11,C1Yue Ying,C1Yue Ying,YES,Entry101 pesan stage Han Zhong
+101,0,92,0x5a9a,9,R.@03902,R.@03902,YES,Entry101 pesan stage Han Zhong
+101,0,93,0x5aa3,83,"No, you are the one who should be thanked... Let us all go forward together.@03903","Tidak, kaulah yang patut diberi terima kasih... Mari kita maju bersama.@03903",YES,Entry101 pesan stage Han Zhong
+101,0,94,0x5af6,43,I cannot handle much more of this...@01147,Aku tak kuat lagi...@01147,YES,Entry101 pesan stage Han Zhong
+101,0,95,0x5b21,25,I will handle you.@04136,Biar kuurus kau.@04136,YES,Entry101 pesan stage Han Zhong
+101,0,96,0x5b3a,174,A bit clumsy aren't you...@04137,"Agak canggung, ya...@04137",YES,Entry101 pesan stage Han Zhong
+101,0,97,0x5be8,8,Defeat,Kalahi,YES,Entry101 pesan stage Han Zhong
+101,0,98,0x5bf0,9,C2%s,C2%s,YES,Entry101 pesan stage Han Zhong
+101,0,99,0x5bf9,5,C1%s,C1%s,YES,Entry101 pesan stage Han Zhong
+101,0,100,0x5bfe,13,R withdraws.,R mundur.,YES,Entry101 pesan stage Han Zhong
+101,0,101,0x5c0b,6,Take,Raih,YES,Entry101 pesan stage Han Zhong
+101,0,102,0x5c11,5,C4%s,C4%s,YES,Entry101 pesan stage Han Zhong
+101,0,103,0x5c16,7,R and,R dan,YES,Entry101 pesan stage Han Zhong
+101,0,104,0x5c1d,5,C4%s,C4%s,YES,Entry101 pesan stage Han Zhong
+101,0,105,0x5c22,13,R in 15 min.,R 15mnt lagi,YES,Entry101 pesan stage Han Zhong
+101,0,106,0x5c2f,8,Defeat,Kalahi,YES,Entry101 pesan stage Han Zhong
+101,0,107,0x5c37,5,C2%s,C2%s,YES,Entry101 pesan stage Han Zhong
+101,0,108,0x5c3c,4,"R,","R,",YES,Entry101 pesan stage Han Zhong
+101,0,109,0x5c40,5,C2%s,C2%s,YES,Entry101 pesan stage Han Zhong
+101,0,110,0x5c45,7,R and,R dan,YES,Entry101 pesan stage Han Zhong
+101,0,111,0x5c4c,5,C2%s,C2%s,YES,Entry101 pesan stage Han Zhong
+101,0,112,0x5c51,13,R in 15 min.,R 15mnt lagi,YES,Entry101 pesan stage Han Zhong
+101,0,113,0x5c5e,798,Defeat all enemy units in 30 min.,Habiskan semua musuh dalam 30mnt.,YES,Entry101 pesan stage Han Zhong
+101,0,114,0x5f7c,34,There are three roads leading to,Ada tiga jalan menuju,YES,Entry101 pesan stage Han Zhong
+101,0,115,0x5f9e,19,C4Han Zhong Castle,C4Istana Han Zhong,YES,Entry101 pesan stage Han Zhong
+101,0,116,0x5fb1,80,"R. The east and west roads are rather lightly protected, but the enemy general","R. Jalan timur dan barat agak lemah penjagaannya, tapi jenderal musuh",YES,Entry101 pesan stage Han Zhong
+101,0,117,0x6001,10,C2Sima Yi,C2Sima Yi,YES,Entry101 pesan stage Han Zhong
+101,0,118,0x600b,159,"R is in charge of their defense, and you can be certain he has a plan. Meanwhile, the road over the central plateau leads directly to the southeast where the","R yang mengatur pertahanannya, dan pasti dia punya rencana. Sementara itu, jalan lewat dataran tinggi tengah langsung menuju tenggara, tempat",YES,Entry101 pesan stage Han Zhong
+101,0,119,0x60aa,23,C4Shu Forces main camp,C4kemah utama Pas. Shu,YES,Entry101 pesan stage Han Zhong
+101,0,120,0x60c1,191,R lies. You must keep a close watch on enemy movements.,R berada. Awasi gerak musuh dengan cermat.,YES,Entry101 pesan stage Han Zhong

@@ -986,3 +986,18 @@ Berkas: `translations/entry98-pesan-id.csv`, `translations/entry99-pesan-id.csv`
 
 `Stone Sentinel Maze` → `Labirin Batu`, `fire attack position` → `titik serangan api`,
 `fire arrow attack` → `serangan panah api`, `brother` → `kakak`.
+
+### Batch kesembilan belas: entry 100 (93) + 101 (121) + 102 (85) string — selesai
+
+**Han Zhong** tiga sisi (Sima Yi/Cao Pi, Shu, dan Lu Bu yang mencari perlindungan).
+Berkas: `translations/entry100`, `entry101`, `entry102` (`-pesan-id.csv`).
+
+| Sebelum | Sesudah |
+|---|---|
+| `The central route has been cut off by` … `'s trap!` | `02Jalur tengah terputus oleh` … `jerat R!` |
+| `R have blocked the` … `' advance with a rockslide!` | `R menghalangi` … `laju R dengan longsor batu!` |
+| `The cradle of the Han will not be held by traitors!` | `Buaian Han takkan dikuasai pengkhianat!` |
+| `We must shake our pursuers and get some rest!` | `Kita harus lepas dari pengejar dan beristirahat!` |
+
+Catatan: mulai batch ini **tiga entry per `d`** agar lebih cepat.
+`Central Fort` → `Benteng Psat`, `byroads` → `jalan kecil`.
