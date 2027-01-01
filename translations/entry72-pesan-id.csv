@@ -1,0 +1,78 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+72,0,0,0x132c,21,Yuan Shu's Main Camp,Kemah Utama Yuan Shu,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,1,0x1341,20,Liu Bei's Main Camp,Kemah Utama Liu Bei,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,2,0x1355,14,Niuzhu Castle,Istana Niuzhu,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,3,0x1363,24,Niuzhu Castle East Fort,Benteng T Istana Niuzhu,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,4,0x137b,15,Mo Ling Castle,Istana Mo Ling,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,5,0x138a,16,South Watchpost,Pos Jaga S,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,6,0x139a,11,South Fort,Benteng S,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,7,0x13a5,15,Southeast Camp,Kemah TG,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,8,0x13b4,11416,Northeast Gate,Gerbang TL,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,9,0x404c,7,02The,02,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,10,0x4053,13,C4drawbridge,C4jembatan,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,11,0x4060,18,R has lowered!,R diturunkan!,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,12,0x4072,20,C2Yuan Shu's Forces,C2Pasukan Yuan Shu,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,13,0x4086,37,R have arrived as reinforcements!,R datang sebagai bala bantuan!,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,14,0x40ab,18,C1Sun Ce's Forces,C1Pasukan Sun Ce,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,15,0x40bd,19,R have arrived!,R sudah tiba!,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,16,0x40d0,19,C1Liu Bei's Forces,C1Pasukan Liu Bei,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,17,0x40e3,16,R are inspired!,R bersemangat!,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,18,0x40f3,17,11The people of,11Rakyat,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,19,0x4104,5,C4Wu,C4Wu,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,20,0x4109,20,R are pleading for,R memohon agar,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,21,0x411d,11,C2Yuan Shu,C2Yuan Shu,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,22,0x4128,25,R to be brought down!,R ditumbangkan!,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,23,0x4141,10,C1Liu Bei,C1Liu Bei,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,24,0x414b,133,R's main force is advancing!,Pasukan utama R maju!,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,25,0x41d0,115,Your self-proclaimed title mocks the glory of the Han! I shall be the one to mete out the Emperor's justice!@03124,Gelar yang kau klaim sendiri mengolok kejayaan Han! Akulah yang menjatuhkan keadilan Kaisar!@03124,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,26,0x4243,110,"You dare to profane the land of the new Emperor? Your Highness, allow me to deal with these miscreants!@03125","Kau berani menajiskan tanah Kaisar baru? Tuanku, biar aku urus para pengacau ini!@03125",YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,27,0x42b1,42,Hah! Who are you?! I received these from,Hah! Siapa kau?! Ini kuberikan oleh,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,28,0x42db,11,C2Yuan Shu,C2Yuan Shu,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,29,0x42e6,31,R! You cannot have them!@03126,R! Kau tak dapat itu!@03126,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,30,0x4305,78,We have received word from our scouts. An unknown force is approaching!@03127,Laporan pengintai: ada pasukan asing mendekat!@03127,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,31,0x4353,108,"I have come to support the new Emperor. As a token of my loyalty, I propose taking Master Liu's head!@03128","Aku datang membela Kaisar baru. Sebagai bukti setia, kuambil kepala Tuan Liu!@03128",YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,32,0x43bf,85,We've received a report from the scouts. Another unknown force is approaching!@03129,Laporan pengintai: ada lagi pasukan asing mendekat!@03129,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,33,0x4414,100,More enemy reinforcements? Things will become difficult if their numbers increase much more.@03130,Bala bantuan lagi? Akan sulit bila jumlah mereka terus bertambah.@03130,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,34,0x4478,11,C2Yuan Shu,C2Yuan Shu,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,35,0x4483,115,R! You dare to use the Imperial Seal to declare yourself Emperor?! Prepare to pay the price for your deceit!@03131,R! Kau berani pakai Segel Kaisar untuk mengangkat diri jadi Kaisar?! Tanggung akibat tipumu!@03131,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,36,0x44f6,18,I am looking for,Aku mencari,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,37,0x4508,10,C1Liu Bei,C1Liu Bei,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,38,0x4512,75,"R, the former Prefect of Xu. The kingdom of Wu wishes to assist him!@03132","R, bekas Prefek Xu. Negeri Wu ingin membantunya!@03132",YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,39,0x455d,71,"Your Highness, are you okay? Allow me to drive off your enemies!@03133","Tuanku, kau baik-baik saja? Biar kausir musuhmu!@03133",YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,40,0x45a4,95,"Ah, the glorious morning of a new age! I will wield my sword for your Imperial Highness!@03134","Ah, pagi gemilang zaman baru! Pedangku untuk Yang Mulia Kaisar!@03134",YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,41,0x4603,8,Master,Tuan,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,42,0x460b,9,C1Sun Ce,C1Sun Ce,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,43,0x4614,86,"R, what an amazing display of skill! Come! We cannot allow them to outshine us!@03135","R, keahlianmu luar biasa! Ayo! Jangan sampai mereka mengalahkan kita!@03135",YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,44,0x466a,74,This is getting me nowhere! Come on out! I'll face you all at once!@03136,Tak ada hasil begini! Keluarlah! Kuhadapi kalian sekaligus!@03136,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,45,0x46b4,42,"That man over there, you say his name is","Orang di sana itu, katanya namanya",YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,46,0x46de,10,C1Liu Bei,C1Liu Bei,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,47,0x46e8,40,R?  Hmm... I'd like to meet him.@03137,R? Hmm... Aku ingin bertemu dia.@03137,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,48,0x4710,11,C2Yuan Shu,C2Yuan Shu,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,49,0x471b,80,R is a tyrant! He takes everything we can grow! Please save us from him!@03138,R itu tiran! Ia ambil semua hasil kami! Tolong selamatkan kami!@03138,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,50,0x476b,11,C2Yuan Shu,C2Yuan Shu,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,51,0x4776,55,R! You dare to abuse the people under your care!@03139,R! Kau berani menindas rakyatmu sendiri!@03139,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,52,0x47ad,87,That cannot be allowed! I shall call down the justice of the Han upon your head!@03140,Tak boleh dibiarkan! Keadilan Dinasti Han akan menimpamu!@03140,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,53,0x4804,94,"I am the Emperor! I am the land itself! You dare to threaten me, you landless peasant!@03141","Aku Kaisar! Akulah negeri ini! Berani kau mengancamku, petani tak bertanah!@03141",YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,54,0x4862,11,C2Yuan Shu,C2Yuan Shu,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,55,0x486d,77,"R, your crimes are unforgivable. You will pay for them with your life!@03142","R, dosamu tak terampuni. Kau akan bayar dengan nyawamu!@03142",YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,56,0x48ba,89,Shut your mouth! You're only making me mad! Now shut up and die so we can go home!@03143,"Tutup mulutmu! Kau cuma bikin aku marah! Mati saja, kami mau pulang!@03143",YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,57,0x4913,29,I have punished the traitor,Sudah kuhukum si pembelot,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,58,0x4930,11,C2Yuan Shu,C2Yuan Shu,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,59,0x493b,181,R! I thank you all for your aid!@03144,R! Terima kasih bantuanmu!@03144,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,60,0x49f0,8,Defeat,Kalahi,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,61,0x49f8,9,C2%s,C2%s,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,62,0x4a01,5,C1%s,C1%s,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,63,0x4a06,13,R withdraws.,R mundur.,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,64,0x4a13,6,Take,Raih,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,65,0x4a19,5,C4%s,C4%s,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,66,0x4a1e,13,R in 10 min.,R 10mnt lagi,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,67,0x4a2b,40,Defeat 7 or more enemy units in 15 min.,Kalahkan 7+ unit musuh dalam 15 mnt.,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,68,0x4a53,40,At least 9 of your units survive until,Minimal 9 unitmu bertahan sampai,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,69,0x4a7b,5,C4%s,C4%s,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,70,0x4a80,776,R is taken.,R direbut.,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,71,0x4d88,11,Commander,Komandan,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,72,0x4d93,11,C2Yuan Shu,C2Yuan Shu,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,73,0x4d9e,326,"R is raising forces at a castle to the northwest. One strategy would be to advance your army through the waters that extend down the middle, but there is word of enemy reinforcements on the way. A better plan would be to attack from the southeast, taking enemy bases as you advance. Furthermore, it appears the enemy general","R mengumpulkan pasukan di istana barat laut. Siasat pertama: majukan pasukan lewat perairan di tengah, tapi ada kabar bala bantuan musuh datang. Rencana lebih baik: serang dari tenggara sambil merebut markas musuh. Lagi pula, tampaknya jenderal musuh",YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,74,0x4ee4,11,C2Chen Lan,C2Chen Lan,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,75,0x4eef,21,R intends to outwit,R ingin mengakali,YES,Entry72 pesan stage Niuzhu/Yuan Shu
+72,0,76,0x4f04,148,C2Yuan Shu,C2Yuan Shu,YES,Entry72 pesan stage Niuzhu/Yuan Shu

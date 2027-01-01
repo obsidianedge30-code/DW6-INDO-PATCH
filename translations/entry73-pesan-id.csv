@@ -1,0 +1,173 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+73,0,0,0x132c,13,Wu Chao Camp,Kemah Wuchao,YES,Entry73 pesan stage Guan Du
+73,0,1,0x1339,18,East Wu Chao Camp,Kemah Wuchao T,YES,Entry73 pesan stage Guan Du
+73,0,2,0x134b,17,Bai Ma Watchpost,Pos Jaga Bai Ma,YES,Entry73 pesan stage Guan Du
+73,0,3,0x135c,12,Bai Ma Fort,Benteng BM,YES,Entry73 pesan stage Guan Du
+73,0,4,0x1368,18,Yan Jin Watchpost,Pos Jaga Yan Jin,YES,Entry73 pesan stage Guan Du
+73,0,5,0x137a,13,Yan Jin Fort,Benteng YJ,YES,Entry73 pesan stage Guan Du
+73,0,6,0x1387,18,Guan Du West Post,Pos Barat Guan Du,YES,Entry73 pesan stage Guan Du
+73,0,7,0x1399,18,Guan Du Watchpost,Pos Jaga Guan Du,YES,Entry73 pesan stage Guan Du
+73,0,8,0x13ab,18,Guan Du East Fort,Benteng T Guan Du,YES,Entry73 pesan stage Guan Du
+73,0,9,0x13bd,15,Guan Du Castle,Istana Guan Du,YES,Entry73 pesan stage Guan Du
+73,0,10,0x13cc,28,Guan Du West Gate,Gerbang B. GuanDu,YES,Entry73 pesan stage Guan Du
+73,0,11,0x13e8,18,Guan Du West Gate,Gerbang B. GuanDu,YES,Entry73 pesan stage Guan Du
+73,0,12,0x13fa,37961,Guan Du East Gate,Gerbang T. GuanDu,YES,Entry73 pesan stage Guan Du
+73,0,13,0xa843,39,C4Guan Du Castle's east and west gates,C4Gerbang timur & barat Guan Du,YES,Entry73 pesan stage Guan Du
+73,0,14,0xa86a,24,R must not be breached!,R tak boleh ditembus!,YES,Entry73 pesan stage Guan Du
+73,0,15,0xa882,24,00Repulse the enemy at,00Halau musuh di,YES,Entry73 pesan stage Guan Du
+73,0,16,0xa89a,42,C4Guan Du Castle's east and west gates,C4Gerbang timur & barat Guan Du,YES,Entry73 pesan stage Guan Du
+73,0,17,0xa8c4,18,11The defense of,11Pertahanan,YES,Entry73 pesan stage Guan Du
+73,0,18,0xa8d6,17,C4Guan Du Castle,C4Istana Guan Du,YES,Entry73 pesan stage Guan Du
+73,0,19,0xa8e7,25,R's gates has succeeded!,R Berhasil!,YES,Entry73 pesan stage Guan Du
+73,0,20,0xa900,18,23The defense of,23Pertahanan,YES,Entry73 pesan stage Guan Du
+73,0,21,0xa912,17,C4Guan Du Castle,C4Istana Guan Du,YES,Entry73 pesan stage Guan Du
+73,0,22,0xa923,25,R's gates has failed!,R Gagal!,YES,Entry73 pesan stage Guan Du
+73,0,23,0xa93c,19,C1Cao Cao's Forces,C1Pasukan Cao Cao,YES,Entry73 pesan stage Guan Du
+73,0,24,0xa94f,21,R are retreating!,R mundur!,YES,Entry73 pesan stage Guan Du
+73,0,25,0xa964,12,C2Yuan Shao,C2Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,26,0xa970,20,R has set out from,R berangkat dari,YES,Entry73 pesan stage Guan Du
+73,0,27,0xa984,16,C4Wu Chao,C4Wu Chao,YES,Entry73 pesan stage Guan Du
+73,0,28,0xa994,12,C2Yuan Shao,C2Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,29,0xa9a0,19,R is advancing!,R maju!,YES,Entry73 pesan stage Guan Du
+73,0,30,0xa9b3,19,C1Cao Cao's Forces,C1Pasukan Cao Cao,YES,Entry73 pesan stage Guan Du
+73,0,31,0xa9c6,20,R are advancing on,R maju ke,YES,Entry73 pesan stage Guan Du
+73,0,32,0xa9da,16,C4Wu Chao,C4Wu Chao,YES,Entry73 pesan stage Guan Du
+73,0,33,0xa9ea,19,C1Cao Cao's Forces,C1Pasukan Cao Cao,YES,Entry73 pesan stage Guan Du
+73,0,34,0xa9fd,38,R have launched an all-out attack!,R melancarkan serangan total!,YES,Entry73 pesan stage Guan Du
+73,0,35,0xaa23,10,C1Guan Yu,C1Guan Yu,YES,Entry73 pesan stage Guan Du
+73,0,36,0xaa2d,16,R has defeated,R kalahkan,YES,Entry73 pesan stage Guan Du
+73,0,37,0xaa3d,18,C2Yan Liang,C2Yan Liang,YES,Entry73 pesan stage Guan Du
+73,0,38,0xaa4f,12,C2Yan Liang,C2Yan Liang,YES,Entry73 pesan stage Guan Du
+73,0,39,0xaa5b,35,R's Forces have been destroyed!,Pasukan R hancur!,YES,Entry73 pesan stage Guan Du
+73,0,40,0xaa7e,10,C1Guan Yu,C1Guan Yu,YES,Entry73 pesan stage Guan Du
+73,0,41,0xaa88,16,R has defeated,R kalahkan,YES,Entry73 pesan stage Guan Du
+73,0,42,0xaa98,17,C2Wen Chou,C2Wen Chou,YES,Entry73 pesan stage Guan Du
+73,0,43,0xaaa9,11,C2Wen Chou,C2Wen Chou,YES,Entry73 pesan stage Guan Du
+73,0,44,0xaab4,35,R's Forces have been destroyed!,Pasukan R hancur!,YES,Entry73 pesan stage Guan Du
+73,0,45,0xaad7,11,C2Zhang He,C2Zhang He,YES,Entry73 pesan stage Guan Du
+73,0,46,0xaae2,19,R has defected!,R membelot!,YES,Entry73 pesan stage Guan Du
+73,0,47,0xaaf5,10,C1Guan Yu,C1Guan Yu,YES,Entry73 pesan stage Guan Du
+73,0,48,0xaaff,30,R is leaving the battlefield!,R meninggalkan medan perang!,YES,Entry73 pesan stage Guan Du
+73,0,49,0xab1d,8,00Take,00Raih,YES,Entry73 pesan stage Guan Du
+73,0,50,0xab25,13,C4Wu Chao,C4Wu Chao,YES,Entry73 pesan stage Guan Du
+73,0,51,0xab32,47,00Pass through the western woods and head for,00Lewati hutan barat menuju,YES,Entry73 pesan stage Guan Du
+73,0,52,0xab61,16,C4Wu Chao,C4Wu Chao,YES,Entry73 pesan stage Guan Du
+73,0,53,0xab71,12,C2Yuan Shao,C2Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,54,0xab7d,36,R's reinforcements have arrived!,Bala bantuan R sudah tiba!,YES,Entry73 pesan stage Guan Du
+73,0,55,0xaba1,9,C2Xu You,C2Xu You,YES,Entry73 pesan stage Guan Du
+73,0,56,0xabaa,19,R has defected!,R membelot!,YES,Entry73 pesan stage Guan Du
+73,0,57,0xabbd,10,C2Gao Lan,C2Gao Lan,YES,Entry73 pesan stage Guan Du
+73,0,58,0xabc7,19,R has defected!,R membelot!,YES,Entry73 pesan stage Guan Du
+73,0,59,0xabda,21,C2Yuan Shao's Forces,C2Pasukan Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,60,0xabef,38,R have launched an all-out attack!,R melancarkan serangan total!,YES,Entry73 pesan stage Guan Du
+73,0,61,0xac15,21,C2Yuan Shao's Forces,C2Pasukan Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,62,0xac2a,10,R are at,R di,YES,Entry73 pesan stage Guan Du
+73,0,63,0xac34,35,C4Guan Du Castle's west gate,C4Gerbang barat Guan Du,YES,Entry73 pesan stage Guan Du
+73,0,64,0xac57,21,C2Yuan Shao's Forces,C2Pasukan Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,65,0xac6c,10,R are at,R di,YES,Entry73 pesan stage Guan Du
+73,0,66,0xac76,35,C4Guan Du Castle's east gate,C4Gerbang timur Guan Du,YES,Entry73 pesan stage Guan Du
+73,0,67,0xac99,10,C2Zhen Ji,C2Zhen Ji,YES,Entry73 pesan stage Guan Du
+73,0,68,0xaca3,19,R has appeared!,R muncul!,YES,Entry73 pesan stage Guan Du
+73,0,69,0xacb6,12,C2Yuan Shao,C2Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,70,0xacc2,35,R has stopped advancing and is in,R berhenti maju dan ada di,YES,Entry73 pesan stage Guan Du
+73,0,71,0xace5,28,C4Wu Chao's East Camp,C4Kemah Timur Wuchao,YES,Entry73 pesan stage Guan Du
+73,0,72,0xad01,12,C2Yuan Shao,C2Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,73,0xad0d,35,R has stopped advancing and is in,R berhenti maju dan ada di,YES,Entry73 pesan stage Guan Du
+73,0,74,0xad30,15,C4Bai Ma,C4Bai Ma,YES,Entry73 pesan stage Guan Du
+73,0,75,0xad3f,12,C2Yuan Shao,C2Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,76,0xad4b,30,R has resumed his advance!,R kembali maju!,YES,Entry73 pesan stage Guan Du
+73,0,77,0xad69,12,C2Yuan Shao,C2Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,78,0xad75,19,R is advancing on,R maju ke,YES,Entry73 pesan stage Guan Du
+73,0,79,0xad88,20,C4Guan Du Castle,C4Istana Guan Du,YES,Entry73 pesan stage Guan Du
+73,0,80,0xad9c,8,00Take,00Raih,YES,Entry73 pesan stage Guan Du
+73,0,81,0xada4,10,C4Wu Chao,C4Wu Chao,YES,Entry73 pesan stage Guan Du
+73,0,82,0xadae,186,R to break the enemy's spirit!,R untuk patahkan nyali musuh!,YES,Entry73 pesan stage Guan Du
+73,0,83,0xae68,22,"An impressive force,","Pasukan hebat,",YES,Entry73 pesan stage Guan Du
+73,0,84,0xae7e,12,C2Yuan Shao,C2Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,85,0xae8a,85,R! You have both numbers and talent. I need to plan well to win this conflict!@03145,R! Kau punya jumlah dan bakat. Aku harus menyusun siasat matang untuk menang!@03145,YES,Entry73 pesan stage Guan Du
+73,0,86,0xaedf,136,"The larger the beast, the more it needs to eat. An army is a beast as well. The enemy's supply base at Wu Chao is their weakness.@03146","Makin besar binatang, makin banyak makan. Pasukan juga binatang. Pangkalan pasokan musuh di Wu Chao adalah titik lemahnya.@03146",YES,Entry73 pesan stage Guan Du
+73,0,87,0xaf67,120,"However, we must not act with haste. Let us defend Bai Ma and Yan Jin for the time being and wait for an opening.@03147","Namun, jangan bertindak tergesa. Untuk sementara, pertahankan Bai Ma dan Yan Jin, tunggu celah.@03147",YES,Entry73 pesan stage Guan Du
+73,0,88,0xafdf,46,My lord! The enemy is attacking Bai Ma!@03148,Tuanku! Musuh menyerang Bai Ma!@03148,YES,Entry73 pesan stage Guan Du
+73,0,89,0xb00d,60,Send reinforcements! We must protect it at all costs!@03149,Kirim bala bantuan! Kita harus menjaganya apa pun!@03149,YES,Entry73 pesan stage Guan Du
+73,0,90,0xb049,51,My lord! Bai Ma has been taken by the enemy!@03150,Tuanku! Bai Ma sudah direbut musuh!@03150,YES,Entry73 pesan stage Guan Du
+73,0,91,0xb07c,31,Where were my officers?!@03151,Di mana perwiraku?!@03151,YES,Entry73 pesan stage Guan Du
+73,0,92,0xb09b,60,My lord! Yan Jin is struggling under an enemy attack!@03152,Tuanku! Yan Jin terdesak serangan musuh!@03152,YES,Entry73 pesan stage Guan Du
+73,0,93,0xb0d7,97,"If Yan Jin falls, we will have nowhere to go! Send our forces to that area and protect it!@03153","Bila Yan Jin jatuh, kita tak punya tempat mundur! Kirim pasukan ke sana dan jaga!@03153",YES,Entry73 pesan stage Guan Du
+73,0,94,0xb138,48,My lord! Yan Jin has fallen to the enemy!@03154,Tuanku! Yan Jin sudah jatuh ke musuh!@03154,YES,Entry73 pesan stage Guan Du
+73,0,95,0xb168,69,Ugh... I cannot take chances here. We must regroup. Pull back!@03155,Ugh... Aku tak boleh ambil risiko. Kita berkumpul. Mundur!@03155,YES,Entry73 pesan stage Guan Du
+73,0,96,0xb1ad,6,It's,Itu,YES,Entry73 pesan stage Guan Du
+73,0,97,0xb1b3,12,C2Yuan Shao,C2Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,98,0xb1bf,85,R's camp... Advance through the western woods and hit the camp from the sides!@03156,Kemah R... Lewati hutan barat dan serang kemah dari samping!@03156,YES,Entry73 pesan stage Guan Du
+73,0,99,0xb214,106,Our scouts have reported in. The rear enemy forces have moved up. The guard on Wu Chao is weakened.@03157,Laporan pengintai: pasukan belakang musuh sudah maju. Penjagaan Wu Chao melemah.@03157,YES,Entry73 pesan stage Guan Du
+73,0,100,0xb27e,54,"Hmph! You have let your pride get the better of you,","Hmph! Kesombonganmu sudah mengalahkanmu,",YES,Entry73 pesan stage Guan Du
+73,0,101,0xb2b4,12,C2Yuan Shao,C2Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,102,0xb2c0,50,R. Take Wu Chao and cut off their supplies!@03158,R. Rebut Wu Chao dan putus pasokan mereka!@03158,YES,Entry73 pesan stage Guan Du
+73,0,103,0xb2f2,74,Wu Chao has fallen! Let us see how long they can last without food!@03159,Wu Chao jatuh! Lihat berapa lama mereka bertahan tanpa pangan!@03159,YES,Entry73 pesan stage Guan Du
+73,0,104,0xb33c,29,Now is our chance to defeat,Kini saatnya kalahkan,YES,Entry73 pesan stage Guan Du
+73,0,105,0xb359,12,C2Yuan Shao,C2Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,106,0xb365,18,R! Forward!@03160,R! Maju!@03160,YES,Entry73 pesan stage Guan Du
+73,0,107,0xb377,86,Word from our scouts! It looks like there are enemy reinforcements approaching!@03161,Laporan pengintai! Tampaknya ada bala bantuan musuh mendekat!@03161,YES,Entry73 pesan stage Guan Du
+73,0,108,0xb3cd,70,Even reinforcements require food. Ignore them and take Wu Chao!@03162,"Bala bantuan pun butuh makan. Abaikan, rebut Wu Chao!@03162",YES,Entry73 pesan stage Guan Du
+73,0,109,0xb413,5,Ah!,Ah!,YES,Entry73 pesan stage Guan Du
+73,0,110,0xb418,12,C2Yuan Shao,C2Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,111,0xb424,79,R's army is doomed to failure. Perhaps the freedom I seek shall be found with,Pasukan R pasti gagal. Mungkin kebebasan yang kucari ada pada,YES,Entry73 pesan stage Guan Du
+73,0,112,0xb473,10,C1Cao Cao,C1Cao Cao,YES,Entry73 pesan stage Guan Du
+73,0,113,0xb47d,9,R!@03163,R!@03163,YES,Entry73 pesan stage Guan Du
+73,0,114,0xb486,44,I shall face you! Come! Let us fight!@03164,Kuhadapi kau! Ayo bertarung!@03164,YES,Entry73 pesan stage Guan Du
+73,0,115,0xb4b2,9,You say,Katamu,YES,Entry73 pesan stage Guan Du
+73,0,116,0xb4bb,11,C2Wen Chou,C2Wen Chou,YES,Entry73 pesan stage Guan Du
+73,0,117,0xb4c6,61,R has fallen?! Who do they have that could match him?@03165,R sudah tumbang?! Siapa yang sepadan dengannya?@03165,YES,Entry73 pesan stage Guan Du
+73,0,118,0xb503,12,C2Yan Liang,C2Yan Liang,YES,Entry73 pesan stage Guan Du
+73,0,119,0xb50f,37,R has been beaten? I cannot believe,R dikalahkan? Tak percaya rasanya,YES,Entry73 pesan stage Guan Du
+73,0,120,0xb534,10,C1Cao Cao,C1Cao Cao,YES,Entry73 pesan stage Guan Du
+73,0,121,0xb53e,43,R has any who could accomplish that!@03166,R punya orang yang mampu begitu!@03166,YES,Entry73 pesan stage Guan Du
+73,0,122,0xb569,62,"With my blade, I will repay my brother's debt of honor!@03167","Dengan pedangku, kubayar utang kehormatan kakakku!@03167",YES,Entry73 pesan stage Guan Du
+73,0,123,0xb5a7,17,You have felled,Kau tumbangkan,YES,Entry73 pesan stage Guan Du
+73,0,124,0xb5b8,12,C2Yan Liang,C2Yan Liang,YES,Entry73 pesan stage Guan Du
+73,0,125,0xb5c4,16,"R? Impressive,","R? Hebat,",YES,Entry73 pesan stage Guan Du
+73,0,126,0xb5d4,10,C1Guan Yu,C1Guan Yu,YES,Entry73 pesan stage Guan Du
+73,0,127,0xb5de,9,R!@03168,R!@03168,YES,Entry73 pesan stage Guan Du
+73,0,128,0xb5e7,10,"Not bad,","Lumayan,",YES,Entry73 pesan stage Guan Du
+73,0,129,0xb5f1,10,C1Guan Yu,C1Guan Yu,YES,Entry73 pesan stage Guan Du
+73,0,130,0xb5fb,22,R. You have defeated,R. Kau kalahkan,YES,Entry73 pesan stage Guan Du
+73,0,131,0xb611,11,C2Wen Chou,C2Wen Chou,YES,Entry73 pesan stage Guan Du
+73,0,132,0xb61c,9,R.@03169,R.@03169,YES,Entry73 pesan stage Guan Du
+73,0,133,0xb625,62,Surely these acts repay the debt my brother owed you. Master,Pasti ini melunasi utang kakakku padamu. Tuan,YES,Entry73 pesan stage Guan Du
+73,0,134,0xb663,10,C1Cao Cao,C1Cao Cao,YES,Entry73 pesan stage Guan Du
+73,0,135,0xb66d,45,"R, I will return to my brother's side.@03170","R, aku kembali ke sisi kakakku.@03170",YES,Entry73 pesan stage Guan Du
+73,0,136,0xb69a,51,Will you not stay with me? Do you even know where,Kau tak mau tinggal denganku? Kau tahu di mana,YES,Entry73 pesan stage Guan Du
+73,0,137,0xb6cd,10,C1Liu Bei,C1Liu Bei,YES,Entry73 pesan stage Guan Du
+73,0,138,0xb6d7,18,R has gone?@03171,R berada?@03171,YES,Entry73 pesan stage Guan Du
+73,0,139,0xb6e9,111,"Red Hare and I shall roam the land. If we follow the smiles of the common folk, we will find my brother!@03172","Red Hare dan aku akan mengembara. Bila ikut senyum rakyat, kakakku akan kutemukan!@03172",YES,Entry73 pesan stage Guan Du
+73,0,140,0xb758,94,I am unable to sway your mind? Farewell. May your duty never be more than you can bear.@03173,Aku tak bisa mengubah pendirianmu? Selamat jalan. Semoga tugasmu tak melebihi tenagamu.@03173,YES,Entry73 pesan stage Guan Du
+73,0,141,0xb7b6,11,"Farewell,","Salam,",YES,Entry73 pesan stage Guan Du
+73,0,142,0xb7c1,12,C2Yuan Shao,C2Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,143,0xb7cd,76,"R! I will continue my path of conquest. But, I will never forget you!@03174","R! Aku lanjutkan jalanku menaklukkan. Tapi, aku tak akan melupakanmu!@03174",YES,Entry73 pesan stage Guan Du
+73,0,144,0xb819,73,Reports from the scouts! Enemy reinforcements are headed this way!@03191,Laporan pengintai! Bala bantuan musuh menuju ke sini!@03191,YES,Entry73 pesan stage Guan Du
+73,0,145,0xb862,33,"My, aren't you courageous!@04172","Wah, kau berani juga!@04172",YES,Entry73 pesan stage Guan Du
+73,0,146,0xb883,177,Is that the best you can do?@04173,Cuma itu kemampuanmu?@04173,YES,Entry73 pesan stage Guan Du
+73,0,147,0xb934,8,Defeat,Kalahi,YES,Entry73 pesan stage Guan Du
+73,0,148,0xb93c,9,C2%s,C2%s,YES,Entry73 pesan stage Guan Du
+73,0,149,0xb945,5,C1%s,C1%s,YES,Entry73 pesan stage Guan Du
+73,0,150,0xb94a,13,R withdraws.,R mundur.,YES,Entry73 pesan stage Guan Du
+73,0,151,0xb957,8,Defeat,Kalahi,YES,Entry73 pesan stage Guan Du
+73,0,152,0xb95f,5,C2%s,C2%s,YES,Entry73 pesan stage Guan Du
+73,0,153,0xb964,6,R or,R /,YES,Entry73 pesan stage Guan Du
+73,0,154,0xb96a,8,C2%s,C2%s,YES,Entry73 pesan stage Guan Du
+73,0,155,0xb972,14,Do not allow,Jangan biar,YES,Entry73 pesan stage Guan Du
+73,0,156,0xb980,5,C4%s,C4%s,YES,Entry73 pesan stage Guan Du
+73,0,157,0xb985,6,R or,R /,YES,Entry73 pesan stage Guan Du
+73,0,158,0xb98b,5,C4%s,C4%s,YES,Entry73 pesan stage Guan Du
+73,0,159,0xb990,19,R to be breached.,R ditembus.,YES,Entry73 pesan stage Guan Du
+73,0,160,0xb9a3,5,C4%s,C4%s,YES,Entry73 pesan stage Guan Du
+73,0,161,0xb9a8,7,R and,R dan,YES,Entry73 pesan stage Guan Du
+73,0,162,0xb9af,5,C4%s,C4%s,YES,Entry73 pesan stage Guan Du
+73,0,163,0xb9b4,781,R do not fall.,R tidak jatuh.,YES,Entry73 pesan stage Guan Du
+73,0,164,0xbcc1,12,C2Yuan Shao,C2Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,165,0xbccd,179,R has assembled a large force on the other side of the river. It would be very difficult to defend a front line position or attack by standard tactics. The heart of the enemy is,R mengumpulkan pasukan besar di seberang sungai. Sangat sulit mempertahankan garis depan atau menyerang dengan taktik biasa. Jantung pertahanan musuh ada di,YES,Entry73 pesan stage Guan Du
+73,0,166,0xbd80,10,C4Wu Chao,C4Wu Chao,YES,Entry73 pesan stage Guan Du
+73,0,167,0xbd8a,9,R where,R di,YES,Entry73 pesan stage Guan Du
+73,0,168,0xbd93,12,C2Yuan Shao,C2Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,169,0xbd9f,48,R has formed his battle lines. If you can lure,R sudah menyusun barisan. Bila bisa pancing,YES,Entry73 pesan stage Guan Du
+73,0,170,0xbdcf,12,C2Yuan Shao,C2Yuan Shao,YES,Entry73 pesan stage Guan Du
+73,0,171,0xbddb,217,"R out and catch him by surprise, the tide of battle will turn greatly in your favor.","R keluar dan serang dari kejutan, arus perang akan berpihak padamu.",YES,Entry73 pesan stage Guan Du

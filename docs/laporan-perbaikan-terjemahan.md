@@ -783,3 +783,17 @@ Berkas: `translations/entry70-pesan-id.csv`, `translations/entry71-pesan-id.csv`
 | `Wu has always belonged to the Sun family! We must retake it! We shall overrun anyone who gets in our way!` | `Wu selalu milik keluarga Sun! Kita harus rebut kembali! Siapa pun yang menghalangi akan kami terjang!` |
 
 Nama tempat baru tetap asli: `Xin Di`, `Niuzhu`, `Mo Ling`, `Xia Pi`.
+
+### Batch kelima: entry 72 (77 string) & entry 73 (172 string) — selesai
+
+Stage Niuzhu/Yuan Shu dan pertempuran Guan Du (Cao Cao vs Yuan Shao).
+Berkas: `translations/entry72-pesan-id.csv`, `translations/entry73-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `Yuan Shu's Main Camp` | `Kemah Utama Yuan Shu` |
+| `The larger the beast, the more it needs to eat. An army is a beast as well. The enemy's supply base at Wu Chao is their weakness.` | `Makin besar binatang, makin banyak makan. Pasukan juga binatang. Pangkalan pasokan musuh di Wu Chao adalah titik lemahnya.` |
+| `R has defected!` | `R membelot!` |
+
+Nama tempat tetap asli: `Wu Chao`, `Bai Ma`, `Yan Jin`, `Guan Du`.
+Singkatan label pendek: `Kemah Wuchao`, `Benteng BM`, `Benteng YJ`, `Gerbang B. GuanDu`.
