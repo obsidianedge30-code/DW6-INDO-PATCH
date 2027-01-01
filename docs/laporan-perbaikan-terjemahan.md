@@ -755,3 +755,18 @@ Berkas: `translations/entry66-pesan-id.csv`, `translations/entry67-pesan-id.csv`
 
 Pola berulang kini seragam di semua entry: `R telah mundur!`, `Pasukan R sudah tiba!`,
 `R kembali bertempur!`, `R murka!`, `Pos Jaga TL`, `Benteng Tg`, `G.Selatan Hu Lao`.
+
+### Batch ketiga: entry 68 (141 string) & entry 69 (94 string) — selesai
+
+Stage Istana Xia Pi (banjir) dan versi Sun Jian. Berkas:
+`translations/entry68-pesan-id.csv`, `translations/entry69-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `Flood Gate Post` | `Pos Pintu Air` |
+| `Pitiful...` | `Kasihan!` |
+| `Look at that! The Tiger of Jiang Dong is here. If you want the Imperial Seal, come and take it!` | `Macan Jiang Dong ada di sini. Mau Segel Kaisar? Datang dan rebut!` |
+| `R has suffered heavy losses in the flood!` | `R rugi besar kena banjir!` |
+
+Glosarium menyeragamkan `basis` → **`markas`** di semua baris (`Rebut markas`,
+`Kuasai 6+ markas musuh dalam 15 mnt.`).
