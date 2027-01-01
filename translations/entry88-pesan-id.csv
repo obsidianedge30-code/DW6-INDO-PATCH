@@ -1,0 +1,75 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+88,0,0,0x132c,19,He Fei West Castle,Istana Brt. He Fei,YES,Entry88 pesan stage He Fei
+88,0,1,0x133f,23,He Fei North Watchpost,Pos Jaga Utara He Fei,YES,Entry88 pesan stage He Fei
+88,0,2,0x1356,23,Chao Hu Northwest Fort,Benteng BL Chao Hu,YES,Entry88 pesan stage He Fei
+88,0,3,0x136d,23,Chao Hu Northeast Fort,Benteng TL Chao Hu,YES,Entry88 pesan stage He Fei
+88,0,4,0x1384,22,He Fei East Watchpost,Pos Jaga Timur He Fei,YES,Entry88 pesan stage He Fei
+88,0,5,0x139a,19,He Fei East Castle,Istana Tim. He Fei,YES,Entry88 pesan stage He Fei
+88,0,6,0x13ad,22,He Fei West Watchpost,Pos Jaga Barat He Fei,YES,Entry88 pesan stage He Fei
+88,0,7,0x13c3,18,Chao Hu West Fort,Benteng B Chao Hu,YES,Entry88 pesan stage He Fei
+88,0,8,0x13d5,18,Chao Hu East Fort,Benteng T Chao Hu,YES,Entry88 pesan stage He Fei
+88,0,9,0x13e7,13,Wu Main Camp,Kemah Wu,YES,Entry88 pesan stage He Fei
+88,0,10,0x13f4,19,Chao Hu South Fort,Benteng S. Chao Hu,YES,Entry88 pesan stage He Fei
+88,0,11,0x1407,15893,He Fei West Castle Gate,Gerbang Istana B He Fei,YES,Entry88 pesan stage He Fei
+88,0,12,0x521c,8,02Take,02Raih,YES,Entry88 pesan stage He Fei
+88,0,13,0x5224,33,C4East and West He Fei Castle,C4Istana He Fei T.&B.,YES,Entry88 pesan stage He Fei
+88,0,14,0x5245,20,23A large group of,23Sekelompok besar,YES,Entry88 pesan stage He Fei
+88,0,15,0x5259,6,C2Wei,C2Wei,YES,Entry88 pesan stage He Fei
+88,0,16,0x525f,34,R reinforcements have arrived!,Bala bantuan R sudah tiba!,YES,Entry88 pesan stage He Fei
+88,0,17,0x5281,13,C2Zhang Liao,C2Zhang Liao,YES,Entry88 pesan stage He Fei
+88,0,18,0x528e,19,R has appeared!,R muncul!,YES,Entry88 pesan stage He Fei
+88,0,19,0x52a1,13,C2Zhang Liao,C2Zhang Liao,YES,Entry88 pesan stage He Fei
+88,0,20,0x52ae,35,R is overwhelming the surrounding,R menguasai sekitar,YES,Entry88 pesan stage He Fei
+88,0,21,0x52d1,15,C1Wu Forces,C1Pas. Wu,YES,Entry88 pesan stage He Fei
+88,0,22,0x52e0,13,00Lower the,00Turunkan,YES,Entry88 pesan stage He Fei
+88,0,23,0x52ed,13,C4drawbridge,C4jembatan,YES,Entry88 pesan stage He Fei
+88,0,24,0x52fa,27,R by attacking its planks!,R dengan serang papannya!,YES,Entry88 pesan stage He Fei
+88,0,25,0x5315,26,11Reinforcements for the,11Bala bantuan,YES,Entry88 pesan stage He Fei
+88,0,26,0x532f,12,C1Wu Forces,C1Pas. Wu,YES,Entry88 pesan stage He Fei
+88,0,27,0x533b,93,R have arrived!,R sudah tiba!,YES,Entry88 pesan stage He Fei
+88,0,28,0x5398,59,We must take He Fei and push back Wei's front lines!@03400,Kita rebut He Fei dan dorong mundur garis depan Wei!@03400,YES,Entry88 pesan stage He Fei
+88,0,29,0x53d3,29,"Don't get too carried away,","Jangan terlalu terbawa,",YES,Entry88 pesan stage He Fei
+88,0,30,0x53f0,11,C1Sun Quan,C1Sun Quan,YES,Entry88 pesan stage He Fei
+88,0,31,0x53fb,56,R. It's a good way to get yourself killed. By me!@03401,R. Cara bagus untuk mati. Olehku!@03401,YES,Entry88 pesan stage He Fei
+88,0,32,0x5433,56,What're you doing here? You're not getting by me!@03402,Apa kau lakukan di sini? Kau takkan lewatiku!@03402,YES,Entry88 pesan stage He Fei
+88,0,33,0x546b,15,Yaaahhh! It's,Aaaah! Itu,YES,Entry88 pesan stage He Fei
+88,0,34,0x547a,13,C2Zhang Liao,C2Zhang Liao,YES,Entry88 pesan stage He Fei
+88,0,35,0x5487,15,R! Run!@03403,R! Lari@03403,YES,Entry88 pesan stage He Fei
+88,0,36,0x5496,13,C2Zhang Liao,C2Zhang Liao,YES,Entry88 pesan stage He Fei
+88,0,37,0x54a3,85,"R, a warrior of incredible skill. Men of Wu! Do not be afraid! Drive him back!@03404","R, pejuang luar biasa. Pasukan Wu! Jangan takut! Usir dia!@03404",YES,Entry88 pesan stage He Fei
+88,0,38,0x54f8,69,We have taken the western side! Now we take the east! Forward!@03405,Sisi barat sudah kita rebut! Kini sisi timur! Maju!@03405,YES,Entry88 pesan stage He Fei
+88,0,39,0x553d,69,We have taken the eastern side! Now we take the west! Forward!@03406,Sisi timur sudah kita rebut! Kini sisi barat! Maju!@03406,YES,Entry88 pesan stage He Fei
+88,0,40,0x5582,92,That should push Wei back a good distance! Well fought all! We have achieved victory!@03407,Itu mendorong Wei jauh mundur! Kalian bertarung hebat! Kita menang!@03407,YES,Entry88 pesan stage He Fei
+88,0,41,0x55de,53,My lord! Enemy reinforcements are approaching!@03396,Tuanku! Bala bantuan musuh mendekat!@03396,YES,Entry88 pesan stage He Fei
+88,0,42,0x5613,123,Reinforcements are set to arrive after the battle begins. We must secure and lower the drawbridge for their advance.@03843,Bala bantuan datang setelah perang dimulai. Kita harus amankan dan turunkan jembatan untuk jalan mereka.@03843,YES,Entry88 pesan stage He Fei
+88,0,43,0x568e,55,Your skills are no match for mine! I will help Master,Kemampuanmu tak sepadan denganku! Kubantu Tuan,YES,Entry88 pesan stage He Fei
+88,0,44,0x56c5,9,C1Sun Ce,C1Sun Ce,YES,Entry88 pesan stage He Fei
+88,0,45,0x56ce,39,R realize his dream at any cost!@03844,R wujudkan mimpinya!@03844,YES,Entry88 pesan stage He Fei
+88,0,46,0x56f5,103,"What refreshing impudence... Very well, let's see how bold you are when the ""cost"" is your life!@03845","Kurang ajar sekali... Baiklah, lihat keberanianmu bila ""biayanya"" nyawamu!@03845",YES,Entry88 pesan stage He Fei
+88,0,47,0x575c,89,So this dolt is trying to stop me... Couldn't they have sent somebody my own size?@03846,Jadi si bodoh ini mau menghalangiku... Tak bisa kirim orang seukuranku?@03846,YES,Entry88 pesan stage He Fei
+88,0,48,0x57b5,231,"Just one more enemy castle remaining. If we can take this one, victory will be ours!@03847","Tinggal satu istana musuh lagi. Bila kita rebut, kemenangan jadi milik kita!@03847",YES,Entry88 pesan stage He Fei
+88,0,49,0x589c,6,Take,Raih,YES,Entry88 pesan stage He Fei
+88,0,50,0x58a2,5,C4%s,C4%s,YES,Entry88 pesan stage He Fei
+88,0,51,0x58a7,7,R and,R dan,YES,Entry88 pesan stage He Fei
+88,0,52,0x58ae,9,C4%s,C4%s,YES,Entry88 pesan stage He Fei
+88,0,53,0x58b7,5,C1%s,C1%s,YES,Entry88 pesan stage He Fei
+88,0,54,0x58bc,13,R withdraws.,R mundur.,YES,Entry88 pesan stage He Fei
+88,0,55,0x58c9,8,Defeat,Kalahi,YES,Entry88 pesan stage He Fei
+88,0,56,0x58d1,5,C2%s,C2%s,YES,Entry88 pesan stage He Fei
+88,0,57,0x58d6,7,R and,R dan,YES,Entry88 pesan stage He Fei
+88,0,58,0x58dd,5,C2%s,C2%s,YES,Entry88 pesan stage He Fei
+88,0,59,0x58e2,13,R in 10 min.,R 10mnt lagi,YES,Entry88 pesan stage He Fei
+88,0,60,0x58ef,6,Take,Raih,YES,Entry88 pesan stage He Fei
+88,0,61,0x58f5,5,C4%s,C4%s,YES,Entry88 pesan stage He Fei
+88,0,62,0x58fa,17,R and lower the,R dan turunkan,YES,Entry88 pesan stage He Fei
+88,0,63,0x590b,13,C4drawbridge,C4jembatan,YES,Entry88 pesan stage He Fei
+88,0,64,0x5918,13,R in 10 min.,R 10mnt lagi,YES,Entry88 pesan stage He Fei
+88,0,65,0x5925,8,Defeat,Kalahi,YES,Entry88 pesan stage He Fei
+88,0,66,0x592d,5,C2%s,C2%s,YES,Entry88 pesan stage He Fei
+88,0,67,0x5932,781,R within 2 min. of his appearance.,R dalam 2mnt sejak kemunculannya.,YES,Entry88 pesan stage He Fei
+88,0,68,0x5c3f,29,Drawbridge,Jembatan,YES,Entry88 pesan stage He Fei
+88,0,69,0x5c5c,34,"The enemy defenses are weak, but","Pertahanan musuh lemah, tapi",YES,Entry88 pesan stage He Fei
+88,0,70,0x5c7e,16,C4He Fei Castle,C4Istana He Fei,YES,Entry88 pesan stage He Fei
+88,0,71,0x5c8e,256,R is far away and divided into east and west castles. There is also word of the enemy having reinforcements at their disposal. You must quickly overwhelm the enemy's front line position and clear the way for advancing allied troops. The defending general,R jauh dan terbagi di istana timur dan barat. Ada kabar musuh punya bala bantuan. Kau harus cepat mengalahkan garis depan musuh dan membuka jalan bagi pasukan sekutu. Jenderal yang bertahan,YES,Entry88 pesan stage He Fei
+88,0,72,0x5d8e,13,C2Zhang Liao,C2Zhang Liao,YES,Entry88 pesan stage He Fei
+88,0,73,0x5d9b,225,R is as daring as he is elusive. There is no telling what measures he will use against you.,R sama beraninya dengan liciknya. Tak bisa diduga taktik yang dipakainya melawanmu.,YES,Entry88 pesan stage He Fei

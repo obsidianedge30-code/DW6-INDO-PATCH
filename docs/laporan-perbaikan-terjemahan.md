@@ -899,3 +899,17 @@ Berkas: `translations/entry86-pesan-id.csv`, `translations/entry87-pesan-id.csv`
 | `R has fallen to the` … `East He Fei Castle` | `R gugur karena` … `C4Istana T He Fei` |
 
 `drawbridge` → `jembatan`, `Watchpost` → `Pos Jaga`, singkatan arah `T./B./BL/TL`.
+
+### Batch ketiga belas: entry 88 (74 string) & entry 89 (64 string) — selesai
+
+**He Fei** sisi Wu (Sun Ce/Sun Jian vs Zhang Liao & Cao Cao).
+Berkas: `translations/entry88-pesan-id.csv`, `translations/entry89-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `We must take He Fei and push back Wei's front lines!` | `Kita rebut He Fei dan dorong mundur garis depan Wei!` |
+| `R! Your ambition is all that keeps us from peace! Come face the Tiger of Jiang Dong!` | `R! Ambisimu yang menghalangi kedamaian! Hadapi Macan Jiang Dong!` |
+| `Just one more enemy castle remaining. If we can take this one, victory will be ours!` | `Tinggal satu istana musuh lagi. Bila kita rebut, kemenangan jadi milik kita!` |
+| `So this dolt is trying to stop me...` | `Jadi si bodoh ini mau menghalangiku... Tak bisa kirim orang seukuranku?` |
+
+`Tiger of Jiang Dong` → `Macan Jiang Dong`, `Imperial Court` → `Istana` (konsisten gaya).

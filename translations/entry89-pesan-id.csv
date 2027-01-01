@@ -1,0 +1,65 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+89,0,0,0x132c,19,He Fei West Castle,Istana Brt. He Fei,YES,Entry89 pesan stage He Fei
+89,0,1,0x133f,23,He Fei North Watchpost,Pos Jaga Utara He Fei,YES,Entry89 pesan stage He Fei
+89,0,2,0x1356,23,Chao Hu Northwest Fort,Benteng BL Chao Hu,YES,Entry89 pesan stage He Fei
+89,0,3,0x136d,23,Chao Hu Northeast Fort,Benteng TL Chao Hu,YES,Entry89 pesan stage He Fei
+89,0,4,0x1384,22,He Fei East Watchpost,Pos Jaga Timur He Fei,YES,Entry89 pesan stage He Fei
+89,0,5,0x139a,19,He Fei East Castle,Istana Tim. He Fei,YES,Entry89 pesan stage He Fei
+89,0,6,0x13ad,22,He Fei West Watchpost,Pos Jaga Barat He Fei,YES,Entry89 pesan stage He Fei
+89,0,7,0x13c3,18,Chao Hu West Fort,Benteng B Chao Hu,YES,Entry89 pesan stage He Fei
+89,0,8,0x13d5,18,Chao Hu East Fort,Benteng T Chao Hu,YES,Entry89 pesan stage He Fei
+89,0,9,0x13e7,21,Sun Jian's Main Camp,Kemah Utama Sun Jian,YES,Entry89 pesan stage He Fei
+89,0,10,0x13fc,19,Chao Hu South Fort,Benteng S. Chao Hu,YES,Entry89 pesan stage He Fei
+89,0,11,0x140f,10492,He Fei West Castle Gate,Gerbang Istana B He Fei,YES,Entry89 pesan stage He Fei
+89,0,12,0x3d0b,11,C1Sun Jian,C1Sun Jian,YES,Entry89 pesan stage He Fei
+89,0,13,0x3d16,39,R's reinforcements are approaching!,Bala bantuan R mendekat!,YES,Entry89 pesan stage He Fei
+89,0,14,0x3d3d,11,C1Sun Jian,C1Sun Jian,YES,Entry89 pesan stage He Fei
+89,0,15,0x3d48,36,R's reinforcements have arrived!,Bala bantuan R sudah tiba!,YES,Entry89 pesan stage He Fei
+89,0,16,0x3d6c,13,C2Zhang Liao,C2Zhang Liao,YES,Entry89 pesan stage He Fei
+89,0,17,0x3d79,28,R's Forces have arrived!,Pasukan R sudah tiba!,YES,Entry89 pesan stage He Fei
+89,0,18,0x3d95,13,C2Xiahou Dun,C2Xiahou Dun,YES,Entry89 pesan stage He Fei
+89,0,19,0x3da2,25,R's Forces have arrived!,Pasukan R sudah tiba!,YES,Entry89 pesan stage He Fei
+89,0,20,0x3dbb,13,00Lower the,00Turunkan,YES,Entry89 pesan stage He Fei
+89,0,21,0x3dc8,13,C4drawbridge,C4jembatan,YES,Entry89 pesan stage He Fei
+89,0,22,0x3dd5,27,R by attacking its planks!,R dengan serang papannya!,YES,Entry89 pesan stage He Fei
+89,0,23,0x3df0,17,23The morale of,23Semangat,YES,Entry89 pesan stage He Fei
+89,0,24,0x3e01,20,C1Sun Jian's Forces,C1Pasukan Sun Jian,YES,Entry89 pesan stage He Fei
+89,0,25,0x3e15,21,R has fallen due to,R gugur karena,YES,Entry89 pesan stage He Fei
+89,0,26,0x3e2a,13,C2Zhang Liao,C2Zhang Liao,YES,Entry89 pesan stage He Fei
+89,0,27,0x3e37,70,R's might!,Kuasa R!,YES,Entry89 pesan stage He Fei
+89,0,28,0x3e7d,10,C2Cao Cao,C2Cao Cao,YES,Entry89 pesan stage He Fei
+89,0,29,0x3e87,91,R! Your ambition is all that keeps us from peace! Come face the Tiger of Jiang Dong!@03408,R! Ambisimu yang menghalangi kedamaian! Hadapi Macan Jiang Dong!@03408,YES,Entry89 pesan stage He Fei
+89,0,30,0x3ee2,80,Tiger? More like a mere kitten of the Imperial Court! You cannot stop me!@03409,Macan? Lebih mirip anak kucing Istana! Kau tak bisa hentikanku!@03409,YES,Entry89 pesan stage He Fei
+89,0,31,0x3f32,37,You've come! Today we put an end to,Kau datang! Hari ini kita sudahi,YES,Entry89 pesan stage He Fei
+89,0,32,0x3f57,10,C2Cao Cao,C2Cao Cao,YES,Entry89 pesan stage He Fei
+89,0,33,0x3f61,27,R! Lend me your aid!@03410,R! Bantu aku!@03410,YES,Entry89 pesan stage He Fei
+89,0,34,0x3f7c,91,"My lord, we have received word that enemy reinforcements are heading here to He Fei!@03411","Tuanku, ada kabar bala bantuan musuh menuju ke He Fei!@03411",YES,Entry89 pesan stage He Fei
+89,0,35,0x3fd7,83,I have come to join this battle! Master of Wu! Stand against me if you dare!@03412,Aku datang ikut perang ini! Tuan Wu! Hadapi aku kalau berani!@03412,YES,Entry89 pesan stage He Fei
+89,0,36,0x402a,51,"With you gone, there will be no one in the way of","Bila kau tiada, tak ada yang menghalangi",YES,Entry89 pesan stage He Fei
+89,0,37,0x405d,10,C2Cao Cao,C2Cao Cao,YES,Entry89 pesan stage He Fei
+89,0,38,0x4067,44,R's dream! Wu shall fall by my blade!@03413,Mimpi R! Wu akan jatuh oleh pedangku!@03413,YES,Entry89 pesan stage He Fei
+89,0,39,0x4093,18,We have cut down,Kita sudah tebas,YES,Entry89 pesan stage He Fei
+89,0,40,0x40a5,10,C2Cao Cao,C2Cao Cao,YES,Entry89 pesan stage He Fei
+89,0,41,0x40af,72,R and the chaos that accompanies him! Well done! The war is over!@03414,R dan kekacauan yang menyertainya! Kerja bagus! Perang usai!@03414,YES,Entry89 pesan stage He Fei
+89,0,42,0x40f7,53,My lord! Enemy reinforcements are approaching!@03396,Tuanku! Bala bantuan musuh mendekat!@03396,YES,Entry89 pesan stage He Fei
+89,0,43,0x412c,15,Yaaahhh! It's,Aaaah! Itu,YES,Entry89 pesan stage He Fei
+89,0,44,0x413b,13,C2Zhang Liao,C2Zhang Liao,YES,Entry89 pesan stage He Fei
+89,0,45,0x4148,156,R! Run!@03403,R! Lari@03403,YES,Entry89 pesan stage He Fei
+89,0,46,0x41e4,8,Defeat,Kalahi,YES,Entry89 pesan stage He Fei
+89,0,47,0x41ec,9,C2%s,C2%s,YES,Entry89 pesan stage He Fei
+89,0,48,0x41f5,5,C1%s,C1%s,YES,Entry89 pesan stage He Fei
+89,0,49,0x41fa,13,R withdraws.,R mundur.,YES,Entry89 pesan stage He Fei
+89,0,50,0x4207,8,Defeat,Kalahi,YES,Entry89 pesan stage He Fei
+89,0,51,0x420f,5,C2%s,C2%s,YES,Entry89 pesan stage He Fei
+89,0,52,0x4214,12,R in 5 min.,R 5mnt lagi,YES,Entry89 pesan stage He Fei
+89,0,53,0x4220,6,Take,Raih,YES,Entry89 pesan stage He Fei
+89,0,54,0x4226,5,C4%s,C4%s,YES,Entry89 pesan stage He Fei
+89,0,55,0x422b,7,R and,R dan,YES,Entry89 pesan stage He Fei
+89,0,56,0x4232,5,C4%s,C4%s,YES,Entry89 pesan stage He Fei
+89,0,57,0x4237,13,R in 20 min.,R 20mnt lagi,YES,Entry89 pesan stage He Fei
+89,0,58,0x4244,800,Defeat all enemy units in 30 min.,Habiskan semua musuh dalam 30mnt.,YES,Entry89 pesan stage He Fei
+89,0,59,0x4564,27,Your army will advance on,Pasukanmu akan maju ke,YES,Entry89 pesan stage He Fei
+89,0,60,0x457f,22,C4East Hei Fei Castle,C4Istana T He Fei,YES,Entry89 pesan stage He Fei
+89,0,61,0x4595,10,"R, where","R, di",YES,Entry89 pesan stage He Fei
+89,0,62,0x459f,10,C2Cao Cao,C2Cao Cao,YES,Entry89 pesan stage He Fei
+89,0,63,0x45a9,443,"R dwells, from three directions: east, west and down the middle. The eastern approach offers the least enemy resistance. A careless advance through the western and central bases could be risky. Capturing the bases by the time your reinforcements arrive and keeping morale high should lead to a later offensive.","R berada, dari tiga arah: timur, barat, dan tengah. Jalur timur paling sedikit perlawanannya. Maju sembarangan lewat markas barat dan tengah bisa berisiko. Menguasai markas sebelum bala bantuanmu tiba dan menjaga semangat tetap tinggi akan memudahkan serangan berikutnya.",YES,Entry89 pesan stage He Fei
