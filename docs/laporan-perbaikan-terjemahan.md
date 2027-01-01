@@ -1141,5 +1141,5 @@ Berkas: `entry121-pesan-id.csv`, `entry122-pesan-id.csv`.
 Southwest Post` → `Pos TL/BL/TG/BD`, `byroad` → `jalan kecil`.
 Kata sandang murni (`00The`, `11The`, `23The`) diterjemahkan menjadi token warna
 saja (`00`, `11`, `23`), mengikuti pola yang sudah ada di master.
-Delapan baris dipendekkan sebelum CSV ditulis (`@00099`, `@00579`, `@04061`,
-`@04062`, `@04160`, `@04161`, `@04076`, rentang slot `Pos Sel.`).
+Enam baris dipendekkan sebelum CSV ditulis (`@00099`, `@00579`, `@04061`,
+`@04062`, `@04160`, `@04161`).
