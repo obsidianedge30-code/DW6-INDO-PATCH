@@ -1016,3 +1016,19 @@ Berkas: `translations/entry103`, `entry104`, `entry105` (`-pesan-id.csv`).
 
 `Watchpost` → `Pos Jaga`, `Canyon` → `Ngarai`, `Wan Castle` → `Istana Wan`,
 `Shi Ting` tetap asli.
+
+### Batch kedua puluh satu: entry 106 (163) + 107 (127) + 108 (132) string — selesai
+
+**He Fei Castle** (jebakan api & bala bantuan Cao Pi/Cao Rui) dan **Wu Zhang** (tipuan Sima Yi ke Wei Yan).
+Berkas: `entry106`, `entry107`, `entry108` (`-pesan-id.csv`).
+
+| Sebelum | Sesudah |
+|---|---|
+| `R has been sprung! The` … `wind trap` | `R kena jerat!` … `C4jr. angin` |
+| `00Do not let the enemy forces break through the trap until reinforcements arrive!` | `00Jangan biarkan musuh menembus jerat sampai bala bantuan tiba!` |
+| `R has been tricked into defecting by` | `R dibujuk membelot oleh` |
+| `R's words have brought` … `back to his senses!` | `Kata-kata R membawa` … `R kembali sadar!` |
+
+Glosarium baru: `wind trap` → `jr. angin`, `fire pit` → `lubang api`,
+`flame battery` → `baterai api`, `central passage` → `lorong tengah`,
+`palace square` → `alun-alun`.

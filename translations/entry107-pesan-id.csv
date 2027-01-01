@@ -1,0 +1,128 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+107,0,0,0x132c,22,North Inner Watchpost,Pos Jaga Dalam U,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,1,0x1342,15,Northeast Yard,Halaman TL,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,2,0x1351,10,West Yard,Halaman B,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,3,0x135b,10,East Yard,Halaman T,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,4,0x1365,17,Castle Gate Post,Pos Gerbang,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,5,0x1376,15,Southwest Yard,Halaman BD,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,6,0x1385,22,South Inner Watchpost,Pos Jaga Dalam S,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,7,0x139b,15,Southeast Yard,Halaman TG,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,8,0x13aa,22,Southwest He Fei Post,Pos BD He Fei,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,9,0x13c0,17,He Fei Watchpost,Pos Jaga He Fei,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,10,0x13d1,12,He Fei Fort,Benteng HF,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,11,0x13dd,22,Southeast He Fei Post,Pos TG He Fei,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,12,0x13f3,14,Wei Main Camp,Kemah Wei,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,13,0x1401,13,Wu Main Camp,Kemah Wu,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,14,0x140e,22,Northwest Yard,Halaman BL,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,15,0x1424,24,He Fei Castle West Gate,Gerbang B Istana He Fei,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,16,0x143c,24,He Fei Castle Main Gate,Gerbang Utama He Fei,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,17,0x1454,26492,He Fei Castle East Gate,Gerbang T Istana He Fei,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,18,0x7bd0,7,11The,11,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,19,0x7bd7,12,C1Wu Forces,C1Pas. Wu,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,20,0x7be3,27,R have broken through the,R sudah menembus,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,21,0x7bfe,21,C4central passage,C4lorong tengah,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,22,0x7c13,7,00The,00,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,23,0x7c1a,18,C4central passage,C4lorong tengah,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,24,0x7c2c,26,R's trap has been sprung!,Jerat R sudah kena!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,25,0x7c46,7,11The,11,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,26,0x7c4d,18,C4central passage,C4lorong tengah,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,27,0x7c5f,34,R's trap has stopped functioning!,Jerat R sudah tak berfungsi!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,28,0x7c81,7,11The,11,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,29,0x7c88,12,C1Wu Forces,C1Pas. Wu,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,30,0x7c94,27,R have broken through the,R sudah menembus,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,31,0x7caf,8,C4north,C4utara,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,32,0x7cb7,8,R trap!,R,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,33,0x7cbf,7,11The,11,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,34,0x7cc6,12,C1Wu Forces,C1Pas. Wu,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,35,0x7cd2,27,R have broken through the,R sudah menembus,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,36,0x7ced,7,C4east,C4Tmr,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,37,0x7cf4,8,R trap!,R,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,38,0x7cfc,15,00Destroy the,00Hancurkan,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,39,0x7d0b,16,C4flame battery,C4baterai api,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,40,0x7d1b,27,R and extinguish the fire!,R dan padamkan api!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,41,0x7d36,7,11The,11,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,42,0x7d3d,11,C4north,C4utara,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,43,0x7d48,16,C4flame battery,C4baterai api,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,44,0x7d58,27,R has stopped functioning!,R tak berfungsi lagi!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,45,0x7d73,7,11The,11,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,46,0x7d7a,10,C4east,C4Tmr,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,47,0x7d84,16,C4flame battery,C4baterai api,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,48,0x7d94,27,R has stopped functioning!,R tak berfungsi lagi!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,49,0x7daf,7,11The,11,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,50,0x7db6,11,C4north,C4utara,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,51,0x7dc1,16,C4flame battery,C4baterai api,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,52,0x7dd1,19,R has disappeared!,R telah lenyap!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,53,0x7de4,7,11The,11,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,54,0x7deb,10,C4east,C4Tmr,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,55,0x7df5,16,C4flame battery,C4baterai api,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,56,0x7e05,22,R has disappeared!,R telah lenyap!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,57,0x7e1b,6,C2Wei,C2Wei,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,58,0x7e21,51,R reinforcements are approaching from the west!,Bala bantuan R mendekat dari barat!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,59,0x7e54,6,C2Wei,C2Wei,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,60,0x7e5a,51,R reinforcements are approaching from the east!,Bala bantuan R mendekat dari timur!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,61,0x7e8d,11,C1Sun Quan,C1Sun Quan,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,62,0x7e98,16,R is advancing!,R maju!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,63,0x7ea8,7,23The,23,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,64,0x7eaf,13,C2Wei Forces,C2Pas. Wei,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,65,0x7ebc,23,R are approaching the,R mendekati,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,66,0x7ed3,21,C4Wu main camp,C4kemah Wu,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,67,0x7ee8,6,C2Wei,C2Wei,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,68,0x7eee,34,R reinforcements have arrived!,Bala bantuan R sudah tiba!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,69,0x7f10,10,C2Deng Ai,C2Deng Ai,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,70,0x7f1a,19,R is advancing!,R maju!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,71,0x7f2d,10,C2Deng Ai,C2Deng Ai,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,72,0x7f37,22,R is approaching the,R mendekati,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,73,0x7f4d,21,C4Wu main camp,C4kemah Wu,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,74,0x7f62,10,C2Wen Qin,C2Wen Qin,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,75,0x7f6c,19,R is advancing!,R maju!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,76,0x7f7f,10,C2Wen Qin,C2Wen Qin,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,77,0x7f89,22,R is approaching the,R mendekati,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,78,0x7f9f,21,C4Wu main camp,C4kemah Wu,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,79,0x7fb4,12,C2Sima Zhao,C2Sima Zhao,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,80,0x7fc0,19,R is advancing!,R maju!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,81,0x7fd3,12,C2Sima Zhao,C2Sima Zhao,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,82,0x7fdf,22,R is approaching the,R mendekati,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,83,0x7ff5,18,C4Wu main camp,C4kemah Wu,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,84,0x8007,63,00Assist friendly forces in the castle and take out the traps!,00Bantu sekutu di istana dan matikan jeratnya!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,85,0x8046,52,00Assist in the attack on the unopened castle gate!,00Bantu serangan ke gerbang istana yang tertutup!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,86,0x807a,17,00Clear out the,00Bersihkan,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,87,0x808b,13,C2Wei Forces,C2Pas. Wei,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,88,0x8098,39,R in the north and put out the flames!,R di utara dan padamkan api!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,89,0x80bf,17,00Clear out the,00Bersihkan,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,90,0x80d0,13,C2Wei Forces,C2Pas. Wei,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,91,0x80dd,115,R in the east and put out the flames!,R di timur dan padamkan api!,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,92,0x8150,39,We shall lay siege to Wei and destroy,Kita kepung Wei dan hancurkan,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,93,0x8177,10,C2Cao Cao,C2Cao Cao,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,94,0x8181,44,R! This battle will decide Wu's fate!@03630,R! Perang ini menentukan nasib Wu!@03630,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,95,0x81ad,94,My lord! More enemy troops are approaching from the west! They will be here any minute.@03631,Tuanku! Pasukan musuh lagi mendekat dari barat! Sebentar lagi tiba.@03631,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,96,0x820b,111,"The enemy has strengthened their formation, but do not falter! We must push forward and take the castle!@03632","Musuh memperkuat formasi, tapi jangan goyah! Kita harus maju dan rebut istana!@03632",YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,97,0x827a,92,My lord! Another enemy force approaching from the east! They will be here any minute.@03633,Tuanku! Pasukan musuh lagi mendekat dari timur! Sebentar lagi tiba.@03633,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,98,0x82d6,109,There is a trap placed in the center. Do not go there. Move to the left and right and head further in.@03634,Ada jerat di tengah. Jangan ke sana. Ambil kiri dan kanan lalu masuk lebih jauh.@03634,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,99,0x8343,19,We have wiped out,Kita sudah habisi,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,100,0x8356,10,C2Cao Cao,C2Cao Cao,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,101,0x8360,66,R's force! The land belongs to Wu! Victory is ours at last!@03635,Pasukan R! Negeri ini milik Wu! Akhirnya kita menang!@03635,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,102,0x83a2,76,Grandfather! I have come to aid you! Father should also be here soon!@03620,Kakek! Aku datang membantu! Ayah juga akan segera tiba!@03620,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,103,0x83ee,119,"Father! I am sorry I was delayed. With our forces combined, we should have enough to counterattack. Your orders?@03621","Ayah! Maaf aku terlambat. Dengan pasukan gabungan, kita bisa menyerang balik. Perintahmu?@03621",YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,104,0x8465,43,Ah! Indeed. Begin the counterattack!@03622,Ah! Benar. Mulai serangan balik!@03622,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,105,0x8490,66,This trap will not work forever. Now we move to the attack!@03623,Jerat ini tak selamanya ampuh. Kini kita menyerang!@03623,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,106,0x84d2,102,That should take care of the traps! Now we just need to attack the enemy's main camp. Let's go!@03624,Jerat sudah beres! Kini kita serang kemah utama musuh. Ayo!@03624,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,107,0x8538,83,You thought to stop me with this? We're through here! Let's rush the castle!@03625,Kau pikir ini bisa menghentikanku? Kita sudah tembus! Serbu istana!@03625,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,108,0x858b,27,I will cut you down.@04140,Kutebas kau.@04140,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,109,0x85a6,174,Run like the dog you are!@04141,"Lari, dasar anjing!@04141",YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,110,0x8654,8,Defeat,Kalahi,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,111,0x865c,9,C2%s,C2%s,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,112,0x8665,5,C1%s,C1%s,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,113,0x866a,13,R withdraws.,R mundur.,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,114,0x8677,10,Open any,Buka,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,115,0x8681,14,C4castle gate,C4gerbang,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,116,0x868f,13,R in 10 min.,R 10mnt lagi,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,117,0x869c,17,Get through the,Lewati,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,118,0x86ad,22,C4central passage,C4lorong tengah,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,119,0x86c3,5,C1%s,C1%s,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,120,0x86c8,7,R and,R dan,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,121,0x86cf,5,C1%s,C1%s,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,122,0x86d4,762,R do not withdraw.,R tidak mundur.,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,123,0x89ce,38,Central Passage,Lorong Tengah,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,124,0x89f4,33,Your forces must take the three,Pasukanmu harus rebut tiga,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,125,0x8a15,8,C4gates,C4gbng,YES,Entry107 pesan stage He Fei/Wu Zhang
+107,0,126,0x8a1d,427,"R that lead into the castle, but foreseeing your attack, the enemy has strengthened their defenses. In addition to the stiff resistance you will face, you will likely encounter many traps if you make it inside the castle walls. Your only hope is to raise the necessary numbers for your attack.","R yang menuju istana, tapi musuh sudah memperkuat pertahanan karena menduga seranganmu. Selain perlawanan keras, kau mungkin menghadapi banyak jerat bila berhasil masuk. Harapanmu hanya menambah jumlah pasukan.",YES,Entry107 pesan stage He Fei/Wu Zhang

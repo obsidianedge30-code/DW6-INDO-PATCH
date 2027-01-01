@@ -1,0 +1,133 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+108,0,0,0x132c,21,West River Watchpost,Pos Jaga S. Barat,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,1,0x1341,16,West River Camp,Kemah S. Barat,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,2,0x1351,22,North River Watchpost,Pos Jaga S. Utara,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,3,0x1367,16,West River Fort,Benteng S. Brt,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,4,0x1377,16,East River Camp,Kemah S. Timur,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,5,0x1387,16,East River Fort,Benteng S. Tmr,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,6,0x1397,19,Wu Zhang West Fort,Benteng B Wu Zhang,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,7,0x13aa,23,West Plateau Watchpost,Pos Jaga Datar B,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,8,0x13c1,23,East Plateau Watchpost,Pos Jaga Datar T,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,9,0x13d8,20,West Fort Watchpost,Pos Jaga Bnt. B,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,10,0x13ec,18,West Plateau Fort,Benteng Datar B,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,11,0x13fe,18,East Plateau Fort,Benteng Datar T,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,12,0x1410,19,Wu Zhang Watchpost,Pos Jaga Wu Zhang,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,13,0x1423,20,Southeast Watchpost,Pos Jaga TG,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,14,0x1437,24,Wu Zhang Southwest Fort,Benteng BD Wu Zhang,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,15,0x144f,20,Wu Zhang South Fort,Benteng S Wu Zhang,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,16,0x1463,24,Wu Zhang Southeast Fort,Benteng TG Wu Zhang,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,17,0x147b,14,Wei Main Camp,Kemah Wei,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,18,0x1489,13139,Shu Main Camp,Kemah Shu,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,19,0x47dc,8,23More,23Lagi,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,20,0x47e4,6,C2Shu,C2Shu,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,21,0x47ea,36,R soldiers have come out of hiding!,Pasukan R keluar dari sembunyi!,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,22,0x480e,8,23More,23Lagi,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,23,0x4816,6,C2Shu,C2Shu,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,24,0x481c,61,R soldiers have come out of hiding and are advancing on the,Pasukan R keluar dari sembunyi dan maju ke,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,25,0x4859,22,C4Wei main camp,C4kemah Wei,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,26,0x486f,10,C2Wei Yan,C2Wei Yan,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,27,0x4879,13,R distrusts,R curiga,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,28,0x4886,20,C2Zhuge Liang,C2Zhuge Liang,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,29,0x489a,10,C1Sima Yi,C1Sima Yi,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,30,0x48a4,32,R has sent a secret message to,R mengirim pesan rahasia ke,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,31,0x48c4,16,C2Wei Yan,C2Wei Yan,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,32,0x48d4,10,C2Wei Yan,C2Wei Yan,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,33,0x48de,38,R has been tricked into defecting by,R dibujuk membelot oleh,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,34,0x4904,16,C1Sima Yi,C1Sima Yi,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,35,0x4914,10,C1Wei Yan,C1Wei Yan,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,36,0x491e,15,R is charging,R menyerbu,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,37,0x492d,20,C2Zhuge Liang,C2Zhuge Liang,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,38,0x4941,10,C2Liu Bei,C2Liu Bei,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,39,0x494b,24,R's words have brought,Kata-kata R membawa,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,40,0x4963,10,C2Wei Yan,C2Wei Yan,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,41,0x496d,25,R back to his senses!,R kembali sadar!,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,42,0x4986,10,C2Wei Yan,C2Wei Yan,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,43,0x4990,20,R has rejoined the,R gabung lagi ke,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,44,0x49a4,19,C2Shu Forces,C2Pas. Shu,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,45,0x49b7,10,C2Wei Yan,C2Wei Yan,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,46,0x49c1,14,R is enraged!,R murka!,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,47,0x49cf,10,11Rescue,11Bantu,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,48,0x49d9,15,C1Xiahou Ba,C1Xiahou Ba,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,49,0x49e8,7,23The,23,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,50,0x49ef,13,C2Shu Forces,C2Pas. Shu,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,51,0x49fc,18,R have secured a,R sudah kuasai,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,52,0x4a0e,33,C4site for hiding soldiers,C4tempat sembunyi,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,53,0x4a2f,10,C1Sima Yi,C1Sima Yi,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,54,0x4a39,32,R's secret message has reached,Pesan rahasia R sampai ke,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,55,0x4a59,16,C2Wei Yan,C2Wei Yan,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,56,0x4a69,12,C1Xiahou Ba,C1Xiahou Ba,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,57,0x4a75,175,R has gone ahead into the mountain pass!,R sudah masuk celah gunung!,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,58,0x4b24,16,We will defeat,Kita kalahkan,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,59,0x4b34,10,C2Liu Bei,C2Liu Bei,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,60,0x4b3e,83,R and put an end to these wars! This will be the final battle! Prepare well!@03636,R dan akhiri perang ini! Ini perang terakhir! Bersiaplah!@03636,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,61,0x4b91,86,We have received reports from all units. The Shu forces are behaving strangely!@03637,Laporan dari semua unit. Pasukan Shu berperilaku aneh!@03637,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,62,0x4be7,104,My lord! A number of Shu units are setting traps at various bases! We have suffered heavy losses!@03638,Tuanku! Beberapa unit Shu memasang jerat di berbagai markas! Kita rugi besar!@03638,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,63,0x4c4f,78,Now is the time... Have the reserve troops attack the enemy main camp!@03639,Kini saatnya... Suruh pasukan cadangan serang kemah utama musuh!@03639,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,64,0x4c9d,10,C2Wei Yan,C2Wei Yan,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,65,0x4ca7,74,"R, I do not trust you. You are not to go near our lord. Understand?@03640","R, aku tak percaya padamu. Jangan mendekati tuan kami. Mengerti?@03640",YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,66,0x4cf1,22,Grrr... Why...@03641,Grrr... Apa...@03641,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,67,0x4d07,14,C2Zhuge Liang,C2Zhuge Liang,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,68,0x4d15,78,R is in control of this battle! I have to find a way to stop him! What?@03642,R mengendalikan perang ini! Aku harus menghentikannya! Apa?@03642,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,69,0x4d63,66,"Ah, there does indeed seem to be an opening that I can use.@03643","Ah, tampaknya ada celah yang bisa kupakai.@03643",YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,70,0x4da5,35,Grrr... Me... understand...@03644,Grrr... Aku... Mengerti...@03644,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,71,0x4dc8,14,C2Zhuge Liang,C2Zhuge Liang,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,72,0x4dd6,34,R... Traitor... Me... kill!@03645,R... Pembelot... Bunuh!@03645,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,73,0x4df8,20,"Hm? What is wrong,","Hm? Ada apa,",YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,74,0x4e0c,14,C2Zhuge Liang,C2Zhuge Liang,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,75,0x4e1a,58,R? I thought Shu was built on trust and friendship?@03646,R? Kukira Shu dibangun atas percaya dan sahabat?@03646,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,76,0x4e54,85,This is the result of your scheming. You have only yourself to blame! Mwahaha!@03647,Ini hasil siasatmu. Kau sendiri yang salah! Mwahaha!@03647,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,77,0x4ea9,7,"Stop,","Stop,",YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,78,0x4eb0,10,C1Wei Yan,C1Wei Yan,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,79,0x4eba,80,R! Do not fall for the enemy's tricks! We have to stand with each other!@03648,R! Jangan termakan tipuan musuh! Kita harus saling mendukung!@03648,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,80,0x4f0a,10,C2Liu Bei,C2Liu Bei,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,81,0x4f14,21,R... I see...@03649,R... Oh...@03649,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,82,0x4f29,10,C1Sima Yi,C1Sima Yi,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,83,0x4f33,30,R... trick me. Me... kill...,R... Tipu aku. Kubunuh,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,84,0x4f51,10,C1Sima Yi,C1Sima Yi,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,85,0x4f5b,9,R.@03650,R.@03650,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,86,0x4f64,81,I am sick of your face! You can die alongside your weak and pathetic lord!@03651,Aku muak melihat mukamu! Matilah bersama tuanmu yang lemah!@03651,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,87,0x4fb5,11,"Yes, Lord","Ya, Tuan",YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,88,0x4fc0,10,C2Liu Bei,C2Liu Bei,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,89,0x4fca,12,R may be na,R mungkin,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,90,0x4fd6,63,"ve, but I would prefer his world to that of your design.@03652","R, tapi aku lebih suka dunianya daripada rancanganmu.@03652",YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,91,0x5015,94,If you would prefer not to see my face... Then allow me to close your eyes permanently.@03653,Bila kau tak mau melihat wajahku... Biar kututup matamu selamanya.@03653,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,92,0x5073,101,How did you ever survive this long? You stand in the way of my cousin's fate. That ends today!@03654,Bagaimana kau bisa hidup selama ini? Kau menghalangi takdir sepupuku. Berakhir hari ini!@03654,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,93,0x50d8,34,What can you do with compassion?,Apa guna belas kasihmu?,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,94,0x50fa,10,C2Liu Bei,C2Liu Bei,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,95,0x5104,66,"R, you do not have what it would take to change the world.@03655","R, kau tak punya kemampuan mengubah dunia.@03655",YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,96,0x5146,10,C1Cao Cao,C1Cao Cao,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,97,0x5150,102,R! People can grow without the change you propose. It is that growth that will change the land!@03656,R! Rakyat bisa tumbuh tanpa perubahanmu. Pertumbuhan itulah yang mengubah negeri!@03656,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,98,0x51b6,77,Can you not see? It is that which invites chaos! Mine is the only way!@03657,Tidakkah kau lihat? Itu justru mengundang kekacauan! Hanya jalanku!@03657,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,99,0x5203,9,"Behold,","Lihat,",YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,100,0x520c,10,C2Liu Bei,C2Liu Bei,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,101,0x5216,53,R! I shall guide the land to where it must go!@03658,R! Kuantar negeri ini ke tujuannya!@03658,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,102,0x524b,89,"Everybody, the land has long been in chaos, but we have freed it! Victory is ours!@03659","Semua, negeri ini lama kacau, tapi kita membebaskannya! Kita menang!@03659",YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,103,0x52a4,22,Yeah! Fight me!@04162,Ya! Lawan aku!@04162,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,104,0x52ba,23,Victory is mine!@04163,Aku menang!@04163,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,105,0x52d1,27,Face me if you dare!@04176,Lawan kalau berani!@04176,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,106,0x52ec,172,I can sense your fear...@04177,Kurasakan takutmu...@04177,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,107,0x5398,8,Defeat,Kalahi,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,108,0x53a0,9,C2%s,C2%s,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,109,0x53a9,5,C1%s,C1%s,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,110,0x53ae,13,R withdraws.,R mundur.,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,111,0x53bb,8,Defeat,Kalahi,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,112,0x53c3,5,C2%s,C2%s,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,113,0x53c8,7,R and,R dan,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,114,0x53cf,5,C2%s,C2%s,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,115,0x53d4,14,R in 10 min.,R 10mnt lagi,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,116,0x53e2,5,C4%s,C4%s,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,117,0x53e7,4,"R,","R,",YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,118,0x53eb,5,C4%s,C4%s,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,119,0x53f0,4,"R,","R,",YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,120,0x53f4,5,C4%s,C4%s,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,121,0x53f9,7,R and,R dan,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,122,0x5400,5,C4%s,C4%s,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,123,0x5405,26,R do not fall for 15 min.,R tak jatuh selama 15mnt.,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,124,0x541f,813,At least 7 of your units survive until victory.,Sedikitnya 7 unitmu bertahan sampai menang.,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,125,0x574c,5,The,The,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,126,0x5751,13,C2Shu Forces,C2Pas. Shu,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,127,0x575e,84,R are spread out over the southern plateau as they advance step by step toward the,R menyebar di dataran tinggi selatan dan maju selangkah demi selangkah ke,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,128,0x57b2,23,C4Wei Forces main camp,C4kemah utama Wei,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,129,0x57c9,146,"R. In the south, the roads are complex and there are great changes in elevation. Carefully select your approach before setting out. Furthermore,","R. Di selatan, jalannya rumit dengan banyak turun-naik. Pilih jalur dengan cermat sebelum bergerak. Lagi pula,",YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,130,0x585b,14,C2Zhuge Liang,C2Zhuge Liang,YES,Entry108 pesan stage He Fei/Wu Zhang
+108,0,131,0x5869,247,R is bound to have some sort of trick up his sleeve. You would be well advised to have a plan to counteract him.,R pasti punya tipuan. Sebaiknya kau punya rencana untuk melawannya.,YES,Entry108 pesan stage He Fei/Wu Zhang
