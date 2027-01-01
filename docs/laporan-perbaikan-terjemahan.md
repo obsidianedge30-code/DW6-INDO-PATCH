@@ -838,3 +838,20 @@ Berkas: `translations/entry78-pesan-id.csv`, `translations/entry79-pesan-id.csv`
 
 Catatan slot ekstrem: `docks` (7 byte) → **`Dermg`**, `refugees` (10) → **`rakyat`**,
 `All` (3 byte) tetap `All` karena `Semua` (5) tidak muat.
+
+### Batch kesembilan: entry 80 (146 string) & entry 81 (221 string) — selesai
+
+Pertempuran **Chi Bi** — sisi Cao Cao dan sisi Wu (ritual altar, kapal api).
+Berkas: `translations/entry80-pesan-id.csv`, `translations/entry81-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `R's prayer has stirred up strong southeastern winds!` | `Doa R memunculkan angin tenggara kencang!` |
+| `Who is the fool that chained the ships together?! The fires are spreading across their hulls!` | `Siapa bodoh yang merantai kapal-kapal ini?! Api menyebar di lambungnya!` |
+| `R! The prayer has been abandoned!` / `The prayer has resumed!` | `R! Doa itu ditinggalkan!` / `00Doa dilanjutkan lagi!` |
+| `Try again sometime.` | `Coba lagi nanti.` |
+
+Catatan: pipeline otomatis mengembalikan tag `@03314`/`@03771` yang sempat
+terpotong saat baris dipendekkan (diverifikasi di CSV).
+Entry `81` memuat satu string penanda internal `00DUMMY!` yang sengaja
+dibiarkan apa adanya.
