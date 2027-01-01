@@ -870,3 +870,18 @@ Berkas: `translations/entry82-pesan-id.csv`, `translations/entry83-pesan-id.csv`
 
 Nama tempat Shu tetap asli: `Fujiang`, `Luo`, `Mian Zhu`, `Fu Castle`, `Cheng Du`,
 `Luo Feng Po`. Label gerbang diberi angka: `Gerbang 1/2/3`.
+
+### Batch kesebelas: entry 84 (95 string) & entry 85 (69 string) — selesai
+
+Pertempuran **Jing** — Wu (Lu Meng/Gan Ning/Ling Tong) vs Shu (Liu Bei).
+Berkas: `translations/entry84-pesan-id.csv`, `translations/entry85-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `It cost us dearly to take Jing! You're not taking it without a fight!` | `Mahal sekali kami merebut Jing! Kau takkan dapat tanpa perlawanan!` |
+| `Who's slacking off? I'm the one who always has to clean up your messes.` | `Siapa malas? Akulah yang selalu harus bereskan kekacauanmu.` |
+| `R! Why do you hold onto the Imperial Seal? What are you plotting?` | `R! Kenapa kau pertahankan Segel Kaisar? Apa rencanamu?` |
+| `R, wife of the Sleeping Dragon, shall be your opponent!` | `R, istri Naga Tidur, jadi lawanmu!` |
+
+Nama tempat tetap asli: `Jiang Ling`, `Chang Sha`, `Wu Ling`, `Ling Ling`, `Jing`.
+`Imperial Seal` → `Segel Kaisar`, `Sleeping Dragon` → `Naga Tidur` (konsisten).

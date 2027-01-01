@@ -1,0 +1,70 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+85,0,0,0x132c,18,Jiang Ling Castle,Istana Jiang Ling,YES,Entry85 pesan stage Jing
+85,0,1,0x133e,23,Jiang Ling Castle Post,Pos Istana Jiang Ling,YES,Entry85 pesan stage Jing
+85,0,2,0x1355,17,Chang Sha Castle,Istana Chang Sha,YES,Entry85 pesan stage Jing
+85,0,3,0x1366,21,Sun Jian's Main Camp,Kemah Utama Sun Jian,YES,Entry85 pesan stage Jing
+85,0,4,0x137b,15,Wu Ling Castle,Istana Wu Ling,YES,Entry85 pesan stage Jing
+85,0,5,0x138a,15,Ling Ling Post,Pos Ling Ling,YES,Entry85 pesan stage Jing
+85,0,6,0x1399,19,Wu Ling South Fort,Benteng S. Wu Ling,YES,Entry85 pesan stage Jing
+85,0,7,0x13ac,21,Chang Sha South Post,Pos Slt. Chang Sha,YES,Entry85 pesan stage Jing
+85,0,8,0x13c1,21,Chang Sha South Camp,Kemah Sel. Chang Sha,YES,Entry85 pesan stage Jing
+85,0,9,0x13d6,17,Ling Ling Castle,Istana Ling Ling,YES,Entry85 pesan stage Jing
+85,0,10,0x13e7,10124,Ling Ling Castle Post,Pos Istana Ling Ling,YES,Entry85 pesan stage Jing
+85,0,11,0x3b73,20,C1Sun Jian's Forces,C1Pasukan Sun Jian,YES,Entry85 pesan stage Jing
+85,0,12,0x3b87,20,R are advancing!,R maju!,YES,Entry85 pesan stage Jing
+85,0,13,0x3b9b,10,C2Liu Bei,C2Liu Bei,YES,Entry85 pesan stage Jing
+85,0,14,0x3ba5,36,R's reinforcements are approaching!,Bala bantuan R mendekat!,YES,Entry85 pesan stage Jing
+85,0,15,0x3bc9,11,23More of,23Lagi,YES,Entry85 pesan stage Jing
+85,0,16,0x3bd4,10,C2Liu Bei,C2Liu Bei,YES,Entry85 pesan stage Jing
+85,0,17,0x3bde,41,R's soldiers have come out of hiding!,Pasukan R keluar dari persembunyian!,YES,Entry85 pesan stage Jing
+85,0,18,0x3c07,11,C2Zhao Yun,C2Zhao Yun,YES,Entry85 pesan stage Jing
+85,0,19,0x3c12,28,R's Forces have arrived!,Pasukan R sudah tiba!,YES,Entry85 pesan stage Jing
+85,0,20,0x3c2e,12,C2Zhang Fei,C2Zhang Fei,YES,Entry85 pesan stage Jing
+85,0,21,0x3c3a,15,R is charging,R menyerbu,YES,Entry85 pesan stage Jing
+85,0,22,0x3c49,29,C4Sun Jian's main camp,C4kemah utama Sun Jian,YES,Entry85 pesan stage Jing
+85,0,23,0x3c66,11,C2Yue Ying,C2Yue Ying,YES,Entry85 pesan stage Jing
+85,0,24,0x3c71,28,R's Forces have arrived!,Pasukan R sudah tiba!,YES,Entry85 pesan stage Jing
+85,0,25,0x3c8d,10,C2Liu Bei,C2Liu Bei,YES,Entry85 pesan stage Jing
+85,0,26,0x3c97,18,R is inspired!,R semangat!,YES,Entry85 pesan stage Jing
+85,0,27,0x3ca9,14,C2Zhuge Liang,C2Zhuge Liang,YES,Entry85 pesan stage Jing
+85,0,28,0x3cb7,40,R has arrived leading a large force!,R tiba memimpin pasukan besar!,YES,Entry85 pesan stage Jing
+85,0,29,0x3cdf,10,C2Liu Bei,C2Liu Bei,YES,Entry85 pesan stage Jing
+85,0,30,0x3ce9,116,R's reinforcements have arrived!,Bala bantuan R sudah tiba!,YES,Entry85 pesan stage Jing
+85,0,31,0x3d5d,10,C2Liu Bei,C2Liu Bei,YES,Entry85 pesan stage Jing
+85,0,32,0x3d67,99,R! Where is the truth in this path you claim to walk? You may answer to the tip of my sword!@03374,R! Di mana kebenaran jalan yang kau klaim? Jawab lewat ujung pedangku!@03374,YES,Entry85 pesan stage Jing
+85,0,33,0x3dca,67,My lord! Enemy reinforcements are approaching from the west!@03375,Tuanku! Bala bantuan musuh mendekat dari barat!@03375,YES,Entry85 pesan stage Jing
+85,0,34,0x3e0d,74,"The time has arrived! Ambush units, begin carrying out your orders!@03376","Saatnya tiba! Unit penyergap, mulai jalankan perintahmu!@03376",YES,Entry85 pesan stage Jing
+85,0,35,0x3e57,59,"With this spear, I shall drive off the enemies of my lord","Dengan tombak ini, kausir musuh tuanku",YES,Entry85 pesan stage Jing
+85,0,36,0x3e92,10,C2Liu Bei,C2Liu Bei,YES,Entry85 pesan stage Jing
+85,0,37,0x3e9c,9,R!@03377,R!@03377,YES,Entry85 pesan stage Jing
+85,0,38,0x3ea5,81,Now I get to start fighting for real! See how you stand against my charge!@03378,Kini aku bertarung sungguhan! Lihat kau bertahan lawan serbuku!@03378,YES,Entry85 pesan stage Jing
+85,0,39,0x3ef6,15,"For honor! I,","Demi hormat,",YES,Entry85 pesan stage Jing
+85,0,40,0x3f05,11,C2Yue Ying,C2Yue Ying,YES,Entry85 pesan stage Jing
+85,0,41,0x3f10,63,"R, wife of the Sleeping Dragon, shall be your opponent!@03379","R, istri Naga Tidur, jadi lawanmu!@03379",YES,Entry85 pesan stage Jing
+85,0,42,0x3f4f,11,C1Sun Jian,C1Sun Jian,YES,Entry85 pesan stage Jing
+85,0,43,0x3f5a,106,"R! Why do you hold onto the Imperial Seal? What are you plotting? Never mind, for I shall stop you!@03380","R! Kenapa kau pertahankan Segel Kaisar? Apa rencanamu? Sudahlah, kau kuhentikan!@03380",YES,Entry85 pesan stage Jing
+85,0,44,0x3fc4,87,"You see only the glitter of the Seal, not where it is capable of taking us. And that,","Kau cuma lihat kilau Segel, bukan ke mana ia bisa membawa kami. Dan itu,",YES,Entry85 pesan stage Jing
+85,0,45,0x401b,10,C2Liu Bei,C2Liu Bei,YES,Entry85 pesan stage Jing
+85,0,46,0x4025,42,"R, is why you will fall before me!@03381","R, itulah sebabnya kau jatuh!@03381",YES,Entry85 pesan stage Jing
+85,0,47,0x404f,10,C2Liu Bei,C2Liu Bei,YES,Entry85 pesan stage Jing
+85,0,48,0x4059,116,R! You have not the strength to protect the Han. It is I who will break the ambitions that threaten the land!@03382,R! Kau tak punya kuat untuk lindungi Han. Akulah yang hancurkan ambisi yang mengancam negeri!@03382,YES,Entry85 pesan stage Jing
+85,0,49,0x40cd,73,Reports from the scouts! Enemy reinforcements are headed this way!@03191,Laporan pengintai! Bala bantuan musuh menuju ke sini!@03191,YES,Entry85 pesan stage Jing
+85,0,50,0x4116,53,My lord! Enemy reinforcements are approaching!@03396,Tuanku! Bala bantuan musuh mendekat!@03396,YES,Entry85 pesan stage Jing
+85,0,51,0x414b,16,Fight me!@04116,Lawan!@04116,YES,Entry85 pesan stage Jing
+85,0,52,0x415b,32,Flee while you still can!@04117,Kabur selagi bisa!@04117,YES,Entry85 pesan stage Jing
+85,0,53,0x417b,27,Face me if you dare!@04176,Hadapi aku!@04176,YES,Entry85 pesan stage Jing
+85,0,54,0x4196,174,I can sense your fear...@04177,Kurasakan takutmu...@04177,YES,Entry85 pesan stage Jing
+85,0,55,0x4244,8,Defeat,Kalahi,YES,Entry85 pesan stage Jing
+85,0,56,0x424c,9,C2%s,C2%s,YES,Entry85 pesan stage Jing
+85,0,57,0x4255,5,C1%s,C1%s,YES,Entry85 pesan stage Jing
+85,0,58,0x425a,13,R withdraws.,R mundur.,YES,Entry85 pesan stage Jing
+85,0,59,0x4267,35,Score 500 or more K.O.s in 10 min.,Raih 500 KO atau lebih dlm 10mnt.,YES,Entry85 pesan stage Jing
+85,0,60,0x428a,8,Defeat,Kalahi,YES,Entry85 pesan stage Jing
+85,0,61,0x4292,5,C2%s,C2%s,YES,Entry85 pesan stage Jing
+85,0,62,0x4297,7,R and,R dan,YES,Entry85 pesan stage Jing
+85,0,63,0x429e,5,C2%s,C2%s,YES,Entry85 pesan stage Jing
+85,0,64,0x42a3,13,R in 10 min.,R 10mnt lagi,YES,Entry85 pesan stage Jing
+85,0,65,0x42b0,796,None of your units withdraw.,Tak ada unitmu yang mundur.,YES,Entry85 pesan stage Jing
+85,0,66,0x45cc,132,"Your army is making a three-pronged advance toward the enemy's main camp from the north, the east and up the center. The enemy has","Pasukanmu maju tiga arah menuju kemah utama musuh: dari utara, timur, dan tengah. Musuh punya",YES,Entry85 pesan stage Jing
+85,0,67,0x4650,14,C2Zhuge Liang,C2Zhuge Liang,YES,Entry85 pesan stage Jing
+85,0,68,0x465e,334,"R as their tactician, which means they must be up to something. The key to victory here will hinge on whether you can use the battle unfolding on all sides to turn the tactical situation in your favor.","R sebagai ahli siasat, pasti ada sesuatu. Kunci kemenangan di sini: bisa atau tidak kau memanfaatkan perang di semua sisi untuk membalik keadaan taktik jadi menguntungkanmu.",YES,Entry85 pesan stage Jing
