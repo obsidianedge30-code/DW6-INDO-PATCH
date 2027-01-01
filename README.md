@@ -23,7 +23,18 @@ Belum selesai:
   briefing taktis): **SELESAI 63/63** — 7.121 string, entry `65`–`127`.
 - **Entri `1462`** (3.857 byte) tidak memuat string yang bisa diterjemahkan
   (hasil ekstraksi: 0 string) — kemungkinan data grafis/padding atau LZP2.
-  Perlu render `31`/`32` untuk memastikan tidak ada teks yang terlewat.
+  Alat render sudah tersedia: `tools/render-entry.py` (port Python dari skrip
+  `31`/`32`, tanpa PowerShell/`System.Drawing`). Jalankan di folder berisi
+  `LINKDATA.BIN`+`LINKDATA.IDX` hasil ekstrak ISO:
+
+  ```bash
+  python tools/render-entry.py --entry 1462 --out hasil-22
+  # kalau sudah punya hasil-19/entry_1462_dec.bin:
+  python tools/render-entry.py --from-file hasil-19/entry_1462_dec.bin --out hasil-22
+  ```
+
+  Hasil: `entry_1462_dec.bin`, `e1462-II.png` per sprite TIM2,
+  `entry_1462_sheet.png`, dan `laporan.txt`.
 - Sekitar 440 baris masih berstatus *peringatan slot-sempit* (`warn_slotlen`);
   semuanya sudah muat slot, hanya ruangnya mepet.
 - Beberapa layout perlu dicek visual di PCSX2 (`docs/cek-akhir.txt`).

@@ -16,6 +16,7 @@ python tools/validasi-terjemahan.py  # 3. cek token/panjang/ASCII/dialog menggan
 | `cek-overrides.py` | Penjaga format `overrides.tsv`: 5 kolom, offset valid, ASCII, tidak ada komentar yang menempel di nilai terjemahan, tidak ada baris tergabung. |
 | `mt_cache.json` | Cache terjemahan mesin en→id (dipakai untuk dialog entry 10). |
 | `laporan-perbaikan.csv` | Laporan per baris: panjang asli, panjang hasil, status muat slot, catatan. |
+| `render-entry.py` | Port Python dari `scripts/31`/`32`: dekompres entry LZP2 lalu render sprite TIM2 jadi PNG + contact sheet (`laporan.txt`). Tanpa dependensi (`struct`/`zlib`). Untuk memeriksa entry grafis seperti `1462`. |
 | `terjemahkan-ulang.py`, `tulis-ulang.py`, `tulis-ulang-ensiklopedia.py` | Skrip sekali pakai saat penulisan ulang dialog/ensiklopedia. Disimpan untuk jejak, bukan bagian alur rutin. |
 | `need_repair.json`, `fix2.json`, `antrian-entry10.json`, `selesai-tulis-ulang.tsv` | Daftar kerja sementara dari proses penulisan ulang; boleh diabaikan saat patch. |
 

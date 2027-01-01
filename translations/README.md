@@ -43,7 +43,8 @@ lalu `22-*`/`32-*`/`34-*` (render) dan script splice terkait.
 
 ## 4. Yang belum ada di sini
 
-Entry **`1462`** (3.857 byte) tidak menghasilkan satu string pun saat diekstrak,
+Entry **`1462`** (3.857 byte) tidak menghasilkan satu string pun saat diekstrak
+(untuk memastikan isinya data grafis, render dengan `tools/render-entry.py`),
 jadi tidak ada yang bisa diterjemahkan di sana. Kalau layar tertentu masih
 menampilkan teks Inggris, kemungkinan teksnya ada di entry grafis (TIM2/LZP2)
 dan harus ditangani lewat script render, bukan CSV.

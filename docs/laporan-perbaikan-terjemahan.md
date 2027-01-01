@@ -1188,3 +1188,39 @@ Sebelas baris dipendekkan sebelum CSV ditulis (`@04108`, `@04109`, `@03640`,
 
 **Milestone:** seluruh entry stage `65`–`127` (63 entry, 7.121 string) tuntas;
 master `19.791` baris unik, `48.083` baris total, 0 pelanggaran, 440 `warn_slotlen`.
+
+## Alat render entry (port Python dari skrip 31/32)
+
+Skrip PowerShell `31-decompress-sisa.ps1` / `32-render-sisa.ps1` butuh
+PowerShell + `System.Drawing`. Supaya bisa dijalankan di Linux/macOS tanpa
+dependensi apa pun, algoritmanya dipindahkan ke `tools/render-entry.py`
+(stdlib saja: `struct`, `zlib`, `re`).
+
+Yang diporting apa adanya:
+
+| Bagian | Detail |
+|---|---|
+| Ekstraksi entry | header `SM4L`, tabel 16 byte/entry, `LBA*2048`, ukuran @+8 |
+| Dekompres LZP2 | magic `4C 5A 50 32 AE 47 81 3F`, panjang asli @8, panjang body @12, literal run / back-reference / RLE byte, batas `length+0x10` |
+| Render TIM2 | `clut` @0x14, `datasize` @0x18, `w`/`h` @0x24/0x26, mode 4/8/32bpp, palet BGRA di `@64+datasize` |
+| Contact sheet | sprite ditumpuk ke bawah, latar `#282828`, skala turun bila > 900 px |
+
+Perbedaan yang menguntungkan: entry yang **bukan** LZP2 tetap dirender
+(dipakai data mentah), dan ada `--from-file` untuk merender berkas
+`hasil-19/entry_NNNN_dec.bin` tanpa `LINKDATA.IDX`.
+
+Uji mandiri sudah dilakukan dengan data sintetis (bukan ISO asli): LZP2
+literal-run + RLE menghasilkan byte identik dengan harapan (`COCOK`),
+sprite TIM2 4×4 4bpp ter-render dengan warna palet yang benar
+(merah/hijau berselang), PNG valid, dan contact sheet terbentuk.
+
+```bash
+python tools/render-entry.py --bin LINKDATA.BIN --idx LINKDATA.IDX --entry 1462 --out hasil-22
+python tools/render-entry.py --from-file hasil-19/entry_1462_dec.bin --out hasil-22
+python tools/render-entry.py --entry 1454 1462 --dec-only
+```
+
+Catatan: render entry `1462` yang asli **belum** bisa dijalankan di sesi ini
+karena `LINKDATA.BIN`/`LINKDATA.IDX` (dari ISO) tidak ada di workspace —
+workspace hanya menyimpan hasil CSV. Jalankan perintah di atas di folder kerja
+yang berisi ISO hasil ekstrak.
