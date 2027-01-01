@@ -1,0 +1,75 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+97,0,0,0x132c,21,Fan Castle West Post,Pos Barat Istana Fan,YES,Entry97 pesan stage Fan Castle
+97,0,1,0x1341,18,Lu Bu's Main Camp,Kemah Utama Lu Bu,YES,Entry97 pesan stage Fan Castle
+97,0,2,0x1353,22,Fan Castle North Yard,Halaman Utara Fan,YES,Entry97 pesan stage Fan Castle
+97,0,3,0x1369,20,Cao Cao's Main Camp,Kemah Utama Cao Cao,YES,Entry97 pesan stage Fan Castle
+97,0,4,0x137d,22,Fan Castle South Yard,Halaman Selatan Fan,YES,Entry97 pesan stage Fan Castle
+97,0,5,0x1393,21,Fan Castle Watchpost,Pos Jaga Istana Fan,YES,Entry97 pesan stage Fan Castle
+97,0,6,0x13a8,22,Fan Castle South Post,Pos Slt. Istana Fan,YES,Entry97 pesan stage Fan Castle
+97,0,7,0x13be,34,Fan Castle South Fort,Benteng S. Istana Fan,YES,Entry97 pesan stage Fan Castle
+97,0,8,0x13e0,21,Fan Castle West Gate,Gerbang B Istana Fan,YES,Entry97 pesan stage Fan Castle
+97,0,9,0x13f5,20498,Fan Castle South Gate,Gerbang S Istana Fan,YES,Entry97 pesan stage Fan Castle
+97,0,10,0x6407,11,C2Dian Wei,C2Dian Wei,YES,Entry97 pesan stage Fan Castle
+97,0,11,0x6412,16,R has appeared!,R muncul!,YES,Entry97 pesan stage Fan Castle
+97,0,12,0x6422,52,23Large numbers of reinforcements have arrived for,23Bala bantuan dalam jumlah besar telah tiba untuk,YES,Entry97 pesan stage Fan Castle
+97,0,13,0x6456,16,C2Cao Cao,C2Cao Cao,YES,Entry97 pesan stage Fan Castle
+97,0,14,0x6466,17,C1Lu Bu's Forces,C1Pasukan Lu Bu,YES,Entry97 pesan stage Fan Castle
+97,0,15,0x6477,24,R are charging through,R menyerbu lewat,YES,Entry97 pesan stage Fan Castle
+97,0,16,0x648f,31,C4Fan Castle's west gate,C4gerbang B Istana Fan,YES,Entry97 pesan stage Fan Castle
+97,0,17,0x64ae,17,C1Lu Bu's Forces,C1Pasukan Lu Bu,YES,Entry97 pesan stage Fan Castle
+97,0,18,0x64bf,24,R are charging through,R menyerbu lewat,YES,Entry97 pesan stage Fan Castle
+97,0,19,0x64d7,29,C4Fan Castle's south gate,C4gerbang S Istana Fan,YES,Entry97 pesan stage Fan Castle
+97,0,20,0x64f4,32,00The pincer attack is forcing,00Serangan jepit memaksa,YES,Entry97 pesan stage Fan Castle
+97,0,21,0x6514,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,Entry97 pesan stage Fan Castle
+97,0,22,0x6527,24,R out of the castle!,R keluar istana!,YES,Entry97 pesan stage Fan Castle
+97,0,23,0x653f,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,Entry97 pesan stage Fan Castle
+97,0,24,0x6552,27,R are preparing to attack,R bersiap menyerang,YES,Entry97 pesan stage Fan Castle
+97,0,25,0x656d,31,C4Fan Castle's west gate,C4gerbang B Istana Fan,YES,Entry97 pesan stage Fan Castle
+97,0,26,0x658c,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,Entry97 pesan stage Fan Castle
+97,0,27,0x659f,27,R are preparing to attack,R bersiap menyerang,YES,Entry97 pesan stage Fan Castle
+97,0,28,0x65ba,32,C4Fan Castle's south gate,C4gerbang S Istana Fan,YES,Entry97 pesan stage Fan Castle
+97,0,29,0x65da,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,Entry97 pesan stage Fan Castle
+97,0,30,0x65ed,103,R have launched an all-out attack!,R melancarkan serangan total!,YES,Entry97 pesan stage Fan Castle
+97,0,31,0x6654,9,If Lord,Bila,YES,Entry97 pesan stage Fan Castle
+97,0,32,0x665d,10,C2Cao Cao,C2Cao Cao,YES,Entry97 pesan stage Fan Castle
+97,0,33,0x6667,85,"R is also a traitor to the Han, then there is no reason for us to run anymore.@03497","R juga pengkhianat Han, tak ada alasan kita lari lagi.@03497",YES,Entry97 pesan stage Fan Castle
+97,0,34,0x66bc,21,We will defeat this,Kita kalahkan,YES,Entry97 pesan stage Fan Castle
+97,0,35,0x66d1,10,C2Cao Ren,C2Cao Ren,YES,Entry97 pesan stage Fan Castle
+97,0,36,0x66db,24,R and take Fan Castle!,"R, rebut Istana Fan!",YES,Entry97 pesan stage Fan Castle
+97,0,37,0x66f3,12,C1Diao Chan,C1Diao Chan,YES,Entry97 pesan stage Fan Castle
+97,0,38,0x66ff,36,"R, I will win you your dream!@03498","R, kan kuwujudkan mimpimu!@03498",YES,Entry97 pesan stage Fan Castle
+97,0,39,0x6723,82,So even rats struggle to defend their nest! Hurry and break down that gate!@03499,Bahkan tikus membela sarangnya! Cepat jebol gerbang itu!@03499,YES,Entry97 pesan stage Fan Castle
+97,0,40,0x6775,37,"The gate is open! Now, attack!@03500","Gerbang terbuka! Kini, serang!@03500",YES,Entry97 pesan stage Fan Castle
+97,0,41,0x679a,112,There is nothing that can be done. Gather our forces at the front gate! Attack the enemy from both sides!@03501,Tak ada pilihan lain. Kumpulkan pasukan di gerbang depan! Serang musuh dari dua sisi!@03501,YES,Entry97 pesan stage Fan Castle
+97,0,42,0x680a,52,Yeah! Face me if you dare! For the sake of my lord,Ya! Hadapi aku kalau berani! Demi tuanku,YES,Entry97 pesan stage Fan Castle
+97,0,43,0x683e,10,C2Cao Cao,C2Cao Cao,YES,Entry97 pesan stage Fan Castle
+97,0,44,0x6848,30,"R, you shall not pass!@03502","R, kau takkan lewat!@03502",YES,Entry97 pesan stage Fan Castle
+97,0,45,0x6866,8,C1Lu Bu,C1Lu Bu,YES,Entry97 pesan stage Fan Castle
+97,0,46,0x686e,62,"R, you fiend! I have come to end your scourge! Face me!@03503","R, bangsat! Aku datang mengakhiri wabahmu! Hadapi aku!@03503",YES,Entry97 pesan stage Fan Castle
+97,0,47,0x68ac,16,We have beaten,Kita kalahkan,YES,Entry97 pesan stage Fan Castle
+97,0,48,0x68bc,10,C2Cao Ren,C2Cao Ren,YES,Entry97 pesan stage Fan Castle
+97,0,49,0x68c6,30,R! Now onto Fan Castle!@03504,R! Kini ke Istana Fan!@03504,YES,Entry97 pesan stage Fan Castle
+97,0,50,0x68e4,11,"Let's go,","Ayo,",YES,Entry97 pesan stage Fan Castle
+97,0,51,0x68ef,12,C1Diao Chan,C1Diao Chan,YES,Entry97 pesan stage Fan Castle
+97,0,52,0x68fb,17,R! Next we face,R! Berikutnya,YES,Entry97 pesan stage Fan Castle
+97,0,53,0x690c,10,C2Cao Cao,C2Cao Cao,YES,Entry97 pesan stage Fan Castle
+97,0,54,0x6916,9,R!@03505,R!@03505,YES,Entry97 pesan stage Fan Castle
+97,0,55,0x691f,67,"My lord, word from the scouts. More enemies are approaching!@03479","Tuanku, kabar pengintai. Musuh lagi mendekat!@03479",YES,Entry97 pesan stage Fan Castle
+97,0,56,0x6962,26,I shall enjoy this!@04100,Ini akan kunikmati!@04100,YES,Entry97 pesan stage Fan Castle
+97,0,57,0x697c,172,"My, aren't you clumsy.@04101",Kau canggung sekali.@04101,YES,Entry97 pesan stage Fan Castle
+97,0,58,0x6a28,8,Defeat,Kalahi,YES,Entry97 pesan stage Fan Castle
+97,0,59,0x6a30,9,C2%s,C2%s,YES,Entry97 pesan stage Fan Castle
+97,0,60,0x6a39,5,C1%s,C1%s,YES,Entry97 pesan stage Fan Castle
+97,0,61,0x6a3e,13,R withdraws.,R mundur.,YES,Entry97 pesan stage Fan Castle
+97,0,62,0x6a4b,6,Open,Buka,YES,Entry97 pesan stage Fan Castle
+97,0,63,0x6a51,5,C4%s,C4%s,YES,Entry97 pesan stage Fan Castle
+97,0,64,0x6a56,7,R and,R dan,YES,Entry97 pesan stage Fan Castle
+97,0,65,0x6a5d,5,C4%s,C4%s,YES,Entry97 pesan stage Fan Castle
+97,0,66,0x6a62,13,R in 10 min.,R 10mnt lagi,YES,Entry97 pesan stage Fan Castle
+97,0,67,0x6a6f,16,Take all bases.,Rebut semua.,YES,Entry97 pesan stage Fan Castle
+97,0,68,0x6a7f,801,Player maintains at least 30%% Life.,Nyawa pemain tetap minimal 30%%.,YES,Entry97 pesan stage Fan Castle
+97,0,69,0x6da0,44,Fierce fighting will likely unfold outside,Pertarungan sengit mungkin terjadi di luar,YES,Entry97 pesan stage Fan Castle
+97,0,70,0x6dcc,13,C4Fan Castle,C4Istana Fan,YES,Entry97 pesan stage Fan Castle
+97,0,71,0x6dd9,183,R at the early stage of the battle. The enemy troops are overwhelming in number and you have received word that they have reinforcements. You should take the west and south gates of,R di awal perang. Pasukan musuh jauh lebih banyak dan kau dapat kabar mereka punya bala bantuan. Kau sebaiknya rebut gerbang barat dan selatan,YES,Entry97 pesan stage Fan Castle
+97,0,72,0x6e90,13,C4Fan Castle,C4Istana Fan,YES,Entry97 pesan stage Fan Castle
+97,0,73,0x6e9d,299,"R as soon as possible. However, with your inferior numbers, the loss of even one of your allies will lead to your defeat. Cooperation with your allies will be key.","R secepat mungkin. Namun, dengan jumlahmu yang lebih sedikit, kehilangan satu sekutu saja akan membuatmu kalah. Kerja sama dengan sekutu jadi kunci.",YES,Entry97 pesan stage Fan Castle

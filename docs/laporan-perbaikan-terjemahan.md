@@ -957,3 +957,17 @@ Berkas: `translations/entry94-pesan-id.csv`, `translations/entry95-pesan-id.csv`
 
 `Fan Castle` → `Istana Fan`, `Yard` → `Halaman`, `floodgate` → `pintu air`,
 `up river` → `hulu`. Petunjuk misi (string panjang) diterjemahkan penuh.
+
+### Batch ketujuh belas: entry 96 (140 string) & entry 97 (74 string) — selesai
+
+**Fan Castle** dari sisi serangan air (Cao Ren/Guan Ping) dan sisi Lu Bu vs Cao Cao.
+Berkas: `translations/entry96-pesan-id.csv`, `translations/entry97-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `R were killed in the rushing water!` | `R tewas dihantam air deras!` |
+| `R is holed up in his castle... It will be difficult to pry him loose.` | `R bertahan di istananya... Sulit mengeluarkannya. Namun, dengan air, kita bisa!` |
+| `R! I am sick of taking orders from you! I am switching sides!` | `R! Aku muak menerima perintahmu! Aku berpihak lain!` |
+| `So even rats struggle to defend their nest!` | `Bahkan tikus membela sarangnya! Cepat jebol gerbang itu!` |
+
+`Breach` → `Jebol`, `gates` → `gerbang`, gabungan dua gerbang ditulis `gerbang S & B Istana Fan`.
