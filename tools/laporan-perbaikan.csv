@@ -6553,6 +6553,213 @@ Letnan Kolonel"
 75,0,105,0x60ca,310,183,156,muat-slot,tidak,,"R or quickly sneaking around to the back of the castle via the byroad on the west side. In either case, a swift attack is required, as the enemy's main force could return at any time.","R gandanya atau menyusup cepat lewat jalan samping di sisi barat. Apa pun caranya, serangan harus cepat, karena pasukan utama musuh bisa kembali kapan saja."
 75,0,106,0x6200,24,19,16,muat-slot,tidak,,Xu Chang Inner Gate,Gerbang Dalam XC
 75,0,107,0x6218,20,18,16,muat-slot,tidak,,Xu Chang Main Gate,Gerbang Utama XC
+76,0,0,0x132c,20,19,19,muat-slot,tidak,,Cao Cao's Main Camp,Kemah Utama Cao Cao
+76,0,1,0x1340,15,14,8,muat-slot,tidak,,Southeast Camp,Kemah TG
+76,0,2,0x134f,16,15,12,muat-slot,tidak,,North Wall Post,Pos Tembok U
+76,0,3,0x135f,17,16,16,muat-slot,tidak,,Palace West Post,Pos Barat Istana
+76,0,4,0x1370,17,16,16,muat-slot,tidak,,Palace East Post,Pos Timur Istana
+76,0,5,0x1381,16,15,11,muat-slot,tidak,,West Inner Post,Pos Dalam B
+76,0,6,0x1391,16,15,11,muat-slot,tidak,,East Inner Post,Pos Dalam T
+76,0,7,0x13a1,10,9,9,muat-slot,tidak,,West Fort,Benteng B
+76,0,8,0x13ab,21,20,16,muat-slot,tidak,,West Inner Watchpost,Pos Jaga Dalam B
+76,0,9,0x13c0,21,20,16,muat-slot,tidak,,East Inner Watchpost,Pos Jaga Dalam T
+76,0,10,0x13d5,20,19,17,muat-slot,tidak,,West Wall Watchpost,Pos Jaga Tembok B
+76,0,11,0x13e9,20,19,17,muat-slot,tidak,,East Wall Watchpost,Pos Jaga Tembok T
+76,0,12,0x13fd,18,17,17,muat-slot,tidak,,Lu Bu's Main Camp,Kemah Utama Lu Bu
+76,0,13,0x140f,17,10,9,muat-slot,tidak,,South Fort,Benteng S
+76,0,14,0x1420,19,18,16,muat-slot,tidak,,Xu Chang Main Gate,Gerbang Utama XC
+76,0,15,0x1433,17128,19,16,muat-slot,tidak,,Xu Chang Inner Gate,Gerbang Dalam XC
+76,0,16,0x571b,8,7,7,muat-slot,tidak,,C1Lu Bu,C1Lu Bu
+76,0,17,0x5723,19,15,7,muat-slot,tidak,,R is advancing!,R maju!
+76,0,18,0x5736,19,18,17,muat-slot,tidak,tag-nama-ganda,C2Cao Cao's Forces,C2Pasukan Cao Cao
+76,0,19,0x5749,15,13,12,muat-slot,tidak,,R have opened,R sudah buka
+76,0,20,0x5758,23,22,18,muat-slot,tidak,,C4Xu Chang's main gate,C4gerbang utama XC
+76,0,21,0x576f,24,20,12,muat-slot,tidak,,R and are moving in!,R dan masuk!
+76,0,22,0x5787,19,18,17,muat-slot,tidak,tag-nama-ganda,C2Cao Cao's Forces,C2Pasukan Cao Cao
+76,0,23,0x579a,20,16,7,muat-slot,tidak,,R are advancing!,R maju!
+76,0,24,0x57ae,17,16,15,muat-slot,tidak,,C1Lu Bu's Forces,C1Pasukan Lu Bu
+76,0,25,0x57bf,17,15,13,muat-slot,tidak,,R have breached,R telah jebol
+76,0,26,0x57d0,30,23,18,muat-slot,tidak,,C4Xu Chang's inner gate,C4gerbang dalam XC
+76,0,27,0x57ee,19,18,17,muat-slot,tidak,tag-nama-ganda,C2Cao Cao's Forces,C2Pasukan Cao Cao
+76,0,28,0x5801,20,18,10,muat-slot,tidak,,R have set fire to,R membakar
+76,0,29,0x5815,22,15,15,muat-slot,tidak,,C4Xu Chang City,C4Kota Xu Chang
+76,0,30,0x582b,16,15,15,muat-slot,tidak,,C4Xu Chang City,C4Kota Xu Chang
+76,0,31,0x583b,19,15,11,muat-slot,tidak,,R is in flames!,R terbakar!
+76,0,32,0x584e,17,16,15,muat-slot,tidak,,C1Lu Bu's Forces,C1Pasukan Lu Bu
+76,0,33,0x585f,6,4,4,muat-slot,tidak,,R in,R di
+76,0,34,0x5865,16,15,15,muat-slot,tidak,,C4Xu Chang City,C4Kota Xu Chang
+76,0,35,0x5875,30,29,13,muat-slot,tidak,,R have suffered heavy losses!,R rugi besar!
+76,0,36,0x5893,11,9,9,muat-slot,tidak,,23More of,23Pasukan
+76,0,37,0x589e,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+76,0,38,0x58a8,38,37,32,muat-slot,tidak,,R's soldiers have come out of hiding!,Prajurit R keluar dari sembunyi!
+76,0,39,0x58ce,14,12,5,muat-slot,tidak,,00There is a,00Ada
+76,0,40,0x58dc,12,11,9,muat-slot,tidak,,C4back gate,C4gerbang
+76,0,41,0x58e8,16,14,8,muat-slot,tidak,,R leading into,R menuju
+76,0,42,0x58f8,17,10,10,muat-slot,tidak,,C4Xu Chang,C4Xu Chang
+76,0,43,0x5909,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+76,0,44,0x5913,39,35,24,muat-slot,tidak,,R's reinforcements are approaching!,Bala bantuan R mendekat!
+76,0,45,0x593a,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+76,0,46,0x5944,36,32,26,muat-slot,tidak,,R's reinforcements have arrived!,Bala bantuan R sudah tiba!
+76,0,47,0x5968,13,12,12,muat-slot,tidak,,C2Xiahou Dun,C2Xiahou Dun
+76,0,48,0x5975,108,15,9,muat-slot,tidak,,R has appeared!,R muncul!
+76,0,49,0x59e1,12,11,11,muat-slot,tidak,,C1Diao Chan,C1Diao Chan
+76,0,50,0x59ed,52,50,40,muat-slot,tidak,,"R, there is nothing to worry about. I shall defeat","R, tak perlu khawatir. Aku akan kalahkan"
+76,0,51,0x5a21,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+76,0,52,0x5a2b,42,41,29,muat-slot,tidak,,R and turn your dream into reality!@03239,R dan wujudkan mimpimu!@03239
+76,0,53,0x5a55,6,4,4,muat-slot,tidak,,Lord,Tuan
+76,0,54,0x5a5b,8,7,7,muat-slot,tidak,,C1Lu Bu,C1Lu Bu
+76,0,55,0x5a63,37,36,36,muat-slot,tidak,,R... I know. I believe in you!@03240,R... Aku tahu. Percaya padamu!@03240
+76,0,56,0x5a88,9,7,5,muat-slot,tidak,,We face,Lawan
+76,0,57,0x5a91,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+76,0,58,0x5a9b,77,76,66,muat-slot,tidak,,"R. He is certain to have readied his defenses. Advance, but carefully!@03241","R. Dia pasti sudah siapkan pertahanan. Maju, tapi hati-hati!@03241"
+76,0,59,0x5ae8,86,85,81,muat-slot,tidak,,We must get through that gate! Forget about any tricks. Just wipe them all out!@03242,Kita harus lewati gerbang itu! Lupakan trik apa pun. Habiskan mereka semua!@03242
+76,0,60,0x5b3e,61,59,46,muat-slot,tidak,,Another gate? This is making me angry! Break them all down!,Gerbang lagi? Aku mulai marah! Jebol semuanya!
+76,0,61,0x5b7b,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+76,0,62,0x5b85,20,19,17,muat-slot,tidak,,R is waiting!@03243,R menunggu!@03243
+76,0,63,0x5b99,16,14,12,muat-slot,tidak,,Now it is only,Kini tinggal
+76,0,64,0x5ba9,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+76,0,65,0x5bb3,53,51,32,muat-slot,tidak,,"R left! We are almost through! It will not be long,","R! Hampir tembus! Tak lama lagi,"
+76,0,66,0x5be8,12,11,11,muat-slot,tidak,,C1Diao Chan,C1Diao Chan
+76,0,67,0x5bf4,9,8,8,muat-slot,tidak,,R!@03244,R!@03244
+76,0,68,0x5bfd,59,58,51,muat-slot,tidak,,"Thank you, my lord. I have waited long for this day!@03245","Terima kasih, tuanku. Lama kutunggu hari ini!@03245"
+76,0,69,0x5c38,93,92,78,muat-slot,tidak,,Crush these insects underfoot and move to the rear gate! Let us catch them between us!@03246,Hancurkan serangga ini dan maju ke gerbang belakang! Kita kepung mereka!@03246
+76,0,70,0x5c95,13,11,6,muat-slot,tidak,,"It is done,","Beres,"
+76,0,71,0x5ca2,12,11,11,muat-slot,tidak,,C1Diao Chan,C1Diao Chan
+76,0,72,0x5cae,9,8,8,muat-slot,tidak,,R!@03247,R!@03247
+76,0,73,0x5cb7,33,32,31,muat-slot,tidak,,"Yes. I thank you, my lord!@03248","Ya. Terima kasih, tuanku!@03248"
+76,0,74,0x5cd8,24,22,18,muat-slot,tidak,,Our scouts report that,Laporan pengintai:
+76,0,75,0x5cf0,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+76,0,76,0x5cfa,34,33,25,muat-slot,tidak,,R's forces are approaching!@03204,Pasukan R mendekat!@03204
+76,0,77,0x5d1c,50,49,40,muat-slot,tidak,,We shall move to the attack! Open the gate!@03223,Kita maju menyerang! Buka gerbang!@03223
+76,0,78,0x5d4e,45,44,44,muat-slot,tidak,,There you are! Welcome to your graves!@03227,Itu kalian! Selamat datang di kuburmu!@03227
+76,0,79,0x5d7b,24,23,21,muat-slot,tidak,,A new challenger!@04130,Penantang baru!@04130
+76,0,80,0x5d93,17,16,13,muat-slot,tidak,,We've won!@04131,Menang!@04131
+76,0,81,0x5da4,26,25,21,muat-slot,tidak,,I am your opponent!@04138,Akulah lawanmu!@04138
+76,0,82,0x5dbe,178,34,26,muat-slot,tidak,,"Hmph, you going to run away?@04139","Hmph, kau mau kabur?@04139"
+76,0,83,0x5e70,8,6,6,muat-slot,tidak,,Defeat,Kalahi
+76,0,84,0x5e78,9,4,4,muat-slot,tidak,,C2%s,C2%s
+76,0,85,0x5e81,5,4,4,muat-slot,tidak,,C1%s,C1%s
+76,0,86,0x5e86,13,12,9,muat-slot,tidak,,R withdraws.,R mundur.
+76,0,87,0x5e93,8,6,6,muat-slot,tidak,,Defeat,Kalahi
+76,0,88,0x5e9b,5,4,4,muat-slot,tidak,,C2%s,C2%s
+76,0,89,0x5ea0,4,2,2,muat-slot,tidak,,"R,","R,"
+76,0,90,0x5ea4,5,4,4,muat-slot,tidak,,C2%s,C2%s
+76,0,91,0x5ea9,4,2,2,muat-slot,tidak,,"R,","R,"
+76,0,92,0x5ead,5,4,4,muat-slot,tidak,,C2%s,C2%s
+76,0,93,0x5eb2,7,5,5,muat-slot,tidak,,R and,R dan
+76,0,94,0x5eb9,5,4,4,muat-slot,tidak,,C2%s,C2%s
+76,0,95,0x5ebe,13,12,12,muat-slot,tidak,,R in 15 min.,R 15mnt lagi
+76,0,96,0x5ecb,27,25,21,muat-slot,tidak,,Enemy forces do not enter,Musuh tak boleh masuk
+76,0,97,0x5ee6,8,4,4,muat-slot,tidak,,C4%s,C4%s
+76,0,98,0x5eee,802,36,32,muat-slot,tidak,,Player maintains at least 50%% Life.,Nyawa pemain tetap minimal 50%%.
+76,0,99,0x6210,11,9,8,muat-slot,tidak,,Defeating,Kalahkan
+76,0,100,0x621b,22,21,21,muat-slot,tidak,,C4Cao Cao's main camp,C4kemah utama Cao Cao
+76,0,101,0x6231,68,66,43,muat-slot,tidak,,R by brute force requires the destruction of its heavily fortified,R dengan kekerasan perlu menghancurkan dulu
+76,0,102,0x6275,7,6,6,muat-slot,tidak,,C4gate,C4gerb
+76,0,103,0x627c,398,271,220,muat-slot,tidak,,"R. Moreover, this is the enemy's stronghold. It is heavily fortified and the arrival of reinforcements is all but assured. A prolonged attack would be risky. One strategy would be to quickly advance some troops along the byroad on the west side to launch a pincer attack.","R. Lagi pula, ini benteng utama musuh. Pertahanannya kuat dan bala bantuan hampir pasti datang. Serangan lama berisiko. Salah satu siasat: gerakkan pasukan cepat lewat jalan samping di sisi barat untuk serangan penjepit."
+76,0,104,0x640a,22,19,16,muat-slot,tidak,,Xu Chang Inner Gate,Gerbang Dalam XC
+76,0,105,0x6420,20,18,16,muat-slot,tidak,,Xu Chang Main Gate,Gerbang Utama XC
+77,0,0,0x132c,20,19,19,muat-slot,tidak,,Cao Cao's Main Camp,Kemah Utama Cao Cao
+77,0,1,0x1340,15,14,8,muat-slot,tidak,,Southeast Camp,Kemah TG
+77,0,2,0x134f,16,15,12,muat-slot,tidak,,North Wall Post,Pos Tembok U
+77,0,3,0x135f,17,16,16,muat-slot,tidak,,Palace West Post,Pos Barat Istana
+77,0,4,0x1370,17,16,16,muat-slot,tidak,,Palace East Post,Pos Timur Istana
+77,0,5,0x1381,16,15,11,muat-slot,tidak,,West Inner Post,Pos Dalam B
+77,0,6,0x1391,16,15,11,muat-slot,tidak,,East Inner Post,Pos Dalam T
+77,0,7,0x13a1,10,9,9,muat-slot,tidak,,West Fort,Benteng B
+77,0,8,0x13ab,21,20,16,muat-slot,tidak,,West Inner Watchpost,Pos Jaga Dalam B
+77,0,9,0x13c0,21,20,16,muat-slot,tidak,,East Inner Watchpost,Pos Jaga Dalam T
+77,0,10,0x13d5,20,19,17,muat-slot,tidak,,West Wall Watchpost,Pos Jaga Tembok B
+77,0,11,0x13e9,20,19,17,muat-slot,tidak,,East Wall Watchpost,Pos Jaga Tembok T
+77,0,12,0x13fd,20,19,19,muat-slot,tidak,,Sima Yi's Main Camp,Kemah Utama Sima Yi
+77,0,13,0x1411,19,10,9,muat-slot,tidak,,South Fort,Benteng S
+77,0,14,0x1424,19,18,16,muat-slot,tidak,,Xu Chang Main Gate,Gerbang Utama XC
+77,0,15,0x1437,17524,19,16,muat-slot,tidak,,Xu Chang Inner Gate,Gerbang Dalam XC
+77,0,16,0x58ab,19,18,17,muat-slot,tidak,,C1Sima Yi's Forces,C1Pasukan Sima Yi
+77,0,17,0x58be,20,16,7,muat-slot,tidak,,R are advancing!,R maju!
+77,0,18,0x58d2,19,18,17,muat-slot,tidak,tag-nama-ganda,C2Cao Cao's Forces,C2Pasukan Cao Cao
+77,0,19,0x58e5,15,13,12,muat-slot,tidak,,R have opened,R sudah buka
+77,0,20,0x58f4,23,22,18,muat-slot,tidak,,C4Xu Chang's main gate,C4gerbang utama XC
+77,0,21,0x590b,24,20,11,muat-slot,tidak,,R and are advancing!,R dan maju!
+77,0,22,0x5923,19,18,17,muat-slot,tidak,tag-nama-ganda,C2Cao Cao's Forces,C2Pasukan Cao Cao
+77,0,23,0x5936,20,16,7,muat-slot,tidak,,R are advancing!,R maju!
+77,0,24,0x594a,19,18,17,muat-slot,tidak,,C1Sima Yi's Forces,C1Pasukan Sima Yi
+77,0,25,0x595d,16,14,13,muat-slot,tidak,,R have entered,R sudah masuk
+77,0,26,0x596d,22,15,15,muat-slot,tidak,,C4Xu Chang City,C4Kota Xu Chang
+77,0,27,0x5983,19,18,17,muat-slot,tidak,,C1Sima Yi's Forces,C1Pasukan Sima Yi
+77,0,28,0x5996,38,34,29,muat-slot,tidak,,R have launched an all-out attack!,R melancarkan serangan total!
+77,0,29,0x59bc,19,18,17,muat-slot,tidak,tag-nama-ganda,C2Cao Cao's Forces,C2Pasukan Cao Cao
+77,0,30,0x59cf,20,18,10,muat-slot,tidak,,R have set fire to,R membakar
+77,0,31,0x59e3,22,15,15,muat-slot,tidak,,C4Xu Chang City,C4Kota Xu Chang
+77,0,32,0x59f9,16,15,15,muat-slot,tidak,,C4Xu Chang City,C4Kota Xu Chang
+77,0,33,0x5a09,19,15,11,muat-slot,tidak,,R is in flames!,R terbakar!
+77,0,34,0x5a1c,19,18,17,muat-slot,tidak,,C1Sima Yi's Forces,C1Pasukan Sima Yi
+77,0,35,0x5a2f,6,4,4,muat-slot,tidak,,R in,R di
+77,0,36,0x5a35,16,15,15,muat-slot,tidak,,C4Xu Chang City,C4Kota Xu Chang
+77,0,37,0x5a45,33,29,13,muat-slot,tidak,,R have suffered heavy losses!,R rugi besar!
+77,0,38,0x5a66,10,9,9,muat-slot,tidak,,C2Cao Xiu,C2Cao Xiu
+77,0,39,0x5a70,29,25,17,muat-slot,tidak,,R's Forces have appeared!,Pasukan R muncul!
+77,0,40,0x5a8d,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+77,0,41,0x5a97,39,35,24,muat-slot,tidak,,R's reinforcements are approaching!,Bala bantuan R mendekat!
+77,0,42,0x5abe,9,8,8,muat-slot,tidak,,C2Cao Pi,C2Cao Pi
+77,0,43,0x5ac7,19,15,9,muat-slot,tidak,,R has appeared!,R muncul!
+77,0,44,0x5ada,11,10,10,muat-slot,tidak,,C1Xu Huang,C1Xu Huang
+77,0,45,0x5ae5,28,24,21,muat-slot,tidak,,R's Forces have arrived!,Pasukan R sudah tiba!
+77,0,46,0x5b01,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+77,0,47,0x5b0b,18,14,14,muat-slot,tidak,,R is inspired!,R bersemangat!
+77,0,48,0x5b1d,9,8,8,muat-slot,tidak,,C2Yu Jin,C2Yu Jin
+77,0,49,0x5b26,126,25,15,muat-slot,tidak,,R's Forces are advancing!,Pasukan R maju!
+77,0,50,0x5ba4,83,82,72,muat-slot,tidak,,The master of a new age must be strong! Let's move! I must seize my destiny!@03221,Penguasa zaman baru harus kuat! Ayo bergerak! Kutentukan takdirku!@03221
+77,0,51,0x5bf7,91,90,81,muat-slot,tidak,,I remember the days I used to pass this gate. Tear it down! Along with the memories!@03222,Aku ingat hari-hari saat lewati gerbang ini. Robohkan! Bersama kenangannya!@03222
+77,0,52,0x5c52,50,49,40,muat-slot,tidak,,We shall move to the attack! Open the gate!@03223,Kita maju menyerang! Buka gerbang!@03223
+77,0,53,0x5c84,88,87,73,muat-slot,tidak,,We have passed the first stage. Now forward! Through the gate and into the enemy!@03224,Tahap pertama lewat. Sekarang maju! Lewati gerbang dan serbu musuh!@03224
+77,0,54,0x5cdc,95,94,81,muat-slot,tidak,,So this is the final gate. A new age awaits us on the other side! We must break through!@03225,Inilah gerbang terakhir. Zaman baru menanti di baliknya! Kita harus tembus!@03225
+77,0,55,0x5d3b,45,43,31,muat-slot,tidak,,This is the final stage of the battle! Find,Ini tahap terakhir perang! Cari
+77,0,56,0x5d68,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+77,0,57,0x5d72,50,49,46,muat-slot,tidak,,R! Bring down this so-called Hero of Chaos!@03226,R! Tumbangkan si Pahlawan Kekacauan itu!@03226
+77,0,58,0x5da4,45,44,44,muat-slot,tidak,,There you are! Welcome to your graves!@03227,Itu kalian! Selamat datang di kuburmu!@03227
+77,0,59,0x5dd1,55,53,40,muat-slot,tidak,,Ignore them! They are of no relevance! Forward!@03228,Abaikan mereka! Tak penting! Maju!@03228
+77,0,60,0x5e08,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+77,0,61,0x5e12,91,90,68,muat-slot,tidak,,"R, you are full of surprises. Not that I would have expected anything less from you.@03229","R, kau penuh kejutan. Tapi memang tak kuharap kurang dari itu.@03229"
+77,0,62,0x5e6d,84,82,61,muat-slot,tidak,,It is the fate of a warrior to test himself against those stronger than he! Master,Sudah takdir petarung menguji diri pada yang lebih kuat! Tuan
+77,0,63,0x5ec1,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+77,0,64,0x5ecb,26,25,23,muat-slot,tidak,,R! I challenge you!@03230,R! Kutantang kau!@03230
+77,0,65,0x5ee5,26,24,22,muat-slot,tidak,,"And for this, you joined",Karena inikah kau ikut
+77,0,66,0x5eff,10,9,9,muat-slot,tidak,,C1Sima Yi,C1Sima Yi
+77,0,67,0x5f09,4,2,2,muat-slot,tidak,,R?,R?
+77,0,68,0x5f0d,11,10,10,muat-slot,tidak,,C1Xu Huang,C1Xu Huang
+77,0,69,0x5f18,87,86,73,muat-slot,tidak,,"R, I know not whether to praise your determination or laugh at your foolishness!@03231","R, aku tak tahu harus memuji tekadmu atau menertawakan kebodohanmu!@03231"
+77,0,70,0x5f6f,53,52,42,muat-slot,tidak,,My lord! Enemy reinforcements are approaching!@03232,Tuanku! Bala bantuan musuh mendekat!@03232
+77,0,71,0x5fa4,97,95,79,muat-slot,tidak,,"Father, has one of your dogs broken its leash? You wretched ingrates! I shall punish you!@03233","Ayah, ada anjingmu lepas tali? Dasar tak tahu balas budi! Kuhukum kalian!@03233"
+77,0,72,0x6005,10,9,9,muat-slot,tidak,,C1Sima Yi,C1Sima Yi
+77,0,73,0x600f,81,80,73,muat-slot,tidak,,"R, so this is your choice? You will not gain the land by being so hasty...@03234","R, jadi inikah pilihanmu? Kau takkan dapat negeri dengan tergesa...@03234"
+77,0,74,0x6060,42,40,31,muat-slot,tidak,,I would gain nothing by waiting for Lord,Tak ada untungnya menunggu Tuan
+77,0,75,0x608a,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+77,0,76,0x6094,63,62,43,muat-slot,tidak,,"R to die! And if you don't understand that, then begone!@03235","R mati! Bila kau tak paham, enyahlah!@03235"
+77,0,77,0x60d3,44,42,36,muat-slot,tidak,,"So you would bear the weight of a new age,","Jadi kau mau pikul beban zaman baru,"
+77,0,78,0x60ff,10,9,9,muat-slot,tidak,,C1Sima Yi,C1Sima Yi
+77,0,79,0x6109,39,38,37,muat-slot,tidak,,R? Let us see if you are worthy!@03236,R? Mari lihat apakah kau layak!@03236
+77,0,80,0x6130,103,102,92,muat-slot,tidak,,If I am worthy? Who gives you the right? I shall overcome your pride and make this world my own!@03237,Layak? Siapa yang beri kau hak? Kutumbangkan kesombonganmu dan dunia ini jadi milikku!@03237
+77,0,81,0x6197,84,83,80,muat-slot,tidak,,You are the one that showed me this path! I thank you! Now farewell! Mwahaha!@03238,Kaulah yang menunjukkan jalan ini! Terima kasih! Selamat tinggal! Mwahaha!@03238
+77,0,82,0x61eb,26,25,22,muat-slot,tidak,,Now for some sport.@04096,Saatnya bermain.@04096
+77,0,83,0x6205,163,20,20,muat-slot,tidak,,What drudgery!@04097,Kerja sia-sia!@04097
+77,0,84,0x62a8,8,6,6,muat-slot,tidak,,Defeat,Kalahi
+77,0,85,0x62b0,9,4,4,muat-slot,tidak,,C2%s,C2%s
+77,0,86,0x62b9,5,4,4,muat-slot,tidak,,C1%s,C1%s
+77,0,87,0x62be,13,12,9,muat-slot,tidak,,R withdraws.,R mundur.
+77,0,88,0x62cb,6,4,4,muat-slot,tidak,,Open,Buka
+77,0,89,0x62d1,5,4,4,muat-slot,tidak,,C4%s,C4%s
+77,0,90,0x62d6,13,12,12,muat-slot,tidak,,R in 10 min.,R 10mnt lagi
+77,0,91,0x62e3,27,25,21,muat-slot,tidak,,Enemy forces do not enter,Musuh tak boleh masuk
+77,0,92,0x62fe,8,4,4,muat-slot,tidak,,C4%s,C4%s
+77,0,93,0x6306,794,28,27,muat-slot,tidak,,None of your units withdraw.,Tak ada unitmu yang mundur.
+77,0,94,0x6620,100,98,90,muat-slot,tidak,,"Not only is the enemy powerful and their morale high, they also have you outnumbered. Furthermore,","Bukan hanya musuh kuat dan semangatnya tinggi, jumlah mereka juga lebih banyak. Lagi pula,"
+77,0,95,0x6684,11,10,10,muat-slot,tidak,,C4Xu Chang,C4Xu Chang
+77,0,96,0x668f,41,39,33,muat-slot,tidak,,R is nearly impregnable with its double,R nyaris tak tertembus dengan dua
+77,0,97,0x66b8,7,6,6,muat-slot,tidak,,C4gate,C4gerb
+77,0,98,0x66bf,381,254,172,muat-slot,tidak,,"R. The enemy will, of course, keep watch on the tactical situation of its allies. An attack from all sides will be required. The enemy's defense is solid and traps and other defensive measures have no doubt been laid here and there. Advance with caution.",R. Musuh tentu mengawasi situasi taktik sekutunya. Serangan dari segala arah diperlukan. Pertahanannya kokoh dan jebakan pasti dipasang di sana-sini. Maju dengan hati-hati.
+77,0,99,0x683c,24,19,16,muat-slot,tidak,,Xu Chang Inner Gate,Gerbang Dalam XC
+77,0,100,0x6854,20,18,16,muat-slot,tidak,,Xu Chang Main Gate,Gerbang Utama XC
 81,0,0,0x132C,11,10,9,muat-slot,ya,koreksi-manual,North Fort,Benteng U
 81,0,1,0x1337,11,10,9,muat-slot,tidak,,North Post,Pos Utara
 81,0,2,0x1342,10,9,9,muat-slot,ya,koreksi-manual,East Fort,Benteng T

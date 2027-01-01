@@ -811,3 +811,15 @@ Berkas: `translations/entry74-pesan-id.csv`, `translations/entry75-pesan-id.csv`
 | `Score 1,000 or more K.O.s.` | `Cetak 1.000+ K.O.` |
 
 Label benteng/pos baru: `Pos Jaga Tembok B`, `Pos Dalam T`, `Gerbang Utama XC`, `Gerbang Dalam XC`.
+
+### Batch ketujuh: entry 76 (106 string) & entry 77 (101 string) — selesai
+
+Dua versi penyerbuan Xu Chang: sisi Lu Bu dan sisi Sima Yi.
+Berkas: `translations/entry76-pesan-id.csv`, `translations/entry77-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `R have breached` + `Xu Chang's inner gate` | `R telah jebol` + `gerbang dalam XC` |
+| `Crush these insects underfoot and move to the rear gate! Let us catch them between us!` | `Hancurkan serangga ini dan maju ke gerbang belakang! Kita kepung mereka!` |
+| `Player maintains at least 50% Life.` | `Nyawa pemain tetap minimal 50%.` |
+| `You are the one that showed me this path! I thank you, Master! Now farewell! Mwahaha!` | `Kaulah yang menunjukkan jalan ini! Terima kasih! Selamat tinggal! Mwahaha!` |
