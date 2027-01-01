@@ -823,3 +823,18 @@ Berkas: `translations/entry76-pesan-id.csv`, `translations/entry77-pesan-id.csv`
 | `Crush these insects underfoot and move to the rear gate! Let us catch them between us!` | `Hancurkan serangga ini dan maju ke gerbang belakang! Kita kepung mereka!` |
 | `Player maintains at least 50% Life.` | `Nyawa pemain tetap minimal 50%.` |
 | `You are the one that showed me this path! I thank you, Master! Now farewell! Mwahaha!` | `Kaulah yang menunjukkan jalan ini! Terima kasih! Selamat tinggal! Mwahaha!` |
+
+### Batch kedelapan: entry 78 (129 string) & entry 79 (192 string) — selesai
+
+Pertempuran Chang Ban — sisi Cao Cao dan sisi Liu Bei (penyelamatan pengungsi).
+Berkas: `translations/entry78-pesan-id.csv`, `translations/entry79-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `refugees` | `rakyat` (label pendek; slot hanya 8 karakter) |
+| `R has crossed the` + `Chang Ban Bridge` | `R menyeberangi` + `Jemb. Chang Ban` |
+| `You cowards dare to attack the people? Your acts will not be forgiven nor forgotten!` | `Pengecut! Berani menyerang rakyat? Perbuatanmu takkan dimaafkan atau dilupakan!` |
+| `Yes, come with us on our journey. Those who can fight, protect those who cannot!` | `Ya, ikutlah dalam perjalanan kami. Yang bisa bertarung, lindungi yang tidak!` |
+
+Catatan slot ekstrem: `docks` (7 byte) → **`Dermg`**, `refugees` (10) → **`rakyat`**,
+`All` (3 byte) tetap `All` karena `Semua` (5) tidak muat.
