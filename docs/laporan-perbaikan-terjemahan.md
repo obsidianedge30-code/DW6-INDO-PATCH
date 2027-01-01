@@ -1163,3 +1163,28 @@ Berkas: `entry123-pesan-id.csv`, `entry124-pesan-id.csv`.
 (singkatan `XC` karena slot hanya 18–19 karakter; nama penuh dipakai di label lain).
 Enam baris dipendekkan sebelum CSV ditulis (`@04084`, `@03755`, `@03761`, `@03762`,
 `@04148`, `R terjatuh!`).
+
+### Batch kedua puluh sembilan (penutup): entry 125 (107) + 126 (140) + 127 (90) string — selesai
+
+Wan Castle (Wu vs. Wei: tipu daya surat menyerah Zhou Fang, Cao Xiu terjebak)
+dan Wu Zhang Plains (Sima Yi menghasut Wei Yan membelot) serta Xia Pi (Sun Ce
+vs. Lu Bu, Yuan Shu, Taishi Ci, Diao Chan).
+Berkas: `entry125-pesan-id.csv`, `entry126-pesan-id.csv`, `entry127-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `R has been slain! The mission to rescue him has failed!` | `R gugur! Misi penyelamatan gagal!` |
+| `R's lies, he has defected!` | `dusta R, ia membelot!` |
+| `Your strategist` … `will also make his presence felt.` | `Ahli strategimu` … `juga akan menunjukkan perannya.` |
+| `Player maintains at least 50%% Life.` | `Nyawa pemain tetap minimal 50%%.` |
+
+`Canyon` → `Ngarai`, `Plateau` → `Datar`, `ambush point` → `titik sergap`,
+`mountain path` → `jalur gunung`, `Watchpost` → `Pos Jaga`,
+`Main Camp` → `Kemah Ut.`, `Fort` → `Benteng`/`Btg.`.
+Baris `R may be na`/`ve, but ...` dipenggal mengikuti pemotongan aslinya
+(`R mungkin n` + `aif, ...`) supaya kata tersambung benar di dalam game.
+Sebelas baris dipendekkan sebelum CSV ditulis (`@04108`, `@04109`, `@03640`,
+`@03641`, `@03649`, `@03657`, `@03921`, `@03691`, `@03695`, `@03077`, `@03696`).
+
+**Milestone:** seluruh entry stage `65`–`127` (63 entry, 7.121 string) tuntas;
+master `19.791` baris unik, `48.083` baris total, 0 pelanggaran, 440 `warn_slotlen`.

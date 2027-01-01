@@ -1,0 +1,91 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+127,0,0,0x132c,15,Northwest Camp,Kemah BL,YES,Entry 127 pesan stage
+127,0,1,0x133b,17,Xia Pi West Post,Pos Barat Xia Pi,YES,Entry 127 pesan stage
+127,0,2,0x134c,18,Xia Pi North Post,Pos Utara Xia Pi,YES,Entry 127 pesan stage
+127,0,3,0x135e,23,Xia Pi North Watchpost,Pos Jaga Utara Xia Pi,YES,Entry 127 pesan stage
+127,0,4,0x1375,23,Xia Pi South Watchpost,Pos Jaga Sel. Xia Pi,YES,Entry 127 pesan stage
+127,0,5,0x138c,18,Xia Pi South Yard,Halaman S. Xia Pi,YES,Entry 127 pesan stage
+127,0,6,0x139e,19,Sun Ce's Main Camp,Kemah Ut. Sun Ce,YES,Entry 127 pesan stage
+127,0,7,0x13b1,18,Xia Pi South Post,Pos Sel. Xia Pi,YES,Entry 127 pesan stage
+127,0,8,0x13c3,18,Xia Pi South Fort,Benteng S. Xia Pi,YES,Entry 127 pesan stage
+127,0,9,0x13d5,31,Lu Bu's Main Camp,Kemah Ut. Lu Bu,YES,Entry 127 pesan stage
+127,0,10,0x13f4,17,Xia Pi West Gate,Gerbang B. XiaPi,YES,Entry 127 pesan stage
+127,0,11,0x1405,18,Xia Pi South Gate,Gerbang S. Xia Pi,YES,Entry 127 pesan stage
+127,0,12,0x1417,12604,Xia Pi North Gate,Gerbang U. Xia Pi,YES,Entry 127 pesan stage
+127,0,13,0x4553,20,C2Yuan Shu's Forces,C2Pas. Yuan Shu,YES,Entry 127 pesan stage
+127,0,14,0x4567,19,R have arrived!,R sudah tiba!,YES,Entry 127 pesan stage
+127,0,15,0x457a,20,C2Yuan Shu's Forces,C2Pas. Yuan Shu,YES,Entry 127 pesan stage
+127,0,16,0x458e,18,R have retreated!,R telah mundur!,YES,Entry 127 pesan stage
+127,0,17,0x45a0,17,11The spirit of,11Semangat,YES,Entry 127 pesan stage
+127,0,18,0x45b1,17,C2Lu Bu's Forces,C2Pas. Lu Bu,YES,Entry 127 pesan stage
+127,0,19,0x45c2,17,R has fallen!,R terjatuh!,YES,Entry 127 pesan stage
+127,0,20,0x45d3,8,C2Lu Bu,C2Lu Bu,YES,Entry 127 pesan stage
+127,0,21,0x45db,25,R's Forces are charging,Pas. R menyerbu,YES,Entry 127 pesan stage
+127,0,22,0x45f4,24,C4Sun Ce's main camp,C4kemah Ut. Sun Ce,YES,Entry 127 pesan stage
+127,0,23,0x460c,21,00The north gate of,00Gerbang utara,YES,Entry 127 pesan stage
+127,0,24,0x4621,16,C4Xia Pi Castle,C4Istana Xia Pi,YES,Entry 127 pesan stage
+127,0,25,0x4631,17,R has opened!,R sudah buka!,YES,Entry 127 pesan stage
+127,0,26,0x4642,8,C2Lu Bu,C2Lu Bu,YES,Entry 127 pesan stage
+127,0,27,0x464a,106,R is enraged!,R murka!,YES,Entry 127 pesan stage
+127,0,28,0x46b4,37,"Today, we get to take on the mighty",Hari ini kita lawan yang gagah,YES,Entry 127 pesan stage
+127,0,29,0x46d9,8,C2Lu Bu,C2Lu Bu,YES,Entry 127 pesan stage
+127,0,30,0x46e1,56,R. Bring him on! Let's teach him about real pain!@03691,R. Ayo! Kita ajari dia arti sakit sebenarnya!@03691,YES,Entry 127 pesan stage
+127,0,31,0x4719,76,Understood. I will keep his men from interfering with your objective!@03692,Paham. Aku akan cegah anak buahnya mengganggu tujuanmu!@03692,YES,Entry 127 pesan stage
+127,0,32,0x4765,87,My lord! There is a force approaching from the south! They are heading this way!@03069,Tuanku! Ada pasukan mendekat dari selatan! Mereka menuju ke sini!@03069,YES,Entry 127 pesan stage
+127,0,33,0x47bc,41,"Hmm... You appear to be having trouble,","Hmm... Kau tampaknya kesulitan,",YES,Entry 127 pesan stage
+127,0,34,0x47e5,8,C2Lu Bu,C2Lu Bu,YES,Entry 127 pesan stage
+127,0,35,0x47ed,33,R. I have come to aid you!@03074,R. Aku datang membantumu!@03074,YES,Entry 127 pesan stage
+127,0,36,0x480e,6,That,Si,YES,Entry 127 pesan stage
+127,0,37,0x4814,11,C2Yuan Shu,C2Yuan Shu,YES,Entry 127 pesan stage
+127,0,38,0x481f,21,R sure is annoying.,R menyebalkan.,YES,Entry 127 pesan stage
+127,0,39,0x4834,12,C1Taishi Ci,C1Taishi Ci,YES,Entry 127 pesan stage
+127,0,40,0x4840,39,"R, take him out for me, will ya?@03693","R, habisi dia untukku, ya?@03693",YES,Entry 127 pesan stage
+127,0,41,0x4867,49,Hmm... Any more and I will be in danger myself.,"Hmm... Kalau lebih, aku sendiri bisa terancam.",YES,Entry 127 pesan stage
+127,0,42,0x4898,8,C2Lu Bu,C2Lu Bu,YES,Entry 127 pesan stage
+127,0,43,0x48a0,32,"R, the rest is up to you.@03075","R, sisanya kau yang urus.@03075",YES,Entry 127 pesan stage
+127,0,44,0x48c0,7,What?,Apa?,YES,Entry 127 pesan stage
+127,0,45,0x48c7,11,C2Yuan Shu,C2Yuan Shu,YES,Entry 127 pesan stage
+127,0,46,0x48d2,78,"R, you're running away? Just what did you come for in the first place?!@03076","R, kau kabur? Untuk apa kau datang dari awal?!@03076",YES,Entry 127 pesan stage
+127,0,47,0x4920,12,"Way to go,","Mantap,",YES,Entry 127 pesan stage
+127,0,48,0x492c,12,C1Taishi Ci,C1Taishi Ci,YES,Entry 127 pesan stage
+127,0,49,0x4938,50,R! You sure took the wind out of his sails!@03694,R! Kau patahkan semangatnya!@03694,YES,Entry 127 pesan stage
+127,0,50,0x496a,58,"Alright, now we can take the castle! Everyone, let's go!","Baik, kini kita rebut istananya! Semua, ayo!",YES,Entry 127 pesan stage
+127,0,51,0x49a4,8,C2Lu Bu,C2Lu Bu,YES,Entry 127 pesan stage
+127,0,52,0x49ac,32,R doesn't stand a chance!@03695,R tak ada peluang!@03695,YES,Entry 127 pesan stage
+127,0,53,0x49cc,81,Hmph! So you've fought your way here. Well then! I shall crush you myself!@03077,Hmph! Jadi kau berhasil sampai sini. Baiklah! Kuhancurkan kau sendiri!@03077,YES,Entry 127 pesan stage
+127,0,54,0x4a1d,6,Hah!,Hah!,YES,Entry 127 pesan stage
+127,0,55,0x4a23,8,C2Lu Bu,C2Lu Bu,YES,Entry 127 pesan stage
+127,0,56,0x4a2b,64,R just abandoned his own main camp. That's just like him.@03696,R tinggalkan kemah utamanya sendiri. Memang khas dia.@03696,YES,Entry 127 pesan stage
+127,0,57,0x4a6b,103,"Very well then, I'll be happy to take it off his hands for him. Isolate the camp and destroy it!@03697","Baiklah, aku senang mengambilnya darinya. Kepung kemah itu dan hancurkan!@03697",YES,Entry 127 pesan stage
+127,0,58,0x4ad2,45,Alright! This place belongs to Wu now!@03698,Baik! Tempat ini kini milik Wu!@03698,YES,Entry 127 pesan stage
+127,0,59,0x4aff,32,All that's left is to put down,Tinggal menghabisi,YES,Entry 127 pesan stage
+127,0,60,0x4b1f,8,C2Lu Bu,C2Lu Bu,YES,Entry 127 pesan stage
+127,0,61,0x4b27,54,"R himself! Everyone, victory is close at hand!@03699","R sendiri! Semua, kemenangan sudah dekat!@03699",YES,Entry 127 pesan stage
+127,0,62,0x4b5d,12,C2Diao Chan,C2Diao Chan,YES,Entry 127 pesan stage
+127,0,63,0x4b69,4,R!,R!,YES,Entry 127 pesan stage
+127,0,64,0x4b6d,12,C2Diao Chan,C2Diao Chan,YES,Entry 127 pesan stage
+127,0,65,0x4b79,9,R!@03065,R!@03065,YES,Entry 127 pesan stage
+127,0,66,0x4b82,82,"Well fought, everyone! At this rate, the land will belong to Wu in no time!@03700","Kerja bagus, semua! Dengan begini, negeri ini segera milik Wu!@03700",YES,Entry 127 pesan stage
+127,0,67,0x4bd4,32,I will deal with you now!@04126,Kini kuhadapi kau!@04126,YES,Entry 127 pesan stage
+127,0,68,0x4bf4,160,Is that all?@04127,Itu saja?@04127,YES,Entry 127 pesan stage
+127,0,69,0x4c94,8,Defeat,Kalahi,YES,Entry 127 pesan stage
+127,0,70,0x4c9c,9,C2%s,C2%s,YES,Entry 127 pesan stage
+127,0,71,0x4ca5,5,C1%s,C1%s,YES,Entry 127 pesan stage
+127,0,72,0x4caa,13,R withdraws.,R mundur.,YES,Entry 127 pesan stage
+127,0,73,0x4cb7,37,Player maintains at least 50%% Life.,Nyawa pemain tetap minimal 50%%.,YES,Entry 127 pesan stage
+127,0,74,0x4cdc,27,Enemy forces do not enter,Musuh tak boleh masuk,YES,Entry 127 pesan stage
+127,0,75,0x4cf7,8,C4%s,C4%s,YES,Entry 127 pesan stage
+127,0,76,0x4cff,6,Open,Buka,YES,Entry 127 pesan stage
+127,0,77,0x4d05,5,C4%s,C4%s,YES,Entry 127 pesan stage
+127,0,78,0x4d0a,7,R and,R dan,YES,Entry 127 pesan stage
+127,0,79,0x4d11,5,C4%s,C4%s,YES,Entry 127 pesan stage
+127,0,80,0x4d16,783,R within 8 mins.,R 8mnt lagi,YES,Entry 127 pesan stage
+127,0,81,0x5025,17,C2Lu Bu's Forces,C2Pas. Lu Bu,YES,Entry 127 pesan stage
+127,0,82,0x5036,50,R are positioned in a tight defensive web around,R bertahan dalam jaring rapat di sekitar,YES,Entry 127 pesan stage
+127,0,83,0x5068,16,C4Xia Pi Castle,C4Istana Xia Pi,YES,Entry 127 pesan stage
+127,0,84,0x5078,164,"R. The only way to break their stranglehold on the battlefield will be to liaise with your allies and systematically take down each and every enemy base. However,","R. Satu-satunya cara mematahkan cengkeraman mereka adalah berkoordinasi dengan sekutumu dan merebut setiap markas musuh secara sistematis. Namun,",YES,Entry 127 pesan stage
+127,0,85,0x511c,8,C2Lu Bu,C2Lu Bu,YES,Entry 127 pesan stage
+127,0,86,0x5124,51,R is an unpredictable foe. Pay close attention to,R lawan yang sulit ditebak. Perhatikan benar,YES,Entry 127 pesan stage
+127,0,87,0x5157,8,C2Lu Bu,C2Lu Bu,YES,Entry 127 pesan stage
+127,0,88,0x515f,190,R and keep your composure to seize control of the battlefield.,R dan jaga ketenangan untuk menguasai medan perang.,YES,Entry 127 pesan stage
+127,0,89,0x521d,19,Xia Pi Castle,Istana Xia Pi,YES,Entry 127 pesan stage

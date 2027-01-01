@@ -14,14 +14,13 @@ Sudah dikerjakan (per commit terakhir):
 - Dialog cerita (`35`), dialog pertempuran (`10`), ensiklopedi (`1450`),
   briefing (`1461`), bio (`36`, `1459`), event Chibi (`81`).
 - Ejaan/label entry grafis 1435, 1436, 1444, 1451, 1452, 1453, 1455, 1456, 1458.
+- Seluruh bank pesan stage `65`–`127` (63 entry, 7.121 string) — tuntas.
 - Pembuatan salinan ISO, patch entry, pembaruan indeks, dan verifikasi hasil.
 
 Belum selesai:
 
 - **Entri `65`–`127`** (bank pesan per stage: label peta, objektif, pengumuman,
-  briefing taktis) baru terbuka setelah ekstraksi ISO: **7.121 string**, baru
-  entry `65`–`124` yang selesai (6.784 string), sisa **337 string** (entry
-  `125`–`127`) dikerjakan bertahap.
+  briefing taktis): **SELESAI 63/63** — 7.121 string, entry `65`–`127`.
 - **Entri `1462`** (3.857 byte) tidak memuat string yang bisa diterjemahkan
   (hasil ekstraksi: 0 string) — kemungkinan data grafis/padding atau LZP2.
   Perlu render `31`/`32` untuk memastikan tidak ada teks yang terlewat.
@@ -31,7 +30,7 @@ Belum selesai:
 
 ## Status terjemahan
 
-Seluruh 19.454 baris terjemahan sudah divalidasi: **0 baris** yang akan dilewati
+Seluruh 19.791 baris terjemahan sudah divalidasi: **0 baris** yang akan dilewati
 `14/14b-patch-massal.ps1`, tidak ada lagi token `R`, `<ESC>xx`, `%s`, atau tag `@NNNN`
 yang hilang, dan 4 baris kontaminasi tafsir di ensiklopedia sudah diganti.
 Dialog entry `10` (3.072 baris) ditulis ulang karena urutan kalimatnya terbalik.

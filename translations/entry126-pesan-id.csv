@@ -1,0 +1,141 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+126,0,0,0x132c,21,West River Watchpost,Pos Jaga S. Barat,YES,Entry 126 pesan stage
+126,0,1,0x1341,16,West River Camp,Kemah S. Barat,YES,Entry 126 pesan stage
+126,0,2,0x1351,22,North River Watchpost,Pos Jaga S. Utara,YES,Entry 126 pesan stage
+126,0,3,0x1367,16,West River Fort,Benteng S.Barat,YES,Entry 126 pesan stage
+126,0,4,0x1377,16,East River Camp,Kemah S. Timur,YES,Entry 126 pesan stage
+126,0,5,0x1387,16,East River Fort,Benteng S.Timur,YES,Entry 126 pesan stage
+126,0,6,0x1397,19,Wu Zhang West Fort,Benteng B Wu Zhang,YES,Entry 126 pesan stage
+126,0,7,0x13aa,23,West Plateau Watchpost,Pos Jaga Datar Bar.,YES,Entry 126 pesan stage
+126,0,8,0x13c1,23,East Plateau Watchpost,Pos Jaga Datar Tim.,YES,Entry 126 pesan stage
+126,0,9,0x13d8,20,West Fort Watchpost,Pos Jaga Btg. Barat,YES,Entry 126 pesan stage
+126,0,10,0x13ec,18,West Plateau Fort,Btg. Datar Barat,YES,Entry 126 pesan stage
+126,0,11,0x13fe,18,East Plateau Fort,Btg. Datar Timur,YES,Entry 126 pesan stage
+126,0,12,0x1410,19,Wu Zhang Watchpost,Pos Jaga Wu Zhang,YES,Entry 126 pesan stage
+126,0,13,0x1423,20,Southeast Watchpost,Pos Jaga Tenggara,YES,Entry 126 pesan stage
+126,0,14,0x1437,24,Wu Zhang Southwest Fort,Benteng BD Wu Zhang,YES,Entry 126 pesan stage
+126,0,15,0x144f,20,Wu Zhang South Fort,Benteng S. Wu Zhang,YES,Entry 126 pesan stage
+126,0,16,0x1463,24,Wu Zhang Southeast Fort,Benteng TG Wu Zhang,YES,Entry 126 pesan stage
+126,0,17,0x147b,14,Wei Main Camp,Kemah Ut. Wei,YES,Entry 126 pesan stage
+126,0,18,0x1489,12143,Shu Main Camp,Kemah Ut. Shu,YES,Entry 126 pesan stage
+126,0,19,0x43f8,8,23More,23Lagi,YES,Entry 126 pesan stage
+126,0,20,0x4400,13,C2Shu Forces,C2Pas. Shu,YES,Entry 126 pesan stage
+126,0,21,0x440d,27,R have come out of hiding!,R keluar dari sembunyi!,YES,Entry 126 pesan stage
+126,0,22,0x4428,8,23More,23Lagi,YES,Entry 126 pesan stage
+126,0,23,0x4430,13,C2Shu Forces,C2Pas. Shu,YES,Entry 126 pesan stage
+126,0,24,0x443d,58,R have come out of hiding! They are advancing toward the,R keluar dari sembunyi! Mereka maju menuju,YES,Entry 126 pesan stage
+126,0,25,0x4477,22,C4Wei main camp,C4kemah Ut. Wei,YES,Entry 126 pesan stage
+126,0,26,0x448d,10,C2Wei Yan,C2Wei Yan,YES,Entry 126 pesan stage
+126,0,27,0x4497,21,R is distrustful of,R tak percaya pada,YES,Entry 126 pesan stage
+126,0,28,0x44ac,20,C2Zhuge Liang,C2Zhuge Liang,YES,Entry 126 pesan stage
+126,0,29,0x44c0,10,C1Sima Yi,C1Sima Yi,YES,Entry 126 pesan stage
+126,0,30,0x44ca,33,R has dispatched a messenger to,R mengirim utusan kepada,YES,Entry 126 pesan stage
+126,0,31,0x44eb,16,C2Wei Yan,C2Wei Yan,YES,Entry 126 pesan stage
+126,0,32,0x44fb,10,C2Wei Yan,C2Wei Yan,YES,Entry 126 pesan stage
+126,0,33,0x4505,32,R is out of control! Swayed by,R lepas kendali! Terhasut oleh,YES,Entry 126 pesan stage
+126,0,34,0x4525,10,C1Sima Yi,C1Sima Yi,YES,Entry 126 pesan stage
+126,0,35,0x452f,30,"R's lies, he has defected!","Dusta R, ia membelot!",YES,Entry 126 pesan stage
+126,0,36,0x454d,10,C1Wei Yan,C1Wei Yan,YES,Entry 126 pesan stage
+126,0,37,0x4557,22,R has charged toward,R menyerbu ke arah,YES,Entry 126 pesan stage
+126,0,38,0x456d,17,C2Zhuge Liang,C2Zhuge Liang,YES,Entry 126 pesan stage
+126,0,39,0x457e,4,00,00,YES,Entry 126 pesan stage
+126,0,40,0x4582,10,C2Liu Bei,C2Liu Bei,YES,Entry 126 pesan stage
+126,0,41,0x458c,23,R's words have helped,Kata-kata R membantu,YES,Entry 126 pesan stage
+126,0,42,0x45a3,10,C2Wei Yan,C2Wei Yan,YES,Entry 126 pesan stage
+126,0,43,0x45ad,25,R come to his senses!,R kembali sadar!,YES,Entry 126 pesan stage
+126,0,44,0x45c6,10,C2Wei Yan,C2Wei Yan,YES,Entry 126 pesan stage
+126,0,45,0x45d0,23,R has returned to the,R telah kembali ke,YES,Entry 126 pesan stage
+126,0,46,0x45e7,19,C2Shu Forces,C2Pas. Shu,YES,Entry 126 pesan stage
+126,0,47,0x45fa,10,C2Wei Yan,C2Wei Yan,YES,Entry 126 pesan stage
+126,0,48,0x4604,17,R is enraged!,R murka!,YES,Entry 126 pesan stage
+126,0,49,0x4615,12,C1Xiahou Ba,C1Xiahou Ba,YES,Entry 126 pesan stage
+126,0,50,0x4621,20,R has been rescued!,R sudah ditolong!,YES,Entry 126 pesan stage
+126,0,51,0x4635,7,23The,23,YES,Entry 126 pesan stage
+126,0,52,0x463c,13,C2Shu Forces,C2Pas. Shu,YES,Entry 126 pesan stage
+126,0,53,0x4649,19,R have secured an,R kuasai titik,YES,Entry 126 pesan stage
+126,0,54,0x465c,21,C4ambush point,C4sergap,YES,Entry 126 pesan stage
+126,0,55,0x4671,10,C1Sima Yi,C1Sima Yi,YES,Entry 126 pesan stage
+126,0,56,0x467b,27,R's messenger has reached,Utusan R telah sampai ke,YES,Entry 126 pesan stage
+126,0,57,0x4696,16,C2Wei Yan,C2Wei Yan,YES,Entry 126 pesan stage
+126,0,58,0x46a6,12,C1Xiahou Ba,C1Xiahou Ba,YES,Entry 126 pesan stage
+126,0,59,0x46b2,214,R is charging along the mountain path!,R menyerbu lewat jalur gunung!,YES,Entry 126 pesan stage
+126,0,60,0x4788,16,We will defeat,Kita kalahkan,YES,Entry 126 pesan stage
+126,0,61,0x4798,10,C2Liu Bei,C2Liu Bei,YES,Entry 126 pesan stage
+126,0,62,0x47a2,83,R and put an end to these wars! This will be the final battle! Prepare well!@03636,R dan akhiri perang ini! Ini perang terakhir! Bersiaplah baik-baik!@03636,YES,Entry 126 pesan stage
+126,0,63,0x47f5,86,We have received reports from all units. The Shu forces are behaving strangely!@03637,Kami menerima laporan dari semua unit. Pasukan Shu berperilaku aneh!@03637,YES,Entry 126 pesan stage
+126,0,64,0x484b,104,My lord! A number of Shu units are setting traps at various bases! We have suffered heavy losses!@03638,Tuanku! Sejumlah unit Shu memasang jerat di berbagai markas! Kita rugi besar!@03638,YES,Entry 126 pesan stage
+126,0,65,0x48b3,78,Now is the time... Have the reserve troops attack the enemy main camp!@03639,Kini saatnya... Suruh pasukan cadangan menyerang kemah utama musuh!@03639,YES,Entry 126 pesan stage
+126,0,66,0x4901,10,C2Wei Yan,C2Wei Yan,YES,Entry 126 pesan stage
+126,0,67,0x490b,74,"R, I do not trust you. You are not to go near our lord. Understand?@03640","R, aku tak percaya padamu. Jangan dekat junjungan kita. Mengerti?@03640",YES,Entry 126 pesan stage
+126,0,68,0x4955,22,Grrr... Why...@03641,Grrr... Apa...@03641,YES,Entry 126 pesan stage
+126,0,69,0x496b,14,C2Zhuge Liang,C2Zhuge Liang,YES,Entry 126 pesan stage
+126,0,70,0x4979,78,R is in control of this battle! I have to find a way to stop him! What?@03642,R mengendalikan perang ini! Aku harus menghentikannya! Apa?@03642,YES,Entry 126 pesan stage
+126,0,71,0x49c7,66,"Ah, there does indeed seem to be an opening that I can use.@03643","Ah, sepertinya memang ada celah yang bisa kugunakan.@03643",YES,Entry 126 pesan stage
+126,0,72,0x4a09,35,Grrr... Me... understand...@03644,Grrr... Aku... Mengerti...@03644,YES,Entry 126 pesan stage
+126,0,73,0x4a2c,14,C2Zhuge Liang,C2Zhuge Liang,YES,Entry 126 pesan stage
+126,0,74,0x4a3a,34,R... Traitor... Me... kill!@03645,R... Pembelot... Bunuh!@03645,YES,Entry 126 pesan stage
+126,0,75,0x4a5c,20,"Hm? What is wrong,","Hm? Ada apa,",YES,Entry 126 pesan stage
+126,0,76,0x4a70,14,C2Zhuge Liang,C2Zhuge Liang,YES,Entry 126 pesan stage
+126,0,77,0x4a7e,58,R? I thought Shu was built on trust and friendship?@03646,R? Bukankah Shu dibangun dari rasa percaya?@03646,YES,Entry 126 pesan stage
+126,0,78,0x4ab8,85,This is the result of your scheming. You have only yourself to blame! Mwahaha!@03647,Ini hasil persekongkolanmu. Salah sendiri! Mwahaha!@03647,YES,Entry 126 pesan stage
+126,0,79,0x4b0d,7,"Stop,","Stop,",YES,Entry 126 pesan stage
+126,0,80,0x4b14,10,C1Wei Yan,C1Wei Yan,YES,Entry 126 pesan stage
+126,0,81,0x4b1e,80,R! Do not fall for the enemy's tricks! We have to stand with each other!@03648,R! Jangan termakan tipu musuh! Kita harus saling mendukung!@03648,YES,Entry 126 pesan stage
+126,0,82,0x4b6e,10,C2Liu Bei,C2Liu Bei,YES,Entry 126 pesan stage
+126,0,83,0x4b78,21,R... I see...@03649,R... Begitu@03649,YES,Entry 126 pesan stage
+126,0,84,0x4b8d,10,C1Sima Yi,C1Sima Yi,YES,Entry 126 pesan stage
+126,0,85,0x4b97,30,R... trick me. Me... kill...,R... Tipu aku. Bunuh...,YES,Entry 126 pesan stage
+126,0,86,0x4bb5,10,C1Sima Yi,C1Sima Yi,YES,Entry 126 pesan stage
+126,0,87,0x4bbf,9,R.@03650,R.@03650,YES,Entry 126 pesan stage
+126,0,88,0x4bc8,81,I am sick of your face! You can die alongside your weak and pathetic lord!@03651,Aku muak melihat mukamu! Matilah bersama tuanmu yang lemah itu!@03651,YES,Entry 126 pesan stage
+126,0,89,0x4c19,11,"Yes, Lord","Ya, Tuan",YES,Entry 126 pesan stage
+126,0,90,0x4c24,10,C2Liu Bei,C2Liu Bei,YES,Entry 126 pesan stage
+126,0,91,0x4c2e,12,R may be na,R mungkin n,YES,Entry 126 pesan stage
+126,0,92,0x4c3a,63,"ve, but I would prefer his world to that of your design.@03652","Aif, tapi lebih suka dunianya daripada rancanganmu.@03652",YES,Entry 126 pesan stage
+126,0,93,0x4c79,94,If you would prefer not to see my face... Then allow me to close your eyes permanently.@03653,Kalau kau enggan lihat mukaku... Biar kututup matamu selamanya.@03653,YES,Entry 126 pesan stage
+126,0,94,0x4cd7,101,How did you ever survive this long? You stand in the way of my cousin's fate. That ends today!@03654,Bagaimana kau bisa bertahan selama ini? Kau menghalangi takdir sepupuku. Hari ini berakhir!@03654,YES,Entry 126 pesan stage
+126,0,95,0x4d3c,34,What can you do with compassion?,Apa gunanya belas kasihmu?,YES,Entry 126 pesan stage
+126,0,96,0x4d5e,10,C2Liu Bei,C2Liu Bei,YES,Entry 126 pesan stage
+126,0,97,0x4d68,66,"R, you do not have what it would take to change the world.@03655","R, kau tak punya kemampuan mengubah dunia.@03655",YES,Entry 126 pesan stage
+126,0,98,0x4daa,10,C1Cao Cao,C1Cao Cao,YES,Entry 126 pesan stage
+126,0,99,0x4db4,102,R! People can grow without the change you propose. It is that growth that will change the land!@03656,R! Orang bisa tumbuh tanpa perubahanmu. Pertumbuhan itulah yang mengubah negeri!@03656,YES,Entry 126 pesan stage
+126,0,100,0x4e1a,77,Can you not see? It is that which invites chaos! Mine is the only way!@03657,Tak kaulihat? Itu mengundang kekacauan! Hanya jalanku yang benar!@03657,YES,Entry 126 pesan stage
+126,0,101,0x4e67,9,"Behold,","Lihat,",YES,Entry 126 pesan stage
+126,0,102,0x4e70,10,C2Liu Bei,C2Liu Bei,YES,Entry 126 pesan stage
+126,0,103,0x4e7a,53,R! I shall guide the land to where it must go!@03658,R! Aku memandu negeri ke tujuannya!@03658,YES,Entry 126 pesan stage
+126,0,104,0x4eaf,89,"Everybody, the land has long been in chaos, but we have freed it! Victory is ours!@03659","Semua, negeri ini lama kacau, tapi kita telah membebaskannya! Kita menang!@03659",YES,Entry 126 pesan stage
+126,0,105,0x4f08,119,Today will herald the end of Shu. There is no need for trickery. Crush them and salt the earth with their bones!@03919,Hari ini menandai akhir Shu. Tak perlu tipu daya. Remukkan mereka dan taburi bumi dengan tulang mereka!@03919,YES,Entry 126 pesan stage
+126,0,106,0x4f7f,38,That moron's plans have backfired...,Rencana si bodoh itu gagal...,YES,Entry 126 pesan stage
+126,0,107,0x4fa5,11,C1Zhang He,C1Zhang He,YES,Entry 126 pesan stage
+126,0,108,0x4fb0,52,"R, go and deal with that barbarian simpleton.@03920","R, urus si barbar bodoh itu.@03920",YES,Entry 126 pesan stage
+126,0,109,0x4fe4,39,You... in way... I... crush you!@03921,Kau... Halangi... Aku... Hancur!@03921,YES,Entry 126 pesan stage
+126,0,110,0x500b,76,The flames of your anger will be extinguished by my exquisite dance!@03922,Api amarahmu akan dipadamkan tari elokku!@03922,YES,Entry 126 pesan stage
+126,0,111,0x5057,11,C1Zhang He,C1Zhang He,YES,Entry 126 pesan stage
+126,0,112,0x5062,99,"R, flamboyant but effective as always. Now is our chance to finish off Shu once and for all.@03923","R, selalu mencolok tapi efektif. Kini saatnya menghabisi Shu untuk selamanya.@03923",YES,Entry 126 pesan stage
+126,0,113,0x50c5,103,"Where should I begin with these things... I suppose in a way, they have their own savage beauty.@03924",Dari mana aku mulai dengan semua ini... Agaknya mereka punya keindahan biadab sendiri.@03924,YES,Entry 126 pesan stage
+126,0,114,0x512c,96,You will be destroyed and an age of peace will be born! My dreams will not be vanquished!@03925,Kau akan dihancurkan dan zaman damai akan lahir! Mimpiku tak akan dikalahkan!@03925,YES,Entry 126 pesan stage
+126,0,115,0x518c,110,"You have misread your dreams. You will achieve peace, but it will be the peace that accompanies death.@03926","Kau salah membaca mimpimu. Kau akan capai damai, tapi damai yang menyertai kematian.@03926",YES,Entry 126 pesan stage
+126,0,116,0x51fa,10,C2Liu Bei,C2Liu Bei,YES,Entry 126 pesan stage
+126,0,117,0x5204,104,"R, continue your vigil from the netherworld. And behold the greatness of the world that I design.@03927","R, lanjutkan penantianmu dari alam baka. Dan saksikan kebesaran dunia rancanganku.@03927",YES,Entry 126 pesan stage
+126,0,118,0x526c,117,"Everybody, Shu is no more. The chaos has finally come to an end. Tonight, we all raise our goblets to victory!@03928","Semua, Shu telah tiada. Kekacauan akhirnya berakhir. Malam ini, kita angkat gelas untuk kemenangan!@03928",YES,Entry 126 pesan stage
+126,0,119,0x52e1,22,Yeah! Fight me!@04162,Ya! Lawan aku!@04162,YES,Entry 126 pesan stage
+126,0,120,0x52f7,23,Victory is mine!@04163,Kemenanganku!@04163,YES,Entry 126 pesan stage
+126,0,121,0x530e,27,Face me if you dare!@04176,Hadapi kalau berani!@04176,YES,Entry 126 pesan stage
+126,0,122,0x5329,171,I can sense your fear...@04177,Kurasakan ketakutanmu...@04177,YES,Entry 126 pesan stage
+126,0,123,0x53d4,8,Defeat,Kalahi,YES,Entry 126 pesan stage
+126,0,124,0x53dc,9,C2%s,C2%s,YES,Entry 126 pesan stage
+126,0,125,0x53e5,5,C1%s,C1%s,YES,Entry 126 pesan stage
+126,0,126,0x53ea,13,R withdraws.,R mundur.,YES,Entry 126 pesan stage
+126,0,127,0x53f7,8,Defeat,Kalahi,YES,Entry 126 pesan stage
+126,0,128,0x53ff,8,C2%s,C2%s,YES,Entry 126 pesan stage
+126,0,129,0x5407,6,Take,Raih,YES,Entry 126 pesan stage
+126,0,130,0x540d,5,C4%s,C4%s,YES,Entry 126 pesan stage
+126,0,131,0x5412,7,R and,R dan,YES,Entry 126 pesan stage
+126,0,132,0x5419,5,C4%s,C4%s,YES,Entry 126 pesan stage
+126,0,133,0x541e,18,R within 10 mins.,R 10mnt lagi,YES,Entry 126 pesan stage
+126,0,134,0x5430,796,None of your units withdraw.,Tak ada unitmu yang mundur.,YES,Entry 126 pesan stage
+126,0,135,0x574c,22,The enemy strategist,Ahli strategi musuh,YES,Entry 126 pesan stage
+126,0,136,0x5762,14,C2Zhuge Liang,C2Zhuge Liang,YES,Entry 126 pesan stage
+126,0,137,0x5770,320,"R is planning a large-scale assault to take advantage of his geographical superiority. While this will not be easy to repel, the armies are still well-balanced in terms of numbers. Wise interaction with allied forces and the systematic dismantling of enemy units will help cut your losses to a minimum. Your strategist","R merencanakan serangan besar-besaran untuk memanfaatkan keunggulan geografisnya. Meski tak mudah ditahan, jumlah kedua pasukan masih berimbang. Koordinasi bijak dengan pasukan sekutu dan pembongkaran unit musuh secara sistematis akan menekan kerugianmu seminimal mungkin. Ahli strategimu",YES,Entry 126 pesan stage
+126,0,138,0x58b0,10,C1Sima Yi,C1Sima Yi,YES,Entry 126 pesan stage
+126,0,139,0x58ba,198,R will also make his presence felt. This battle is not lost yet.,R juga akan menunjukkan perannya. Perang ini belum kalah.,YES,Entry 126 pesan stage

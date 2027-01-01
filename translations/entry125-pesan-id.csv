@@ -1,0 +1,108 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+125,0,0,0x132c,14,Wei Main Camp,Kemah Ut. Wei,YES,Entry 125 pesan stage
+125,0,1,0x133a,20,Shi Ting North Post,Pos Utara Shi Ting,YES,Entry 125 pesan stage
+125,0,2,0x134e,14,Shi Ting Fort,Btg. Shi Ting,YES,Entry 125 pesan stage
+125,0,3,0x135c,21,Wan Castle Watchpost,Pos Jaga Ist. Wan,YES,Entry 125 pesan stage
+125,0,4,0x1371,22,East Canyon Watchpost,Pos Jaga Ngarai Tim.,YES,Entry 125 pesan stage
+125,0,5,0x1387,22,West Canyon Watchpost,Pos Jaga Ngarai Bar.,YES,Entry 125 pesan stage
+125,0,6,0x139d,11,Wan Castle,Istana Wan,YES,Entry 125 pesan stage
+125,0,7,0x13a8,20,Shi Ting South Post,Pos Sel. Shi Ting,YES,Entry 125 pesan stage
+125,0,8,0x13bc,13,Wu Main Camp,Kemah Ut. Wu,YES,Entry 125 pesan stage
+125,0,9,0x13c9,22,Wan Castle North Gate,Gerbang U. Ist. Wan,YES,Entry 125 pesan stage
+125,0,10,0x13df,21,Wan Castle East Gate,Gerbang T. Ist. Wan,YES,Entry 125 pesan stage
+125,0,11,0x13f4,12956,Wan Castle South Gate,Gerbang S. Ist. Wan,YES,Entry 125 pesan stage
+125,0,12,0x4690,8,23More,23Lagi,YES,Entry 125 pesan stage
+125,0,13,0x4698,12,C2Wu Forces,C2Pas. Wu,YES,Entry 125 pesan stage
+125,0,14,0x46a4,49,R have come out of hiding! They have surrounded,R keluar dari sembunyi! Mereka mengepung,YES,Entry 125 pesan stage
+125,0,15,0x46d5,16,C1Cao Xiu,C1Cao Xiu,YES,Entry 125 pesan stage
+125,0,16,0x46e5,10,C1Cao Xiu,C1Cao Xiu,YES,Entry 125 pesan stage
+125,0,17,0x46ef,24,R has been isolated!,R terisolasi!,YES,Entry 125 pesan stage
+125,0,18,0x4707,21,C2Ling Tong's Forces,C2Pas. Ling Tong,YES,Entry 125 pesan stage
+125,0,19,0x471c,20,R have appeared!,R muncul!,YES,Entry 125 pesan stage
+125,0,20,0x4730,20,C2Gan Ning's Forces,C2Pas. Gan Ning,YES,Entry 125 pesan stage
+125,0,21,0x4744,20,R have appeared!,R muncul!,YES,Entry 125 pesan stage
+125,0,22,0x4758,10,C1Cao Xiu,C1Cao Xiu,YES,Entry 125 pesan stage
+125,0,23,0x4762,29,R is engaged in battle with,R sedang bertarung dengan,YES,Entry 125 pesan stage
+125,0,24,0x477f,18,C2Zhou Fang,C2Zhou Fang,YES,Entry 125 pesan stage
+125,0,25,0x4791,11,C2Gan Ning,C2Gan Ning,YES,Entry 125 pesan stage
+125,0,26,0x479c,17,R is enraged!,R murka!,YES,Entry 125 pesan stage
+125,0,27,0x47ad,12,C2Ling Tong,C2Ling Tong,YES,Entry 125 pesan stage
+125,0,28,0x47b9,15,R is inspired!,R semangat!,YES,Entry 125 pesan stage
+125,0,29,0x47c8,7,11The,11,YES,Entry 125 pesan stage
+125,0,30,0x47cf,12,C2Wu Forces,C2Pas. Wu,YES,Entry 125 pesan stage
+125,0,31,0x47db,38,R have been thrown into confusion by,R jadi kacau karena,YES,Entry 125 pesan stage
+125,0,32,0x4801,9,C2Lu Xun,C2Lu Xun,YES,Entry 125 pesan stage
+125,0,33,0x480a,16,R's retreat!,Mundurnya R!,YES,Entry 125 pesan stage
+125,0,34,0x481a,10,C1Cao Xiu,C1Cao Xiu,YES,Entry 125 pesan stage
+125,0,35,0x4824,59,R has been slain! The mission to rescue him has failed!,R gugur! Misi penyelamatan gagal!,YES,Entry 125 pesan stage
+125,0,36,0x485f,10,C1Cao Xiu,C1Cao Xiu,YES,Entry 125 pesan stage
+125,0,37,0x4869,23,R has been rescued!,R sudah ditolong!,YES,Entry 125 pesan stage
+125,0,38,0x4880,9,C2Lu Xun,C2Lu Xun,YES,Entry 125 pesan stage
+125,0,39,0x4889,21,R has commanded the,R memerintahkan,YES,Entry 125 pesan stage
+125,0,40,0x489e,12,C2Wu Forces,C2Pas. Wu,YES,Entry 125 pesan stage
+125,0,41,0x48aa,98,R to advance!,R maju!,YES,Entry 125 pesan stage
+125,0,42,0x490c,62,They've cut me off! I should have seen through this trick of,Mereka memutusku! Aku harusnya tahu tipu daya,YES,Entry 125 pesan stage
+125,0,43,0x494a,12,C2Zhou Fang,C2Zhou Fang,YES,Entry 125 pesan stage
+125,0,44,0x4956,11,R's!@03583,R!@03583,YES,Entry 125 pesan stage
+125,0,45,0x4961,19,"The enemy leader,","Pemimpin musuh,",YES,Entry 125 pesan stage
+125,0,46,0x4974,10,C1Cao Xiu,C1Cao Xiu,YES,Entry 125 pesan stage
+125,0,47,0x497e,41,"R, has fallen for our plan. He believed","R, termakan rencana kita. Ia percaya",YES,Entry 125 pesan stage
+125,0,48,0x49a7,12,C2Zhou Fang,C2Zhou Fang,YES,Entry 125 pesan stage
+125,0,49,0x49b3,44,R's surrender and entered Wan Castle.@03595,Penyerahan R dan masuk Istana Wan.@03595,YES,Entry 125 pesan stage
+125,0,50,0x49df,91,"In this battle, we will crush the Wu resistance. Our first order of business is to rescue","Dalam perang ini, kita akan remukkan perlawanan Wu. Tugas pertama adalah menyelamatkan",YES,Entry 125 pesan stage
+125,0,51,0x4a3a,10,C1Cao Xiu,C1Cao Xiu,YES,Entry 125 pesan stage
+125,0,52,0x4a44,9,R.@03904,R.@03904,YES,Entry 125 pesan stage
+125,0,53,0x4a4d,11,"You liar,","Dusta,",YES,Entry 125 pesan stage
+125,0,54,0x4a58,12,C2Zhou Fang,C2Zhou Fang,YES,Entry 125 pesan stage
+125,0,55,0x4a64,87,R! You told me you were surrendering! You would stoop so low? Have you no honor?@03587,R! Kau bilang mau menyerah! Kau tega serendah ini? Tak punya kehormatan?@03587,YES,Entry 125 pesan stage
+125,0,56,0x4abb,76,"You of noble birth are all the same. I have no more use for you. Farewell,","Kaum bangsawan semua sama. Kau tak berguna lagi. Selamat tinggal,",YES,Entry 125 pesan stage
+125,0,57,0x4b07,10,C1Cao Xiu,C1Cao Xiu,YES,Entry 125 pesan stage
+125,0,58,0x4b11,9,R!@03588,R!@03588,YES,Entry 125 pesan stage
+125,0,59,0x4b1a,30,"Sorry, but we have plans for","Maaf, kami ada rencana untuk",YES,Entry 125 pesan stage
+125,0,60,0x4b38,10,C1Cao Xiu,C1Cao Xiu,YES,Entry 125 pesan stage
+125,0,61,0x4b42,57,"R, and you're not invited. But I'll play with you!@03586","R, kau tak diundang. Tapi aku mau main denganmu!@03586",YES,Entry 125 pesan stage
+125,0,62,0x4b7b,60,"With me here, our plan is sure to succeed! Prepare to die,","Denganku, rencana kita pasti berhasil! Bersiaplah mati,",YES,Entry 125 pesan stage
+125,0,63,0x4bb7,10,C1Cao Xiu,C1Cao Xiu,YES,Entry 125 pesan stage
+125,0,64,0x4bc1,9,R!@03585,R!@03585,YES,Entry 125 pesan stage
+125,0,65,0x4bca,10,You beat,Kalahkan,YES,Entry 125 pesan stage
+125,0,66,0x4bd4,12,C2Ling Tong,C2Ling Tong,YES,Entry 125 pesan stage
+125,0,67,0x4be0,38,R?! Fine! Now you can face me!@03589,R?! Baik! Sekarang hadapi aku!@03589,YES,Entry 125 pesan stage
+125,0,68,0x4c06,11,C2Gan Ning,C2Gan Ning,YES,Entry 125 pesan stage
+125,0,69,0x4c11,105,"R, how many times have I told you to think before you act? Now I have to clean up after your mess!@03590","R, sudah berapa kali kusuruh berpikir dulu? Kini aku harus bereskan kekacauanmu!@03590",YES,Entry 125 pesan stage
+125,0,70,0x4c7a,104,"The world no longer has a need for pitiful, fangless tigers. This battle will mark the end of Wu.@03905",Dunia tak butuh macan tak bertaring yang malang. Perang ini akan menandai akhir Wu.@03905,YES,Entry 125 pesan stage
+125,0,71,0x4ce2,73,The wisdom and courage of Wu will make you pay for your arrogance!@03906,Kebijaksanaan Wu akan membuatmu bayar kesombonganmu!@03906,YES,Entry 125 pesan stage
+125,0,72,0x4d2b,84,This is not how it should be going... How will they fare without my guidance?@03591,Ini tak seharusnya terjadi... Bagaimana mereka tanpa bimbinganku?@03591,YES,Entry 125 pesan stage
+125,0,73,0x4d7f,65,"My lord, forgive me. If I hadn't fallen for their trick...@03592","Tuanku, maafkan aku. Andai aku tak termakan tipu mereka...@03592",YES,Entry 125 pesan stage
+125,0,74,0x4dc0,94,Wu's fate has been sealed. Clean up the rest of this trash before it poisons the earth.@03907,Nasib Wu sudah ditutup. Bersihkan sampah ini sebelum mencemari bumi.@03907,YES,Entry 125 pesan stage
+125,0,75,0x4e1e,21,I cannot lose!@04108,Aku tak kalah!@04108,YES,Entry 125 pesan stage
+125,0,76,0x4e33,161,Over already?@04109,Selesai?@04109,YES,Entry 125 pesan stage
+125,0,77,0x4ed4,8,Defeat,Kalahi,YES,Entry 125 pesan stage
+125,0,78,0x4edc,9,C2%s,C2%s,YES,Entry 125 pesan stage
+125,0,79,0x4ee5,5,C1%s,C1%s,YES,Entry 125 pesan stage
+125,0,80,0x4eea,13,R withdraws.,R mundur.,YES,Entry 125 pesan stage
+125,0,81,0x4ef7,8,Defeat,Kalahi,YES,Entry 125 pesan stage
+125,0,82,0x4eff,5,C2%s,C2%s,YES,Entry 125 pesan stage
+125,0,83,0x4f04,7,R and,R dan,YES,Entry 125 pesan stage
+125,0,84,0x4f0b,5,C2%s,C2%s,YES,Entry 125 pesan stage
+125,0,85,0x4f10,18,R within 10 mins.,R 10mnt lagi,YES,Entry 125 pesan stage
+125,0,86,0x4f22,6,Take,Raih,YES,Entry 125 pesan stage
+125,0,87,0x4f28,5,C4%s,C4%s,YES,Entry 125 pesan stage
+125,0,88,0x4f2d,4,"R,","R,",YES,Entry 125 pesan stage
+125,0,89,0x4f31,5,C4%s,C4%s,YES,Entry 125 pesan stage
+125,0,90,0x4f36,7,R and,R dan,YES,Entry 125 pesan stage
+125,0,91,0x4f3d,5,C4%s,C4%s,YES,Entry 125 pesan stage
+125,0,92,0x4f42,19,R within 10 mins.,R 10mnt lagi,YES,Entry 125 pesan stage
+125,0,93,0x4f55,5,C4%s,C4%s,YES,Entry 125 pesan stage
+125,0,94,0x4f5a,783,R does not fall.,R tak jatuh.,YES,Entry 125 pesan stage
+125,0,95,0x5269,12,C2Zhou Fang,C2Zhou Fang,YES,Entry 125 pesan stage
+125,0,96,0x5275,23,R's plan has isolated,Rencana R menjebak,YES,Entry 125 pesan stage
+125,0,97,0x528c,10,C1Cao Xiu,C1Cao Xiu,YES,Entry 125 pesan stage
+125,0,98,0x5296,10,R within,R dlm,YES,Entry 125 pesan stage
+125,0,99,0x52a0,13,C4Wan Castle,C4Istana Wan,YES,Entry 125 pesan stage
+125,0,100,0x52ad,86,"R. If the castle falls, the morale of your soldiers will suffer a major blow. Rescue","R. Jika istana jatuh, semangat prajuritmu akan hancur. Selamatkan",YES,Entry 125 pesan stage
+125,0,101,0x5303,10,C1Cao Xiu,C1Cao Xiu,YES,Entry 125 pesan stage
+125,0,102,0x530d,15,R and capture,R dan rebut,YES,Entry 125 pesan stage
+125,0,103,0x531c,13,C4Wan Castle,C4Istana Wan,YES,Entry 125 pesan stage
+125,0,104,0x5329,71,"R with all haste. The enemy will be expecting your raid, and will use","R secepatnya. Musuh akan menantikan seranganmu, dan memakai",YES,Entry 125 pesan stage
+125,0,105,0x5370,10,C1Cao Xiu,C1Cao Xiu,YES,Entry 125 pesan stage
+125,0,106,0x537a,198,"R as bait. Look out for ambush troops, and proceed with caution.","R sebagai umpan. Waspadai pasukan sergap, dan maju hati-hati.",YES,Entry 125 pesan stage
