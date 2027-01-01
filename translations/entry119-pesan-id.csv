@@ -1,0 +1,140 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+119,0,0,0x132c,24,Fujiang North Watchpost,Pos Jaga Utara Fujiang,YES,Entry 119 pesan stage
+119,0,1,0x1344,18,Fujiang West Post,Pos Barat Fujiang,YES,Entry 119 pesan stage
+119,0,2,0x1356,18,Fujiang East Post,Pos Timur Fujiang,YES,Entry 119 pesan stage
+119,0,3,0x1368,24,Cheng Du Southeast Fort,Benteng Tg. Cheng Du,YES,Entry 119 pesan stage
+119,0,4,0x1380,23,Fujiang East Watchpost,Pos Jaga Timur Fujiang,YES,Entry 119 pesan stage
+119,0,5,0x1397,20,Luo North Watchpost,Pos Jaga Utara Luo,YES,Entry 119 pesan stage
+119,0,6,0x13ab,23,Fujiang Hill Watchpost,Pos Jaga Bukit Fujiang,YES,Entry 119 pesan stage
+119,0,7,0x13c2,11,Luo Castle,Istana Luo,YES,Entry 119 pesan stage
+119,0,8,0x13cd,19,Luo East Watchpost,Pos Jaga Timur Luo,YES,Entry 119 pesan stage
+119,0,9,0x13e0,24,Fujiang South Watchpost,Pos Jaga Sel. Fujiang,YES,Entry 119 pesan stage
+119,0,10,0x13f8,19,Luo West Watchpost,Pos Jaga Barat Luo,YES,Entry 119 pesan stage
+119,0,11,0x140b,14,Mian Zhu Fort,Benteng M Zhu,YES,Entry 119 pesan stage
+119,0,12,0x1419,20,Luo South Watchpost,Pos Jaga Sel. Luo,YES,Entry 119 pesan stage
+119,0,13,0x142d,21,Fu Castle North Post,Pos Utara Ist. Fu,YES,Entry 119 pesan stage
+119,0,14,0x1442,20,Fu Castle West Post,Pos Barat Ist. Fu,YES,Entry 119 pesan stage
+119,0,15,0x1456,10,Fu Castle,Ist. Fu,YES,Entry 119 pesan stage
+119,0,16,0x1460,16,Cheng Du Castle,Istana Cheng Du,YES,Entry 119 pesan stage
+119,0,17,0x1470,11,Third Gate,Gerbang 3,YES,Entry 119 pesan stage
+119,0,18,0x147b,12,Second Gate,Gerbang 2,YES,Entry 119 pesan stage
+119,0,19,0x1487,14348,First Gate,Gerbang 1,YES,Entry 119 pesan stage
+119,0,20,0x4c93,21,C1Liu Zhang's Forces,C1Pas. Liu Zhang,YES,Entry 119 pesan stage
+119,0,21,0x4ca8,61,R are on the verge of defeat! Hurry to their aid at once!,R hampir kalah! Cepat bantu mereka!,YES,Entry 119 pesan stage
+119,0,22,0x4ce5,19,C2Liu Bei's Forces,C2Pas. Liu Bei,YES,Entry 119 pesan stage
+119,0,23,0x4cf8,17,R are advancing!,R maju!,YES,Entry 119 pesan stage
+119,0,24,0x4d09,13,00Eliminate,00Habiskan,YES,Entry 119 pesan stage
+119,0,25,0x4d16,19,C2Liu Bei's Forces,C2Pas. Liu Bei,YES,Entry 119 pesan stage
+119,0,26,0x4d29,15,R approaching,R mendekat,YES,Entry 119 pesan stage
+119,0,27,0x4d38,24,C4Cheng Du Castle,C4Istana Cheng Du,YES,Entry 119 pesan stage
+119,0,28,0x4d50,19,C2Liu Bei's Forces,C2Pas. Liu Bei,YES,Entry 119 pesan stage
+119,0,29,0x4d63,15,R approaching,R mendekat,YES,Entry 119 pesan stage
+119,0,30,0x4d72,18,C4Cheng Du Castle,C4Istana Cheng Du,YES,Entry 119 pesan stage
+119,0,31,0x4d84,27,R have been eliminated!,R telah dilenyapkan!,YES,Entry 119 pesan stage
+119,0,32,0x4d9f,21,C1Liu Zhang's Forces,C1Pas. Liu Zhang,YES,Entry 119 pesan stage
+119,0,33,0x4db4,20,R are advancing!,R maju!,YES,Entry 119 pesan stage
+119,0,34,0x4dc8,10,C2Wei Yan,C2Wei Yan,YES,Entry 119 pesan stage
+119,0,35,0x4dd2,19,R is advancing!,R maju!,YES,Entry 119 pesan stage
+119,0,36,0x4de5,14,C2Huang Zhong,C2Huang Zhong,YES,Entry 119 pesan stage
+119,0,37,0x4df3,16,R is advancing!,R maju!,YES,Entry 119 pesan stage
+119,0,38,0x4e03,49,00Seize the fortresses and free the hostages!,00Rebut benteng dan bebaskan sandera!,YES,Entry 119 pesan stage
+119,0,39,0x4e34,21,C1Liu Zhang's Forces,C1Pas. Liu Zhang,YES,Entry 119 pesan stage
+119,0,40,0x4e49,10,R in the,R di,YES,Entry 119 pesan stage
+119,0,41,0x4e53,20,C4Fujiang east post,C4Pos timur Fujiang,YES,Entry 119 pesan stage
+119,0,42,0x4e67,22,R have been freed!,R telah bebas!,YES,Entry 119 pesan stage
+119,0,43,0x4e7d,21,C1Liu Zhang's Forces,C1Pas. Liu Zhang,YES,Entry 119 pesan stage
+119,0,44,0x4e92,6,R in,R di,YES,Entry 119 pesan stage
+119,0,45,0x4e98,13,C4Luo Castle,C4Istana Luo,YES,Entry 119 pesan stage
+119,0,46,0x4ea5,22,R have been freed!,R telah bebas!,YES,Entry 119 pesan stage
+119,0,47,0x4ebb,21,C1Liu Zhang's Forces,C1Pas. Liu Zhang,YES,Entry 119 pesan stage
+119,0,48,0x4ed0,6,R in,R di,YES,Entry 119 pesan stage
+119,0,49,0x4ed6,16,C4Mian Zhu Fort,C4Benteng M Zhu,YES,Entry 119 pesan stage
+119,0,50,0x4ee6,22,R have been freed!,R telah bebas!,YES,Entry 119 pesan stage
+119,0,51,0x4efc,11,C2Zhao Yun,C2Zhao Yun,YES,Entry 119 pesan stage
+119,0,52,0x4f07,18,R has arrived!,R sudah tiba!,YES,Entry 119 pesan stage
+119,0,53,0x4f19,11,C2Zhao Yun,C2Zhao Yun,YES,Entry 119 pesan stage
+119,0,54,0x4f24,17,R is enraged!,R murka!,YES,Entry 119 pesan stage
+119,0,55,0x4f35,12,C2Zhang Fei,C2Zhang Fei,YES,Entry 119 pesan stage
+119,0,56,0x4f41,18,R has arrived!,R sudah tiba!,YES,Entry 119 pesan stage
+119,0,57,0x4f53,12,C2Zhang Fei,C2Zhang Fei,YES,Entry 119 pesan stage
+119,0,58,0x4f5f,17,R is enraged!,R murka!,YES,Entry 119 pesan stage
+119,0,59,0x4f70,14,C2Zhuge Liang,C2Zhuge Liang,YES,Entry 119 pesan stage
+119,0,60,0x4f7e,28,R's Forces have arrived!,Pas. R sudah tiba!,YES,Entry 119 pesan stage
+119,0,61,0x4f9a,19,C2Liu Bei's Forces,C2Pas. Liu Bei,YES,Entry 119 pesan stage
+119,0,62,0x4fad,203,R have launched a full-scale assault!,R melancarkan serbuan besar!,YES,Entry 119 pesan stage
+119,0,63,0x5078,74,My lord! Additional enemy forces have been spotted moving this way!@03783,Tuanku! Pasukan musuh tambahan terlihat bergerak ke sini!@03783,YES,Entry 119 pesan stage
+119,0,64,0x50c2,110,"Cheng Du is on the verge of collapse and the enemy continues to press the attack. Yet, you seem unperturbed,","Cheng Du hampir runtuh dan musuh terus menyerang. Namun kau tampak tenang,",YES,Entry 119 pesan stage
+119,0,65,0x5130,10,C1Ma Chao,C1Ma Chao,YES,Entry 119 pesan stage
+119,0,66,0x513a,11,R...@03784,R...@03784,YES,Entry 119 pesan stage
+119,0,67,0x5145,73,"No matter how dire the circumstances, my sole duty is to protect Master","Seburuk apa pun keadaannya, tugasku hanya melindungi Tuan",YES,Entry 119 pesan stage
+119,0,68,0x518e,12,C1Liu Zhang,C1Liu Zhang,YES,Entry 119 pesan stage
+119,0,69,0x519a,9,R.@03785,R.@03785,YES,Entry 119 pesan stage
+119,0,70,0x51a3,91,"Hmph, how valiant of you. It will be my pleasure to witness your prowess first hand.@03786","Hmph, gagah sekali. Aku senang bisa menyaksikan keahlianmu langsung.@03786",YES,Entry 119 pesan stage
+119,0,71,0x51fe,8,Master,Tuan,YES,Entry 119 pesan stage
+119,0,72,0x5206,12,C1Liu Zhang,C1Liu Zhang,YES,Entry 119 pesan stage
+119,0,73,0x5212,23,"R, are you well?@03787","R, kau tak apa?@03787",YES,Entry 119 pesan stage
+119,0,74,0x5229,114,"Hmm, reinforcements? I am in your debt, brave warrior! However, the enemy is still inside the castle! Help!@03788","Hmm, bala bantuan? Aku berutang budi, prajurit pemberani! Tapi musuh masih di dalam istana! Tolong!@03788",YES,Entry 119 pesan stage
+119,0,75,0x529b,83,The enemy tremble in fear before my might. Now is the time to counterattack!@03789,Musuh gemetar takut melihat kekuatanku. Kini saatnya balas menyerang!@03789,YES,Entry 119 pesan stage
+119,0,76,0x52ee,5,For,For,YES,Entry 119 pesan stage
+119,0,77,0x52f3,10,C2Liu Bei,C2Liu Bei,YES,Entry 119 pesan stage
+119,0,78,0x52fd,22,R... I... destroy...,R... Aku... Hancur,YES,Entry 119 pesan stage
+119,0,79,0x5313,12,C1Liu Zhang,C1Liu Zhang,YES,Entry 119 pesan stage
+119,0,80,0x531f,9,R!@03790,R!@03790,YES,Entry 119 pesan stage
+119,0,81,0x5328,15,It looks like,Sepertinya,YES,Entry 119 pesan stage
+119,0,82,0x5337,10,C2Wei Yan,C2Wei Yan,YES,Entry 119 pesan stage
+119,0,83,0x5341,71,"R couldn't help himself. Ha, I can't let him have all the glory!@03791","R tak bisa menahan diri. Ha, aku juga mau kejayaan!@03791",YES,Entry 119 pesan stage
+119,0,84,0x5388,98,Ahh! You're quite a gifted warrior! It's a shame that your talents are wasted on the enemy!@03792,Ahh! Kau prajurit berbakat! Sayang sekali bakatmu terbuang pada musuh!@03792,YES,Entry 119 pesan stage
+119,0,85,0x53ea,6,This,Si,YES,Entry 119 pesan stage
+119,0,86,0x53f0,10,C2Wei Yan,C2Wei Yan,YES,Entry 119 pesan stage
+119,0,87,0x53fa,112,R was a fierce and loyal warrior... ... It is some comfort that such qualities still exist in this world.@03793,R prajurit gagah dan setia...... Sedikit melegakan bahwa sifat itu masih ada di dunia ini.@03793,YES,Entry 119 pesan stage
+119,0,88,0x546a,81,My lord! One of our officers is being held prisoner in the enemy fortress!@03794,Tuanku! Salah satu perwira kita ditahan di benteng musuh!@03794,YES,Entry 119 pesan stage
+119,0,89,0x54bb,81,I cannot abandon one of our own. I will take that fortress and rescue him!@03795,Aku tak bisa meninggalkan anak buahku. Kubebaskan dia dari benteng itu!@03795,YES,Entry 119 pesan stage
+119,0,90,0x550c,67,Th-Thank you! I will repay my debt by fighting at your side!@03796,Terima kasih! Kubalas budimu dengan bertarung di sisimu!@03796,YES,Entry 119 pesan stage
+119,0,91,0x554f,89,Your soul seems to be one of duty and justice. I am honored to face you in battle.@03797,Jiwamu penuh tugas dan keadilan. Aku merasa terhormat menghadapimu.@03797,YES,Entry 119 pesan stage
+119,0,92,0x55a8,126,This enemy wielded his spear with purity and skill... His lord must be one of great chivalry to command one such as he.@03798,Musuh ini memakai tombaknya dengan murni dan cekatan... Tuannya pasti ksatria agung yang memimpin orang sepertinya.@03798,YES,Entry 119 pesan stage
+119,0,93,0x5626,99,"Hey, you seem pretty tough! Why don't you try and face me?! Now, no running away, you hear?!@03799","Hei, kau tampak tangguh! Kenapa tak hadapi aku?! Jangan kabur, dengar?!@03799",YES,Entry 119 pesan stage
+119,0,94,0x5689,60,Hey! I said no running! Where's your sense of pride?!@03800,"Hei! Jangan kabur, kataku! Mana harga dirimu?!@03800",YES,Entry 119 pesan stage
+119,0,95,0x56c5,80,"Hah! Not bad at all, friend! We'll have to continue this some other time.@03801","Hah! Lumayan juga, kawan! Kita lanjutkan lain kali.@03801",YES,Entry 119 pesan stage
+119,0,96,0x5715,99,I shall withdraw for now. It was fortuitous that I was able to witness your might firsthand.@03802,Aku mundur dulu. Beruntung sekali bisa menyaksikan kekuatanmu langsung.@03802,YES,Entry 119 pesan stage
+119,0,97,0x5778,63,What does one as treacherous as you know of the future?!@03803,"Apa yang kau tahu soal masa depan, dasar pengkhianat?!@03803",YES,Entry 119 pesan stage
+119,0,98,0x57b7,106,I hope you are not satisfied with such a miserable performance! You bring shame upon the house of Master,Kuharap kau tak puas dengan penampilan menyedihkan itu! Kau memalukan keluarga Tuan,YES,Entry 119 pesan stage
+119,0,99,0x5821,11,C1Zhang Lu,C1Zhang Lu,YES,Entry 119 pesan stage
+119,0,100,0x582c,9,R!@03804,R!@03804,YES,Entry 119 pesan stage
+119,0,101,0x5835,77,... Such fearsome strength! I may have underestimated his abilities...@03805,... Kekuatan yang mengerikan! Mungkin aku meremehkannya...@03805,YES,Entry 119 pesan stage
+119,0,102,0x5882,149,Hmph! Defeating a single officer does nothing to change the tide of battle. Perhaps you lack the courage to probe deeper into enemy territory?@03806,Hmph! Mengalahkan satu perwira tak mengubah arus perang. Mungkin kau tak berani menembus wilayah musuh lebih dalam?@03806,YES,Entry 119 pesan stage
+119,0,103,0x5917,20,What?! He defeated,Apa?! Dia kalahkan,YES,Entry 119 pesan stage
+119,0,104,0x592b,12,C2Zhang Fei,C2Zhang Fei,YES,Entry 119 pesan stage
+119,0,105,0x5937,70,R?! How is that possible?! He was said to be nigh unstoppable!@03807,R?! Bagaimana mungkin?! Katanya dia nyaris tak terhentikan!@03807,YES,Entry 119 pesan stage
+119,0,106,0x597d,10,C2Liu Bei,C2Liu Bei,YES,Entry 119 pesan stage
+119,0,107,0x5987,49,R's army has finally withdrawn. And yet...@03808,Pasukan R akhirnya mundur. Namun...@03808,YES,Entry 119 pesan stage
+119,0,108,0x59b8,34,I felt something... noble within,Kurasakan sesuatu... Mulia dalam,YES,Entry 119 pesan stage
+119,0,109,0x59da,10,C2Liu Bei,C2Liu Bei,YES,Entry 119 pesan stage
+119,0,110,0x59e4,40,R... I must learn more about him.@03809,R... Aku harus mengenalnya lebih.@03809,YES,Entry 119 pesan stage
+119,0,111,0x5a0c,59,"With this spear, I shall drive off the enemies of my lord","Dengan tombak ini, kuusir musuh junjunganku",YES,Entry 119 pesan stage
+119,0,112,0x5a47,10,C2Liu Bei,C2Liu Bei,YES,Entry 119 pesan stage
+119,0,113,0x5a51,9,R!@03377,R!@03377,YES,Entry 119 pesan stage
+119,0,114,0x5a5a,32,Flee while you still can!@04117,Kabur selagi bisa!@04117,YES,Entry 119 pesan stage
+119,0,115,0x5a7a,47,You'll regret the day you even heard the name,Kau akan sesali hari kau mendengar nama,YES,Entry 119 pesan stage
+119,0,116,0x5aa9,12,C2Zhang Fei,C2Zhang Fei,YES,Entry 119 pesan stage
+119,0,117,0x5ab5,9,R!@00388,R!@00388,YES,Entry 119 pesan stage
+119,0,118,0x5abe,118,I want the entire army to charge the enemy main camp. It will take nothing less than that to emerge victorious.@00403,Aku ingin seluruh pasukan menyerbu kemah utama musuh. Hanya itu yang bisa membawa kemenangan.@00403,YES,Entry 119 pesan stage
+119,0,119,0x5b34,68,"For my friends, for my people, for our future; I cannot lose!@02688","Demi kawanku, rakyatku, masa depan kita; aku tak boleh kalah!@02688",YES,Entry 119 pesan stage
+119,0,120,0x5b78,22,Yeah! Fight me!@04162,Ya! Lawan aku!@04162,YES,Entry 119 pesan stage
+119,0,121,0x5b8e,23,Victory is mine!@04163,Kemenanganku!@04163,YES,Entry 119 pesan stage
+119,0,122,0x5ba5,33,Now I shall deal with you.@04122,Kini kuhadapi kau.@04122,YES,Entry 119 pesan stage
+119,0,123,0x5bc6,166,You are powerless.@04123,Kau tak berdaya.@04123,YES,Entry 119 pesan stage
+119,0,124,0x5c6c,8,Defeat,Kalahi,YES,Entry 119 pesan stage
+119,0,125,0x5c74,9,C2%s,C2%s,YES,Entry 119 pesan stage
+119,0,126,0x5c7d,5,C1%s,C1%s,YES,Entry 119 pesan stage
+119,0,127,0x5c82,13,R withdraws.,R mundur.,YES,Entry 119 pesan stage
+119,0,128,0x5c8f,37,Player maintains at least 30%% Life.,Nyawa pemain tetap minimal 30%%.,YES,Entry 119 pesan stage
+119,0,129,0x5cb4,76,Defeat at least 10 enemy units and score at least 300 K.O.s within 15 mins.,Kalahkan sedikitnya 10 unit musuh dan raih 300 K.O. Dalam 15 mnt.,YES,Entry 119 pesan stage
+119,0,130,0x5d00,796,Take all bases within 20 mins.,Rebut semua markas 20mnt.,YES,Entry 119 pesan stage
+119,0,131,0x601c,31,Enemy forces have infiltrated,Musuh telah menyusup ke,YES,Entry 119 pesan stage
+119,0,132,0x603b,18,C4Cheng Du Castle,C4Istana Cheng Du,YES,Entry 119 pesan stage
+119,0,133,0x604d,8,"R, and","R, dan",YES,Entry 119 pesan stage
+119,0,134,0x6055,12,C1Liu Zhang,C1Liu Zhang,YES,Entry 119 pesan stage
+119,0,135,0x6061,125,"R is on the verge of defeat. With reports of enemy reinforcements on the way, the first priority is to ensure the safety of","R hampir kalah. Dengan laporan bala bantuan musuh dalam perjalanan, prioritas utama adalah memastikan keselamatan",YES,Entry 119 pesan stage
+119,0,136,0x60de,12,C1Liu Zhang,C1Liu Zhang,YES,Entry 119 pesan stage
+119,0,137,0x60ea,85,R. This will open up the opportunity to link with your allies and expel the invader,R. Ini membuka peluang bergabung dengan sekutumu dan mengusir penjajah,YES,Entry 119 pesan stage
+119,0,138,0x613f,145,C2Liu Bei,C2Liu Bei,YES,Entry 119 pesan stage

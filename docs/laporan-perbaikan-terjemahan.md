@@ -1101,3 +1101,23 @@ Berkas: `entry117-pesan-id.csv`, `entry118-pesan-id.csv`.
 Tujuh baris dipendekkan sebelum CSV ditulis (`@03971`, `@03977`, `@03991`,
 `@02780`, `@02998`, `@04001`, `@04012`); fragmen nama (`C2Yuan Tan`, `C2Tan`)
 dan placeholder `%s` dibiarkan apa adanya.
+
+### Batch kedua puluh enam: entry 119 (139) + 120 (138) string — selesai
+
+Cheng Du (Liu Zhang bertahan dari Liu Bei; misi membebaskan sandera di benteng
+Fujiang/Luo/Mian Zhu) dan Jiang Ling/Chang Sha (Wu vs. Shu; Ling Tong menutup
+jalur bala bantuan, Zhuge Liang & Yue Ying menyelidiki Istana Jiang Ling).
+Berkas: `entry119-pesan-id.csv`, `entry120-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `00Seize the fortresses and free the hostages!` | `00Rebut benteng dan bebaskan sandera!` |
+| `R in the` … `R have been freed!` | `R di` … `R telah bebas!` |
+| `R has appeared! He has blocked off the point at which reinforcements are expected!` | `R muncul! Ia menutup titik kedatangan bala bantuan!` |
+| `Player maintains at least 30%% Life.` | `Nyawa pemain tetap minimal 30%%.` |
+
+`Watchpost` → `Pos Jaga`, `Fort` → `Benteng` (`Btg.` bila slot sempit),
+`Castle` → `Istana`, `Wu Main Camp` → `Kemah Ut. Wu`, `K.O.s` → `K.O.`,
+`within N mins.` → `dlm N mnt.`/`Nmnt lagi`.
+Delapan baris dipendekkan sebelum CSV ditulis (`@03787`, `@03790`, `@03830`,
+`@03836`, `@03839`, `@04163`, baris `R... Aku... hancur`, `Rebut semua markas 20mnt.`).
