@@ -1,0 +1,62 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+90,0,0,0x132c,19,He Fei West Castle,Istana Brt. He Fei,YES,Entry90 pesan stage
+90,0,1,0x133f,23,He Fei North Watchpost,Pos Jaga Utara He Fei,YES,Entry90 pesan stage
+90,0,2,0x1356,23,Chao Hu Northwest Fort,Benteng BL Chao Hu,YES,Entry90 pesan stage
+90,0,3,0x136d,23,Chao Hu Northeast Fort,Benteng TL Chao Hu,YES,Entry90 pesan stage
+90,0,4,0x1384,22,He Fei East Watchpost,Pos Jaga Timur He Fei,YES,Entry90 pesan stage
+90,0,5,0x139a,19,He Fei East Castle,Istana Tim. He Fei,YES,Entry90 pesan stage
+90,0,6,0x13ad,22,He Fei West Watchpost,Pos Jaga Barat He Fei,YES,Entry90 pesan stage
+90,0,7,0x13c3,18,Chao Hu West Fort,Benteng B Chao Hu,YES,Entry90 pesan stage
+90,0,8,0x13d5,18,Chao Hu East Fort,Benteng T Chao Hu,YES,Entry90 pesan stage
+90,0,9,0x13e7,23,Chao Hu Southwest Camp,Kemah BD Chao Hu,YES,Entry90 pesan stage
+90,0,10,0x13fe,19,Chao Hu South Fort,Benteng S. Chao Hu,YES,Entry90 pesan stage
+90,0,11,0x1411,9330,He Fei West Castle Gate,Gerbang Istana B He Fei,YES,Entry90 pesan stage
+90,0,12,0x3883,11,C2Zhou Tai,C2Zhou Tai,YES,Entry90 pesan stage
+90,0,13,0x388e,38,R has arrived from the northeast and,R tiba dari timur laut dan,YES,Entry90 pesan stage
+90,0,14,0x38b4,12,C2Huang Gai,C2Huang Gai,YES,Entry90 pesan stage
+90,0,15,0x38c0,22,R from the southwest!,R dari barat daya!,YES,Entry90 pesan stage
+90,0,16,0x38d6,13,00Lower the,00Turunkan,YES,Entry90 pesan stage
+90,0,17,0x38e3,13,C4drawbridge,C4jembatan,YES,Entry90 pesan stage
+90,0,18,0x38f0,27,R by attacking its planks!,R dengan serang papannya!,YES,Entry90 pesan stage
+90,0,19,0x390b,8,02Take,02Raih,YES,Entry90 pesan stage
+90,0,20,0x3913,21,C4East He Fei Castle,C4Istana T He Fei,YES,Entry90 pesan stage
+90,0,21,0x3928,88,R to lower the enemy's spirit!,R turunkan semangat musuh!,YES,Entry90 pesan stage
+90,0,22,0x3980,11,Let's go!,Ayo!,YES,Entry90 pesan stage
+90,0,23,0x398b,12,C1Diao Chan,C1Diao Chan,YES,Entry90 pesan stage
+90,0,24,0x3997,45,R would love to have the Imperial Seal that,R ingin sekali punya Segel Kaisar yang,YES,Entry90 pesan stage
+90,0,25,0x39c4,11,C2Sun Jian,C2Sun Jian,YES,Entry90 pesan stage
+90,0,26,0x39cf,15,R holds!@03415,R pegang@03415,YES,Entry90 pesan stage
+90,0,27,0x39de,34,I shall deal with this one.@03416,Biar kuurus yang ini.@03416,YES,Entry90 pesan stage
+90,0,28,0x3a00,90,Ugh... Losing the castle is not good. And the troops are starting to panic as well.@03417,Ugh... Kehilangan istana itu buruk. Pasukan pun mulai panik.@03417,YES,Entry90 pesan stage
+90,0,29,0x3a5a,44,You vermin! You have no chance against me!,Hama! Kau tak punya peluang lawanku!,YES,Entry90 pesan stage
+90,0,30,0x3a86,11,C2Sun Jian,C2Sun Jian,YES,Entry90 pesan stage
+90,0,31,0x3a91,46,"R, hand over the Imperial Seal at once!@03418","R, serahkan Segel Kaisar sekarang juga!@03418",YES,Entry90 pesan stage
+90,0,32,0x3abf,53,My lord! Enemy reinforcements are approaching!@03396,Tuanku! Bala bantuan musuh mendekat!@03396,YES,Entry90 pesan stage
+90,0,33,0x3af4,24,Come and face me!@04152,Hadapi aku!@04152,YES,Entry90 pesan stage
+90,0,34,0x3b0c,26,Hey! You giving up?@04153,Hei! Kau menyerah?@04153,YES,Entry90 pesan stage
+90,0,35,0x3b26,31,I do not lose! Let's go!@04154,Aku tak kalah! Ayo!@04154,YES,Entry90 pesan stage
+90,0,36,0x3b45,179,You're just not strong enough.@04155,Kau belum cukup kuat.@04155,YES,Entry90 pesan stage
+90,0,37,0x3bf8,8,Defeat,Kalahi,YES,Entry90 pesan stage
+90,0,38,0x3c00,9,C2%s,C2%s,YES,Entry90 pesan stage
+90,0,39,0x3c09,5,C1%s,C1%s,YES,Entry90 pesan stage
+90,0,40,0x3c0e,13,R withdraws.,R mundur.,YES,Entry90 pesan stage
+90,0,41,0x3c1b,8,Defeat,Kalahi,YES,Entry90 pesan stage
+90,0,42,0x3c23,5,C2%s,C2%s,YES,Entry90 pesan stage
+90,0,43,0x3c28,7,R and,R dan,YES,Entry90 pesan stage
+90,0,44,0x3c2f,5,C2%s,C2%s,YES,Entry90 pesan stage
+90,0,45,0x3c34,13,R in 15 min.,R 15mnt lagi,YES,Entry90 pesan stage
+90,0,46,0x3c41,48,At least 6 of your units survive until victory.,Sedikitnya 6 unitmu bertahan sampai menang.,YES,Entry90 pesan stage
+90,0,47,0x3c71,6,Take,Raih,YES,Entry90 pesan stage
+90,0,48,0x3c77,5,C4%s,C4%s,YES,Entry90 pesan stage
+90,0,49,0x3c7c,7,R and,R dan,YES,Entry90 pesan stage
+90,0,50,0x3c83,5,C4%s,C4%s,YES,Entry90 pesan stage
+90,0,51,0x3c88,788,R and win in 20 min.,"R, menang 20mnt.",YES,Entry90 pesan stage
+90,0,52,0x3f9c,27,Your army will advance on,Pasukanmu akan maju ke,YES,Entry90 pesan stage
+90,0,53,0x3fb7,22,C4West Hei Fei Castle,C4Istana B He Fei,YES,Entry90 pesan stage
+90,0,54,0x3fcd,10,"R, where","R, di",YES,Entry90 pesan stage
+90,0,55,0x3fd7,11,C2Sun Jian,C2Sun Jian,YES,Entry90 pesan stage
+90,0,56,0x3fe2,168,"R dwells, from three directions. However, the defenses at each base will be solid, so you must fully assist your allies every way you can. Pay particular attention to","R berada, dari tiga arah. Namun, pertahanan tiap markas kuat, jadi bantu sekutumu sepenuhnya dengan segala cara. Perhatikan khusus",YES,Entry90 pesan stage
+90,0,57,0x408a,8,C1Lu Bu,C1Lu Bu,YES,Entry90 pesan stage
+90,0,58,0x4092,48,"R, as he may suddenly break ranks to strike at","R, bisa tiba-tiba keluar barisan dan serang",YES,Entry90 pesan stage
+90,0,59,0x40c2,11,C2Sun Jian,C2Sun Jian,YES,Entry90 pesan stage
+90,0,60,0x40cd,207,R. Taking the bases that dot the landscape should demoralize the enemy.,R. Menguasai markas yang tersebar akan mematahkan semangat musuh.,YES,Entry90 pesan stage

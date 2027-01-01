@@ -1,0 +1,87 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+91,0,0,0x132c,11,Mt. Cha Qi,G. Cha Qi,YES,Entry91 pesan stage
+91,0,1,0x1337,20,Tian Dang West Post,Pos Barat Tian Dang,YES,Entry91 pesan stage
+91,0,2,0x134b,14,Mt. Tian Dang,G. Tian Dang,YES,Entry91 pesan stage
+91,0,3,0x1359,17,Cha Qi East Camp,Kemah T. Cha Qi,YES,Entry91 pesan stage
+91,0,4,0x136a,21,Tian Dang South Post,Pos Slt. Tian Dang,YES,Entry91 pesan stage
+91,0,5,0x137f,18,Cha Qi South Camp,Kemah S. Cha Qi,YES,Entry91 pesan stage
+91,0,6,0x1391,20,Ding Jun North Post,Pos Utara Ding Jun,YES,Entry91 pesan stage
+91,0,7,0x13a5,19,Ding Jun East Post,Pos Timur Ding Jun,YES,Entry91 pesan stage
+91,0,8,0x13b8,19,Ding Jun West Post,Pos Barat Ding Jun,YES,Entry91 pesan stage
+91,0,9,0x13cb,13,Mt. Ding Jun,G. Ding Jun,YES,Entry91 pesan stage
+91,0,10,0x13d8,21,Tian Dang South Gate,Gerbang S. Tian Dang,YES,Entry91 pesan stage
+91,0,11,0x13ed,12615,Ding Jun West Gate,Gerbang B Ding Jun,YES,Entry91 pesan stage
+91,0,12,0x4534,7,00The,00,YES,Entry91 pesan stage
+91,0,13,0x453b,13,C1Wei Forces,C1Pas. Wei,YES,Entry91 pesan stage
+91,0,14,0x4548,20,R are advancing on,R maju ke,YES,Entry91 pesan stage
+91,0,15,0x455c,19,C4Mt. Cha Qi,C4G. Cha Qi,YES,Entry91 pesan stage
+91,0,16,0x456f,14,C2Huang Zhong,C2Huang Zhong,YES,Entry91 pesan stage
+91,0,17,0x457d,34,R is inspired and is charging!,R semangat dan menyerbu!,YES,Entry91 pesan stage
+91,0,18,0x459f,6,C2Shu,C2Shu,YES,Entry91 pesan stage
+91,0,19,0x45a5,37,R reinforcements are approaching!,Bala bantuan R mendekat!,YES,Entry91 pesan stage
+91,0,20,0x45ca,11,C2Zhao Yun,C2Zhao Yun,YES,Entry91 pesan stage
+91,0,21,0x45d5,25,R's Forces have arrived!,Pasukan R sudah tiba!,YES,Entry91 pesan stage
+91,0,22,0x45ee,7,11The,11,YES,Entry91 pesan stage
+91,0,23,0x45f5,13,C1Wei Forces,C1Pas. Wei,YES,Entry91 pesan stage
+91,0,24,0x4602,33,R launched an all-out attack!,R lancarkan serangan total!,YES,Entry91 pesan stage
+91,0,25,0x4623,10,C2Ma Chao,C2Ma Chao,YES,Entry91 pesan stage
+91,0,26,0x462d,17,R is turning to,R beralih ke,YES,Entry91 pesan stage
+91,0,27,0x463e,16,C4Mt. Tian Dang,C4G. Tian Dang,YES,Entry91 pesan stage
+91,0,28,0x464e,13,R to assist,R bantu,YES,Entry91 pesan stage
+91,0,29,0x465b,16,C2Liu Bei,C2Liu Bei,YES,Entry91 pesan stage
+91,0,30,0x466b,14,C1Xiahou Yuan,C1Xiahou Yuan,YES,Entry91 pesan stage
+91,0,31,0x4679,103,R is inspired!,R semangat!,YES,Entry91 pesan stage
+91,0,32,0x46e0,97,They have taken the high ground and put us at a disadvantage. We must take Mt. Cha Qi away from,Mereka kuasai tempat tinggi dan merugikan kita. Kita harus rebut G. Cha Qi dari,YES,Entry91 pesan stage
+91,0,33,0x4741,10,C2Liu Bei,C2Liu Bei,YES,Entry91 pesan stage
+91,0,34,0x474b,9,R!@03419,R!@03419,YES,Entry91 pesan stage
+91,0,35,0x4754,11,Troops of,Pasukan,YES,Entry91 pesan stage
+91,0,36,0x475f,10,C1Cao Cao,C1Cao Cao,YES,Entry91 pesan stage
+91,0,37,0x4769,72,R! Watch the advantage experience can bring to a battle! Forward!@03420,R! Lihat keunggulan pengalaman dalam perang! Maju!@03420,YES,Entry91 pesan stage
+91,0,38,0x47b1,72,"Come on, old man! Are you really in that much of a hurry to die?!@03421","Ayo, orang tua! Kau begitu buru-buru mau mati?!@03421",YES,Entry91 pesan stage
+91,0,39,0x47f9,93,Your youth and inexperience are as clear as day! You should worry more about yourself!@03422,Mudamu dan kurang pengalamanmu jelas sekali! Pikirkan dirimu sendiri!@03422,YES,Entry91 pesan stage
+91,0,40,0x4856,92,We have succeeded in taking back Mt. Cha Qi! Now we can concentrate on attacking Shu!@03423,Kita berhasil merebut G. Cha Qi kembali! Kini kita bisa fokus menyerang Shu!@03423,YES,Entry91 pesan stage
+91,0,41,0x48b2,49,My lord! Enemy reinforcements approaching!@03424,Tuanku! Bala bantuan musuh mendekat!@03424,YES,Entry91 pesan stage
+91,0,42,0x48e3,17,We shall attack,Kita serang,YES,Entry91 pesan stage
+91,0,43,0x48f4,10,C2Liu Bei,C2Liu Bei,YES,Entry91 pesan stage
+91,0,44,0x48fe,66,R and drive Shu out of Han Zhong! Advance on Mt. Tian Dang!@03425,R dan usir Shu dari Han Zhong! Maju ke G. Tian Dang!@03425,YES,Entry91 pesan stage
+91,0,45,0x4940,52,Forward! We must take Han Zhong and establish Lord,Maju! Kita harus rebut Han Zhong dan jadikan Tuan,YES,Entry91 pesan stage
+91,0,46,0x4974,10,C2Liu Bei,C2Liu Bei,YES,Entry91 pesan stage
+91,0,47,0x497e,17,R as King!@03426,"R, Raja!@03426",YES,Entry91 pesan stage
+91,0,48,0x498f,6,Lord,Tuan,YES,Entry91 pesan stage
+91,0,49,0x4995,10,C2Liu Bei,C2Liu Bei,YES,Entry91 pesan stage
+91,0,50,0x499f,66,R is in danger! I shall move to assist him! Hang in there!@03427,R dalam bahaya! Aku datang membantu! Bertahanlah!@03427,YES,Entry91 pesan stage
+91,0,51,0x49e1,10,C2Liu Bei,C2Liu Bei,YES,Entry91 pesan stage
+91,0,52,0x49eb,66,R is pulling out of Han Zhong now. We have claimed victory!@03428,R menarik diri dari Han Zhong. Kita sudah menang!@03428,YES,Entry91 pesan stage
+91,0,53,0x4a2d,63,"The old man's got some guts, but he's left himself wide open.","Si tua itu berani, tapi dia membiarkan diri terbuka.",YES,Entry91 pesan stage
+91,0,54,0x4a6c,11,C1Zhang He,C1Zhang He,YES,Entry91 pesan stage
+91,0,55,0x4a77,60,"R, I'll keep him occupied, you go take that mountain!@03848","R, kualihkan perhatiannya, kau rebut gunung itu!@03848",YES,Entry91 pesan stage
+91,0,56,0x4ab3,127,What a delightfully bold plan... I will carry it out with the dazzling beauty of a prancing deer amidst the driven snow!@03849,Rencana berani yang menawan... Akan kujalankan dengan indah seperti rusa menari di tengah salju!@03849,YES,Entry91 pesan stage
+91,0,57,0x4b32,108,"General! In the name of victory, will you not be my partner and dance with me on the field of battle?@03850","Jenderal! Demi kemenangan, maukah kau jadi pasanganku dan menari di medan perang?@03850",YES,Entry91 pesan stage
+91,0,58,0x4b9e,93,Dance?! What do I look like to you?! Forget about that and just run the enemy through!@03851,"Menari?! Kau pikir aku apa?! Sudahlah, tusuk saja musuhnya!@03851",YES,Entry91 pesan stage
+91,0,59,0x4bfb,77,"We've reclaimed Mount Cha Qi! It's the beginning of the end, Shu scum!@03852","Gunung Cha Qi sudah kita rebut! Ini awal kehancuranmu, sampah Shu!@03852",YES,Entry91 pesan stage
+91,0,60,0x4c48,33,Now I shall deal with you.@04122,Kini kuurus kau.@04122,YES,Entry91 pesan stage
+91,0,61,0x4c69,167,You are powerless.@04123,Kau tak berdaya.@04123,YES,Entry91 pesan stage
+91,0,62,0x4d10,8,Defeat,Kalahi,YES,Entry91 pesan stage
+91,0,63,0x4d18,9,C2%s,C2%s,YES,Entry91 pesan stage
+91,0,64,0x4d21,5,C1%s,C1%s,YES,Entry91 pesan stage
+91,0,65,0x4d26,13,R withdraws.,R mundur.,YES,Entry91 pesan stage
+91,0,66,0x4d33,8,Defeat,Kalahi,YES,Entry91 pesan stage
+91,0,67,0x4d3b,5,C2%s,C2%s,YES,Entry91 pesan stage
+91,0,68,0x4d40,7,R and,R dan,YES,Entry91 pesan stage
+91,0,69,0x4d47,5,C1%s,C1%s,YES,Entry91 pesan stage
+91,0,70,0x4d4c,12,R survives.,R bertahan.,YES,Entry91 pesan stage
+91,0,71,0x4d58,6,Take,Raih,YES,Entry91 pesan stage
+91,0,72,0x4d5e,5,C4%s,C4%s,YES,Entry91 pesan stage
+91,0,73,0x4d63,7,R and,R dan,YES,Entry91 pesan stage
+91,0,74,0x4d6a,5,C4%s,C4%s,YES,Entry91 pesan stage
+91,0,75,0x4d6f,13,R in 15 min.,R 15mnt lagi,YES,Entry91 pesan stage
+91,0,76,0x4d7c,796,None of your units withdraw.,Tak ada unitmu yang mundur.,YES,Entry91 pesan stage
+91,0,77,0x5098,28,While the distance between,Walau jarak antara,YES,Entry91 pesan stage
+91,0,78,0x50b4,15,C4Mt. Ding Jun,C4G. Ding Jun,YES,Entry91 pesan stage
+91,0,79,0x50c3,32,R and the enemy's main camp at,R dan kemah utama musuh di,YES,Entry91 pesan stage
+91,0,80,0x50e3,16,C4Mt. Tian Dang,C4G. Tian Dang,YES,Entry91 pesan stage
+91,0,81,0x50f3,104,"R is not that great, the camp defenses are solid and they also have forces eager to fight stationed at","R tak begitu jauh, pertahanan kemah kuat dan mereka juga punya pasukan siap tempur di",YES,Entry91 pesan stage
+91,0,82,0x515b,13,C4Mt. Cha Qi,C4G. Cha Qi,YES,Entry91 pesan stage
+91,0,83,0x5168,97,R. There is a chance the enemy could find a weakness. Begin by clearing out the enemy forces at,R. Musuh mungkin menemukan celah. Mulailah dengan menghabisi pasukan musuh di,YES,Entry91 pesan stage
+91,0,84,0x51c9,13,C4Mt. Cha Qi,C4G. Cha Qi,YES,Entry91 pesan stage
+91,0,85,0x51d6,226,R to prevent future problems. Taking control of both mountains will likely decide the battle.,R untuk mencegah masalah. Menguasai kedua gunung kemungkinan besar menentukan perang.,YES,Entry91 pesan stage

@@ -913,3 +913,17 @@ Berkas: `translations/entry88-pesan-id.csv`, `translations/entry89-pesan-id.csv`
 | `So this dolt is trying to stop me...` | `Jadi si bodoh ini mau menghalangiku... Tak bisa kirim orang seukuranku?` |
 
 `Tiger of Jiang Dong` → `Macan Jiang Dong`, `Imperial Court` → `Istana` (konsisten gaya).
+
+### Batch keempat belas: entry 90 (61 string) & entry 91 (86 string) — selesai
+
+**He Fei** (Diao Chan/Lu Bu vs Sun Jian) dan **Ding Jun / Han Zhong** (Wei vs Shu).
+Berkas: `translations/entry90-pesan-id.csv`, `translations/entry91-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `R, hand over the Imperial Seal at once!` | `R, serahkan Segel Kaisar sekarang juga!` |
+| `They have taken the high ground and put us at a disadvantage.` | `Mereka kuasai tempat tinggi dan merugikan kita.` |
+| `What a delightfully bold plan... I will carry it out with the dazzling beauty...` | `Rencana berani yang menawan... Akan kujalankan dengan indah seperti rusa menari di tengah salju!` |
+| `Dance?! What do I look like to you?!` | `Menari?! Kau pikir aku apa?! Sudahlah, tusuk saja musuhnya!` |
+
+`Mt.` → `G.` (Gunung), `Han Zhong`/`Ding Jun`/`Tian Dang`/`Cha Qi` tetap asli.
