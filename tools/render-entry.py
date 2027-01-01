@@ -239,10 +239,24 @@ def sheet_write(path, sprites, bg=(40, 40, 40, 255), maxw=900):
 
 # ----------------------------------------------------------------- main -----
 
+def cari_berkas(nama, maks=4000):
+    """Cari nama berkas di folder sekarang dan subfolder (mis. hasil-03\\LINKDATA.BIN)."""
+    if os.path.exists(nama):
+        return nama
+    n = 0
+    for akar, _dirs, files in os.walk("."):
+        n += 1
+        if n > maks:
+            break
+        if nama in files:
+            return os.path.join(akar, nama)
+    return None
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Dekompres + render entry LINKDATA (LZP2/TIM2) ke PNG")
-    ap.add_argument("--bin", default="LINKDATA.BIN")
-    ap.add_argument("--idx", default="LINKDATA.IDX")
+    ap.add_argument("--bin", default=None, help="LINKDATA.BIN (default: cari otomatis)")
+    ap.add_argument("--idx", default=None, help="LINKDATA.IDX (default: cari otomatis)")
     ap.add_argument("--entry", nargs="+", type=int, default=[1462])
     ap.add_argument("--out", default="hasil-22")
     ap.add_argument("--dec-only", action="store_true", help="hanya dekompres, tanpa render TIM2")
@@ -250,23 +264,31 @@ def main(argv=None):
                     help="render langsung satu berkas (mis. hasil-19/entry_1462_dec.bin), tanpa IDX")
     args = ap.parse_args(argv)
 
-    if not args.from_file and not (os.path.exists(args.bin) and os.path.exists(args.idx)):
-        raise SystemExit("Tidak ada %s / %s — jalankan di folder berisi LINKDATA hasil ekstrak ISO."
-                         % (args.bin, args.idx))
+    if not args.from_file:
+        args.bin = args.bin or cari_berkas("LINKDATA.BIN")
+        args.idx = args.idx or cari_berkas("LINKDATA.IDX")
+
+    if not args.from_file and not (args.bin and args.idx and os.path.exists(args.bin) and os.path.exists(args.idx)):
+        raise SystemExit("LINKDATA.BIN / LINKDATA.IDX tidak ditemukan.\n"
+                         "Taruh berkas itu di folder ini, atau jalankan:\n"
+                         "  python tools/render-entry.py --bin <path>LINKDATA.BIN --idx <path>LINKDATA.IDX --entry 1462\n"
+                         "Atau render berkas hasil dekompres yang sudah ada:\n"
+                         "  python tools/render-entry.py --from-file hasil-19\\entry_1462_dec.bin")
     os.makedirs(args.out, exist_ok=True)
     rep = []
 
+    baca_entry = read_entry
     if args.from_file:
-        raw = open(args.from_file, "rb").read()
+        if not os.path.exists(args.from_file):
+            raise SystemExit("Tidak ada berkas: %s" % args.from_file)
+        cached = open(args.from_file, "rb").read()
         args.entry = [int(re.sub(r"\D", "", os.path.basename(args.from_file)) or 0)]
-        _cached = raw
 
-        def _read(_b, _i, _n, _raw=raw):
+        def baca_entry(_bin, _idx, _num, _raw=cached):  # type: ignore[misc]
             return _raw
-        read_entry = _read  # type: ignore[assignment]
 
     for num in args.entry:
-        raw = read_entry(args.bin, args.idx, num)
+        raw = baca_entry(args.bin, args.idx, num)
         tag = "entry_%04d" % num
         rep.append("=== %s: %d byte dibaca" % (tag, len(raw)))
         data, expected, kind = lzp2_decompress(raw)
