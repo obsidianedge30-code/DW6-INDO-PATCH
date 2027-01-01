@@ -21,10 +21,11 @@ Belum selesai:
 
 - **Entri `65`–`127`** (bank pesan per stage: label peta, objektif, pengumuman,
   briefing taktis): **SELESAI 63/63** — 7.121 string, entry `65`–`127`.
-- **Entri `1462`** (3.857 byte) tidak memuat string yang bisa diterjemahkan
-  (hasil ekstraksi: 0 string) — kemungkinan data grafis/padding atau LZP2.
-  Alat render sudah tersedia: `tools/render-entry.py` (port Python dari skrip
-  `31`/`32`, tanpa PowerShell/`System.Drawing`). Jalankan di folder berisi
+- **Entri `1462`** (3.857 byte) — **sudah diverifikasi 2025 lewat render**, hasilnya:
+  bukan LZP2, `TIM2: 0` (tidak ada gambar), dan 0 string ASCII ≥ 6 karakter.
+  Jadi isinya data non-teks (tabel/padding), **tidak ada teks yang terlewat**.
+  Alat render: `tools/render-entry.py` (port Python dari skrip `31`/`32`, tanpa
+  PowerShell/`System.Drawing`). Jalankan di folder berisi
   `LINKDATA.BIN`+`LINKDATA.IDX` hasil ekstrak ISO:
 
   ```bash

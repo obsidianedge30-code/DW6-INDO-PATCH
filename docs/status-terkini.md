@@ -12,7 +12,7 @@ Angka di bawah dihasilkan dari `translations/master-id-validated.csv`
 | Tanda kutip tidak berpasangan (selisih > 1) | **0** |
 | `warn_slotlen` (muat slot tapi mepet) | 440 |
 | Kalimat utuh yang dipadatkan < 55% panjang asli | 28 (sebagian wajar: teriakan perang, label UI) |
-| Entri tanpa CSV terjemahan | `1462` (tidak memuat teks: 0 string) — render pakai `tools/render-entry.py` |
+| Entri tanpa CSV terjemahan | `1462` — **diverifikasi lewat render**: bukan LZP2, `TIM2: 0`, 0 string ASCII → data non-teks |
 | Entri stage 65–127 (label peta, objektif, briefing taktis) | **63/63 selesai** (7.121 string, entry 65–127) |
 
 Entry yang sudah diterjemahkan penuh: `10`, `35`, `36`, `81`, `1450`, `1459`,

@@ -1224,3 +1224,23 @@ Catatan: render entry `1462` yang asli **belum** bisa dijalankan di sesi ini
 karena `LINKDATA.BIN`/`LINKDATA.IDX` (dari ISO) tidak ada di workspace —
 workspace hanya menyimpan hasil CSV. Jalankan perintah di atas di folder kerja
 yang berisi ISO hasil ekstrak.
+
+### Hasil render entry 1462 (penutup)
+
+Dijalankan pemilik repo di mesin lokal (`LINKDATA.BIN` dari `hasil-03\\`,
+`python tools\render-entry.py --entry 1462 --out hasil-22`):
+
+```
+entry_1462: TIM2 0, 0 PNG
+=== entry_1462: 3857 byte dibaca
+  bukan LZP2 -> dipakai data mentah (3857 byte)
+  TIM2: 0 header
+```
+
+Kesimpulan: entry `1462` **bukan** LZP2, **tidak** memuat sprite TIM2, dan
+**tidak** memuat string yang bisa diterjemahkan. Jadi tidak ada teks Inggris
+yang terlewat; item ini ditutup dan tidak perlu CSV terjemahan.
+
+Alat `tools/render-entry.py` ditambah keluaran diagnostik (hex 64 byte pertama,
+daftar string ASCII ≥ 6 karakter, jumlah byte unik, persentase byte nol) supaya
+entry non-teks bisa dipastikan tanpa alat tambahan.

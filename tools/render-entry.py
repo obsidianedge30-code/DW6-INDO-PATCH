@@ -303,7 +303,12 @@ def main(argv=None):
 
         txt = data.decode("latin-1")
         hits = sorted(set(m.group(0) for m in re.finditer(r"[\x20-\x7E]{4,}", txt) if KW.search(m.group(0))))[:15]
+        semua = [m.group(0) for m in re.finditer(r"[\x20-\x7E]{6,}", txt)][:12]
         offs = find_tim2(data)
+        rep.append("  HEX: " + " ".join("%02X" % b for b in data[:64]))
+        rep.append("  ASCII(>=6): %s" % (semua if semua else "tidak ada"))
+        rep.append("  byte unik: %d/256, nol: %.1f%%"
+                   % (len(set(data)), 100.0 * data.count(0) / max(1, len(data))))
         rep.append("  TIM2: %d header%s" % (len(offs), ("" if not offs else " @ " + ", ".join(str(o) for o in offs[:10]))))
         for h in hits:
             rep.append("  STR: %s" % h)
