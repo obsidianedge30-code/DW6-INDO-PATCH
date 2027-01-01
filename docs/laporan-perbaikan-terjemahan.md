@@ -1244,3 +1244,34 @@ yang terlewat; item ini ditutup dan tidak perlu CSV terjemahan.
 Alat `tools/render-entry.py` ditambah keluaran diagnostik (hex 64 byte pertama,
 daftar string ASCII ≥ 6 karakter, jumlah byte unik, persentase byte nol) supaya
 entry non-teks bisa dipastikan tanpa alat tambahan.
+
+## Audit "440 peringatan slot-sempit" (ditutup)
+
+Angka lama dari `validasi-terjemahan.py` adalah **440** `warn_slotlen`. Hasil audit:
+
+1. **Dobel hitung.** Validator memeriksa `master-id-validated.csv` *dan* CSV
+   per-entry yang isinya sama, sehingga setiap baris terhitung dua kali.
+   440 / 2 = **220 baris unik**.
+2. **Semuanya entry `10`.** Ke-220 baris itu seluruhnya dari bank dialog
+   pertempuran.
+3. **Bukan risiko.** Pada ke-220 baris tersebut, string **Inggris aslinya juga
+   lebih panjang daripada `SlotLen`** (mis. asli 55 karakter, `SlotLen` 40).
+   Artinya `SlotLen` (jarak offset ke string berikutnya) memang bukan batas nyata
+   pada entry `10`; batas nyata tetap `len(Original.rstrip())` — dan itu sudah
+   dipatuhi 100% (0 pelanggaran `over_slot`).
+4. **Metrik pengganti.** Warnanya diganti dua angka yang benar-benar bisa
+   ditindaklanjuti:
+   * `slot-nominal` = 220 (informasi, lihat poin 3),
+   * `mepet tanpa sisa` = **2.080** baris (terjemahan pas sepanjang aslinya —
+     muat, tapi tidak boleh ditambah 1 karakter pun).
+
+Perubahan kode:
+
+| Berkas | Perubahan |
+|---|---|
+| `tools/validasi-terjemahan.py` | dedupe antar-CSV; `warn_slotlen` diganti `slot_nominal` + `slot_sempit`; info `mepet tanpa sisa` (abaikan baris yang memang identik dengan aslinya, mis. nama tokoh) |
+| `tools/laporan-slot.py` | **baru** — rincian baris mepet per entry + contoh terpanjang, keluaran `docs/laporan-slot-sempit.md` |
+
+Sebaran baris mepet terbanyak: `1450` (681), `10` (248), `35` (84), `79` (34),
+`81` (33), lalu entry stage kecil-kecil. Tidak ada yang perlu dipendekkan —
+semuanya sudah muat slot; daftar ini hanya pengingat saat menyunting manual.

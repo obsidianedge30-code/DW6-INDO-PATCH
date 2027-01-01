@@ -12,7 +12,8 @@ python tools/validasi-terjemahan.py  # 3. cek token/panjang/ASCII/dialog menggan
 |---|---|
 | `overrides.tsv` | Sumber kebenaran koreksi manual. Format `Entry\|Section\|Index\|OffsetHex\|teks`. Baris diawali `#` adalah komentar. Newline dalam teks ditulis `\n`. |
 | `perbaiki-terjemahan.py` | Membangun ulang semua CSV dari backup asli + `overrides.tsv` + glosarium, memulihkan token (`R`, `<ESC>xx`, `%s`, `C1`, `@NNNN`), dan memendekkan agar muat slot. **Idempoten**: dijalankan dua kali hasilnya sama. |
-| `validasi-terjemahan.py` | Pelapor akhir: 0 pelanggaran = aman dipatch. `warn_slotlen` hanya peringatan. |
+| `validasi-terjemahan.py` | Pelapor akhir: 0 pelanggaran = aman dipatch. Baris didedupe antar-CSV (master, per-entry, `master-slus`), jadi angka tidak dobel. `slot-nominal` = `SlotLen` lebih kecil dari panjang string asli (bukan batas nyata, bukan risiko); `mepet tanpa sisa` = terjemahan pas sepanjang aslinya. |
+| `laporan-slot.py` | Rincian baris *mepet tanpa sisa* per entry + contoh terpanjang, keluaran Markdown (`docs/laporan-slot-sempit.md`). |
 | `cek-overrides.py` | Penjaga format `overrides.tsv`: 5 kolom, offset valid, ASCII, tidak ada komentar yang menempel di nilai terjemahan, tidak ada baris tergabung. |
 | `mt_cache.json` | Cache terjemahan mesin en→id (dipakai untuk dialog entry 10). |
 | `laporan-perbaikan.csv` | Laporan per baris: panjang asli, panjang hasil, status muat slot, catatan. |

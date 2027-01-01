@@ -10,7 +10,8 @@ Angka di bawah dihasilkan dari `translations/master-id-validated.csv`
 | Dialog menggantung (kalimat terpotong tanpa lanjutan) | **0** |
 | Kata ganda (`yang yang`, `di di`, dst.) | **0** |
 | Tanda kutip tidak berpasangan (selisih > 1) | **0** |
-| `warn_slotlen` (muat slot tapi mepet) | 440 |
+| `slot-nominal` (SlotLen < panjang asli → bukan batas nyata) | 220 (semuanya entry `10`) |
+| Mepet tanpa sisa (muat, tak bisa ditambah karakter) | 2.080 |
 | Kalimat utuh yang dipadatkan < 55% panjang asli | 28 (sebagian wajar: teriakan perang, label UI) |
 | Entri tanpa CSV terjemahan | `1462` — **diverifikasi lewat render**: bukan LZP2, `TIM2: 0`, 0 string ASCII → data non-teks |
 | Entri stage 65–127 (label peta, objektif, briefing taktis) | **63/63 selesai** (7.121 string, entry 65–127) |
@@ -24,6 +25,7 @@ Entry yang sudah diterjemahkan penuh: `10`, `35`, `36`, `81`, `1450`, `1459`,
 python tools/cek-overrides.py
 python tools/perbaiki-terjemahan.py
 python tools/validasi-terjemahan.py        # target: 0 pelanggaran
+python tools/laporan-slot.py --out docs/laporan-slot-sempit.md   # rincian baris mepet
 md5sum translations/master-id-validated.csv  # jalankan dua kali: harus sama (idempoten)
 ```
 

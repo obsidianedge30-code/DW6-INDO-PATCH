@@ -36,8 +36,13 @@ Belum selesai:
 
   Hasil: `entry_1462_dec.bin`, `e1462-II.png` per sprite TIM2,
   `entry_1462_sheet.png`, dan `laporan.txt`.
-- Sekitar 440 baris masih berstatus *peringatan slot-sempit* (`warn_slotlen`);
-  semuanya sudah muat slot, hanya ruangnya mepet.
+- **Slot sudah diaudit**: angka lama "440 peringatan slot-sempit" ternyata dobel
+  hitung (master + CSV per-entry). Hasil audit: **220** baris `slot-nominal`
+  (semuanya entry `10`, dan string Inggris aslinya *juga* lebih panjang daripada
+  `SlotLen` → angka itu bukan batas nyata, jadi bukan risiko) dan **2.080** baris
+  *mepet tanpa sisa* (muat sempurna, hanya tidak bisa ditambah karakter).
+  Rincian per entry: `docs/laporan-slot-sempit.md`
+  (`python tools/laporan-slot.py --out docs/laporan-slot-sempit.md`).
 - Beberapa layout perlu dicek visual di PCSX2 (`docs/cek-akhir.txt`).
 
 ## Status terjemahan
