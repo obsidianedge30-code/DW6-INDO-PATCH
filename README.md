@@ -6,6 +6,10 @@ Repositori ini berisi skrip dan data kerja untuk membuat patch lokalisasi
 > Status: **WIP — belum final**. Skrip menulis ke salinan ISO kerja dan tidak
 > mengubah ISO asli.
 
+**Rilis terbaru: [`v1.1.0`](https://github.com/obsidianedge30-code/DW6-INDO-PATCH/releases/tag/v1.1.0)**
+— terjemahan tuntas (stage `65`–`127` selesai). Unduh `master-id-validated.csv`
+di halaman rilis kalau hanya butuh data terjemahannya.
+
 **Baru di sini? Baca dulu → [`docs/CARA-PASANG.md`](docs/CARA-PASANG.md)**
 Panduan pasang ditulis dengan **bahasa sederhana** (kalimat pendek, tanpa istilah
 rumit): cara memakai ISO yang sudah dipatch, atau membuatnya sendiri dari repo,
