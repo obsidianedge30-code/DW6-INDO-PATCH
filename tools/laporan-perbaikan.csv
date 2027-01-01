@@ -10792,6 +10792,101 @@ Letnan Kolonel"
 111,0,8,0x52e3,5,4,3,muat-slot,tidak,,Void,Nol
 111,0,9,0x52e8,5,4,3,muat-slot,tidak,,Void,Nol
 111,0,10,0x52ed,907,4,3,muat-slot,tidak,,Void,Nol
+112,0,0,0x132c,11,10,8,muat-slot,tidak,,North Base,Markas U
+112,0,1,0x1337,15,14,9,muat-slot,tidak,,Northwest Base,Markas BL
+112,0,2,0x1346,15,14,9,muat-slot,tidak,,Northeast Base,Markas TL
+112,0,3,0x1355,18,17,16,muat-slot,tidak,,West Command Base,Markas Komando B
+112,0,4,0x1367,10,9,8,muat-slot,tidak,,West Base,Markas B
+112,0,5,0x1371,13,12,12,muat-slot,tidak,,Central Base,Markas Pusat
+112,0,6,0x137e,10,9,8,muat-slot,tidak,,East Base,Markas T
+112,0,7,0x1388,7196,10,8,muat-slot,tidak,,South Base,Markas S
+112,0,8,0x2fa4,51,50,42,muat-slot,tidak,,00Race through all the bases before time runs out!,00Lewati semua markas sebelum waktu habis!
+112,0,9,0x2fd7,16,15,15,muat-slot,tidak,,007 bases left!,00Sisa 7 markas
+112,0,10,0x2fe7,16,15,15,muat-slot,tidak,,006 bases left!,00Sisa 6 markas
+112,0,11,0x2ff7,16,15,15,muat-slot,tidak,,005 bases left!,00Sisa 5 markas
+112,0,12,0x3007,16,15,15,muat-slot,tidak,,004 bases left!,00Sisa 4 markas
+112,0,13,0x3017,16,15,15,muat-slot,tidak,,003 bases left!,00Sisa 3 markas
+112,0,14,0x3027,16,15,15,muat-slot,tidak,,002 bases left!,00Sisa 2 markas
+112,0,15,0x3037,18,14,13,muat-slot,tidak,,001 base left!,00Sisa 1 mrks
+112,0,16,0x3049,8,7,7,muat-slot,tidak,,C2Lu Bu,C2Lu Bu
+112,0,17,0x3051,16,15,9,muat-slot,tidak,,R has appeared!,R muncul!
+112,0,18,0x3061,35,34,32,muat-slot,tidak,,00The north checkpoint has opened!,00Pos pemeriksaan utara terbuka!
+112,0,19,0x3084,38,34,34,muat-slot,tidak,,00The south checkpoint has opened!,00Pos pemeriksaan selatan terbuka!
+112,0,20,0x30aa,13,12,10,muat-slot,tidak,,C4North Base,C4Markas U
+112,0,21,0x30b7,14,10,8,muat-slot,tidak,,R cleared!,R beres!
+112,0,22,0x30c5,17,16,11,muat-slot,tidak,,C4Northwest Base,C4Markas BL
+112,0,23,0x30d6,14,10,8,muat-slot,tidak,,R cleared!,R beres!
+112,0,24,0x30e4,17,16,11,muat-slot,tidak,,C4Northeast Base,C4Markas TL
+112,0,25,0x30f5,14,10,8,muat-slot,tidak,,R cleared!,R beres!
+112,0,26,0x3103,20,19,18,muat-slot,tidak,,C4West Command Base,C4Markas Komando B
+112,0,27,0x3117,14,10,8,muat-slot,tidak,,R cleared!,R beres!
+112,0,28,0x3125,12,11,10,muat-slot,tidak,,C4West Base,C4Markas B
+112,0,29,0x3131,14,10,8,muat-slot,tidak,,R cleared!,R beres!
+112,0,30,0x313f,12,11,10,muat-slot,tidak,,C4East Base,C4Markas T
+112,0,31,0x314b,14,10,8,muat-slot,tidak,,R cleared!,R beres!
+112,0,32,0x3159,13,12,10,muat-slot,tidak,,C4South Base,C4Markas S
+112,0,33,0x3166,11,10,8,muat-slot,tidak,,R cleared!,R beres!
+112,0,34,0x3171,21,20,20,muat-slot,tidak,,41All bases cleared!,41Semua markas beres
+112,0,35,0x3186,86,59,56,muat-slot,tidak,,00Wei Tuo Sky Boots appear for every 10 enemies you defeat!,00Sepatu Langit Wei Tuo muncul tiap 10 musuh dikalahkan!
+112,0,36,0x31dc,208,66,44,muat-slot,tidak,,"This will be the final battle. My friends, lend me your aid!@03660","Ini perang terakhir. Kawan, bantu aku!@03660"
+112,0,37,0x32ac,8,6,6,muat-slot,tidak,,Defeat,Kalahi
+112,0,38,0x32b4,9,4,4,muat-slot,tidak,,C2%s,C2%s
+112,0,39,0x32bd,5,4,4,muat-slot,tidak,,C1%s,C1%s
+112,0,40,0x32c2,13,12,9,muat-slot,tidak,,R withdraws.,R mundur.
+112,0,41,0x32cf,5,4,3,muat-slot,tidak,,Void,Nol
+112,0,42,0x32d4,5,4,3,muat-slot,tidak,,Void,Nol
+112,0,43,0x32d9,907,4,3,muat-slot,tidak,,Void,Nol
+113,0,0,0x2588,71,70,66,muat-slot,tidak,,00Destroy as many crates and weapons as possible before time runs out!,00Hancurkan peti dan senjata sebanyak mungkin sebelum waktu habis!
+113,0,1,0x25cf,32,31,22,muat-slot,tidak,,41You have exceeded 100 points!,41Poinmu melewati 100!
+113,0,2,0x25ef,32,31,22,muat-slot,tidak,,41You have exceeded 200 points!,41Poinmu melewati 200!
+113,0,3,0x260f,32,31,22,muat-slot,tidak,,41You have exceeded 300 points!,41Poinmu melewati 300!
+113,0,4,0x262f,32,31,22,muat-slot,tidak,,41You have exceeded 400 points!,41Poinmu melewati 400!
+113,0,5,0x264f,32,31,22,muat-slot,tidak,,41You have exceeded 500 points!,41Poinmu melewati 500!
+113,0,6,0x266f,32,31,22,muat-slot,tidak,,41You have exceeded 600 points!,41Poinmu melewati 600!
+113,0,7,0x268f,32,31,22,muat-slot,tidak,,41You have exceeded 700 points!,41Poinmu melewati 700!
+113,0,8,0x26af,32,31,22,muat-slot,tidak,,41You have exceeded 800 points!,41Poinmu melewati 800!
+113,0,9,0x26cf,32,31,22,muat-slot,tidak,,41You have exceeded 900 points!,41Poinmu melewati 900!
+113,0,10,0x26ef,61,33,24,muat-slot,tidak,,"41You have exceeded 1,000 points!",41Poinmu melewati 1.000!
+113,0,11,0x272c,208,66,44,muat-slot,tidak,,"This will be the final battle. My friends, lend me your aid!@03660","Ini perang terakhir. Kawan, bantu aku!@03660"
+113,0,12,0x27fc,8,6,6,muat-slot,tidak,,Defeat,Kalahi
+113,0,13,0x2804,9,4,4,muat-slot,tidak,,C2%s,C2%s
+113,0,14,0x280d,5,4,4,muat-slot,tidak,,C1%s,C1%s
+113,0,15,0x2812,13,12,9,muat-slot,tidak,,R withdraws.,R mundur.
+113,0,16,0x281f,5,4,3,muat-slot,tidak,,Void,Nol
+113,0,17,0x2824,5,4,3,muat-slot,tidak,,Void,Nol
+113,0,18,0x2829,907,4,3,muat-slot,tidak,,Void,Nol
+114,0,0,0x2c04,58,57,50,muat-slot,tidak,,00Pick up as many items as possible before time runs out!,00Ambil item sebanyak mungkin sebelum waktu habis!
+114,0,1,0x2c3e,30,29,26,muat-slot,tidak,,00The castle gate has closed!,00Gerbang istana tertutup!
+114,0,2,0x2c5c,30,29,25,muat-slot,tidak,,00The castle gate has opened!,00Gerbang istana terbuka!
+114,0,3,0x2c7a,32,31,22,muat-slot,tidak,,41You have exceeded 500 points!,41Poinmu melewati 500!
+114,0,4,0x2c9a,34,33,24,muat-slot,tidak,,"41You have exceeded 1,000 points!",41Poinmu melewati 1.000!
+114,0,5,0x2cbc,34,33,24,muat-slot,tidak,,"41You have exceeded 1,500 points!",41Poinmu melewati 1.500!
+114,0,6,0x2cde,34,33,24,muat-slot,tidak,,"41You have exceeded 2,000 points!",41Poinmu melewati 2.000!
+114,0,7,0x2d00,34,33,24,muat-slot,tidak,,"41You have exceeded 2,500 points!",41Poinmu melewati 2.500!
+114,0,8,0x2d22,34,33,24,muat-slot,tidak,,"41You have exceeded 3,000 points!",41Poinmu melewati 3.000!
+114,0,9,0x2d44,37,33,24,muat-slot,tidak,,"41You have exceeded 3,500 points!",41Poinmu melewati 3.500!
+114,0,10,0x2d69,8,7,7,muat-slot,tidak,,C2Lu Bu,C2Lu Bu
+114,0,11,0x2d71,16,15,9,muat-slot,tidak,,R has appeared!,R muncul!
+114,0,12,0x2d81,5,3,2,muat-slot,tidak,,00A,00
+114,0,13,0x2d86,18,17,13,muat-slot,tidak,,C2defense captain,C2Kapten jaga
+114,0,14,0x2d98,19,15,9,muat-slot,tidak,,R has appeared!,R muncul!
+114,0,15,0x2dab,12,11,11,muat-slot,tidak,,C2Diao Chan,C2Diao Chan
+114,0,16,0x2db7,19,15,9,muat-slot,tidak,,R has appeared!,R muncul!
+114,0,17,0x2dca,12,11,11,muat-slot,tidak,,C2Dong Zhuo,C2Dong Zhuo
+114,0,18,0x2dd6,16,15,9,muat-slot,tidak,,R has appeared!,R muncul!
+114,0,19,0x2de6,22,21,19,muat-slot,tidak,,414000 points scored!,414000 poin diraih!
+114,0,20,0x2dfc,22,21,19,muat-slot,tidak,,414500 points scored!,414500 poin diraih!
+114,0,21,0x2e12,54,21,19,muat-slot,tidak,,415000 points scored!,415000 poin diraih!
+114,0,22,0x2e48,60,59,46,muat-slot,tidak,,You want to beat me? Then let us see what you can do!@02723,Kau mau kalahkan aku? Lihat kemampuanku!@02723
+114,0,23,0x2e84,84,83,67,muat-slot,tidak,,"You are tired from your efforts, are you not? Then allow me to stop you here!@02707","Kau lelah karena usahamu, bukan? Biar kuhentikan kau di sini!@02707"
+114,0,24,0x2ed8,208,65,48,muat-slot,tidak,,You blithering idiot! You'll never interfere with me again!@02918,Dasar bodoh! Kau takkan menggangguku lagi!@02918
+114,0,25,0x2fa8,8,6,6,muat-slot,tidak,,Defeat,Kalahi
+114,0,26,0x2fb0,9,4,4,muat-slot,tidak,,C2%s,C2%s
+114,0,27,0x2fb9,5,4,4,muat-slot,tidak,,C1%s,C1%s
+114,0,28,0x2fbe,13,12,9,muat-slot,tidak,,R withdraws.,R mundur.
+114,0,29,0x2fcb,5,4,3,muat-slot,tidak,,Void,Nol
+114,0,30,0x2fd0,5,4,3,muat-slot,tidak,,Void,Nol
+114,0,31,0x2fd5,907,4,3,muat-slot,tidak,,Void,Nol
 1450,0,1,0x98E,16,15,12,muat-slot,tidak,,Fall of the Han,Jatuhnya Han
 1450,0,2,0x99E,317,316,241,muat-slot,tidak,,"By the end of the 2nd Century, the once infallible Han Dynasty suffered from internal strife and corruption, and had become a shadow of its former self. The land fell into chaos, and the people, no longer able to rely on the authority of the Han, turned to a religious sect known as ""The Way of Peace"" for salvation.","Akhir abad ke-2, Dinasti Han tak tergoyahkan dulunya menderita perselisihan internal dan korupsi, jadi bayangan kejayaan dahulu. Negeri jatuh kacau, rakyat tak lagi andalkan kuasa Han, beralih sekte agama ""Jalan Perdamaian"" cari keselamatan."
 1450,0,3,0xB32,19,18,18,muat-slot,tidak,,Seeds of Rebellion,Awal Pemberontakan

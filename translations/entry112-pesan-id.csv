@@ -1,0 +1,45 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+112,0,0,0x132c,11,North Base,Markas U,YES,Entry112 pesan mode tantangan
+112,0,1,0x1337,15,Northwest Base,Markas BL,YES,Entry112 pesan mode tantangan
+112,0,2,0x1346,15,Northeast Base,Markas TL,YES,Entry112 pesan mode tantangan
+112,0,3,0x1355,18,West Command Base,Markas Komando B,YES,Entry112 pesan mode tantangan
+112,0,4,0x1367,10,West Base,Markas B,YES,Entry112 pesan mode tantangan
+112,0,5,0x1371,13,Central Base,Markas Pusat,YES,Entry112 pesan mode tantangan
+112,0,6,0x137e,10,East Base,Markas T,YES,Entry112 pesan mode tantangan
+112,0,7,0x1388,7196,South Base,Markas S,YES,Entry112 pesan mode tantangan
+112,0,8,0x2fa4,51,00Race through all the bases before time runs out!,00Lewati semua markas sebelum waktu habis!,YES,Entry112 pesan mode tantangan
+112,0,9,0x2fd7,16,007 bases left!,00Sisa 7 markas,YES,Entry112 pesan mode tantangan
+112,0,10,0x2fe7,16,006 bases left!,00Sisa 6 markas,YES,Entry112 pesan mode tantangan
+112,0,11,0x2ff7,16,005 bases left!,00Sisa 5 markas,YES,Entry112 pesan mode tantangan
+112,0,12,0x3007,16,004 bases left!,00Sisa 4 markas,YES,Entry112 pesan mode tantangan
+112,0,13,0x3017,16,003 bases left!,00Sisa 3 markas,YES,Entry112 pesan mode tantangan
+112,0,14,0x3027,16,002 bases left!,00Sisa 2 markas,YES,Entry112 pesan mode tantangan
+112,0,15,0x3037,18,001 base left!,00Sisa 1 mrks,YES,Entry112 pesan mode tantangan
+112,0,16,0x3049,8,C2Lu Bu,C2Lu Bu,YES,Entry112 pesan mode tantangan
+112,0,17,0x3051,16,R has appeared!,R muncul!,YES,Entry112 pesan mode tantangan
+112,0,18,0x3061,35,00The north checkpoint has opened!,00Pos pemeriksaan utara terbuka!,YES,Entry112 pesan mode tantangan
+112,0,19,0x3084,38,00The south checkpoint has opened!,00Pos pemeriksaan selatan terbuka!,YES,Entry112 pesan mode tantangan
+112,0,20,0x30aa,13,C4North Base,C4Markas U,YES,Entry112 pesan mode tantangan
+112,0,21,0x30b7,14,R cleared!,R beres!,YES,Entry112 pesan mode tantangan
+112,0,22,0x30c5,17,C4Northwest Base,C4Markas BL,YES,Entry112 pesan mode tantangan
+112,0,23,0x30d6,14,R cleared!,R beres!,YES,Entry112 pesan mode tantangan
+112,0,24,0x30e4,17,C4Northeast Base,C4Markas TL,YES,Entry112 pesan mode tantangan
+112,0,25,0x30f5,14,R cleared!,R beres!,YES,Entry112 pesan mode tantangan
+112,0,26,0x3103,20,C4West Command Base,C4Markas Komando B,YES,Entry112 pesan mode tantangan
+112,0,27,0x3117,14,R cleared!,R beres!,YES,Entry112 pesan mode tantangan
+112,0,28,0x3125,12,C4West Base,C4Markas B,YES,Entry112 pesan mode tantangan
+112,0,29,0x3131,14,R cleared!,R beres!,YES,Entry112 pesan mode tantangan
+112,0,30,0x313f,12,C4East Base,C4Markas T,YES,Entry112 pesan mode tantangan
+112,0,31,0x314b,14,R cleared!,R beres!,YES,Entry112 pesan mode tantangan
+112,0,32,0x3159,13,C4South Base,C4Markas S,YES,Entry112 pesan mode tantangan
+112,0,33,0x3166,11,R cleared!,R beres!,YES,Entry112 pesan mode tantangan
+112,0,34,0x3171,21,41All bases cleared!,41Semua markas beres,YES,Entry112 pesan mode tantangan
+112,0,35,0x3186,86,00Wei Tuo Sky Boots appear for every 10 enemies you defeat!,00Sepatu Langit Wei Tuo muncul tiap 10 musuh dikalahkan!,YES,Entry112 pesan mode tantangan
+112,0,36,0x31dc,208,"This will be the final battle. My friends, lend me your aid!@03660","Ini perang terakhir. Kawan, bantu aku!@03660",YES,Entry112 pesan mode tantangan
+112,0,37,0x32ac,8,Defeat,Kalahi,YES,Entry112 pesan mode tantangan
+112,0,38,0x32b4,9,C2%s,C2%s,YES,Entry112 pesan mode tantangan
+112,0,39,0x32bd,5,C1%s,C1%s,YES,Entry112 pesan mode tantangan
+112,0,40,0x32c2,13,R withdraws.,R mundur.,YES,Entry112 pesan mode tantangan
+112,0,41,0x32cf,5,Void,Nol,YES,Entry112 pesan mode tantangan
+112,0,42,0x32d4,5,Void,Nol,YES,Entry112 pesan mode tantangan
+112,0,43,0x32d9,907,Void,Nol,YES,Entry112 pesan mode tantangan

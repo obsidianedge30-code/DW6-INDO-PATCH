@@ -1047,3 +1047,17 @@ Berkas: `entry109`, `entry110`, `entry111` (`-pesan-id.csv`).
 | `00Survive a battlefield where a single blow can claim your life!` | `00Bertahan di medan perang di mana satu pukulan bisa mematikan!` |
 
 Placeholder `Void` pada entry 110/111 → `Nol`.
+
+### Batch kedua puluh tiga: entry 112 (44) + 113 (19) + 114 (32) string — selesai
+
+Tiga mode tantangan: rebut semua markas, hancurkan peti/senjata, kumpulkan item.
+Berkas: `entry112`, `entry113`, `entry114` (`-pesan-id.csv`).
+
+| Sebelum | Sesudah |
+|---|---|
+| `00Race through all the bases before time runs out!` | `00Lewati semua markas sebelum waktu habis!` |
+| `00Wei Tuo Sky Boots appear for every 10 enemies you defeat!` | `00Sepatu Langit Wei Tuo muncul tiap 10 musuh dikalahkan!` |
+| `41You have exceeded 1,000 points!` | `41Poinmu melewati 1.000!` |
+| `You blithering idiot! You'll never interfere with me again!` | `Dasar bodoh! Kau takkan menggangguku lagi!` |
+
+`Base` → `Markas` (konsisten dengan glosarium pertempuran), `point` → `poin`.

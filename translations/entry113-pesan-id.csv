@@ -1,0 +1,20 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+113,0,0,0x2588,71,00Destroy as many crates and weapons as possible before time runs out!,00Hancurkan peti dan senjata sebanyak mungkin sebelum waktu habis!,YES,Entry113 pesan mode tantangan
+113,0,1,0x25cf,32,41You have exceeded 100 points!,41Poinmu melewati 100!,YES,Entry113 pesan mode tantangan
+113,0,2,0x25ef,32,41You have exceeded 200 points!,41Poinmu melewati 200!,YES,Entry113 pesan mode tantangan
+113,0,3,0x260f,32,41You have exceeded 300 points!,41Poinmu melewati 300!,YES,Entry113 pesan mode tantangan
+113,0,4,0x262f,32,41You have exceeded 400 points!,41Poinmu melewati 400!,YES,Entry113 pesan mode tantangan
+113,0,5,0x264f,32,41You have exceeded 500 points!,41Poinmu melewati 500!,YES,Entry113 pesan mode tantangan
+113,0,6,0x266f,32,41You have exceeded 600 points!,41Poinmu melewati 600!,YES,Entry113 pesan mode tantangan
+113,0,7,0x268f,32,41You have exceeded 700 points!,41Poinmu melewati 700!,YES,Entry113 pesan mode tantangan
+113,0,8,0x26af,32,41You have exceeded 800 points!,41Poinmu melewati 800!,YES,Entry113 pesan mode tantangan
+113,0,9,0x26cf,32,41You have exceeded 900 points!,41Poinmu melewati 900!,YES,Entry113 pesan mode tantangan
+113,0,10,0x26ef,61,"41You have exceeded 1,000 points!",41Poinmu melewati 1.000!,YES,Entry113 pesan mode tantangan
+113,0,11,0x272c,208,"This will be the final battle. My friends, lend me your aid!@03660","Ini perang terakhir. Kawan, bantu aku!@03660",YES,Entry113 pesan mode tantangan
+113,0,12,0x27fc,8,Defeat,Kalahi,YES,Entry113 pesan mode tantangan
+113,0,13,0x2804,9,C2%s,C2%s,YES,Entry113 pesan mode tantangan
+113,0,14,0x280d,5,C1%s,C1%s,YES,Entry113 pesan mode tantangan
+113,0,15,0x2812,13,R withdraws.,R mundur.,YES,Entry113 pesan mode tantangan
+113,0,16,0x281f,5,Void,Nol,YES,Entry113 pesan mode tantangan
+113,0,17,0x2824,5,Void,Nol,YES,Entry113 pesan mode tantangan
+113,0,18,0x2829,907,Void,Nol,YES,Entry113 pesan mode tantangan

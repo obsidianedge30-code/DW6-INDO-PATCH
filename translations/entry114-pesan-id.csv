@@ -1,0 +1,33 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+114,0,0,0x2c04,58,00Pick up as many items as possible before time runs out!,00Ambil item sebanyak mungkin sebelum waktu habis!,YES,Entry114 pesan mode tantangan
+114,0,1,0x2c3e,30,00The castle gate has closed!,00Gerbang istana tertutup!,YES,Entry114 pesan mode tantangan
+114,0,2,0x2c5c,30,00The castle gate has opened!,00Gerbang istana terbuka!,YES,Entry114 pesan mode tantangan
+114,0,3,0x2c7a,32,41You have exceeded 500 points!,41Poinmu melewati 500!,YES,Entry114 pesan mode tantangan
+114,0,4,0x2c9a,34,"41You have exceeded 1,000 points!",41Poinmu melewati 1.000!,YES,Entry114 pesan mode tantangan
+114,0,5,0x2cbc,34,"41You have exceeded 1,500 points!",41Poinmu melewati 1.500!,YES,Entry114 pesan mode tantangan
+114,0,6,0x2cde,34,"41You have exceeded 2,000 points!",41Poinmu melewati 2.000!,YES,Entry114 pesan mode tantangan
+114,0,7,0x2d00,34,"41You have exceeded 2,500 points!",41Poinmu melewati 2.500!,YES,Entry114 pesan mode tantangan
+114,0,8,0x2d22,34,"41You have exceeded 3,000 points!",41Poinmu melewati 3.000!,YES,Entry114 pesan mode tantangan
+114,0,9,0x2d44,37,"41You have exceeded 3,500 points!",41Poinmu melewati 3.500!,YES,Entry114 pesan mode tantangan
+114,0,10,0x2d69,8,C2Lu Bu,C2Lu Bu,YES,Entry114 pesan mode tantangan
+114,0,11,0x2d71,16,R has appeared!,R muncul!,YES,Entry114 pesan mode tantangan
+114,0,12,0x2d81,5,00A,00,YES,Entry114 pesan mode tantangan
+114,0,13,0x2d86,18,C2defense captain,C2Kapten jaga,YES,Entry114 pesan mode tantangan
+114,0,14,0x2d98,19,R has appeared!,R muncul!,YES,Entry114 pesan mode tantangan
+114,0,15,0x2dab,12,C2Diao Chan,C2Diao Chan,YES,Entry114 pesan mode tantangan
+114,0,16,0x2db7,19,R has appeared!,R muncul!,YES,Entry114 pesan mode tantangan
+114,0,17,0x2dca,12,C2Dong Zhuo,C2Dong Zhuo,YES,Entry114 pesan mode tantangan
+114,0,18,0x2dd6,16,R has appeared!,R muncul!,YES,Entry114 pesan mode tantangan
+114,0,19,0x2de6,22,414000 points scored!,414000 poin diraih!,YES,Entry114 pesan mode tantangan
+114,0,20,0x2dfc,22,414500 points scored!,414500 poin diraih!,YES,Entry114 pesan mode tantangan
+114,0,21,0x2e12,54,415000 points scored!,415000 poin diraih!,YES,Entry114 pesan mode tantangan
+114,0,22,0x2e48,60,You want to beat me? Then let us see what you can do!@02723,Kau mau kalahkan aku? Lihat kemampuanku!@02723,YES,Entry114 pesan mode tantangan
+114,0,23,0x2e84,84,"You are tired from your efforts, are you not? Then allow me to stop you here!@02707","Kau lelah karena usahamu, bukan? Biar kuhentikan kau di sini!@02707",YES,Entry114 pesan mode tantangan
+114,0,24,0x2ed8,208,You blithering idiot! You'll never interfere with me again!@02918,Dasar bodoh! Kau takkan menggangguku lagi!@02918,YES,Entry114 pesan mode tantangan
+114,0,25,0x2fa8,8,Defeat,Kalahi,YES,Entry114 pesan mode tantangan
+114,0,26,0x2fb0,9,C2%s,C2%s,YES,Entry114 pesan mode tantangan
+114,0,27,0x2fb9,5,C1%s,C1%s,YES,Entry114 pesan mode tantangan
+114,0,28,0x2fbe,13,R withdraws.,R mundur.,YES,Entry114 pesan mode tantangan
+114,0,29,0x2fcb,5,Void,Nol,YES,Entry114 pesan mode tantangan
+114,0,30,0x2fd0,5,Void,Nol,YES,Entry114 pesan mode tantangan
+114,0,31,0x2fd5,907,Void,Nol,YES,Entry114 pesan mode tantangan
