@@ -6338,6 +6338,221 @@ Letnan Kolonel"
 73,0,169,0xbd9f,48,46,43,muat-slot,tidak,,R has formed his battle lines. If you can lure,R sudah menyusun barisan. Bila bisa pancing
 73,0,170,0xbdcf,12,11,11,muat-slot,tidak,,C2Yuan Shao,C2Yuan Shao
 73,0,171,0xbddb,217,84,67,muat-slot,tidak,,"R out and catch him by surprise, the tide of battle will turn greatly in your favor.","R keluar dan serang dari kejutan, arus perang akan berpihak padamu."
+74,0,0,0x132c,13,12,12,muat-slot,tidak,,Wu Chao Camp,Kemah Wuchao
+74,0,1,0x1339,18,17,14,muat-slot,tidak,,East Wu Chao Camp,Kemah Wuchao T
+74,0,2,0x134b,17,16,15,muat-slot,tidak,,Bai Ma Watchpost,Pos Jaga Bai Ma
+74,0,3,0x135c,12,11,10,muat-slot,tidak,,Bai Ma Fort,Benteng BM
+74,0,4,0x1368,18,17,16,muat-slot,tidak,,Yan Jin Watchpost,Pos Jaga Yan Jin
+74,0,5,0x137a,13,12,10,muat-slot,tidak,,Yan Jin Fort,Benteng YJ
+74,0,6,0x1387,18,17,17,muat-slot,tidak,,Guan Du West Post,Pos Barat Guan Du
+74,0,7,0x1399,18,17,16,muat-slot,tidak,,Guan Du Watchpost,Pos Jaga Guan Du
+74,0,8,0x13ab,18,17,17,muat-slot,tidak,,Guan Du East Fort,Benteng T Guan Du
+74,0,9,0x13bd,15,14,14,muat-slot,tidak,,Guan Du Castle,Istana Guan Du
+74,0,10,0x13cc,14156,17,17,muat-slot,tidak,,Guan Du West Gate,Gerbang B. GuanDu
+74,0,11,0x4b18,10,8,8,muat-slot,tidak,,02Defeat,02Kalahi
+74,0,12,0x4b22,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+74,0,13,0x4b2c,7,5,5,muat-slot,tidak,,R and,R dan
+74,0,14,0x4b33,15,11,11,muat-slot,tidak,,C3Yuan Shao,C3Yuan Shao
+74,0,15,0x4b42,27,25,11,muat-slot,tidak,,02Keep an eye out in case,02Awas bila
+74,0,16,0x4b5d,8,7,7,muat-slot,tidak,,C1Lu Bu,C1Lu Bu
+74,0,17,0x4b65,16,12,8,muat-slot,tidak,,R is routed!,R buyar!
+74,0,18,0x4b75,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+74,0,19,0x4b7f,32,30,27,muat-slot,tidak,,R is on the march to join with,R bergerak bergabung dengan
+74,0,20,0x4b9f,18,11,11,muat-slot,tidak,,C3Yuan Shao,C3Yuan Shao
+74,0,21,0x4bb1,12,11,11,muat-slot,tidak,,C3Yuan Shao,C3Yuan Shao
+74,0,22,0x4bbd,32,30,27,muat-slot,tidak,,R is on the march to join with,R bergerak bergabung dengan
+74,0,23,0x4bdd,16,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+74,0,24,0x4bed,21,20,19,muat-slot,tidak,,C3Yuan Shao's Forces,C3Pasukan Yuan Shao
+74,0,25,0x4c02,28,24,14,muat-slot,tidak,,R have been annihilated!,R dimusnahkan!
+74,0,26,0x4c1e,19,18,17,muat-slot,tidak,tag-nama-ganda,C2Cao Cao's Forces,C2Pasukan Cao Cao
+74,0,27,0x4c31,28,24,14,muat-slot,tidak,,R have been annihilated!,R dimusnahkan!
+74,0,28,0x4c4d,17,16,15,muat-slot,tidak,,C1Lu Bu's Forces,C1Pasukan Lu Bu
+74,0,29,0x4c5e,14,12,7,muat-slot,tidak,,R have taken,R rebut
+74,0,30,0x4c6c,30,23,23,muat-slot,tidak,,C4Yuan Shao's main camp,C4kemah utama Yuan Shao
+74,0,31,0x4c8a,17,16,15,muat-slot,tidak,,C1Lu Bu's Forces,C1Pasukan Lu Bu
+74,0,32,0x4c9b,14,12,7,muat-slot,tidak,,R have taken,R rebut
+74,0,33,0x4ca9,28,21,21,muat-slot,tidak,,C4Cao Cao's main camp,C4kemah utama Cao Cao
+74,0,34,0x4cc5,12,11,11,muat-slot,tidak,,C3Yuan Shao,C3Yuan Shao
+74,0,35,0x4cd1,39,35,24,muat-slot,tidak,,R's reinforcements are approaching!,Bala bantuan R mendekat!
+74,0,36,0x4cf8,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+74,0,37,0x4d02,7,5,5,muat-slot,tidak,,R and,R dan
+74,0,38,0x4d09,12,11,11,muat-slot,tidak,,C3Yuan Shao,C3Yuan Shao
+74,0,39,0x4d15,22,21,12,muat-slot,tidak,,R are joining forces!,R bergabung!
+74,0,40,0x4d2b,17,15,10,muat-slot,tidak,,23The morale of,23Semangat
+74,0,41,0x4d3c,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+74,0,42,0x4d46,7,5,5,muat-slot,tidak,,R and,R dan
+74,0,43,0x4d4d,12,11,11,muat-slot,tidak,,C3Yuan Shao,C3Yuan Shao
+74,0,44,0x4d59,25,21,15,muat-slot,tidak,,R's Forces has risen!,Pasukan R naik!
+74,0,45,0x4d72,8,7,7,muat-slot,tidak,,C1Lu Bu,C1Lu Bu
+74,0,46,0x4d7a,138,13,8,muat-slot,tidak,,R is enraged!,R murka!
+74,0,47,0x4e04,101,100,78,muat-slot,tidak,,Ah! Both of these armies look fairly strong! Perhaps I can find some amusement here after all!@03175,Ah! Kedua pasukan ini cukup kuat! Mungkin aku bisa cari hiburan di sini!@03175
+74,0,48,0x4e69,85,83,80,muat-slot,tidak,,Fiend! Did the smell of battle draw you out? We cannot allow him to roam free! Stop,Iblis! Bau perang memancingmu keluar? Kita tak boleh biarkan dia bebas! Hentikan
+74,0,49,0x4ebe,8,7,7,muat-slot,tidak,,C1Lu Bu,C1Lu Bu
+74,0,50,0x4ec6,9,8,8,muat-slot,tidak,,R!@03176,R!@03176
+74,0,51,0x4ecf,105,104,97,muat-slot,tidak,,Both forces have concentrated their men on the front lines. There is no reason to face them there.@03177,Kedua pasukan memusatkan orangnya di garis depan. Tak ada alasan menghadapi mereka di sana.@03177
+74,0,52,0x4f38,127,126,105,muat-slot,tidak,,"If you have no interest in the vermin on the front, I suggest circling to the rear and attacking the commander directly.@03178","Bila tak tertarik pada hama di depan, sebaiknya putari ke belakang dan serang komandannya langsung.@03178"
+74,0,53,0x4fb7,87,86,82,muat-slot,tidak,,How dare you interfere with my fight?! I am not afraid of you! Come if you dare!@03179,Berani kau ganggu pertarunganku?! Aku tak takut padamu! Datang kalau berani!@03179
+74,0,54,0x500e,51,50,46,muat-slot,tidak,,Hmph! And you call yourself a leader of men?@03180,Hmph! Kau sebut dirimu pemimpin pasukan?@03180
+74,0,55,0x5041,78,77,59,muat-slot,tidak,,Tch. Fiend... You have no idea of the damage your rampage will cause...@03181,Cih. Iblis... Kau tak tahu kerusakan akibat ulahmu...@03181
+74,0,56,0x508f,52,51,38,muat-slot,tidak,,My lord! Yuan Shao's forces have been routed!@03182,Tuanku! Pasukan Yuan Shao buyar!@03182
+74,0,57,0x50c3,67,66,62,muat-slot,tidak,,What a pathetic group. This is what they call nobility! Hah!@03183,Sungguh menyedihkan. Inikah yang disebut bangsawan! Hah!@03183
+74,0,58,0x5106,78,77,71,muat-slot,tidak,,I could not stop one ravening beast. Perhaps I do not deserve to go on.@03184,Aku tak bisa hentikan seekor binatang buas. Aku tak layak lanjut.@03184
+74,0,59,0x5154,50,49,36,muat-slot,tidak,,My lord! Cao Cao's forces have been routed!@03185,Tuanku! Pasukan Cao Cao buyar!@03185
+74,0,60,0x5186,78,77,61,muat-slot,tidak,,Tch. They are finished already? I had expected a little more from them.@03186,Cih. Sudah habis? Kukira mereka lebih tangguh dari itu.@03186
+74,0,61,0x51d4,87,86,54,muat-slot,tidak,,"I have taken Bai Ma! Well, it's not really something worth getting excited over.@03187","Bai Ma sudah kurebut! Ah, tak ada yang istimewa.@03187"
+74,0,62,0x522b,52,51,51,muat-slot,tidak,,I have taken Yan Jin! It was almost too easy.@03188,Yan Jin sudah kurebut! Terlalu mudah rasanya.@03188
+74,0,63,0x525f,14,12,7,muat-slot,tidak,,I have taken,Kurebut
+74,0,64,0x526d,12,11,11,muat-slot,tidak,,C3Yuan Shao,C3Yuan Shao
+74,0,65,0x5279,70,69,49,muat-slot,tidak,,R's camp! Come on! Is there no one who can make it interesting?@03189,Kemah R! Ayo! Tak ada yang bisa bikin seru?@03189
+74,0,66,0x52bf,14,12,7,muat-slot,tidak,,I have taken,Kurebut
+74,0,67,0x52cd,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+74,0,68,0x52d7,52,51,48,muat-slot,tidak,,R's castle. Is there no one left to fight me?@03190,Istana R. Tak ada lagi yang mau melawanku?@03190
+74,0,69,0x530b,73,72,59,muat-slot,tidak,,Reports from the scouts! Enemy reinforcements are headed this way!@03191,Laporan pengintai! Bala bantuan musuh menuju ke sini!@03191
+74,0,70,0x5354,76,75,66,muat-slot,tidak,,More fodder? At least it will give me something to do. Let them come!@03192,Umpan lagi? Setidaknya ada pekerjaan. Biarkan mereka datang!@03192
+74,0,71,0x53a0,49,47,43,muat-slot,tidak,,"If we don't do something, we shall both lose to","Bila kita diam, kita berdua akan kalah oleh"
+74,0,72,0x53d1,8,7,7,muat-slot,tidak,,C1Lu Bu,C1Lu Bu
+74,0,73,0x53d9,39,38,36,muat-slot,tidak,,R. The heavens do not wish that.@03193,R. Langit tak menghendaki itu.@03193
+74,0,74,0x5400,69,68,64,muat-slot,tidak,,"Right, old friend. Then let us join forces to stop that beast!@03194","Benar, kawan lama. Mari bersatu menghentikan binatang itu!@03194"
+74,0,75,0x5445,11,9,9,muat-slot,tidak,,"Ahh, Lord","Ahh, Tuan"
+74,0,76,0x5450,8,7,7,muat-slot,tidak,,C1Lu Bu,C1Lu Bu
+74,0,77,0x5458,31,29,26,muat-slot,tidak,,R. I can fight no more!@03195,R. Tak sanggup lagi!@03195
+74,0,78,0x5477,12,11,11,muat-slot,tidak,,C1Diao Chan,C1Diao Chan
+74,0,79,0x5483,4,2,2,muat-slot,tidak,,R!,R!
+74,0,80,0x5487,12,11,11,muat-slot,tidak,,C1Diao Chan,C1Diao Chan
+74,0,81,0x5493,9,8,8,muat-slot,tidak,,R!@03196,R!@03196
+74,0,82,0x549c,42,41,40,muat-slot,tidak,,You sniveling swine! You shall die!@03197,Dasar babi cengeng! Kau akan mati!@03197
+74,0,83,0x54c6,111,110,89,muat-slot,tidak,,I had been told that there was to be a big fight here. I saw nothing but pathetic worms squirming about.@03198,Katanya di sini ada pertempuran besar. Ternyata cuma cacing menyedihkan menggeliat.@03198
+74,0,84,0x5535,22,21,20,muat-slot,tidak,,This'll be fun!@04132,Ini akan seru!@04132
+74,0,85,0x554b,165,24,19,muat-slot,tidak,,See you next time!@04133,Sampai jumpa!@04133
+74,0,86,0x55f0,8,6,6,muat-slot,tidak,,Defeat,Kalahi
+74,0,87,0x55f8,5,4,4,muat-slot,tidak,,C2%s,C2%s
+74,0,88,0x55fd,7,5,5,muat-slot,tidak,,R and,R dan
+74,0,89,0x5604,9,4,4,muat-slot,tidak,,C3%s,C3%s
+74,0,90,0x560d,5,4,4,muat-slot,tidak,,C1%s,C1%s
+74,0,91,0x5612,13,12,9,muat-slot,tidak,,R withdraws.,R mundur.
+74,0,92,0x561f,6,4,4,muat-slot,tidak,,Take,Raih
+74,0,93,0x5625,5,4,4,muat-slot,tidak,,C4%s,C4%s
+74,0,94,0x562a,7,5,5,muat-slot,tidak,,R and,R dan
+74,0,95,0x5631,5,4,4,muat-slot,tidak,,C4%s,C4%s
+74,0,96,0x5636,13,12,12,muat-slot,tidak,,R in 15 min.,R 15mnt lagi
+74,0,97,0x5643,6,4,4,muat-slot,tidak,,Take,Raih
+74,0,98,0x5649,5,4,4,muat-slot,tidak,,C4%s,C4%s
+74,0,99,0x564e,7,5,5,muat-slot,tidak,,R and,R dan
+74,0,100,0x5655,8,4,4,muat-slot,tidak,,C4%s,C4%s
+74,0,101,0x565d,791,26,17,muat-slot,tidak,,"Score 1,000 or more K.O.s.",Cetak 1.000+ K.O.
+74,0,102,0x5974,250,248,183,muat-slot,tidak,,"Your best course of action would be to strike after the two enemy forces have been weakened through their repeated clashes. However, both sides have ample troops, so it could be risky to wait for them to annihilate each other. Furthermore, although","Sebaiknya serang setelah kedua pasukan musuh melemah karena bentrokan berulang. Namun, keduanya punya banyak pasukan, jadi berisiko menunggu mereka saling menghabisi. Lagi pula, walau"
+74,0,103,0x5a6e,12,11,11,muat-slot,tidak,,C3Yuan Shao,C3Yuan Shao
+74,0,104,0x5a7a,7,5,5,muat-slot,tidak,,R and,R dan
+74,0,105,0x5a81,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+74,0,106,0x5a8b,265,132,121,muat-slot,tidak,,"R are mortal enemies, they were once childhood friends. If forced into a corner, an unexpected bond just might develop between them.","R adalah musuh bebuyutan, tapi mereka dulu sahabat kecil. Bila terdesak, bisa muncul ikatan tak terduga di antara mereka."
+75,0,0,0x132c,20,19,19,muat-slot,tidak,,Cao Cao's Main Camp,Kemah Utama Cao Cao
+75,0,1,0x1340,15,14,8,muat-slot,tidak,,Southeast Camp,Kemah TG
+75,0,2,0x134f,16,15,12,muat-slot,tidak,,North Wall Post,Pos Tembok U
+75,0,3,0x135f,17,16,16,muat-slot,tidak,,Palace West Post,Pos Barat Istana
+75,0,4,0x1370,17,16,16,muat-slot,tidak,,Palace East Post,Pos Timur Istana
+75,0,5,0x1381,16,15,11,muat-slot,tidak,,West Inner Post,Pos Dalam B
+75,0,6,0x1391,16,15,11,muat-slot,tidak,,East Inner Post,Pos Dalam T
+75,0,7,0x13a1,10,9,9,muat-slot,tidak,,West Fort,Benteng B
+75,0,8,0x13ab,21,20,16,muat-slot,tidak,,West Inner Watchpost,Pos Jaga Dalam B
+75,0,9,0x13c0,21,20,16,muat-slot,tidak,,East Inner Watchpost,Pos Jaga Dalam T
+75,0,10,0x13d5,20,19,17,muat-slot,tidak,,West Wall Watchpost,Pos Jaga Tembok B
+75,0,11,0x13e9,20,19,17,muat-slot,tidak,,East Wall Watchpost,Pos Jaga Tembok T
+75,0,12,0x13fd,15,14,8,muat-slot,tidak,,Southwest Camp,Kemah BD
+75,0,13,0x140c,20,10,9,muat-slot,tidak,,South Fort,Benteng S
+75,0,14,0x1420,19,18,16,muat-slot,tidak,,Xu Chang Main Gate,Gerbang Utama XC
+75,0,15,0x1433,15348,19,16,muat-slot,tidak,,Xu Chang Inner Gate,Gerbang Dalam XC
+75,0,16,0x5027,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+75,0,17,0x5031,36,32,26,muat-slot,tidak,,R's reinforcements have arrived!,Bala bantuan R sudah tiba!
+75,0,18,0x5055,19,18,17,muat-slot,tidak,tag-nama-ganda,C2Cao Cao's Forces,C2Pasukan Cao Cao
+75,0,19,0x5068,15,13,12,muat-slot,tidak,,R have opened,R sudah buka
+75,0,20,0x5077,24,23,18,muat-slot,tidak,,C4Xu Chang's inner gate,C4gerbang dalam XC
+75,0,21,0x508f,21,20,12,muat-slot,tidak,,R and are moving in!,R dan masuk!
+75,0,22,0x50a4,11,9,9,muat-slot,tidak,,23More of,23Pasukan
+75,0,23,0x50af,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+75,0,24,0x50b9,41,37,32,muat-slot,tidak,,R's soldiers have come out of hiding!,Prajurit R keluar dari sembunyi!
+75,0,25,0x50e2,9,8,8,muat-slot,tidak,,C2Xun Yu,C2Xun Yu
+75,0,26,0x50eb,15,13,10,muat-slot,tidak,,R has fled to,R kabur ke
+75,0,27,0x50fa,19,12,12,muat-slot,tidak,,C2Xiahou Dun,C2Xiahou Dun
+75,0,28,0x510d,9,8,8,muat-slot,tidak,,C2Xun Yu,C2Xun Yu
+75,0,29,0x5116,15,13,11,muat-slot,tidak,,R has reached,R sampai di
+75,0,30,0x5125,19,12,12,muat-slot,tidak,,C2Xiahou Dun,C2Xiahou Dun
+75,0,31,0x5138,18,17,16,muat-slot,tidak,,C1Sun Ce's Forces,C1Pasukan Sun Ce
+75,0,32,0x514a,12,10,7,muat-slot,tidak,,R are near,R dekat
+75,0,33,0x5156,28,21,21,muat-slot,tidak,,C2Cao Cao's main camp,C2Kemah utama Cao Cao
+75,0,34,0x5172,9,8,8,muat-slot,tidak,,C2Xun Yu,C2Xun Yu
+75,0,35,0x517b,18,14,14,muat-slot,tidak,,R is inspired!,R bersemangat!
+75,0,36,0x518d,9,8,8,muat-slot,tidak,,C2Xun Yu,C2Xun Yu
+75,0,37,0x5196,36,34,26,muat-slot,tidak,,R has strengthened the defenses at,R memperkuat pertahanan di
+75,0,38,0x51ba,28,21,21,muat-slot,tidak,,C2Cao Cao's main camp,C2Kemah utama Cao Cao
+75,0,39,0x51d6,9,8,8,muat-slot,tidak,tag-nama-ganda,C2Xu Zhu,C2Xu Zhu
+75,0,40,0x51df,23,21,13,muat-slot,tidak,,R is advancing toward,R maju menuju
+75,0,41,0x51f6,154,8,8,muat-slot,tidak,,C1Sun Ce,C1Sun Ce
+75,0,42,0x5290,75,73,58,muat-slot,tidak,,Our goal is to take Xu Chang! Press forward and wipe out the enemy!@03199,Tujuan kita rebut Xu Chang! Maju dan habiskan musuh!@03199
+75,0,43,0x52db,9,8,8,muat-slot,tidak,,C1Sun Ce,C1Sun Ce
+75,0,44,0x52e4,102,101,89,muat-slot,tidak,,"R, first concentrate your men at the main gate. You would prefer to fight there, would you not?@03200","R, pusatkan pasukanmu di gerbang utama dulu. Kau lebih suka bertarung di sana, kan?@03200"
+75,0,45,0x534a,61,60,49,muat-slot,tidak,,"Right on! The gate has opened! Now, through the gates!@03201","Bagus! Gerbangnya terbuka! Sekarang, masuk!@03201"
+75,0,46,0x5387,92,91,71,muat-slot,tidak,,"So just knocking open the gate is not enough! Alright, we will force our way inwards!@03202","Jadi membuka gerbang saja tak cukup! Baiklah, kita terobos masuk!@03202"
+75,0,47,0x53e3,92,91,69,muat-slot,tidak,,The inner gate to their main camp has been opened! We're almost there! Into the camp!@03203,Gerbang dalam kemah utama mereka terbuka! Hampir sampai! Masuk!@03203
+75,0,48,0x543f,24,22,18,muat-slot,tidak,,Our scouts report that,Laporan pengintai:
+75,0,49,0x5457,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+75,0,50,0x5461,34,33,25,muat-slot,tidak,,R's forces are approaching!@03204,Pasukan R mendekat!@03204
+75,0,51,0x5483,98,97,71,muat-slot,tidak,,What? He's returned from Guan Du already? He must have got a hint of what we were planning!@03205,Apa? Dia sudah kembali dari Guan Du? Pasti dia tahu rencana kita!@03205
+75,0,52,0x54e5,71,70,63,muat-slot,tidak,,People! We cannot waste time! We must break through those gates!@03206,Semua! Jangan buang waktu! Kita harus tembus gerbang itu!@03206
+75,0,53,0x552c,99,98,84,muat-slot,tidak,,Look at the mess they've made! Quite bold for a bunch of cowards who attack an empty castle.@03207,Lihat kekacauan ini! Berani sekali para pengecut yang menyerang istana kosong.@03207
+75,0,54,0x558f,89,88,72,muat-slot,tidak,,You attacked the Imperial Advisor. I assume you are prepared for the consequences!@03208,Kau menyerang Penasihat Kaisar. Kuharap kau siap terima akibatnya!@03208
+75,0,55,0x55e8,88,87,81,muat-slot,tidak,,You've returned from Guan Du! Open the gates! We will crush the enemy between us!@03209,Kau sudah kembali dari Guan Du! Buka gerbang! Kita hancurkan musuh bersama!@03209
+75,0,56,0x5640,68,67,59,muat-slot,tidak,,"You didn't think we'd let you go that easy, did you? Now die!@03210",Kau kira kami biarkan kau lolos semudah itu? Matilah!@03210
+75,0,57,0x5684,54,53,42,muat-slot,tidak,,"So you are determined to make it difficult, eh?@03211","Jadi kau memang mau menyulitkan, ya?@03211"
+75,0,58,0x56ba,96,95,84,muat-slot,tidak,,Perhaps he is worthy of the name Little Conqueror. I must think of something to stop him!@03212,Mungkin dia pantas disebut Penakluk Muda. Aku harus cari cara menghentikannya!@03212
+75,0,59,0x571a,63,61,52,muat-slot,tidak,,Tch! I cannot beat him! I will have to entrust that to Master,Cih! Aku tak bisa kalahkan dia! Kuserahkan pada Tuan
+75,0,60,0x5759,13,12,12,muat-slot,tidak,,C2Xiahou Dun,C2Xiahou Dun
+75,0,61,0x5766,9,8,8,muat-slot,tidak,,R!@03213,R!@03213
+75,0,62,0x576f,91,90,76,muat-slot,tidak,,Attacking while we are gone? So that is how he earned the name the Little Conqueror!@03214,Menyerang saat kami pergi? Begitulah caranya dapat nama Penakluk Muda!@03214
+75,0,63,0x57ca,87,86,70,muat-slot,tidak,,"That is a most feeble taunt. Yet, I do not forgive those that insult my friends!@03215",Ejekan yang lemah. Tapi aku tak memaafkan yang menghina kawanku!@03215
+75,0,64,0x5821,68,67,60,muat-slot,tidak,,Say what you will! I will do what I must to achieve my dream!@03216,Bicaralah sesukamu! Kulakukan yang perlu demi mimpiku!@03216
+75,0,65,0x5865,106,105,92,muat-slot,tidak,,You mean down south they let little girls do their fighting? Maybe I should visit there more often.@03217,"Jadi di selatan sana, anak perempuan yang bertarung? Mungkin aku harus sering ke sana.@03217"
+75,0,66,0x58cf,131,130,95,muat-slot,tidak,,You think you can beat me? I ask that you don't take it easy on me. I want you to feel that much worse when I beat you down!@03218,Kau kira bisa kalahkan aku? Jangan main-main denganku. Biar kau makin sakit saat kuhajar!@03218
+75,0,67,0x5952,9,7,6,muat-slot,tidak,,My lord,Tuanku
+75,0,68,0x595b,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+75,0,69,0x5965,56,55,49,muat-slot,tidak,,R! Forgive me! I was unable to fulfill my duty...@03219,R! Maafkan aku! Tugasanku tidak berhasil...@03219
+75,0,70,0x599d,62,61,56,muat-slot,tidak,,"This battle is pretty much over! Well fought, everyone!@03220",Pertempuran ini hampir selesai! Kerja bagus semua!@03220
+75,0,71,0x59db,64,62,54,muat-slot,tidak,,"I wield my weapon in your name and for the glory of Wu, Master","Pedangku kubawa atas namamu dan demi kejayaan Wu, Tuan"
+75,0,72,0x5a1b,9,8,8,muat-slot,tidak,,C1Sun Ce,C1Sun Ce
+75,0,73,0x5a24,32,31,29,muat-slot,tidak,,R! Leave this gate to me!@03735,R! Gerbang ini untukku!@03735
+75,0,74,0x5a44,66,65,59,muat-slot,tidak,,"With you around, Wei doesn't stand a chance! Let's do this!@03736","Dengan kau di sini, Wei tak punya peluang! Ayo mulai!@03736"
+75,0,75,0x5a86,67,66,52,muat-slot,tidak,,Don't get ahead of yourself! The battle has only just begun!@03737,Jangan besar kepala dulu! Perang baru dimulai!@03737
+75,0,76,0x5ac9,34,32,21,muat-slot,tidak,,"Naughty, naughty! Attacking Lord",Nakal! Menyerang Tuan
+75,0,77,0x5aeb,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+75,0,78,0x5af5,57,55,42,muat-slot,tidak,,R's castle while he's away? I'll squash you good!@03738,Istana R saat ia pergi? Kuhajar kau!@03738
+75,0,79,0x5b2e,12,11,11,muat-slot,tidak,,C1Taishi Ci,C1Taishi Ci
+75,0,80,0x5b3a,81,80,73,muat-slot,tidak,,"R, take care of this guy for me, will ya? Be careful he doesn't sit on ya!@03739","R, urus orang ini untukku, ya? Awas jangan sampai dia duduk di kau!@03739"
+75,0,81,0x5b8b,80,78,64,muat-slot,tidak,,"You may slander me all you like. However, I will not allow you to sully Master",Kau boleh menjelekkan aku. Tapi aku tak izinkan kau menodai Tuan
+75,0,82,0x5bdb,9,8,8,muat-slot,tidak,,C1Sun Ce,C1Sun Ce
+75,0,83,0x5be4,21,20,18,muat-slot,tidak,,R's good name!@03740,Nama baik R!@03740
+75,0,84,0x5bf9,26,25,22,muat-slot,tidak,,Now for some sport.@04096,Saatnya bermain.@04096
+75,0,85,0x5c13,161,20,20,muat-slot,tidak,,What drudgery!@04097,Kerja sia-sia!@04097
+75,0,86,0x5cb4,8,6,6,muat-slot,tidak,,Defeat,Kalahi
+75,0,87,0x5cbc,9,4,4,muat-slot,tidak,,C2%s,C2%s
+75,0,88,0x5cc5,5,4,4,muat-slot,tidak,,C1%s,C1%s
+75,0,89,0x5cca,13,12,9,muat-slot,tidak,,R withdraws.,R mundur.
+75,0,90,0x5cd7,6,4,4,muat-slot,tidak,,Open,Buka
+75,0,91,0x5cdd,5,4,4,muat-slot,tidak,,C4%s,C4%s
+75,0,92,0x5ce2,12,11,11,muat-slot,tidak,,R in 5 min.,R 5mnt lagi
+75,0,93,0x5cee,6,4,4,muat-slot,tidak,,Take,Raih
+75,0,94,0x5cf4,5,4,4,muat-slot,tidak,,C4%s,C4%s
+75,0,95,0x5cf9,7,5,5,muat-slot,tidak,,R and,R dan
+75,0,96,0x5d00,5,4,4,muat-slot,tidak,,C4%s,C4%s
+75,0,97,0x5d05,12,11,11,muat-slot,tidak,,R in 5 min.,R 5mnt lagi
+75,0,98,0x5d11,14,12,11,muat-slot,tidak,,Take all the,Rebut semua
+75,0,99,0x5d1f,13,12,10,muat-slot,tidak,,C4watchposts,C4pos jaga
+75,0,100,0x5d2c,780,12,12,muat-slot,tidak,,R in 10 min.,R 10mnt lagi
+75,0,101,0x6038,46,44,37,muat-slot,tidak,,"Although its main force is on an expedition,","Walau pasukan utamanya sedang keluar,"
+75,0,102,0x6066,11,10,10,muat-slot,tidak,,C4Xu Chang,C4Xu Chang
+75,0,103,0x6071,82,80,51,muat-slot,tidak,,R is still heavily defended. Storming the castle would require taking its double,R masih dijaga ketat. Menyerbu istana berarti rebut
+75,0,104,0x60c3,7,6,6,muat-slot,tidak,,C4gate,C4gerb
+75,0,105,0x60ca,310,183,156,muat-slot,tidak,,"R or quickly sneaking around to the back of the castle via the byroad on the west side. In either case, a swift attack is required, as the enemy's main force could return at any time.","R gandanya atau menyusup cepat lewat jalan samping di sisi barat. Apa pun caranya, serangan harus cepat, karena pasukan utama musuh bisa kembali kapan saja."
+75,0,106,0x6200,24,19,16,muat-slot,tidak,,Xu Chang Inner Gate,Gerbang Dalam XC
+75,0,107,0x6218,20,18,16,muat-slot,tidak,,Xu Chang Main Gate,Gerbang Utama XC
 81,0,0,0x132C,11,10,9,muat-slot,ya,koreksi-manual,North Fort,Benteng U
 81,0,1,0x1337,11,10,9,muat-slot,tidak,,North Post,Pos Utara
 81,0,2,0x1342,10,9,9,muat-slot,ya,koreksi-manual,East Fort,Benteng T

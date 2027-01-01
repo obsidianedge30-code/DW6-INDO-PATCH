@@ -797,3 +797,17 @@ Berkas: `translations/entry72-pesan-id.csv`, `translations/entry73-pesan-id.csv`
 
 Nama tempat tetap asli: `Wu Chao`, `Bai Ma`, `Yan Jin`, `Guan Du`.
 Singkatan label pendek: `Kemah Wuchao`, `Benteng BM`, `Benteng YJ`, `Gerbang B. GuanDu`.
+
+### Batch keenam: entry 74 (107 string) & entry 75 (108 string) — selesai
+
+Stage Guan Du sisi Lu Bu dan penyerbuan Xu Chang (Sun Ce).
+Berkas: `translations/entry74-pesan-id.csv`, `translations/entry75-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `R are joining forces!` | `R bergabung!` |
+| `I had been told that there was to be a big fight here. I saw nothing but pathetic worms squirming about.` | `Katanya di sini ada pertempuran besar. Ternyata cuma cacing menyedihkan menggeliat.` |
+| `Perhaps he is worthy of the name Little Conqueror. I must think of something to stop him!` | `Mungkin dia pantas disebut Penakluk Muda. Aku harus cari cara menghentikannya!` |
+| `Score 1,000 or more K.O.s.` | `Cetak 1.000+ K.O.` |
+
+Label benteng/pos baru: `Pos Jaga Tembok B`, `Pos Dalam T`, `Gerbang Utama XC`, `Gerbang Dalam XC`.
