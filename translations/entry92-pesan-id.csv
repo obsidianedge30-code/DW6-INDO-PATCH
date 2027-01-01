@@ -1,0 +1,137 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+92,0,0,0x132c,11,Mt. Cha Qi,G. Cha Qi,YES,Entry92 pesan stage
+92,0,1,0x1337,20,Tian Dang West Post,Pos Barat Tian Dang,YES,Entry92 pesan stage
+92,0,2,0x134b,14,Mt. Tian Dang,G. Tian Dang,YES,Entry92 pesan stage
+92,0,3,0x1359,17,Cha Qi East Camp,Kemah T. Cha Qi,YES,Entry92 pesan stage
+92,0,4,0x136a,21,Tian Dang South Post,Pos Slt. Tian Dang,YES,Entry92 pesan stage
+92,0,5,0x137f,18,Cha Qi South Camp,Kemah S. Cha Qi,YES,Entry92 pesan stage
+92,0,6,0x1391,20,Ding Jun North Post,Pos Utara Ding Jun,YES,Entry92 pesan stage
+92,0,7,0x13a5,19,Ding Jun East Post,Pos Timur Ding Jun,YES,Entry92 pesan stage
+92,0,8,0x13b8,19,Ding Jun West Post,Pos Barat Ding Jun,YES,Entry92 pesan stage
+92,0,9,0x13cb,13,Mt. Ding Jun,G. Ding Jun,YES,Entry92 pesan stage
+92,0,10,0x13d8,21,Tian Dang South Gate,Gerbang S. Tian Dang,YES,Entry92 pesan stage
+92,0,11,0x13ed,18731,Ding Jun West Gate,Gerbang B Ding Jun,YES,Entry92 pesan stage
+92,0,12,0x5d18,7,00The,00,YES,Entry92 pesan stage
+92,0,13,0x5d1f,13,C1Shu Forces,C1Pas. Shu,YES,Entry92 pesan stage
+92,0,14,0x5d2c,20,R are advancing on,R maju ke,YES,Entry92 pesan stage
+92,0,15,0x5d40,19,C4Mt. Cha Qi,C4G. Cha Qi,YES,Entry92 pesan stage
+92,0,16,0x5d53,14,C1Huang Zhong,C1Huang Zhong,YES,Entry92 pesan stage
+92,0,17,0x5d61,23,R is moving to defend,R bergerak jaga,YES,Entry92 pesan stage
+92,0,18,0x5d78,19,C4Mt. Cha Qi,C4G. Cha Qi,YES,Entry92 pesan stage
+92,0,19,0x5d8b,14,C1Huang Zhong,C1Huang Zhong,YES,Entry92 pesan stage
+92,0,20,0x5d99,20,R is charging down,R menyerbu turun,YES,Entry92 pesan stage
+92,0,21,0x5dad,16,C4Mt. Cha Qi,C4G. Cha Qi,YES,Entry92 pesan stage
+92,0,22,0x5dbd,7,11The,11,YES,Entry92 pesan stage
+92,0,23,0x5dc4,13,C1Shu Forces,C1Pas. Shu,YES,Entry92 pesan stage
+92,0,24,0x5dd1,35,R have launched an all-out attack!,R melancarkan serangan total!,YES,Entry92 pesan stage
+92,0,25,0x5df4,7,00The,00,YES,Entry92 pesan stage
+92,0,26,0x5dfb,13,C2Wei Forces,C2Pas. Wei,YES,Entry92 pesan stage
+92,0,27,0x5e08,19,R are marching on,R bergerak ke,YES,Entry92 pesan stage
+92,0,28,0x5e1b,19,C4Mt. Cha Qi,C4G. Cha Qi,YES,Entry92 pesan stage
+92,0,29,0x5e2e,14,C1Huang Zhong,C1Huang Zhong,YES,Entry92 pesan stage
+92,0,30,0x5e3c,15,R is charging,R menyerbu,YES,Entry92 pesan stage
+92,0,31,0x5e4b,19,C4Mt. Cha Qi,C4G. Cha Qi,YES,Entry92 pesan stage
+92,0,32,0x5e5e,9,C2Xu Zhu,C2Xu Zhu,YES,Entry92 pesan stage
+92,0,33,0x5e67,17,R is turning to,R beralih ke,YES,Entry92 pesan stage
+92,0,34,0x5e78,15,C4Mt. Ding Jun,C4G. Ding Jun,YES,Entry92 pesan stage
+92,0,35,0x5e87,13,R to assist,R bantu,YES,Entry92 pesan stage
+92,0,36,0x5e94,16,C2Cao Cao,C2Cao Cao,YES,Entry92 pesan stage
+92,0,37,0x5ea4,11,C2Xu Huang,C2Xu Huang,YES,Entry92 pesan stage
+92,0,38,0x5eaf,17,R is turning to,R beralih ke,YES,Entry92 pesan stage
+92,0,39,0x5ec0,15,C4Mt. Ding Jun,C4G. Ding Jun,YES,Entry92 pesan stage
+92,0,40,0x5ecf,13,R to assist,R bantu,YES,Entry92 pesan stage
+92,0,41,0x5edc,16,C2Cao Cao,C2Cao Cao,YES,Entry92 pesan stage
+92,0,42,0x5eec,14,C1Huang Zhong,C1Huang Zhong,YES,Entry92 pesan stage
+92,0,43,0x5efa,16,R is defending,R bertahan di,YES,Entry92 pesan stage
+92,0,44,0x5f0a,16,C4Mt. Cha Qi,C4G. Cha Qi,YES,Entry92 pesan stage
+92,0,45,0x5f1a,17,00Eliminate the,00Habiskan,YES,Entry92 pesan stage
+92,0,46,0x5f2b,13,C2Wei Forces,C2Pas. Wei,YES,Entry92 pesan stage
+92,0,47,0x5f38,19,R laying siege to,R mengepung,YES,Entry92 pesan stage
+92,0,48,0x5f4b,19,C4Mt. Tian Dang,C4G. Tian Dang,YES,Entry92 pesan stage
+92,0,49,0x5f5e,7,11The,11,YES,Entry92 pesan stage
+92,0,50,0x5f65,13,C1Shu Forces,C1Pas. Shu,YES,Entry92 pesan stage
+92,0,51,0x5f72,23,R have eliminated the,R sudah menghabisi,YES,Entry92 pesan stage
+92,0,52,0x5f89,13,C2Wei Forces,C2Pas. Wei,YES,Entry92 pesan stage
+92,0,53,0x5f96,19,R laying siege to,R mengepung,YES,Entry92 pesan stage
+92,0,54,0x5fa9,159,C4Mt. Tian Dang,C4G. Tian Dang,YES,Entry92 pesan stage
+92,0,55,0x6048,86,"The forefather of the Han, Liu Bang, rose from Han Zhong! I must do so as well!@03429","Leluhur Han, Liu Bang, bangkit dari Han Zhong! Aku pun harus begitu!@03429",YES,Entry92 pesan stage
+92,0,56,0x609e,117,"We must drive the enemy from Mt. Cha Qi and claim it ourselves. From there, we can see the entire battlefield!@03430",Kita harus usir musuh dari G. Cha Qi dan rebut untuk kita. Dari sana kita bisa lihat seluruh medan perang!@03430,YES,Entry92 pesan stage
+92,0,57,0x6113,80,"We have taken Mt. Cha Qi! Ah, now I see. From here we can see everything!@03431","Kita sudah rebut G. Cha Qi! Ah, kini kulihat. Dari sini semua terlihat!@03431",YES,Entry92 pesan stage
+92,0,58,0x6163,87,"I entrust the defense of this place to your skill and considerable experience, Master","Pertahanan tempat ini kuserahkan pada keahlian dan pengalamanmu, Tuan",YES,Entry92 pesan stage
+92,0,59,0x61ba,8,C1Huang,C1Huang,YES,Entry92 pesan stage
+92,0,60,0x61c2,9,R.@03432,R.@03432,YES,Entry92 pesan stage
+92,0,61,0x61cb,96,"You're not much of a people person, are you? Never mind, you can leave its defense to me!@03433","Kau tak pandai bergaul, ya? Sudahlah, serahkan pertahanannya padaku!@03433",YES,Entry92 pesan stage
+92,0,62,0x622b,33,What?! Mt. Cha Qi has fallen to,Apa?! G. Cha Qi sudah jatuh ke,YES,Entry92 pesan stage
+92,0,63,0x624c,10,C2Cao Cao,C2Cao Cao,YES,Entry92 pesan stage
+92,0,64,0x6256,9,R?@03434,R?@03434,YES,Entry92 pesan stage
+92,0,65,0x625f,81,The enemy approaches... Let's go and show them how a war should be fought!@03435,Musuh mendekat... Ayo tunjukkan cara berperang yang benar!@03435,YES,Entry92 pesan stage
+92,0,66,0x62b0,19,Take the fight to,Serang langsung,YES,Entry92 pesan stage
+92,0,67,0x62c3,10,C2Cao Cao,C2Cao Cao,YES,Entry92 pesan stage
+92,0,68,0x62cd,79,"R himself! Everybody, set your sights on the enemy camp at Mt. Ding Jun!@03436","R sendiri! Semua, arahkan sasaran ke kemah musuh di G. Ding Jun!@03436",YES,Entry92 pesan stage
+92,0,69,0x631c,71,I wasn't expecting that... Impossible... How could I have lost?!@03437,Aku tak menduga itu... Mustahil... Bagaimana bisa kalah?!@03437,YES,Entry92 pesan stage
+92,0,70,0x6363,105,"There is no greater honor than to die in battle... And yet, I would've liked to see the land under Lord",Tiada hormat lebih besar dari mati di medan perang... Namun aku ingin lihat negeri di bawah Tuan,YES,Entry92 pesan stage
+92,0,71,0x63cc,10,C1Liu Bei,C1Liu Bei,YES,Entry92 pesan stage
+92,0,72,0x63d6,11,R...@03438,R...@03438,YES,Entry92 pesan stage
+92,0,73,0x63e1,18,I wonder if Lord,Kuharap Tuan,YES,Entry92 pesan stage
+92,0,74,0x63f3,10,C2Cao Cao,C2Cao Cao,YES,Entry92 pesan stage
+92,0,75,0x63fd,48,R is okay... I better go and protect him!@03439,R baik-baik saja... Aku harus menjaganya!@03439,YES,Entry92 pesan stage
+92,0,76,0x642d,100,A warrior cannot stand by while his lord is in danger! I shall return to the camp and protect Lord,Pejuang tak bisa diam saat tuannya bahaya! Aku kembali ke kemah melindungi Tuan,YES,Entry92 pesan stage
+92,0,77,0x6491,10,C2Cao Cao,C2Cao Cao,YES,Entry92 pesan stage
+92,0,78,0x649b,9,R!@03440,R!@03440,YES,Entry92 pesan stage
+92,0,79,0x64a4,102,"We have gained control of Han Zhong! From this day forth, I take the name of King of Han Zhong!@03441","Han Zhong sudah kami kuasai! Mulai hari ini, aku bergelar Raja Han Zhong!@03441",YES,Entry92 pesan stage
+92,0,80,0x650a,72,"Come on, old man! Are you really in that much of a hurry to die?!@03421","Ayo, orang tua! Kau begitu buru-buru mau mati?!@03421",YES,Entry92 pesan stage
+92,0,81,0x6552,93,Your youth and inexperience are as clear as day! You should worry more about yourself!@03422,Mudamu dan kurang pengalamanmu jelas sekali! Pikirkan dirimu sendiri!@03422,YES,Entry92 pesan stage
+92,0,82,0x65af,98,The enemy doesn't deserve such a splendid base. What do you say we take it off their hands?@00562,Musuh tak layak punya markas sehebat ini. Bagaimana kalau kita ambil saja?@00562,YES,Entry92 pesan stage
+92,0,83,0x6611,54,We must prove our courage to the enemy! Charge!@00939,Kita harus buktikan keberanian kita! Serbu!@00939,YES,Entry92 pesan stage
+92,0,84,0x6647,66,The enemy will come through here soon. Set up the defenses!@00955,Musuh akan lewat sini sebentar lagi. Siapkan pertahanan!@00955,YES,Entry92 pesan stage
+92,0,85,0x6689,8,Master,Tuan,YES,Entry92 pesan stage
+92,0,86,0x6691,10,C1Ma Chao,C1Ma Chao,YES,Entry92 pesan stage
+92,0,87,0x669b,74,"R, I am leaving the enemies advancing on Mt. Tian Dang to you and Master","R, musuh yang maju ke G. Tian Dang kuserahkan pada kau dan Tuan",YES,Entry92 pesan stage
+92,0,88,0x66e5,11,C1Zhao Yun,C1Zhao Yun,YES,Entry92 pesan stage
+92,0,89,0x66f0,9,R.@03853,R.@03853,YES,Entry92 pesan stage
+92,0,90,0x66f9,8,Master,Tuan,YES,Entry92 pesan stage
+92,0,91,0x6701,10,C1Ma Chao,C1Ma Chao,YES,Entry92 pesan stage
+92,0,92,0x670b,69,"R, shall we teach these villains a thing or two about justice?@03854","R, ajar penjahat ini soal keadilan?@03854",YES,Entry92 pesan stage
+92,0,93,0x6750,87,"Yes, my thoughts exactly! Our combined might will vanquish the enemy's resolve!@03855","Ya, pikiranku juga! Kekuatan gabungan kita akan patahkan tekad musuh!@03855",YES,Entry92 pesan stage
+92,0,94,0x67a7,10,C1Ma Chao,C1Ma Chao,YES,Entry92 pesan stage
+92,0,95,0x67b1,61,"R, an amazing performance! I am moved by such heroism.@03856","R, luar biasa! Aku terharu oleh kepahlawanan itu.@03856",YES,Entry92 pesan stage
+92,0,96,0x67ee,18,"Nonsense, Master","Ah, tidak, Tuan",YES,Entry92 pesan stage
+92,0,97,0x6800,11,C1Zhao Yun,C1Zhao Yun,YES,Entry92 pesan stage
+92,0,98,0x680b,59,"R, I could not have done it without your assistance.@03857","R, aku tak bisa tanpa bantuanmu.@03857",YES,Entry92 pesan stage
+92,0,99,0x6846,16,"Hmph! Not bad,","Hmph! Lumayan,",YES,Entry92 pesan stage
+92,0,100,0x6856,10,C1Ma Chao,C1Ma Chao,YES,Entry92 pesan stage
+92,0,101,0x6860,96,"R. However, you're sorely mistaken if you think I'll let you whelps steal all the glory!@03858",R. Tapi kau salah besar bila pikir kubiar kau merebut semua kejayaan!@03858,YES,Entry92 pesan stage
+92,0,102,0x68c0,11,C1Yue Ying,C1Yue Ying,YES,Entry92 pesan stage
+92,0,103,0x68cb,55,"R, would you mind accompanying me to Mt. Cha Qi?@03859","R, mau temani aku ke G. Cha Qi?@03859",YES,Entry92 pesan stage
+92,0,104,0x6902,59,"Of course, my dear. You needn't even bother to ask.@03860","Tentu, sayang. Kau tak perlu bertanya.@03860",YES,Entry92 pesan stage
+92,0,105,0x693d,11,C1Yue Ying,C1Yue Ying,YES,Entry92 pesan stage
+92,0,106,0x6948,83,"R, splendidly done as always. It is an eternal honor to have you as my wife.@03861","R, selalu hebat. Suatu kehormatan abadi punya kau sebagai istriku.@03861",YES,Entry92 pesan stage
+92,0,107,0x699b,78,"You always did have a way with words... The honor is all mine, my dear.@03862","Kau memang pandai memilih kata... Kehormatannya milikku, sayang.@03862",YES,Entry92 pesan stage
+92,0,108,0x69e9,25,I will handle you.@04136,Biar kuurus kau.@04136,YES,Entry92 pesan stage
+92,0,109,0x6a02,174,A bit clumsy aren't you...@04137,"Agak canggung, ya...@04137",YES,Entry92 pesan stage
+92,0,110,0x6ab0,8,Defeat,Kalahi,YES,Entry92 pesan stage
+92,0,111,0x6ab8,9,C2%s,C2%s,YES,Entry92 pesan stage
+92,0,112,0x6ac1,5,C1%s,C1%s,YES,Entry92 pesan stage
+92,0,113,0x6ac6,13,R withdraws.,R mundur.,YES,Entry92 pesan stage
+92,0,114,0x6ad3,8,Defeat,Kalahi,YES,Entry92 pesan stage
+92,0,115,0x6adb,5,C2%s,C2%s,YES,Entry92 pesan stage
+92,0,116,0x6ae0,7,R and,R dan,YES,Entry92 pesan stage
+92,0,117,0x6ae7,5,C1%s,C1%s,YES,Entry92 pesan stage
+92,0,118,0x6aec,12,R survives.,R bertahan.,YES,Entry92 pesan stage
+92,0,119,0x6af8,6,Take,Raih,YES,Entry92 pesan stage
+92,0,120,0x6afe,5,C4%s,C4%s,YES,Entry92 pesan stage
+92,0,121,0x6b03,7,R and,R dan,YES,Entry92 pesan stage
+92,0,122,0x6b0a,5,C4%s,C4%s,YES,Entry92 pesan stage
+92,0,123,0x6b0f,13,R in 15 min.,R 15mnt lagi,YES,Entry92 pesan stage
+92,0,124,0x6b1c,796,None of your units withdraw.,Tak ada unitmu yang mundur.,YES,Entry92 pesan stage
+92,0,125,0x6e38,62,The enemy has many troops garrisoned at the main camp of the,Musuh banyak menempatkan pasukan di kemah utama,YES,Entry92 pesan stage
+92,0,126,0x6e76,13,C2Wei Forces,C2Pas. Wei,YES,Entry92 pesan stage
+92,0,127,0x6e83,6,R at,R di,YES,Entry92 pesan stage
+92,0,128,0x6e89,15,C4Mt. Ding Jun,C4G. Ding Jun,YES,Entry92 pesan stage
+92,0,129,0x6e98,66,R. You must disperse them to lower enemy morale. If you can take,R. Cerai-beraikan agar semangat musuh turun. Bila bisa rebut,YES,Entry92 pesan stage
+92,0,130,0x6eda,13,C4Mt. Cha Qi,C4G. Cha Qi,YES,Entry92 pesan stage
+92,0,131,0x6ee7,25,"R to the northwest, the","R di barat laut, maka",YES,Entry92 pesan stage
+92,0,132,0x6f00,13,C2Wei Forces,C2Pas. Wei,YES,Entry92 pesan stage
+92,0,133,0x6f0d,40,R will likely start surging forth from,R mungkin akan menyerbu keluar dari,YES,Entry92 pesan stage
+92,0,134,0x6f35,15,C4Mt. Ding Jun,C4G. Ding Jun,YES,Entry92 pesan stage
+92,0,135,0x6f44,252,R because they cannot bear to have their foe overlooking their camp. Crush their surges to chip away at enemy morale.,R karena mereka tak tahan melihat musuh mengawasi kemahnya. Hancurkan serbuan mereka untuk menggerus semangat musuh.,YES,Entry92 pesan stage

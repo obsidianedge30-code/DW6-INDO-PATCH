@@ -927,3 +927,18 @@ Berkas: `translations/entry90-pesan-id.csv`, `translations/entry91-pesan-id.csv`
 | `Dance?! What do I look like to you?!` | `Menari?! Kau pikir aku apa?! Sudahlah, tusuk saja musuhnya!` |
 
 `Mt.` → `G.` (Gunung), `Han Zhong`/`Ding Jun`/`Tian Dang`/`Cha Qi` tetap asli.
+
+### Batch kelima belas: entry 92 (136 string) & entry 93 (109 string) — selesai
+
+**Ding Jun** sisi Shu dan **Ding Jun** sisi Lu Bu (pasukan bayangan Zhang Liang/Zhang Jiao).
+Berkas: `translations/entry92-pesan-id.csv`, `translations/entry93-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `The forefather of the Han, Liu Bang, rose from Han Zhong! I must do so as well!` | `Leluhur Han, Liu Bang, bangkit dari Han Zhong! Aku pun harus begitu!` |
+| `R is human. If you cut him, he will bleed. And if he bleeds, he can be killed. Charge!` | `R itu manusia. Lukai dia, dia berdarah. Bila berdarah, dia bisa mati. Serbu!` |
+| `Those are merely illusions fashioned of magic. If you cut down the magician, they will disappear.` | `Itu cuma ilusi buatan sihir. Bila penyihirnya kau tebas, mereka hilang.` |
+| `How dare you desecrate the land of the Yellow Turbans!` | `Berani kau cemari tanah Serban Kuning! Langit akan menghukum kejahatanmu!` |
+
+`phantom soldiers` → `pasukan bayangan`, `The Way of Peace` → `Jalan Kedamaian`,
+`Yellow Turbans` → `Serban Kuning`.
