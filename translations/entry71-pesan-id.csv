@@ -1,0 +1,75 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+71,0,0,0x132c,14,Xin Di Castle,Istana Xin Di,YES,Entry71 pesan stage Wu
+71,0,1,0x133a,11,North Camp,Kemah U,YES,Entry71 pesan stage Wu
+71,0,2,0x1345,14,Niuzhu Castle,Istana Niuzhu,YES,Entry71 pesan stage Wu
+71,0,3,0x1353,24,Niuzhu Castle East Fort,Benteng T Istana Niuzhu,YES,Entry71 pesan stage Wu
+71,0,4,0x136b,15,Mo Ling Castle,Istana Mo Ling,YES,Entry71 pesan stage Wu
+71,0,5,0x137a,16,South Watchpost,Pos Jaga S,YES,Entry71 pesan stage Wu
+71,0,6,0x138a,11,South Fort,Benteng S,YES,Entry71 pesan stage Wu
+71,0,7,0x1395,19,Sun Ce's Main Camp,Kemah Utama Sun Ce,YES,Entry71 pesan stage Wu
+71,0,8,0x13a8,10236,Northeast Gate,Gerbang TL,YES,Entry71 pesan stage Wu
+71,0,9,0x3ba4,7,02The,02,YES,Entry71 pesan stage Wu
+71,0,10,0x3bab,13,C4drawbridge,C4jembatan,YES,Entry71 pesan stage Wu
+71,0,11,0x3bb8,18,R has lowered!,R diturunkan!,YES,Entry71 pesan stage Wu
+71,0,12,0x3bca,20,C3Yuan Shu's Forces,C3Pasukan Yuan Shu,YES,Entry71 pesan stage Wu
+71,0,13,0x3bde,19,R have arrived!,R sudah tiba!,YES,Entry71 pesan stage Wu
+71,0,14,0x3bf1,19,C1Liu Bei's Forces,C1Pasukan Liu Bei,YES,Entry71 pesan stage Wu
+71,0,15,0x3c04,120,R have arrived!,R sudah tiba!,YES,Entry71 pesan stage Wu
+71,0,16,0x3c7c,112,Wu has always belonged to the Sun family! We must retake it! We shall overrun anyone who gets in our way!@03105,Wu selalu milik keluarga Sun! Kita harus rebut kembali! Siapa pun yang menghalangi akan kami terjang!@03105,YES,Entry71 pesan stage Wu
+71,0,17,0x3cec,17,My lord! Master,Tuanku! Tuan,YES,Entry71 pesan stage Wu
+71,0,18,0x3cfd,11,C1Yuan Shu,C1Yuan Shu,YES,Entry71 pesan stage Wu
+71,0,19,0x3d08,44,R is headed this way with his forces.@03106,R menuju ke sini bersama pasukannya.@03106,YES,Entry71 pesan stage Wu
+71,0,20,0x3d34,80,Huh? What is he coming here for? He wants to help? That's not like him...@03107,Hah? Untuk apa dia ke sini? Mau membantu? Tak seperti dia...@03107,YES,Entry71 pesan stage Wu
+71,0,21,0x3d84,32,"You still have a lot to learn,","Kau perlu belajar lagi,",YES,Entry71 pesan stage Wu
+71,0,22,0x3da4,9,C1Sun Ce,C1Sun Ce,YES,Entry71 pesan stage Wu
+71,0,23,0x3dad,73,"R. Of course he's not coming to help. Still, this is what we want.@03108",R. Tentu dia tak datang membantu. Tapi inilah yang kita mau.@03108,YES,Entry71 pesan stage Wu
+71,0,24,0x3df6,64,What is going on here? Why are you fighting over my land?@03109,Ada apa ini? Kenapa kalian berebut tanahku?@03109,YES,Entry71 pesan stage Wu
+71,0,25,0x3e36,128,"I hold the Imperial Seal, which makes me as good as the Emperor. We shall punish all who bring war and chaos to our land.@03110","Segel Kaisar ada padaku, jadi aku setara Kaisar. Kami akan hukum semua yang membawa perang dan kekacauan.@03110",YES,Entry71 pesan stage Wu
+71,0,26,0x3eb6,60,"What a fool. As I thought, the Seal has beguiled him.@03111","Dasar bodoh. Benar dugaanku, Segel itu memperdayanya.@03111",YES,Entry71 pesan stage Wu
+71,0,27,0x3ef2,6,"Now,","Nah,",YES,Entry71 pesan stage Wu
+71,0,28,0x3ef8,9,C1Sun Ce,C1Sun Ce,YES,Entry71 pesan stage Wu
+71,0,29,0x3f01,98,"R. We must defeat him and take back Wu! From there, we can unite the land under our banner!@03112","R. Kita kalahkan dia dan rebut Wu! Dari sana, kita satukan negeri di bawah panji kita!@03112",YES,Entry71 pesan stage Wu
+71,0,30,0x3f63,46,Well I am certainly glad for reinforcements.,Aku jelas senang ada bala bantuan.,YES,Entry71 pesan stage Wu
+71,0,31,0x3f91,10,C1Liu Bei,C1Liu Bei,YES,Entry71 pesan stage Wu
+71,0,32,0x3f9b,17,R! Let's defeat,R! Ayo kalahkan,YES,Entry71 pesan stage Wu
+71,0,33,0x3fac,11,C3Yuan Shu,C3Yuan Shu,YES,Entry71 pesan stage Wu
+71,0,34,0x3fb7,9,R!@03113,R!@03113,YES,Entry71 pesan stage Wu
+71,0,35,0x3fc0,82,"Young fool. Still, I had not thought my armies would be so easily defeated.@03114",Bocah bodoh. Tapi tak kusangka pasukanku kalah semudah ini.@03114,YES,Entry71 pesan stage Wu
+71,0,36,0x4012,108,So the son of the tiger is a worthy adversary in his own right. We have not the strength to stop him.@03115,Jadi anak si macan memang lawan sepadan. Kita tak punya tenaga menghentikannya.@03115,YES,Entry71 pesan stage Wu
+71,0,37,0x407e,42,How can I have allowed a young fool like,Kenapa aku biarkan bocah seperti,YES,Entry71 pesan stage Wu
+71,0,38,0x40a8,9,C1Sun Ce,C1Sun Ce,YES,Entry71 pesan stage Wu
+71,0,39,0x40b1,34,R to take this land of Wu!@03116,R rebut tanah Wu ini!@03116,YES,Entry71 pesan stage Wu
+71,0,40,0x40d3,9,C1Sun Ce,C1Sun Ce,YES,Entry71 pesan stage Wu
+71,0,41,0x40dc,58,"R, you ungrateful wretch. After all we did for you!@03117","R, kau tak tahu terima kasih! Setelah semua itu!@03117",YES,Entry71 pesan stage Wu
+71,0,42,0x4116,8,"Sorry,","Maaf,",YES,Entry71 pesan stage Wu
+71,0,43,0x411e,11,C3Yuan Shu,C3Yuan Shu,YES,Entry71 pesan stage Wu
+71,0,44,0x4129,45,R! But I have no time to spend on you!@03118,R! Tapi aku tak ada waktu untukmu!@03118,YES,Entry71 pesan stage Wu
+71,0,45,0x4156,8,Master,Tuan,YES,Entry71 pesan stage Wu
+71,0,46,0x415e,9,C1Sun Ce,C1Sun Ce,YES,Entry71 pesan stage Wu
+71,0,47,0x4167,56,"R, I challenge you! Let us fight, blade to blade!@03119","R, kutantang! Ayo bertarung, pedang lawan pedang!@03119",YES,Entry71 pesan stage Wu
+71,0,48,0x419f,23,"You want to fight me,","Kau mau lawan aku,",YES,Entry71 pesan stage Wu
+71,0,49,0x41b6,12,C2Taishi Ci,C2Taishi Ci,YES,Entry71 pesan stage Wu
+71,0,50,0x41c2,49,R? Finally things are getting interesting!@03120,R? Akhirnya jadi menarik!@03120,YES,Entry71 pesan stage Wu
+71,0,51,0x41f3,37,"I am forced to admit defeat, Master","Aku harus mengakui kalah, Tuan",YES,Entry71 pesan stage Wu
+71,0,52,0x4218,9,C1Sun Ce,C1Sun Ce,YES,Entry71 pesan stage Wu
+71,0,53,0x4221,54,R. Perhaps someday we might fight side by side.@03121,R. Mungkin nanti kita bertarung bahu-membahu.@03121,YES,Entry71 pesan stage Wu
+71,0,54,0x4257,87,Most of the enemy commanders have been beaten! Alright! Let's finish this fight!@03122,Sebagian besar komandan musuh sudah kalah! Baik! Akhiri perang ini!@03122,YES,Entry71 pesan stage Wu
+71,0,55,0x42ae,80,Victory is ours! Well fought everyone! Wu has returned to the Sun family!@03123,Kita menang! Kerja bagus semua! Wu kembali ke keluarga Sun!@03123,YES,Entry71 pesan stage Wu
+71,0,56,0x42fe,27,Time for some sport!@04142,Waktunya bermain!@04142,YES,Entry71 pesan stage Wu
+71,0,57,0x4319,167,Where're you going?@04143,Mau ke mana?@04143,YES,Entry71 pesan stage Wu
+71,0,58,0x43c0,27,Wipe out all enemy units.,Habiskan semua musuh.,YES,Entry71 pesan stage Wu
+71,0,59,0x43db,5,C1%s,C1%s,YES,Entry71 pesan stage Wu
+71,0,60,0x43e0,14,R withdraws.,R mundur.,YES,Entry71 pesan stage Wu
+71,0,61,0x43ee,5,C1%s,C1%s,YES,Entry71 pesan stage Wu
+71,0,62,0x43f3,7,R and,R dan,YES,Entry71 pesan stage Wu
+71,0,63,0x43fa,5,C1%s,C1%s,YES,Entry71 pesan stage Wu
+71,0,64,0x43ff,19,R do not withdraw.,R tidak mundur.,YES,Entry71 pesan stage Wu
+71,0,65,0x4412,35,Score 500 or more K.O.s in 10 min.,Cetak 500+ K.O. Dalam 10 mnt.,YES,Entry71 pesan stage Wu
+71,0,66,0x4435,6,Take,Raih,YES,Entry71 pesan stage Wu
+71,0,67,0x443b,5,C4%s,C4%s,YES,Entry71 pesan stage Wu
+71,0,68,0x4440,7,R and,R dan,YES,Entry71 pesan stage Wu
+71,0,69,0x4447,5,C4%s,C4%s,YES,Entry71 pesan stage Wu
+71,0,70,0x444c,780,R in 10 min.,R 10mnt lagi,YES,Entry71 pesan stage Wu
+71,0,71,0x4758,199,"The enemy is scattered about an area bounded by rivers. Using the land to your advantage in a surprise attack is one strategy, but keeping pace with your allies would be the soundest plan. However,","Musuh tersebar di daerah yang dibatasi sungai. Memanfaatkan medan untuk serangan kejutan adalah satu siasat, tapi mengikuti laju sekutu adalah rencana terbaik. Namun,",YES,Entry71 pesan stage Wu
+71,0,72,0x481f,18,C1Sun Ce's Forces,C1Pasukan Sun Ce,YES,Entry71 pesan stage Wu
+71,0,73,0x4831,307,"R are not the only ones who have set their sights on this fertile land. You may come up against unexpected interference, so keep a close eye on the situation as you advance.","R bukan satu-satunya yang mengincar tanah subur ini. Kau bisa mendapat gangguan tak terduga, jadi awasi situasi saat maju.",YES,Entry71 pesan stage Wu

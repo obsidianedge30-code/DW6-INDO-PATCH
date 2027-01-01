@@ -770,3 +770,16 @@ Stage Istana Xia Pi (banjir) dan versi Sun Jian. Berkas:
 
 Glosarium menyeragamkan `basis` → **`markas`** di semua baris (`Rebut markas`,
 `Kuasai 6+ markas musuh dalam 15 mnt.`).
+
+### Batch keempat: entry 70 (97 string) & entry 71 (74 string) — selesai
+
+Stage Xia Pi (sisi Liu Bei) dan kampanye Wu/Sun Ce.
+Berkas: `translations/entry70-pesan-id.csv`, `translations/entry71-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `00Attack North and South` | `00Serang Utara-Selatan` |
+| `R is coming to` + `R's rescue!` | `R datang untuk` + `menolong R!` |
+| `Wu has always belonged to the Sun family! We must retake it! We shall overrun anyone who gets in our way!` | `Wu selalu milik keluarga Sun! Kita harus rebut kembali! Siapa pun yang menghalangi akan kami terjang!` |
+
+Nama tempat baru tetap asli: `Xin Di`, `Niuzhu`, `Mo Ling`, `Xia Pi`.
