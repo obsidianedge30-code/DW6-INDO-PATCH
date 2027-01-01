@@ -27,7 +27,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,1120,0x14674,109,The Heavens will look favorably upon us if we can protect this place. Have faith and we shall prevail!@01120,Surga akan terlihat baik bagi kita jika kita bisa melindungi tempat ini. Yakinlah kita akan menang!@01120,YES,Entry10 s3 batch D idx1095-1409
 10,3,1121,0x146E1,57,I shall deliver divine punishment to that heretic!@01121,Aku akan beri hukuman ilahi buat bid'ah itu!@01121,YES,Entry10 s3 batch D idx1095-1409
 10,3,1122,0x1471A,69,This base is a sanctuary of the faithful! It must be defended!@01122,Tempat ini tempat suci orang beriman! Ini harus dipertahankan!@01122,YES,Entry10 s3 batch D idx1095-1409
-10,3,1123,0x1475F,96,"My brothers, it is time for us to overcome these hardships! Attack the enemy's main camp!@01123","Saudara-saudaraku, inilah saatnya kita mengatasi kesulitan ini! Serang kamp utama musuh!@01123",YES,Entry10 s3 batch D idx1095-1409
+10,3,1123,0x1475F,96,"My brothers, it is time for us to overcome these hardships! Attack the enemy's main camp!@01123","Saudara-saudaraku, inilah saatnya kita mengatasi kesulitan ini! Serang kemah utama musuh!@01123",YES,Entry10 s3 batch D idx1095-1409
 10,3,1124,0x147BF,87,"This is a test of our dedication... Brothers, we must maintain a steady defense!@01124","Ini ujian pengabdian kita... Saudara, kita harus pertahankan dengan teguh!@01124",YES,Entry10 s3 batch D idx1095-1409
 10,3,1125,0x14816,61,What? The heretics are capable of their own miracles?!@01125,Apa? Para pengkhianat mampu keajaiban mereka sendiri?!@01125,YES,Entry10 s3 batch D idx1095-1409
 10,3,1126,0x14853,55,We are not so stupid as to fall for your ambush!@01126,Kami tak bodoh buat jatuh buat penyergapan kau!@01126,YES,Entry10 s3 batch D idx1095-1409
@@ -147,7 +147,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,1240,0x16527,88,"We must focus on defending this spot. If we can hold out, we might have a chance.@01240","Kita harus fokus menjaga titik ini. Bila bertahan, kita punya peluang.@01240",YES,Entry10 s3 batch D idx1095-1409
 10,3,1241,0x1657F,80,"That's the one who is impeding my way! Give chase, and take no prisoners!@01241","Itu orang yang menghalangi jalanku! Jangan menangkap orang, kejar mereka!@01241",YES,Entry10 s3 batch D idx1095-1409
 10,3,1242,0x165CF,87,Tighten the defenses around the base. We cannot lose as long as it still stands.@01242,Kencangkan pertahanan di sekitar markas. Kita tak bisa kalah selama berdiri.@01242,YES,Entry10 s3 batch D idx1095-1409
-10,3,1243,0x16626,100,"There is no time for subtlety. Everybody, charge the enemy lines and capture their main camp!@01243","Tak ada waktu buat kehalusan. Semua orang, mengisi garis musuh dan tangkap kamp utama mereka!@01243",YES,Entry10 s3 batch D idx1095-1409
+10,3,1243,0x16626,100,"There is no time for subtlety. Everybody, charge the enemy lines and capture their main camp!@01243","Tak ada waktu buat kehalusan. Semua orang, serbu garis musuh dan rebut kemah utama!@01243",YES,Entry10 s3 batch D idx1095-1409
 10,3,1244,0x1668A,99,Stand your ground! We must make the enemy spend their momentum fighting through our shields!@01244,Bertahanlah! Biar musuh kehabisan tenaga menembus perisai kita!@01244,YES,Entry10 s3 batch D idx1095-1409
 10,3,1245,0x166ED,52,I should have known they'd set a trap here...@01245,Seharusnya aku tahu mereka memasang.@01245,YES,Entry10 s3 batch D idx1095-1409
 10,3,1246,0x16721,87,I am not worried about surprise attacks. Those sort of tricks don't work on me. @01246,Aku tak khawatir tentang serangan mendadak. Trik semacam itu tak bekerja padaku.@01246,YES,Entry10 s3 batch D idx1095-1409
@@ -177,7 +177,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,1270,0x16D38,64,"We must defend this place, even if it costs us our lives!@01270","Kita mempertahankan tempat, bahkan mengorbankan hidup!@01270",YES,Entry10 s3 batch D idx1095-1409
 10,3,1271,0x16D78,54,We cannot allow this enemy to live another day!@01271,Kita tak bisa biarkan musuh hidup lain hari! @01271,YES,Entry10 s3 batch D idx1095-1409
 10,3,1272,0x16DAE,82,This base must not be allowed to fall! Send for reinforcements immediately!@01272,Pangkalan ini tidak boleh jatuh! Kirim bantuan segera!@01272,YES,Entry10 s3 batch D idx1095-1409
-10,3,1273,0x16E00,87,"Our fate will be decided momentarily! Everybody, move to attack their main camp!@01273","Nasib kita akan diputuskan sebentar lagi! Semuanya, serang kamp utama mereka!@01273",YES,Entry10 s3 batch D idx1095-1409
+10,3,1273,0x16E00,87,"Our fate will be decided momentarily! Everybody, move to attack their main camp!@01273","Nasib kita akan diputuskan sebentar lagi! Semuanya, serang kemah utama mereka!@01273",YES,Entry10 s3 batch D idx1095-1409
 10,3,1274,0x16E57,75,Prepare the defenses! We must hold them off until we see an opening!@01274,Siapkan pertahanan! Tahan mereka sampai ada celah!@01274,YES,Entry10 s3 batch D idx1095-1409
 10,3,1275,0x16EA2,73,Such underhanded tactics! Show your face and fight like a warrior!@01275,Taktik curang! Tunjukkan wajahmu dan bertarung seperti pejuang!@01275,YES,Entry10 s3 batch D idx1095-1409
 10,3,1276,0x16EEB,94,"What are you doing there? We expect ambushes in battle, so we aren't surprised by them!@01276","Apa yang kau lakukan? Kami sudah menduga penyergapan, jadi tak terkejut!@01276",YES,Entry10 s3 batch D idx1095-1409
@@ -208,7 +208,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,1301,0x174DE,76,That one is the key to turning the tide... Begin pursuit immediately!@01301,Yang satu itu kunci buat membalikkan keadaan... Cepat mulai kejar!@01301,YES,Entry10 s3 batch D idx1095-1409
 10,3,1302,0x1752A,103,"If our base falls, we will have no chance of victory! Bring more men and reinforce the defenses!@01302","Bila markas jatuh, kita tak punya peluang menang! Kirim lebih banyak orang dan perkuat!@01302",YES,Entry10 s3 batch D idx1095-1409
 10,3,1303,0x17591,73,Now is the time for an all-out assault! Smash the enemy main camp!@01303,Waktu buat serangan habis-habisan! Hancurkan markas utama musuh!@01303,YES,Entry10 s3 batch D idx1095-1409
-10,3,1304,0x175DA,67,Assume a defensive formation! We must protect the main camp!@01304,Anggap formasi bertahan! Kita harus melindungi kamp utama!@01304,YES,Entry10 s3 batch D idx1095-1409
+10,3,1304,0x175DA,67,Assume a defensive formation! We must protect the main camp!@01304,Anggap formasi bertahan! Kita harus melindungi kemah utama!@01304,YES,Entry10 s3 batch D idx1095-1409
 10,3,1305,0x1761D,46,What?! How could you know I'd be here?!@01305,Apa?! Kau tahu aku di sini?!@01305,YES,Entry10 s3 batch D idx1095-1409
 10,3,1306,0x1764B,66,Imbecile! You didn't really think I'd be taken by surprise!@01306,Dasar bodoh! Kau tak berpikir aku akan terkejut!@01306,YES,Entry10 s3 batch D idx1095-1409
 10,3,1307,0x1768D,59,An ambush!? Don't move! The enemy wants us to panic!@01307,Penyergapan!? Jangan gerak! Musuh mau kita panik!@01307,YES,Entry10 s3 batch D idx1095-1409
@@ -237,7 +237,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,1330,0x17BFA,59,Our defenses are sound. We can withstand any attack!@01330,Pertahanan kita kuat. Serangan apa pun tertahan!@01330,YES,Entry10 s3 batch D idx1095-1409
 10,3,1331,0x17C35,70,I'm coming for you! I can't let you keep smashing up the place!@01331,Aku datang untukmu! Aku tak bisa membiarkanmu hancurkan tempat!@01331,YES,Entry10 s3 batch D idx1095-1409
 10,3,1332,0x17C7B,103,You can't just leave a base unmanned! Fortify the defenses of any that are in danger of falling!@01332,Markas tak boleh tanpa penjaga! Perkuat pertahanan yang hampir jatuh!@01332,YES,Entry10 s3 batch D idx1095-1409
-10,3,1333,0x17CE2,68,"When it gets like this, we just have to attack the main camp!@01333","Saat keadaan seperti ini, kita harus menyerang kamp utama!@01333",YES,Entry10 s3 batch D idx1095-1409
+10,3,1333,0x17CE2,68,"When it gets like this, we just have to attack the main camp!@01333","Saat keadaan seperti ini, kita harus menyerang kemah utama!@01333",YES,Entry10 s3 batch D idx1095-1409
 10,3,1334,0x17D26,82,"If the main camp falls, we will lose this battle! Don't let anyone through!@01334","Bila markas utama jatuh, kita kalah! Jangan biarkan siapa pun lewat!@01334",YES,Entry10 s3 batch D idx1095-1409
 10,3,1335,0x17D78,56,Let's see you face me without your little tricks!@01335,Mari kita lihat wajah kau aku tanpa trik kecil!@01335,YES,Entry10 s3 batch D idx1095-1409
 10,3,1336,0x17DB0,97,Your pathetic attempt at a sneak attack has failed! It is I that will have the last laugh!@01336,Usahamu yang menyedihkan di serangan menyelinap gagal! Akulah yang akan tertawa terakhir!@01336,YES,Entry10 s3 batch D idx1095-1409
@@ -268,7 +268,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,1361,0x1847E,66,I know a troublemaker when I see one... That is our target!@01361,Aku tahu pembuat onar bila melihatnya... Itu target kita!@01361,YES,Entry10 s3 batch D idx1095-1409
 10,3,1362,0x184C0,88,The base must not fall! Prepare the defenses and rotate in fresh troops! Quickly!@01362,Dasarnya tak boleh jatuh! Siapkan pertahanan dan berputar dalam pasukan segar! @01362,YES,Entry10 s3 batch D idx1095-1409
 10,3,1363,0x18518,86,"Altogether now, attack the enemy main camp! It is a simple, yet bold, strategy.@01363","Bersama-sama, serang markas utama musuh! Ini sederhana, namun berani, strategi.@01363",YES,Entry10 s3 batch D idx1095-1409
-10,3,1364,0x1856E,92,"The key to victory in battle is to not be defeated... Everyone, defend the main camp!@01364","Kunci menang dalam tempur: jangan sampai kalah... Semuanya, tahan kamp utama!@01364",YES,Entry10 s3 batch D idx1095-1409
+10,3,1364,0x1856E,92,"The key to victory in battle is to not be defeated... Everyone, defend the main camp!@01364","Kunci menang dalam tempur: jangan sampai kalah... Semuanya, tahan kemah utama!@01364",YES,Entry10 s3 batch D idx1095-1409
 10,3,1365,0x185CA,71,"If I'd been paying attention, I would have foreseen this trap...@01365","Jika aku memperhatikan, aku akan meramalkan perangkap ini...@01365",YES,Entry10 s3 batch D idx1095-1409
 10,3,1366,0x18611,77,There's no point in a surprise attack if the target knows it's coming.@01366,Tidak ada gunanya serangan mendadak jika target tahu itu akan datang.@01366,YES,Entry10 s3 batch D idx1095-1409
 10,3,1367,0x1865E,54,Nobody panic! That's just what the enemy wants.@01367,Jangan panik! Itu yang musuh inginkan.@01367,YES,Entry10 s3 batch D idx1095-1409

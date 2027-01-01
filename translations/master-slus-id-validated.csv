@@ -39,7 +39,7 @@ SLUS,0,12,0x2ACDC0,56,Formatting the memory card (PS2) in MEMORY CARD slot 1.,Me
 SLUS,0,12,0x2B1B60,23,Battle of Mt. Ding Jun,Perang Mt. Ding Jun,YES,
 SLUS,0,12,0x2BBE4C,7,PRBack,PRBack,YES,
 SLUS,0,13,0x2ACE00,33,Saving to the memory card (PS2).,Menyimpan ke kartu memori (PS2).,YES,koreksi-manual
-SLUS,0,13,0x2B1B80,21,Battle of Fan Castle,Perang Kastel Fan,YES,koreksi-manual
+SLUS,0,13,0x2B1B80,21,Battle of Fan Castle,Perang Istana Fan,YES,koreksi-manual
 SLUS,0,13,0x2BBE61,11,PHSelect  ,PHPilih,YES,
 SLUS,0,14,0x2ACE30,36,Loading from the memory card (PS2).,Memuat dari kartu memori (PS2).,YES,koreksi-manual
 SLUS,0,14,0x2B1BA0,18,Battle of Yi Ling,Perang Yi Ling,YES,
@@ -51,7 +51,7 @@ SLUS,0,16,0x2ACEA0,16,Unable to save.,Gagal simpan.,YES,
 SLUS,0,16,0x2B1BE0,19,Battle of Shi Ting,Perang Shi Ting,YES,
 SLUS,0,16,0x2BBE81,9,PQNext  ,PQNext,YES,
 SLUS,0,17,0x2ACEB0,16,Unable to load.,Gagal muat.,YES,
-SLUS,0,17,0x2B1C00,24,Battle of He Fei Castle,Perang Kastel He Fei,YES,koreksi-manual
+SLUS,0,17,0x2B1C00,24,Battle of He Fei Castle,Perang Istana He Fei,YES,koreksi-manual
 SLUS,0,17,0x2BBE8A,7,PRDone,PRDone,YES,
 SLUS,0,18,0x2ACEC0,59,Data saved to the memory card (PS2) in MEMORY CARD slot 1.,Data tersimpan ke kartu memori (PS2) slot 1.,YES,koreksi-manual
 SLUS,0,18,0x2B1C20,26,Battle of Wu Zhang Plains,Perang Dataran Wu Zhang,YES,

@@ -473,7 +473,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2792,0x1F492,11,C1Xu Shang,C1Xu Shang,YES,Entry1450 ensik cepat
 1450,0,2793,0x1F49D,18,R and surrounded ,R dikelilingi,YES,Entry1450 ensik cepat
 1450,0,2794,0x1F4AF,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
-1450,0,2795,0x1F4B9,31,"R, trapping him at Fan Castle.","R, menjebaknya di Kastel Fan.",YES,Entry1450 ensik cepat
+1450,0,2795,0x1F4B9,31,"R, trapping him at Fan Castle.","R, menjebaknya di Istana Fan.",YES,Entry1450 ensik cepat
 1450,0,2796,0x1F530,9,Lu Kuang,Lu Kuang,YES,Entry1450 ensik cepat
 1450,0,2797,0x1F53A,15,An officer of ,Perwira,YES,Entry1450 ensik cepat
 1450,0,2798,0x1F549,13,C1Yuan Shang,C1Yuan Shang,YES,Entry1450 ensik cepat
@@ -646,7 +646,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2965,0x20CCD,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,2966,0x20CD7,15,R. He advised ,R.,YES,Entry1450 ensik cepat
 1450,0,2967,0x20CE6,10,C1Cao Ren,C1Cao Ren,YES,Entry1450 ensik cepat
-1450,0,2968,0x20CF0,41,R to defend Fan Castle when attacked by ,R membela Kastel Fan ketika diserang,YES,Entry1450 ensik cepat
+1450,0,2968,0x20CF0,41,R to defend Fan Castle when attacked by ,R membela Istana Fan ketika diserang,YES,Entry1450 ensik cepat
 1450,0,2969,0x20D19,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
 1450,0,2970,0x20D23,30,R and succeeded in repelling ,R dan berhasil mengusir,YES,Entry1450 ensik cepat
 1450,0,2971,0x20D41,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
@@ -872,7 +872,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3191,0x22E90,9,Sun Huan,Sun Huan,YES,Entry1450 ensik cepat
 1450,0,3192,0x22E9A,47,Officer of Wu. Granted the Sun family name by ,Perwira Wu. Diberi marga Sun oleh,YES,Entry1450 ensik cepat
 1450,0,3193,0x22EC9,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
-1450,0,3194,0x22ED2,144,"R. Lost his officers Li Yi and Xie Jing at the battle of Yi Ling. Yi Ling Castle was then surrounded by the Shu Army, but he defended it until ","R. Ia kehilangan perwira Li Yi dan Xie Jing di perang Yi Ling. Kastel Yi Ling lalu dikepung Pasukan Shu, tapi ia bertahan sampai",YES,Entry1450 ensik cepat
+1450,0,3194,0x22ED2,144,"R. Lost his officers Li Yi and Xie Jing at the battle of Yi Ling. Yi Ling Castle was then surrounded by the Shu Army, but he defended it until ","R. Ia kehilangan perwira Li Yi dan Xie Jing di perang Yi Ling. Istana Yi Ling lalu dikepung Pasukan Shu, tapi ia bertahan sampai",YES,Entry1450 ensik cepat
 1450,0,3195,0x22F62,9,C1Lu Xun,C1Lu Xun,YES,Entry1450 ensik cepat
 1450,0,3196,0x22F6B,74,R's reinforcements arrived and defeated the Shu forces with fire attacks.,Bala bantuan R tiba dan kalahkan pasukan Shu dengan serangan api.,YES,Entry1450 ensik cepat
 1450,0,3197,0x23010,9,Sun Jian,Sun Jian,YES,Entry1450 ensik cepat
@@ -959,7 +959,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3278,0x23C24,12,C1Ding Feng,C1Ding Feng,YES,Entry1450 ensik cepat
 1450,0,3279,0x23C32,43,"R and others, he achieved a great victory.","R dan lain-lain, ia mencapai menang besar.",YES,Entry1450 ensik cepat
 1450,0,3280,0x23CB8,10,Sun Zhong,Sun Zhong,YES,Entry1450 ensik cepat
-1450,0,3281,0x23CC3,66,Yellow turban officer. He takes control of Wan Castle along with ,Perwira Serban Kuning. Dia ambil kendali Kastel Wan bersama,YES,Entry1450 ensik cepat
+1450,0,3281,0x23CC3,66,Yellow turban officer. He takes control of Wan Castle along with ,Perwira Serban Kuning. Dia ambil kendali Istana Wan bersama,YES,Entry1450 ensik cepat
 1450,0,3282,0x23D05,12,C1Han Zhong,C1Han Zhong,YES,Entry1450 ensik cepat
 1450,0,3283,0x23D11,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,3284,0x23D18,12,C1Zhao Hong,C1Zhao Hong,YES,Entry1450 ensik cepat
@@ -969,7 +969,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3288,0x23D63,10,C1Zhu Jun,C1Zhu Jun,YES,Entry1450 ensik cepat
 1450,0,3289,0x23D6D,43,R and is defeated. Shot from his horse by ,R dan dikalahkan. Ditembak dari kudanya,YES,Entry1450 ensik cepat
 1450,0,3290,0x23D98,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,3291,0x23DA2,126,"R when trying to flee. Historically, is said to have been modeled after the last Yellow Turban leader at Wan Castle, Sun Xia.","R ketika mencoba kabur. Secara historis, dikatakan dimodelkan setelah pemimpin Serban Kuning terakhir di Kastel Wan, Sun Xia.",YES,Entry1450 ensik cepat
+1450,0,3291,0x23DA2,126,"R when trying to flee. Historically, is said to have been modeled after the last Yellow Turban leader at Wan Castle, Sun Xia.","R ketika mencoba kabur. Secara historis, dikatakan dimodelkan setelah pemimpin Serban Kuning terakhir di Istana Wan, Sun Xia.",YES,Entry1450 ensik cepat
 1450,0,3292,0x23E78,10,Taishi Ci,Taishi Ci,YES,Entry1450 ensik cepat
 1450,0,3293,0x23E83,101,"An officer of Wu. With his strong sense of duty and a feeling of obligation to his mother, he saved ","Perwira Wu. Dengan rasa tugas dan bakti besar pada ibunya, ia menyelamatkan",YES,Entry1450 ensik cepat
 1450,0,3294,0x23EE8,12,C1Kong Rong,C1Kong Rong,YES,Entry1450 ensik cepat

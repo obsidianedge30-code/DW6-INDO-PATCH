@@ -147,6 +147,7 @@ skrip tersebut.
 - `docs/laporan-perbaikan-terjemahan.md` — laporan perbaikan terjemahan (sebelum/sesudah), 22 lapis pemeriksaan.
 - `docs/status-terkini.md` — snapshot angka audit terkini + cara memverifikasi sendiri.
 - `docs/laporan-slot-sempit.md` — daftar baris "mepet" per entry (hasil `tools/laporan-slot.py`).
+- `docs/audit-final.md` — hasil audit akhir: apa yang diperiksa, diperbaiki, dan yang sengaja dibiarkan.
 - `tools/README.md` — penjelasan tiap skrip bantu dan aturan menambah override.
 - `tools/` — skrip bantu Python (`perbaiki-terjemahan.py`, `validasi-terjemahan.py`, `cek-overrides.py`, `laporan-slot.py`, `render-entry.py`) + `overrides.tsv`.
 - `CONTRIBUTING.md` — aturan kontribusi, data, dan pemeriksaan sebelum commit.

@@ -50,7 +50,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,129,0x21F8,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik b2
 1450,0,130,0x2202,47,"R requested a duel with him. Soon thereafter, ","R meminta duel dengannya. Tak lama lalu,",YES,Entry1450 ensik b2
 1450,0,131,0x2231,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik b2
-1450,0,132,0x223B,34,R returned to the main camp with ,R kembali ke kamp utama dengan,YES,Entry1450 ensik b2
+1450,0,132,0x223B,34,R returned to the main camp with ,R kembali ke kemah utama dengan,YES,Entry1450 ensik b2
 1450,0,133,0x225D,12,C1Hua Xiong,C1Hua Xiong,YES,Entry1450 ensik b2
 1450,0,134,0x2269,10,R's head.,Kepala R.,YES,Entry1450 ensik b2
 1450,0,135,0x22CA,22,Battle of Hu Lao Gate,Perang Gerbang Hu Lao,YES,Entry1450 ensik b2
@@ -120,7 +120,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,199,0x2C32,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik b2
 1450,0,200,0x2C3C,55,"R his ""little brother,"" and settled into Xu. However, ","R sebagai ""adik kecilnya,"" dan menetap di Xu. Namun,",YES,Entry1450 ensik b2
 1450,0,201,0x2C73,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik b2
-1450,0,202,0x2C7B,73,R took advantage of the situation and claimed Xia Pi Castle as his own. ,R memanfaatkan situasi ini dan mengklaim Kastel Xia Pi sebagai miliknya,YES,Entry1450 ensik b2
+1450,0,202,0x2C7B,73,R took advantage of the situation and claimed Xia Pi Castle as his own. ,R memanfaatkan situasi ini dan mengklaim Istana Xia Pi sebagai miliknya,YES,Entry1450 ensik b2
 1450,0,203,0x2CC4,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik b2
 1450,0,204,0x2CCE,40,R was left with no choice but to serve ,R tak punya pilihan selain melayani,YES,Entry1450 ensik b2
 1450,0,205,0x2CF6,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik b2
@@ -164,14 +164,14 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,243,0x3071,75,"R was defeated soon afterwards as well, and finally the time had come for ","R dikalahkan tak lama lalu, dan akhirnya tiba saatnya bagi",YES,Entry1450 ensik b2
 1450,0,244,0x30BC,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik b2
 1450,0,245,0x30C6,23,R himself to mobilize.,R sendiri bergerak.,YES,Entry1450 ensik b2
-1450,0,246,0x3136,27,The Siege of Xia Pi Castle,Pengepungan Kastel Xia Pi,YES,Entry1450 ensik b2
+1450,0,246,0x3136,27,The Siege of Xia Pi Castle,Pengepungan Istana Xia Pi,YES,Entry1450 ensik b2
 1450,0,247,0x3151,12,"In 198 AD, ","Thn 198 M,",YES,Entry1450 ensik b2
 1450,0,248,0x315D,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik b2
 1450,0,249,0x3167,23,R's forces surrounded ,Pasukan R terkepung,YES,Entry1450 ensik b2
 1450,0,250,0x317E,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik b2
-1450,0,251,0x3186,64,"R at Xia Pi Castle, and through the advice of his strategists, ","R di Kastel Xia Pi, dan atas saran para ahli strateginya,",YES,Entry1450 ensik b2
+1450,0,251,0x3186,64,"R at Xia Pi Castle, and through the advice of his strategists, ","R di Istana Xia Pi, dan atas saran para ahli strateginya,",YES,Entry1450 ensik b2
 1450,0,252,0x31C6,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik b2
-1450,0,253,0x31D0,143,"R utilized two nearby rivers to flood the interior of the castle. As the muddy water seeped through the walls of Xia Pi Castle, the morale of ","R pakai dua sungai di dekatnya untuk membanjiri bagian dalam kastel. Ketika air berlumpur merembes melalui tembok Kastel Xia Pi, semangat",YES,Entry1450 ensik b2
+1450,0,253,0x31D0,143,"R utilized two nearby rivers to flood the interior of the castle. As the muddy water seeped through the walls of Xia Pi Castle, the morale of ","R pakai dua sungai di dekatnya untuk membanjiri bagian dalam kastel. Ketika air berlumpur merembes melalui tembok Istana Xia Pi, semangat",YES,Entry1450 ensik b2
 1450,0,254,0x325F,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik b2
 1450,0,255,0x3267,29,R's troops began to plummet.,R mulai merosot tajam.,YES,Entry1450 ensik b2
 1450,0,256,0x32DA,17,Lu Bu's Downfall,Kejatuhan Lu Bu,YES,Entry1450 ensik b2

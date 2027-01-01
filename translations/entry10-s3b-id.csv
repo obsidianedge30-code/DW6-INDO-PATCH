@@ -58,7 +58,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,521,0xAD5E,72,I hate running... But we have to put a stop to this one and soon!@00521,Aku benci berlari... Tapi kita harus menghentikan ini segera!@00521,YES,Entry10 s3 batch B idx465-779
 10,3,522,0xADA6,75,"Without our bases, we won't be able to eat! So defend it good, okay?@00522","Tanpa markas, kita tak bisa makan! Jadi jaga baik-baik, ya?@00522",YES,Entry10 s3 batch B idx465-779
 10,3,523,0xADF1,81,Now I'm really starting to get angry! Get ready to charge them on my mark!@00523,Sekarang aku benar-benar mulai marah! Bersiaplah untuk menyerang mereka!@00523,YES,Entry10 s3 batch B idx465-779
-10,3,524,0xAE42,67,"We must hold out! Everybody, make your way to the main camp!@00524","Kita harus bertahan! Semuanya, pergi ke kamp utama!@00524",YES,Entry10 s3 batch B idx465-779
+10,3,524,0xAE42,67,"We must hold out! Everybody, make your way to the main camp!@00524","Kita harus bertahan! Semuanya, pergi ke kemah utama!@00524",YES,Entry10 s3 batch B idx465-779
 10,3,525,0xAE85,64,Who's the one that set this trap? That's not very nice...@00525,Siapa yang mengatur jebakan ini? Itu tak sangat bagus...@00525,YES,Entry10 s3 batch B idx465-779
 10,3,526,0xAEC5,60,Huh? What are you doing standing behind those bushes?@00526,Huh? Kenapa kau bersembunyi di balik semak itu?@00526,YES,Entry10 s3 batch B idx465-779
 10,3,527,0xAF01,52,Hey! You really shouldn't scare me like that!@00527,Hei! Kau benar-benar tak boleh buatku kaget!@00527,YES,Entry10 s3 batch B idx465-779
@@ -238,7 +238,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,701,0xDE5F,83,I will follow you to the ends of the earth if need be. You shall not escape!@00701,Aku akan mengikutimu ke ujung bumi jika perlu. Kalian tidak akan selamat!@00701,YES,Entry10 s3 batch B idx465-779
 10,3,702,0xDEB2,74,Hm?! That base is dangerously undermanned. We must not let it fall!@00702,Hm?! Markas itu kurang penjaga. Jangan sampai jatuh!@00702,YES,Entry10 s3 batch B idx465-779
 10,3,703,0xDEFC,78,The enemy main camp is our only target. We must seize it or die trying!@00703,Markas utama musuh satu-satunya target. Rebut atau mati!@00703,YES,Entry10 s3 batch B idx465-779
-10,3,704,0xDF4A,73,"Forget everything else - if our main camp is lost, then so are we.@00704","Lupakan yang lainnya jika kamp utama kita kalah, maka kita juga.@00704",YES,Entry10 s3 batch B idx465-779
+10,3,704,0xDF4A,73,"Forget everything else - if our main camp is lost, then so are we.@00704","Lupakan yang lainnya jika kemah utama kita kalah, maka kita juga.@00704",YES,Entry10 s3 batch B idx465-779
 10,3,705,0xDF93,38,A trap! I loathe such trickery!@00705,Jebakan! Aku benci tipu daya!@00705,YES,Entry10 s3 batch B idx465-779
 10,3,706,0xDFB9,37,You call that a surprise?! Ha!@00706,Kau sebut itu kejutan?! Ha!@00706,YES,Entry10 s3 batch B idx465-779
 10,3,707,0xDFDE,78,"A real warrior fights with honor - man against man, and without deceit.@00707","Pejuang sejati bertarung kehormatan - manusia melawan manusia, tanpa.@00707",YES,Entry10 s3 batch B idx465-779

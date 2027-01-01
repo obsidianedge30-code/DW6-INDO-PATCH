@@ -142,7 +142,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4461,0x2E533,12,C1Zhao Tong,C1Zhao Tong,YES,Entry1450 ensik cepat
 1450,0,4462,0x2E53F,164,"R. Was made station general and guarded his father's grave. In official history, he marched under the command of Jiang Wei and died in the front lines at Ta Zhong.","R. Apakah dibuat stasiun umum dan dijaga kuburan ayahnya. Dalam sejarah resmi, ia berbaris di bawah komando Jiang Wei dan meninggal di garis depan di Ta Zhong.",YES,Entry1450 ensik cepat
 1450,0,4463,0x2E63C,10,Zhao Hong,Zhao Hong,YES,Entry1450 ensik cepat
-1450,0,4464,0x2E647,66,Yellow turban officer. He takes control of Wan Castle along with ,Perwira Serban Kuning. Dia ambil kendali Kastel Wan bersama,YES,Entry1450 ensik cepat
+1450,0,4464,0x2E647,66,Yellow turban officer. He takes control of Wan Castle along with ,Perwira Serban Kuning. Dia ambil kendali Istana Wan bersama,YES,Entry1450 ensik cepat
 1450,0,4465,0x2E689,12,C1Sun Zhong,C1Sun Zhong,YES,Entry1450 ensik cepat
 1450,0,4466,0x2E695,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,4467,0x2E69C,12,C1Han Zhong,C1Han Zhong,YES,Entry1450 ensik cepat
@@ -150,7 +150,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4469,0x2E6D6,10,C1Zhu Jun,C1Zhu Jun,YES,Entry1450 ensik cepat
 1450,0,4470,0x2E6E0,33,R. Is knocked from his horse by ,R. Apakah mengetuk dari kudanya,YES,Entry1450 ensik cepat
 1450,0,4471,0x2E701,11,C1Sun Jian,C1Sun Jian,YES,Entry1450 ensik cepat
-1450,0,4472,0x2E70C,120,"R, who had entered the fight, and killed. In official history, the Yellow Turban leaders at Wan Castle were, in order, ","R, memasuki tempur, dan membunuh. Dalam sejarah resmi, para pemimpin Serban Kuning di Kastel Wan, dalam rangka,",YES,Entry1450 ensik cepat
+1450,0,4472,0x2E70C,120,"R, who had entered the fight, and killed. In official history, the Yellow Turban leaders at Wan Castle were, in order, ","R, memasuki tempur, dan membunuh. Dalam sejarah resmi, para pemimpin Serban Kuning di Istana Wan, dalam rangka,",YES,Entry1450 ensik cepat
 1450,0,4473,0x2E784,18,C1Zhang Man Cheng,C1Zhang Man Cheng,YES,Entry1450 ensik cepat
 1450,0,4474,0x2E796,15,"R, Zhao Hong, ","R, Zhao Hong,",YES,Entry1450 ensik cepat
 1450,0,4475,0x2E7A5,12,C1Han Zhong,C1Han Zhong,YES,Entry1450 ensik cepat
@@ -243,7 +243,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4562,0x2F5A0,10,Zhu Guang,Zhu Guang,YES,Entry1450 ensik cepat
 1450,0,4563,0x2F5AB,18,An officer under ,Perwira bawah,YES,Entry1450 ensik cepat
 1450,0,4564,0x2F5BD,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,4565,0x2F5C7,104,"R. When Cao retreated from Ru Xu, he was entrusted with the defense of Wan Castle. The next year, when ","R. Ketika Cao mundur dari Ru Xu, ia dipercayakan dengan pertahanan Kastel Wan. Tahun depan, ketika",YES,Entry1450 ensik cepat
+1450,0,4565,0x2F5C7,104,"R. When Cao retreated from Ru Xu, he was entrusted with the defense of Wan Castle. The next year, when ","R. Ketika Cao mundur dari Ru Xu, ia dipercayakan dengan pertahanan Istana Wan. Tahun depan, ketika",YES,Entry1450 ensik cepat
 1450,0,4566,0x2F62F,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,4567,0x2F63A,65,"R attacks, he defends the castle bravely but is knocked down by ","Serangan R, dia pertahankan benteng berani tapi dijatuhkan oleh",YES,Entry1450 ensik cepat
 1450,0,4568,0x2F67B,11,C1Gan Ning,C1Gan Ning,YES,Entry1450 ensik cepat
@@ -325,7 +325,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4644,0x304CC,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,4645,0x304D6,21,R's officer. Served ,Perwira R.,YES,Entry1450 ensik cepat
 1450,0,4646,0x304EB,12,C1Liu Zhang,C1Liu Zhang,YES,Entry1450 ensik cepat
-1450,0,4647,0x304F7,69,"R, but at the Battle for Luo Castle, surrendered when he learned of ","R, tapi pada Tempur Kastel Luo, menyerah ketika ia belajar",YES,Entry1450 ensik cepat
+1450,0,4647,0x304F7,69,"R, but at the Battle for Luo Castle, surrendered when he learned of ","R, tapi pada Tempur Istana Luo, menyerah ketika ia belajar",YES,Entry1450 ensik cepat
 1450,0,4648,0x3053C,12,C1Zhang Ren,C1Zhang Ren,YES,Entry1450 ensik cepat
 1450,0,4649,0x30548,20,R's capture. After ,R ditangkap,YES,Entry1450 ensik cepat
 1450,0,4650,0x3055C,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
@@ -547,7 +547,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4866,0x31E27,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,4867,0x31E31,37,"R after taking He Bei. Outnumbered, ",R setelah ambil He Bei.,YES,Entry1450 ensik cepat
 1450,0,4868,0x31E56,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,4869,0x31E60,64,"R holed up in Guan Du Castle and a standoff ensued. Meanwhile, ",R bersembunyi di Kastel Guan Du dan penyanderaan terjadi.,YES,Entry1450 ensik cepat
+1450,0,4869,0x31E60,64,"R holed up in Guan Du Castle and a standoff ensued. Meanwhile, ",R bersembunyi di Istana Guan Du dan penyanderaan terjadi.,YES,Entry1450 ensik cepat
 1450,0,4870,0x31EA0,9,C1Sun Ce,C1Sun Ce,YES,Entry1450 ensik cepat
 1450,0,4871,0x31EA9,41,R was planning to attack Xu Chang while ,R berencana serang Xu Chang.,YES,Entry1450 ensik cepat
 1450,0,4872,0x31ED2,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -635,7 +635,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4954,0x328A2,10,C1Liu Xun,C1Liu Xun,YES,Entry1450 ensik cepat
 1450,0,4955,0x328AE,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,4956,0x328B5,12,C1Zhang Ren,C1Zhang Ren,YES,Entry1450 ensik cepat
-1450,0,4957,0x328C1,40,R at Luo Castle. Suffering the loss of ,R di Kastel Luo. Menderita kehilangan,YES,Entry1450 ensik cepat
+1450,0,4957,0x328C1,40,R at Luo Castle. Suffering the loss of ,R di Istana Luo. Menderita kehilangan,YES,Entry1450 ensik cepat
 1450,0,4958,0x328E9,12,C1Pang Tong,C1Pang Tong,YES,Entry1450 ensik cepat
 1450,0,4959,0x328F5,19,"R at Luo Feng Po, ","R di Luo Feng Po,",YES,Entry1450 ensik cepat
 1450,0,4960,0x32908,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
@@ -742,14 +742,14 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5061,0x333A7,14,C1Huang Zhong,C1Huang Zhong,YES,Entry1450 ensik cepat
 1450,0,5062,0x333B5,8,R slew ,R,YES,Entry1450 ensik cepat
 1450,0,5063,0x333BD,14,C1Xiahou Yuan,C1Xiahou Yuan,YES,Entry1450 ensik cepat
-1450,0,5064,0x33421,22,`Battle of Fan Castle,`Perang Kastel Fan,YES,Entry1450 ensik cepat
+1450,0,5064,0x33421,22,`Battle of Fan Castle,`Perang Istana Fan,YES,Entry1450 ensik cepat
 1450,0,5065,0x33438,11,Following ,Mengikuti,YES,Entry1450 ensik cepat
 1450,0,5066,0x33443,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,5067,0x3344D,28,"R's conquest of Han Zhong, ","Penaklukan Han Zhong R,",YES,Entry1450 ensik cepat
 1450,0,5068,0x33469,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
 1450,0,5069,0x33473,42,R began marching north. He laid siege to ,R mulai berbaris ke utara. Dia mengepung,YES,Entry1450 ensik cepat
 1450,0,5070,0x3349D,10,C1Cao Ren,C1Cao Ren,YES,Entry1450 ensik cepat
-1450,0,5071,0x334A7,47,R at Fan Castle and then marched on Xu Chang. ,R di Kastel Fan dan lalu berbaris di Xu Chang,YES,Entry1450 ensik cepat
+1450,0,5071,0x334A7,47,R at Fan Castle and then marched on Xu Chang. ,R di Istana Fan dan lalu berbaris di Xu Chang,YES,Entry1450 ensik cepat
 1450,0,5072,0x334D6,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
 1450,0,5073,0x334E1,22,R joined forces with ,R bergabung dengan,YES,Entry1450 ensik cepat
 1450,0,5074,0x334F7,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
@@ -763,7 +763,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5082,0x33552,10,C1Mi Fang,C1Mi Fang,YES,Entry1450 ensik cepat
 1450,0,5083,0x3355C,69,"R and conquered Jing Province. Pressured from both north and south, ","R dan menaklukkan Provinsi Jing. Tekanan dari utara dan selatan,",YES,Entry1450 ensik cepat
 1450,0,5084,0x335A1,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
-1450,0,5085,0x335AB,92,"R abandoned Fan Castle, choosing to hole up at Mai Castle. Besieged by a massive Wu force, ","R meninggalkan Kastel Fan dan bertahan di Kastel Mai. Dikepung pasukan Wu yang besar,",YES,Entry1450 ensik cepat
+1450,0,5085,0x335AB,92,"R abandoned Fan Castle, choosing to hole up at Mai Castle. Besieged by a massive Wu force, ","R meninggalkan Istana Fan dan bertahan di Istana Mai. Dikepung pasukan Wu yang besar,",YES,Entry1450 ensik cepat
 1450,0,5086,0x33607,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
 1450,0,5087,0x33611,64,R tried to escape to Yi Province but was captured and slain by ,R mencoba kabur ke Provinsi Yi tapi ditangkap dan dibunuh oleh,YES,Entry1450 ensik cepat
 1450,0,5088,0x33651,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
@@ -782,7 +782,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5101,0x33835,9,C1Lu Xun,C1Lu Xun,YES,Entry1450 ensik cepat
 1450,0,5102,0x3383E,90,R waited until nightfall to set the Shu encampments ablaze and launch incessant attacks. ,R menunggu sampai malam mengatur markas Shu terbakar meluncurkan serangan tak.,YES,Entry1450 ensik cepat
 1450,0,5103,0x33898,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,5104,0x338A2,99,R was forced to flee to Bai Di Castle after losing more than half of his men in the ensuing chaos.,R dipaksa kabur ke Kastel Bai Di setelah kehilangan setengah anak buahnya kekacauan berikutnya.,YES,Entry1450 ensik cepat
+1450,0,5104,0x338A2,99,R was forced to flee to Bai Di Castle after losing more than half of his men in the ensuing chaos.,R dipaksa kabur ke Istana Bai Di setelah kehilangan setengah anak buahnya kekacauan berikutnya.,YES,Entry1450 ensik cepat
 1450,0,5105,0x33959,21,bBattle of Han Zhong,BPerang Han Zhong,YES,Entry1450 ensik cepat
 1450,0,5106,0x3396F,7,After ,Usai,YES,Entry1450 ensik cepat
 1450,0,5107,0x33976,14,C1Xiahou Yuan,C1Xiahou Yuan,YES,Entry1450 ensik cepat
@@ -848,12 +848,12 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,5167,0x3402F,37,R was reluctantly forced to execute ,R enggan untuk mengeksekusi,YES,Entry1450 ensik cepat
 1450,0,5168,0x34054,8,C1Ma Su,C1Ma Su,YES,Entry1450 ensik cepat
 1450,0,5169,0x3405C,33,R to punish him for his mistake.,R hukum dia karena kesalahannya.,YES,Entry1450 ensik cepat
-1450,0,5170,0x340D1,25,dBattle of He Fei Castle,DPerang Kastel He Fei,YES,Entry1450 ensik cepat
+1450,0,5170,0x340D1,25,dBattle of He Fei Castle,DPerang Istana He Fei,YES,Entry1450 ensik cepat
 1450,0,5171,0x340EB,24,Following the death of ,Setelah kematian,YES,Entry1450 ensik cepat
 1450,0,5172,0x34103,10,C1Cao Xiu,C1Cao Xiu,YES,Entry1450 ensik cepat
 1450,0,5173,0x3410D,4,"R, ",R,YES,Entry1450 ensik cepat
 1450,0,5174,0x34111,12,C1Man Chong,C1Man Chong,YES,Entry1450 ensik cepat
-1450,0,5175,0x3411D,74,R built the nearly impregnable He Fei Castle in northern He Fei. Joining ,R membangun Kastel He Fei nyaris tak tertembus di utara He Fei. Ikut,YES,Entry1450 ensik cepat
+1450,0,5175,0x3411D,74,R built the nearly impregnable He Fei Castle in northern He Fei. Joining ,R membangun Istana He Fei nyaris tak tertembus di utara He Fei. Ikut,YES,Entry1450 ensik cepat
 1450,0,5176,0x34167,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,5177,0x34175,33,"R's Northern Expedition in 234, ","Ekspedisi Utara R pada 234,",YES,Entry1450 ensik cepat
 1450,0,5178,0x34196,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat

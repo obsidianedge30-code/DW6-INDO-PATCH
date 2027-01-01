@@ -387,7 +387,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,3706,0x277A1,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,3707,0x277AB,73,"R labeled him ""A match for Sun Tzu!"" after his victory over the army of ","R berlabel dia ""Pertandingan Sun Tzu!"" kemenangannya atas tentara",YES,Entry1450 ensik cepat
 1450,0,3708,0x277F4,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
-1450,0,3709,0x277FE,42,R at Fan Castle. He is counted among the ,R di Kastel Fan. Dia dihitung di antara,YES,Entry1450 ensik cepat
+1450,0,3709,0x277FE,42,R at Fan Castle. He is counted among the ,R di Istana Fan. Dia dihitung di antara,YES,Entry1450 ensik cepat
 1450,0,3710,0x27828,23,C1Five Generals of Wei,C1Lima Jenderal Wei,YES,Entry1450 ensik cepat
 1450,0,3711,0x2789B,9,iXu Rong,IXu Rong,YES,Entry1450 ensik cepat
 1450,0,3712,0x278A5,18,An officer under ,Perwira bawah,YES,Entry1450 ensik cepat
@@ -793,7 +793,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,4112,0x2AEBD,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,4113,0x2AEC7,35,R since he first raised his army. ,R sejak pertama kali dia angkat.,YES,Entry1450 ensik cepat
 1450,0,4114,0x2AEEA,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,4115,0x2AEF4,110,R was very impressed with his cool nature. He surrendered while defending Fan Castle after being defeated by ,R terkesan dengan sifat kerennya. Dia menyerah sementara membela Kastel Fan setelah dikalahkan oleh,YES,Entry1450 ensik cepat
+1450,0,4115,0x2AEF4,110,R was very impressed with his cool nature. He surrendered while defending Fan Castle after being defeated by ,R terkesan dengan sifat kerennya. Dia menyerah sementara membela Istana Fan setelah dikalahkan oleh,YES,Entry1450 ensik cepat
 1450,0,4116,0x2AF62,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
 1450,0,4117,0x2AF6C,4,R. ,R.,YES,Entry1450 ensik cepat
 1450,0,4118,0x2AF70,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat

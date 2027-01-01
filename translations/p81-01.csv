@@ -107,7 +107,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 81,0,105,0x9D6B,40,R have put out the fire in their fleet!,R memadamkan api di armada mereka!,YES,65-127
 81,0,106,0x9D93,42,00The fire attack has proven ineffective!,00Serangan api gagal!,YES,65-127
 81,0,107,0x9DC0,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,65-127
-81,0,108,0x9DD3,52,R have abandoned the main camp and are on the move!,R meninggalkan kamp utama dan bergerak!,YES,65-127
+81,0,108,0x9DD3,52,R have abandoned the main camp and are on the move!,R meninggalkan kemah utama dan bergerak!,YES,65-127
 81,0,109,0x9E07,49,00It appears they are planning to flee via ship!,00Sepertinya mereka kabur lewat kapal!,YES,65-127
 81,0,110,0x9E3B,10,C2Cao Cao,C2Cao Cao,YES,65-127
 81,0,111,0x9E45,24,R has boarded the ship!,R naik kapal!,YES,65-127

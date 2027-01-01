@@ -73,7 +73,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,71,0x32B0,98,So one exists who can see through my strategies... I must ensure that this one is the last!@00071,Jadi ada yang bisa membaca strategiku... Dia harus jadi yang terakhir!@00071,YES,Entry10 s3 awal idx0-149
 10,3,72,0x3312,86,Bases are a key element of any strategy! We must protect this one at all costs!@00072,Markas bagian penting dari strategi! Kita harus menjaganya mati-matian!@00072,YES,Entry10 s3 awal idx0-149
 10,3,73,0x3368,90,"Everything is riding on this battle! All units, go and lay waste to the enemy camp!@00073","Semuanya naik di tempur ini! Semua unit, pergi dan buang sampah ke markas musuh!@00073",YES,Entry10 s3 awal idx0-149
-10,3,74,0x33C2,116,"We must focus on defense and wear out the enemy. Everybody, take up defensive positions around the main camp!@00074","Kita harus fokus pada pertahanan dan membuang musuh. Semuanya, ambil posisi bertahan di sekitar kamp utama!@00074",YES,Entry10 s3 awal idx0-149
+10,3,74,0x33C2,116,"We must focus on defense and wear out the enemy. Everybody, take up defensive positions around the main camp!@00074","Kita harus fokus pada pertahanan dan membuang musuh. Semuanya, ambil posisi bertahan di sekitar kemah utama!@00074",YES,Entry10 s3 awal idx0-149
 10,3,75,0x3436,89,"Wha?! I see... However, it will take more than this to gain the advantage over me.@00075",Apa?! Rupanya... Tapi ini belum cukup untuk mengungguliku.@00075,YES,Entry10 s3 awal idx0-149
 10,3,76,0x348F,59,Is this supposed to be some sort of surprise attack?@00076,Apa ini semacam serangan kejutan?@00076,YES,Entry10 s3 awal idx0-149
 10,3,77,0x34CA,38,How did I not see this coming?!@00077,Bagaimana aku tak lihat!@00077,YES,Entry10 s3 awal idx0-149
@@ -98,14 +98,14 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,96,0x39D6,49,I am a True Warrior of the Three Kingdoms!@00096,Aku Pejuang sejati dari Tiga Kerajaan!@00096,YES,Entry10 s3 awal idx0-149
 10,3,97,0x3A07,63,Even defeat has its lessons... We must withdraw for now.@00097,Kekalahan pun memberi pelajaran... Kita mundur dulu.@00097,YES,Entry10 s3 awal idx0-149
 10,3,98,0x3A46,58,I still had so much further to travel on my path...@00098,Aku punya banyak waktu buat bepergian di jalanku...@00098,YES,Entry10 s3 awal idx0-149
-10,3,99,0x3A80,56,Charge! The enemy shall crumble before our might!@00099,Serang! Musuh akan hancur sebelum kita berkuasa!@00099,YES,Entry10 s3 awal idx0-149
+10,3,99,0x3A80,56,Charge! The enemy shall crumble before our might!@00099,Serang! Musuh remuk di hadapan kekuatan kita!@00099,YES,Entry10 s3 awal idx0-149
 10,3,100,0x3AB8,63,"With our combined might, this place will be impregnable!@00100","Dengan kekuatan gabungan kita, tempat akan tertembus! @00100",YES,Entry10 s3 awal idx0-149
 10,3,101,0x3AF7,111,I see that there is a formidable opponent amongst their ranks. I've been waiting for a worthy challenge!@00101,Kulihat ada lawan tangguh diantara barisan mereka. Aku sudah menunggu tantangan yang layak!@00101,YES,Entry10 s3 awal idx0-149
 10,3,102,0x3B66,71,We can't afford to lose that base! We must hurry to its defense!@00102,Markas itu tak boleh jatuh! Kita harus cepat ke sana!@00102,YES,Entry10 s3 awal idx0-149
 10,3,103,0x3BAD,73,Let's go! The enemy shall soon know the extent of our superiority!@00103,Ayo! Musuh akan segera tahu tingkat keunggulan kita!@00103,YES,Entry10 s3 awal idx0-149
 10,3,104,0x3BF6,116,"We need to focus on defense for the time being... All units, line up and prepare to counterattack on my mark!@00104","Kita harus fokus di pertahanan buat saat ini... Unit, berbaris dan bersiap buat serangan balik di aba-abaku!@00104",YES,Entry10 s3 awal idx0-149
 10,3,105,0x3C6A,62,Do you think that I am easily scared by mere trickery?!@00105,Apakah kau berpikir aku mudah takut tipu muslihat!@00105,YES,Entry10 s3 awal idx0-149
-10,3,106,0x3CA8,53,It takes more than that to get the jump on me!@00106,Dibutuhkan buat mendapatkan melompat di aku!@00106,YES,Entry10 s3 awal idx0-149
+10,3,106,0x3CA8,53,It takes more than that to get the jump on me!@00106,Butuh lebih dari itu untuk mengejutkanku!@00106,YES,Entry10 s3 awal idx0-149
 10,3,107,0x3CDD,91,To attack us when we are most vulnerable... We are dealing with an expert tactician!@00107,Menyerang saat kita lengah... Musuh ini ahli taktik!@00107,YES,Entry10 s3 awal idx0-149
 10,3,108,0x3D38,66,What?! I had no idea they had reinforcements lying in wait!@00108,Apa?! Aku tak tahu mereka punya bala bantuan yang menunggu!@00108,YES,Entry10 s3 awal idx0-149
 10,3,109,0x3D7A,84,I was so caught up in my pursuit of glory that I lost sight of where I was...@00109,Aku begitu terlena mengejar kejayaan sampai lupa di mana aku berada...@00109,YES,Entry10 s3 awal idx0-149

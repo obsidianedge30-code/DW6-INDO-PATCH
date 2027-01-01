@@ -1275,3 +1275,20 @@ Perubahan kode:
 Sebaran baris mepet terbanyak: `1450` (681), `10` (248), `35` (84), `79` (34),
 `81` (33), lalu entry stage kecil-kecil. Tidak ada yang perlu dipendekkan —
 semuanya sudah muat slot; daftar ini hanya pengingat saat menyunting manual.
+
+## Audit akhir (penutup)
+
+Pemeriksaan menyeluruh terakhir menyusul selesainya semua entry:
+
+- **0 baris** yang masih memuat kata Inggris umum di dalam terjemahan.
+- **0 baris** kalimat Inggris utuh (4.871 baris `Translation` == `Original`
+  seluruhnya nama tokoh/tempat, memang dibiarkan asli).
+- **169 baris dirapikan**: `Kastel` → `Istana` (74), `kamp utama` → `kemah utama`
+  (17), `Anda`/`kamu` → `kau` (2), dan 5 kalimat rusak hasil mesin di entry `10`
+  (mis. `Dibutuhkan buat mendapatkan melompat di aku!` → `Butuh lebih dari itu
+  untuk mengejutkanku!`).
+- `tools/overrides.tsv` dirapikan: 197 kunci ganda dihapus (2.782 kunci unik).
+- 286 frasa asli masih punya variasi sinonim antar-batch; sengaja dibiarkan
+  karena semuanya benar dan muat slot.
+
+Rincian lengkap: [`docs/audit-final.md`](audit-final.md).

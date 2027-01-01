@@ -43,7 +43,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,821,0xFAF8,61,Isn't there somebody else here who can deal with this?@00821,Apa tak ada orang lain di sini yang bisa menangani?@00821,YES,Entry10 s3 batch C idx780-1094
 10,3,822,0xFB35,86,The enemy is sure to target our bases. I suppose we should go and protect them.@00822,Musuh pasti menyasar markas kita. Sebaiknya kita menjaganya.@00822,YES,Entry10 s3 batch C idx780-1094
 10,3,823,0xFB8B,79,Why should we exert ourselves as individuals when we can work as a team?@00823,Mengapa kita hendaknya mengerahkan diri perorangan sewaktu kita bekerja?@00823,YES,Entry10 s3 batch C idx780-1094
-10,3,824,0xFBDA,98,"If we're not very good at offense, then we should try and focus on defending the main camp.@00824","Jika kita tak pandai menyerang, maka kita harus mencoba dan fokus pada membela kamp utama.@00824",YES,Entry10 s3 batch C idx780-1094
+10,3,824,0xFBDA,98,"If we're not very good at offense, then we should try and focus on defending the main camp.@00824","Jika kita tak pandai menyerang, maka kita harus mencoba dan fokus pada membela kemah utama.@00824",YES,Entry10 s3 batch C idx780-1094
 10,3,825,0xFC3C,72,"I saw the trap coming, I was just too lazy to get out of the way.@00825","Aku lihat perangkap datang, aku terlalu malas buat keluar jalan. @00825",YES,Entry10 s3 batch C idx780-1094
 10,3,826,0xFC84,82,What took you so long? I've been waiting for this surprise attack of yours.@00826,Kenapa kau lama sekali? Aku sudah menunggu serangan kejutanmu ini.@00826,YES,Entry10 s3 batch C idx780-1094
 10,3,827,0xFCD6,51,What?! A surprise attack?! I hate surprises.@00827,Apa?! Serangan mendadak?! Aku benci kejutan.@00827,YES,Entry10 s3 batch C idx780-1094
@@ -103,7 +103,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,881,0x10A8D,85,"If we don't deal with that one, this battle will never end... Okay, follow me!@00881","Bila yang itu tak dihabisi, perang ini tak berakhir... Ikuti aku!@00881",YES,Entry10 s3 batch C idx780-1094
 10,3,882,0x10AE2,108,We cannot achieve victory if we lose strategic pieces such as our bases! Move to defend them at once!@00882,Kita tak bisa menang bila markas sebagai titik strategis jatuh! Segera bergerak menjaganya!@00882,YES,Entry10 s3 batch C idx780-1094
 10,3,883,0x10B4E,86,"It is time to put an end to this battle! Everybody, charge the enemy main camp!@00883","Waktunya buat mengakhiri tempur ini! Semua orang, serbu markas utama musuh!@00883",YES,Entry10 s3 batch C idx780-1094
-10,3,884,0x10BA4,87,"We must resist the enemy's attack! All units, focus on protecting the main camp!@00884","Kita harus melawan serangan musuh! Semua unit, fokus di perlindungan kamp utama!@00884",YES,Entry10 s3 batch C idx780-1094
+10,3,884,0x10BA4,87,"We must resist the enemy's attack! All units, focus on protecting the main camp!@00884","Kita harus melawan serangan musuh! Semua unit, fokus jaga kemah utama!@00884",YES,Entry10 s3 batch C idx780-1094
 10,3,885,0x10BFB,62,You would dare incur my wrath with such cheap tactics?!@00885,Kau berani mendatangkan murkaku dengan taktik murahan?!@00885,YES,Entry10 s3 batch C idx780-1094
 10,3,886,0x10C39,63,Hahahaha! What's this supposed to be? A surprise attack?@00886,Hahahaha! Apa ini? Sebuah serangan mendadak?@00886,YES,Entry10 s3 batch C idx780-1094
 10,3,887,0x10C78,58,"What's the enemy doing here? Everyone, remain calm!@00887","Musuh di sini? Semua, tetap tenang!@00887",YES,Entry10 s3 batch C idx780-1094

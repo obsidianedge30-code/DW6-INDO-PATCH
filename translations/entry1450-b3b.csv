@@ -110,7 +110,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1429,0x12A70,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
 1450,0,1430,0x12A7B,35,R. He joined the campaign against ,R. Dia bergabung kampanye melawan,YES,Entry1450 ensik cepat
 1450,0,1431,0x12A9E,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
-1450,0,1432,0x12AA6,102,"R that ultimately ended in failure. Later, he took refuge within Shou Chun Castle, but was killed by ","R akhirnya berakhir dengan kegagalan. Kemudian, ia berlindung di Kastel Shou Chun, tapi dibunuh oleh",YES,Entry1450 ensik cepat
+1450,0,1432,0x12AA6,102,"R that ultimately ended in failure. Later, he took refuge within Shou Chun Castle, but was killed by ","R akhirnya berakhir dengan kegagalan. Kemudian, ia berlindung di Istana Shou Chun, tapi dibunuh oleh",YES,Entry1450 ensik cepat
 1450,0,1433,0x12B0C,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1434,0x12B74,10,Chen Jiao,Chen Jiao,YES,Entry1450 ensik cepat
 1450,0,1435,0x12B7F,43,Minister of Wei. Defended Jiang Ling with ,Menteri Wei. Mempertahankan Jiang Ling,YES,Entry1450 ensik cepat
@@ -336,7 +336,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1655,0x14A54,9,Dian Wei,Dian Wei,YES,Entry1450 ensik cepat
 1450,0,1656,0x14A5E,32,A giant of a man who served as ,Seorang raksasa pria melayani,YES,Entry1450 ensik cepat
 1450,0,1657,0x14A7E,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,1658,0x14A88,160,"R's personal bodyguard and was constantly by his side. After Zhang Xiu's attack on Wan Castle, he alone stood before the enemy troops, giving his life so that ","Pengawal pribadi R dan selalu di sisinya. Setelah Zhang Xiu menyerang Kastel Wan, ia sendirian menghadang pasukan musuh, menyerahkan nyawanya agar",YES,Entry1450 ensik cepat
+1450,0,1658,0x14A88,160,"R's personal bodyguard and was constantly by his side. After Zhang Xiu's attack on Wan Castle, he alone stood before the enemy troops, giving his life so that ","Pengawal pribadi R dan selalu di sisinya. Setelah Zhang Xiu menyerang Istana Wan, ia sendirian menghadang pasukan musuh, menyerahkan nyawanya agar",YES,Entry1450 ensik cepat
 1450,0,1659,0x14B28,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,1660,0x14B32,16,R could escape.,R bisa kabur.,YES,Entry1450 ensik cepat
 1450,0,1661,0x14B9C,10,Diao Chan,Diao Chan,YES,Entry1450 ensik cepat
@@ -365,7 +365,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1684,0x15074,10,Dong Chao,Dong Chao,YES,Entry1450 ensik cepat
 1450,0,1685,0x1507F,34,A Wei officer. In order to allow ,Perwira Wei. Agar dapat biarkan,YES,Entry1450 ensik cepat
 1450,0,1686,0x150A1,10,C1Cao Ren,C1Cao Ren,YES,Entry1450 ensik cepat
-1450,0,1687,0x150AB,64,"R to escape from Fan Castle, he set out together with Pang De, ","R kabur dari Kastel Fan, dia berangkat bersama Pang De,",YES,Entry1450 ensik cepat
+1450,0,1687,0x150AB,64,"R to escape from Fan Castle, he set out together with Pang De, ","R kabur dari Istana Fan, dia berangkat bersama Pang De,",YES,Entry1450 ensik cepat
 1450,0,1688,0x150EB,12,C1Dong Heng,C1Dong Heng,YES,Entry1450 ensik cepat
 1450,0,1689,0x150F7,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,1690,0x150FE,9,C1Yu Jin,C1Yu Jin,YES,Entry1450 ensik cepat
@@ -403,7 +403,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1722,0x15638,10,Dong Heng,Dong Heng,YES,Entry1450 ensik cepat
 1450,0,1723,0x15643,34,A Wei officer. In order to allow ,Perwira Wei. Demi membiarkan,YES,Entry1450 ensik cepat
 1450,0,1724,0x15665,10,C1Cao Ren,C1Cao Ren,YES,Entry1450 ensik cepat
-1450,0,1725,0x1566F,71,"R to escape from Fan Castle, he set out together with Pang De to face ","R kabur dari Kastel Fan, ia berangkat bersama-sama Pang De hadapi",YES,Entry1450 ensik cepat
+1450,0,1725,0x1566F,71,"R to escape from Fan Castle, he set out together with Pang De to face ","R kabur dari Istana Fan, ia berangkat bersama-sama Pang De hadapi",YES,Entry1450 ensik cepat
 1450,0,1726,0x156B6,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
 1450,0,1727,0x156C0,42,"R. Fearful that Pang De's former master, ","R. Takut bahwa Pang De mantan tuan,",YES,Entry1450 ensik cepat
 1450,0,1728,0x156EA,10,C1Ma Chao,C1Ma Chao,YES,Entry1450 ensik cepat
@@ -479,7 +479,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1798,0x162E5,12,C1Liu Zhang,C1Liu Zhang,YES,Entry1450 ensik cepat
 1450,0,1799,0x162F1,10,R. After ,R,YES,Entry1450 ensik cepat
 1450,0,1800,0x162FB,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,1801,0x16305,71,"R took Luo Castle, Fei Guan lied in wait for him at Mian Zhu. He sent ","R ambil Kastel Luo, Fei Guan berbohong menunggunya di Mian Zhu.",YES,Entry1450 ensik cepat
+1450,0,1801,0x16305,71,"R took Luo Castle, Fei Guan lied in wait for him at Mian Zhu. He sent ","R ambil Istana Luo, Fei Guan berbohong menunggunya di Mian Zhu.",YES,Entry1450 ensik cepat
 1450,0,1802,0x1634C,9,C1Li Yan,C1Li Yan,YES,Entry1450 ensik cepat
 1450,0,1803,0x16355,13,R to engage ,R terlibat,YES,Entry1450 ensik cepat
 1450,0,1804,0x16362,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
@@ -646,7 +646,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,1965,0x17BEF,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
 1450,0,1966,0x17BF9,33,R took an interest in him. When ,R tertarik padanya. Kapan,YES,Entry1450 ensik cepat
 1450,0,1967,0x17C1A,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
-1450,0,1968,0x17C24,117,"R took Shu, he and his father protected Jing. Captured by Wu at Mai Castle, he suffered the same fate as his father.","R membawa Shu, dia dan ayahnya melindungi Jing. Ditangkap oleh Wu di Kastel Mai, ia alami nasib sama seperti ayahnya",YES,Entry1450 ensik cepat
+1450,0,1968,0x17C24,117,"R took Shu, he and his father protected Jing. Captured by Wu at Mai Castle, he suffered the same fate as his father.","R membawa Shu, dia dan ayahnya melindungi Jing. Ditangkap oleh Wu di Istana Mai, ia alami nasib sama seperti ayahnya",YES,Entry1450 ensik cepat
 1450,0,1969,0x17CF4,9,Guan Suo,Guan Suo,YES,Entry1450 ensik cepat
 1450,0,1970,0x17CFE,19,A Shu officer and ,Perwira Shu,YES,Entry1450 ensik cepat
 1450,0,1971,0x17D11,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
@@ -780,7 +780,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2099,0x1915F,60,"R, he was sent to Xu Chang still in chains and executed by ","R, dia dikirim ke Xu Chang masih dirantai dan dieksekusi",YES,Entry1450 ensik cepat
 1450,0,2100,0x1919B,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,2101,0x19200,10,Han Zhong,Han Zhong,YES,Entry1450 ensik cepat
-1450,0,2102,0x1920B,66,Yellow turban officer. He takes control of Wan Castle along with ,Perwira Serban Kuning. Dia ambil kendali Kastel Wan bersama,YES,Entry1450 ensik cepat
+1450,0,2102,0x1920B,66,Yellow turban officer. He takes control of Wan Castle along with ,Perwira Serban Kuning. Dia ambil kendali Istana Wan bersama,YES,Entry1450 ensik cepat
 1450,0,2103,0x1924D,12,C1Sun Zhong,C1Sun Zhong,YES,Entry1450 ensik cepat
 1450,0,2104,0x19259,7,R and ,R dan,YES,Entry1450 ensik cepat
 1450,0,2105,0x19260,12,C1Zhao Hong,C1Zhao Hong,YES,Entry1450 ensik cepat
@@ -792,13 +792,13 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2111,0x19313,12,C1Zhao Hong,C1Zhao Hong,YES,Entry1450 ensik cepat
 1450,0,2112,0x1931F,16,R is killed by ,R dibunuh oleh,YES,Entry1450 ensik cepat
 1450,0,2113,0x1932F,10,C1Zhu Jun,C1Zhu Jun,YES,Entry1450 ensik cepat
-1450,0,2114,0x19339,118,"R, Han Zhong becomes the new ruler of Wan Castle. He refuses to surrender but is quickly routed by and surrenders to ","R, Han Zhong jadi penguasa baru Kastel Wan. Dia menolak untuk menyerah tapi cepat dialihkan oleh dan menyerah untuk",YES,Entry1450 ensik cepat
+1450,0,2114,0x19339,118,"R, Han Zhong becomes the new ruler of Wan Castle. He refuses to surrender but is quickly routed by and surrenders to ","R, Han Zhong jadi penguasa baru Istana Wan. Dia menolak untuk menyerah tapi cepat dialihkan oleh dan menyerah untuk",YES,Entry1450 ensik cepat
 1450,0,2115,0x193AF,10,C1Zhu Jun,C1Zhu Jun,YES,Entry1450 ensik cepat
 1450,0,2116,0x193B9,60,"R. He is then killed by Qin Xie, the Protector of Nan Yang.","R. Dia lalu dibunuh oleh Qin Xie, Pelindung Nan Yang.",YES,Entry1450 ensik cepat
 1450,0,2117,0x19450,9,Hao Meng,Hao Meng,YES,Entry1450 ensik cepat
 1450,0,2118,0x1945A,15,Officer under ,Perwira bawah,YES,Entry1450 ensik cepat
 1450,0,2119,0x19469,8,C1Lu Bu,C1Lu Bu,YES,Entry1450 ensik cepat
-1450,0,2120,0x19471,63,"R. At the battle of Pu Yang, was lured into Pu Yang Castle by ","R. Pada tempur Pu Yang, terpikat ke Pu Kastel oleh",YES,Entry1450 ensik cepat
+1450,0,2120,0x19471,63,"R. At the battle of Pu Yang, was lured into Pu Yang Castle by ","R. Pada tempur Pu Yang, terpikat ke Pu Istana oleh",YES,Entry1450 ensik cepat
 1450,0,2121,0x194B0,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
 1450,0,2122,0x194BA,44,"R, but managed to escape. Sought help from ","R, tapi berhasil kabur. Mencari bantuan",YES,Entry1450 ensik cepat
 1450,0,2123,0x194E6,11,C1Yuan Shu,C1Yuan Shu,YES,Entry1450 ensik cepat
@@ -881,7 +881,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,2200,0x19F64,10,Hu Che Er,Hu Che Er,YES,Entry1450 ensik cepat
 1450,0,2201,0x19F6F,107,"Considered the greatest warrior of the Zhang Xiu Army, he was of non-Chinese origin. During the attack on ","Dianggap prajurit terbaik dari Tentara Zhang Xiu, dia bukan berasal dari Cina. Selama serangan",YES,Entry1450 ensik cepat
 1450,0,2202,0x19FDA,10,C1Cao Cao,C1Cao Cao,YES,Entry1450 ensik cepat
-1450,0,2203,0x19FE4,27,"R at Wan Castle, he stole ","R Kastel Wan, dia mencuri",YES,Entry1450 ensik cepat
+1450,0,2203,0x19FE4,27,"R at Wan Castle, he stole ","R Istana Wan, dia mencuri",YES,Entry1450 ensik cepat
 1450,0,2204,0x19FFF,11,C1Dian Wei,C1Dian Wei,YES,Entry1450 ensik cepat
 1450,0,2205,0x1A00A,59,"R's weapon, insuring the success of their surprise attack.","Senjata R, menjamin keberhasilan serangan kejutan mereka.",YES,Entry1450 ensik cepat
 1450,0,2206,0x1A0A0,8,Hu Zhen,Hu Zhen,YES,Entry1450 ensik cepat

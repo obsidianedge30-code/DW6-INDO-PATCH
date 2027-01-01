@@ -132,7 +132,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,71,0x32B0,98,So one exists who can see through my strategies... I must ensure that this one is the last!@00071,Jadi ada yang bisa membaca strategiku... Dia harus jadi yang terakhir!@00071,YES,koreksi-manual
 10,3,72,0x3312,86,Bases are a key element of any strategy! We must protect this one at all costs!@00072,Markas bagian penting dari strategi! Kita harus menjaganya mati-matian!@00072,YES,koreksi-manual
 10,3,73,0x3368,90,"Everything is riding on this battle! All units, go and lay waste to the enemy camp!@00073","Semuanya naik di tempur ini! Semua unit, pergi dan buang sampah ke markas musuh!@00073",YES,terjemahan-ulang-model
-10,3,74,0x33C2,116,"We must focus on defense and wear out the enemy. Everybody, take up defensive positions around the main camp!@00074","Kita harus fokus pada pertahanan dan membuang musuh. Semuanya, ambil posisi bertahan di sekitar kamp utama!@00074",YES,terjemahan-ulang-model
+10,3,74,0x33C2,116,"We must focus on defense and wear out the enemy. Everybody, take up defensive positions around the main camp!@00074","Kita harus fokus pada pertahanan dan membuang musuh. Semuanya, ambil posisi bertahan di sekitar kemah utama!@00074",YES,koreksi-manual
 10,3,75,0x3436,89,"Wha?! I see... However, it will take more than this to gain the advantage over me.@00075",Apa?! Rupanya... Tapi ini belum cukup untuk mengungguliku.@00075,YES,koreksi-manual
 10,3,76,0x348F,59,Is this supposed to be some sort of surprise attack?@00076,Apa ini semacam serangan kejutan?@00076,YES,terjemahan-ulang-model
 10,3,77,0x34CA,38,How did I not see this coming?!@00077,Bagaimana aku tak lihat!@00077,YES,koreksi-manual
@@ -157,14 +157,14 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,96,0x39D6,49,I am a True Warrior of the Three Kingdoms!@00096,Aku Pejuang sejati dari Tiga Kerajaan!@00096,YES,terjemahan-ulang-model
 10,3,97,0x3A07,63,Even defeat has its lessons... We must withdraw for now.@00097,Kekalahan pun memberi pelajaran... Kita mundur dulu.@00097,YES,koreksi-manual
 10,3,98,0x3A46,58,I still had so much further to travel on my path...@00098,Aku punya banyak waktu buat bepergian di jalanku...@00098,YES,terjemahan-ulang-model
-10,3,99,0x3A80,56,Charge! The enemy shall crumble before our might!@00099,Serang! Musuh akan hancur sebelum kita berkuasa!@00099,YES,terjemahan-ulang-model
+10,3,99,0x3A80,56,Charge! The enemy shall crumble before our might!@00099,Serang! Musuh remuk di hadapan kekuatan kita!@00099,YES,koreksi-manual
 10,3,100,0x3AB8,63,"With our combined might, this place will be impregnable!@00100","Dengan kekuatan gabungan kita, tempat akan tertembus! @00100",YES,terjemahan-ulang-model
 10,3,101,0x3AF7,111,I see that there is a formidable opponent amongst their ranks. I've been waiting for a worthy challenge!@00101,Kulihat ada lawan tangguh diantara barisan mereka. Aku sudah menunggu tantangan yang layak!@00101,YES,terjemahan-ulang-model
 10,3,102,0x3B66,71,We can't afford to lose that base! We must hurry to its defense!@00102,Markas itu tak boleh jatuh! Kita harus cepat ke sana!@00102,YES,koreksi-manual
 10,3,103,0x3BAD,73,Let's go! The enemy shall soon know the extent of our superiority!@00103,Ayo! Musuh akan segera tahu tingkat keunggulan kita!@00103,YES,terjemahan-ulang-model
 10,3,104,0x3BF6,116,"We need to focus on defense for the time being... All units, line up and prepare to counterattack on my mark!@00104","Kita harus fokus di pertahanan buat saat ini... Unit, berbaris dan bersiap buat serangan balik di aba-abaku!@00104",YES,terjemahan-ulang-model
 10,3,105,0x3C6A,62,Do you think that I am easily scared by mere trickery?!@00105,Apakah kau berpikir aku mudah takut tipu muslihat!@00105,YES,koreksi-manual
-10,3,106,0x3CA8,53,It takes more than that to get the jump on me!@00106,Dibutuhkan buat mendapatkan melompat di aku!@00106,YES,koreksi-manual
+10,3,106,0x3CA8,53,It takes more than that to get the jump on me!@00106,Butuh lebih dari itu untuk mengejutkanku!@00106,YES,koreksi-manual
 10,3,107,0x3CDD,91,To attack us when we are most vulnerable... We are dealing with an expert tactician!@00107,Menyerang saat kita lengah... Musuh ini ahli taktik!@00107,YES,koreksi-manual
 10,3,108,0x3D38,66,What?! I had no idea they had reinforcements lying in wait!@00108,Apa?! Aku tak tahu mereka punya bala bantuan yang menunggu!@00108,YES,terjemahan-ulang-model
 10,3,109,0x3D7A,84,I was so caught up in my pursuit of glory that I lost sight of where I was...@00109,Aku begitu terlena mengejar kejayaan sampai lupa di mana aku berada...@00109,YES,koreksi-manual
@@ -282,7 +282,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,221,0x5C28,71,That's one enemy we can't leave unchecked! Okay! Leave it to me!@00221,Musuh itu tak boleh dibiarkan! Serahkan padaku!@00221,YES,koreksi-manual
 10,3,222,0x5C6F,83,I think our base's defenses are a bit thin. We must hurry and shore them up!@00222,Pertahanan markas kita agak tipis. Kita harus cepat memperkuatnya!@00222,YES,koreksi-manual
 10,3,223,0x5CC2,78,"We have no other choice! Everybody, we must charge the enemy main camp!@00223","Tak ada pilihan lain! Semua, serbu markas utama musuh!@00223",YES,koreksi-manual
-10,3,224,0x5D10,84,"It is pointless to attack now... Everybody, focus on defending the main camp!@00224","Tak ada gunanya serang... Semuanya, fokus di mempertahankan kamp utama!@00224",YES,terjemahan-ulang-model
+10,3,224,0x5D10,84,"It is pointless to attack now... Everybody, focus on defending the main camp!@00224","Tak ada gunanya serang... Semuanya, fokus di mempertahankan kemah utama!@00224",YES,koreksi-manual
 10,3,225,0x5D64,59,What?! A trap?! Whatever happened to fighting fair?!@00225,Apa?! Jebakan?! Mana janji bertarung secara adil?!@00225,YES,koreksi-manual
 10,3,226,0x5D9F,71,Is that supposed to scare me? You'd better try harder than that!@00226,Itu mau menakutiku? Coba lagi yang lebih serius!@00226,YES,koreksi-manual
 10,3,227,0x5DE6,55,Hey! You shouldn't sneak up on people like that!@00227,Hei! Kau tak boleh mengendap-endap seperti itu!@00227,YES,koreksi-manual
@@ -297,7 +297,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,236,0x6073,88,Our troops are exhausted... We should fall back to the base and rest for a while.@00236,Pasukan kita kelelahan... Kita mundur ke markas dan istirahat.@00236,YES,koreksi-manual
 10,3,237,0x60CB,52,Run all you like! You won't get away from me!@00237,"Lari sejauh apa pun, kau takkan lolos!@00237",YES,koreksi-manual
 10,3,238,0x60FF,54,"Everybody, follow me and attack the enemy camp!@00238","Semuanya, ikuti aku dan serang markas musuh!@00238",YES,terjemahan-ulang-model
-10,3,239,0x6135,67,What are you doing?! Get back over here with the rest of us!@00239,Apa yang kamu lakukan?! Kembali ke sini dengan kami semua!@00239,YES,terjemahan-ulang-model
+10,3,239,0x6135,67,What are you doing?! Get back over here with the rest of us!@00239,Apa yang kau lakukan?! Kembali ke sini dengan kami semua!@00239,YES,koreksi-manual
 10,3,240,0x6178,39,You've got no chance against me!@00240,Kau tak punya kesempatan!@00240,YES,koreksi-manual
 10,3,241,0x619F,53,Haha! I'll be taking this base off your hands!@00241,Haha! Markas ini kuambil alih darimu!@00241,YES,koreksi-manual
 10,3,242,0x61D4,63,"Alright boys, let's get ready to launch a counterattack!@00242","Baiklah anak-anak, mari kita bersiap-siap buat mulai!@00242",YES,koreksi-manual
@@ -342,7 +342,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,281,0x6C4A,51,I see it is up to me to hunt down the enemy.@00281,Aku lihat terserah padaku buat memburu.@00281,YES,koreksi-manual
 10,3,282,0x6C7D,90,Increase defenses around the base! We must not give the enemy an opening to attack!@00282,Perkuat pertahanan sekitar markas! Jangan beri musuh celah menyerang!@00282,YES,koreksi-manual
 10,3,283,0x6CD7,90,"All units, advance on the enemy main camp! We shall engulf them like a giant river!@00283","Semua unit, maju ke markas utama musuh! Kita akan serbu seperti banjir!@00283",YES,koreksi-manual
-10,3,284,0x6D31,94,"Everybody, we must protect the main camp! Sharpen your claws in preparation for battle!@00284","Semuanya, kita harus melindungi kamp utama! Asah cakarmu untuk persiapan pertempuran!@00284",YES,terjemahan-ulang-model
+10,3,284,0x6D31,94,"Everybody, we must protect the main camp! Sharpen your claws in preparation for battle!@00284","Semuanya, kita harus melindungi kemah utama! Asah cakarmu untuk persiapan pertempuran!@00284",YES,koreksi-manual
 10,3,285,0x6D8F,64,"Ugh! It's an enemy trap. Everybody, proceed with caution!@00285","Ugh! Ini jebakan musuh. Semua, hati-hati!@00285",YES,koreksi-manual
 10,3,286,0x6DCF,92,"Haha... If you're looking to surprise your enemy, you'll need to do better than that!@00286","Haha... Jika kau ingin mengejutkan musuhmu, kau harus melakukan lebih baik dari itu!@00286",YES,terjemahan-ulang-model
 10,3,287,0x6E2B,53,A surprise attack! I should've seen it coming!@00287,Serangan mendadak! Seharusnya aku menduganya!@00287,YES,terjemahan-ulang-model
@@ -432,7 +432,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,371,0x8477,66,I'll deal with that one... This should be good for a laugh!@00371,Biar kuhadapi yang itu... Ini pasti lucu!@00371,YES,koreksi-manual
 10,3,372,0x84B9,105,"Even though I hate wasting time with defense, I want reinforcements sent to that base immediately!@00372","Meskipun aku benci membuang-buang waktu pertahanan, aku ingin bala bantuan dikirim markas cepat! @00372",YES,terjemahan-ulang-model
 10,3,373,0x8522,82,"We're getting nowhere! Everybody, I want you to attack the enemy main camp!@00373","Kita tak maju-maju! Semua, serang markas utama musuh!@00373",YES,koreksi-manual
-10,3,374,0x8574,95,"We must pursue another strategy... All units, tighten the defenses around the main camp!@00374","Kita harus kejar strategi lain... Unit, kencangkan pertahanan di sekitar kamp utama!@00374",YES,terjemahan-ulang-model
+10,3,374,0x8574,95,"We must pursue another strategy... All units, tighten the defenses around the main camp!@00374","Kita harus kejar strategi lain... Unit, kencangkan pertahanan di sekitar kemah utama!@00374",YES,koreksi-manual
 10,3,375,0x85D3,57,"If I find who set this trap, I'm gonna smash them!@00375","Kutahu siapa pemasang perangkap, kuhajar dia! @00375",YES,koreksi-manual
 10,3,376,0x860C,70,Coward! What's the matter? Afraid to fight me fair and square?!@00376,Pengecut! Kenapa? Takut lawan aku secara adil?!@00376,YES,koreksi-manual
 10,3,377,0x8652,44,What?! Where were these guys hiding?!@00377,Apa?! Di mana orang ini bersembunyi?!@00377,YES,terjemahan-ulang-model
@@ -461,8 +461,8 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,400,0x8C33,98,Here is where we will make our stand against the enemy. Focus on creating a strong defense.@00400,Di sinilah kita akan berdiri melawan musuh. Fokus pada menciptakan pertahanan yang kuat.@00400,YES,terjemahan-ulang-model
 10,3,401,0x8C95,78,I shall deal with that one. Everybody else need only stick to our plan.@00401,Biar kuhadapi yang itu. Yang lain cukup ikuti rencana kita.@00401,YES,koreksi-manual
 10,3,402,0x8CE3,97,Protecting our bases is the most basic of strategies. We must send reinforcements at once.@00402,Melindungi markas kita strategi yang paling dasar. @00402,YES,terjemahan-ulang-model
-10,3,403,0x8D44,118,I want the entire army to charge the enemy main camp. It will take nothing less than that to emerge victorious.@00403,Aku ingin seluruh pasukan untuk serbu kamp utama musuh. Tidak perlu kurang dari itu untuk menang.@00403,YES,terjemahan-ulang-model
-10,3,404,0x8DBA,101,"Concentrate on protecting the main camp. By holding off the enemy, we can look for an opening.@00404","Konsentrasilah untuk melindungi kamp utama. Dengan menahan musuh, kita bisa mencari celah.@00404",YES,terjemahan-ulang-model
+10,3,403,0x8D44,118,I want the entire army to charge the enemy main camp. It will take nothing less than that to emerge victorious.@00403,Aku ingin seluruh pasukan menyerbu kemah utama musuh. Hanya itu yang bisa membawa kemenangan.@00403,YES,koreksi-manual
+10,3,404,0x8DBA,101,"Concentrate on protecting the main camp. By holding off the enemy, we can look for an opening.@00404","Konsentrasilah untuk melindungi kemah utama. Dengan menahan musuh, kita bisa mencari celah.@00404",YES,koreksi-manual
 10,3,405,0x8E1F,107,I cannot believe I fell for that trap... It is true that the best traps are usually the most simple.@00405,Aku tak percaya aku jatuh karena jebakan itu... Perangkap terbaik biasanya yang paling sederhana.@00405,YES,terjemahan-ulang-model
 10,3,406,0x8E8A,101,Surprise attacks are a low-level strategy at best. You must aim for greater heights than that.@00406,Serangan mendadak itu taktik kelas rendah. Kau harus bidik yang lebih tinggi.@00406,YES,koreksi-manual
 10,3,407,0x8EEF,85,"A surprise attack... However, I believe I should have seen it coming sooner...@00407","Serangan mendadak... Namun, aku percaya aku harus melihatnya lebih cepat...@00407",YES,terjemahan-ulang-model
@@ -492,7 +492,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,431,0x95FE,105,Somebody is enjoying this battle too much... I cannot forgive those that would view this as sport!@00431,Ada yang terlalu menikmati perang ini... Aku tak bisa memaafkan yang menganggapnya olahraga!@00431,YES,koreksi-manual
 10,3,432,0x9667,105,"If we lose our base, then our supplies will go with it. Send reinforcements to protect it at once!@00432","Bila markas jatuh, logistik kita ikut hilang. Kirim bala bantuan segera!@00432",YES,koreksi-manual
 10,3,433,0x96D0,103,"Everybody, I ask that you charge the enemy main camp so that we may bring an end to this battle!@00433","Semuanya, aku minta kalian menyerang markas utama musuh agar kita bisa mengakhiri tempur ini!@00433",YES,terjemahan-ulang-model
-10,3,434,0x9737,78,We must focus our efforts on defending the main camp from enemy attack!@00434,Kita harus fokus untuk mempertahankan kamp utama dari serangan musuh!@00434,YES,terjemahan-ulang-model
+10,3,434,0x9737,78,We must focus our efforts on defending the main camp from enemy attack!@00434,Kita harus fokus untuk mempertahankan kemah utama dari serangan musuh!@00434,YES,koreksi-manual
 10,3,435,0x9785,77,It's a trap! One of virtue would never stoop to such cowardly tactics!@00435,Ini jebakan! Orang berbudi tak akan pakai taktik pengecut!@00435,YES,koreksi-manual
 10,3,436,0x97D2,78,I train my men to be on high alert. Such an attack will not work on us!@00436,Pasukan dilatih selalu waspada. Serangan begitu tak mempan pada kami!@00436,YES,koreksi-manual
 10,3,437,0x9820,73,I let down my guard... I was not expecting a surprise attack here.@00437,Aku lengah... Tak kuduga ada serangan mendadak di sini.@00437,YES,koreksi-manual
@@ -582,7 +582,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,521,0xAD5E,72,I hate running... But we have to put a stop to this one and soon!@00521,Aku benci berlari... Tapi kita harus menghentikan ini segera!@00521,YES,terjemahan-ulang-model
 10,3,522,0xADA6,75,"Without our bases, we won't be able to eat! So defend it good, okay?@00522","Tanpa markas, kita tak bisa makan! Jadi jaga baik-baik, ya?@00522",YES,koreksi-manual
 10,3,523,0xADF1,81,Now I'm really starting to get angry! Get ready to charge them on my mark!@00523,Sekarang aku benar-benar mulai marah! Bersiaplah untuk menyerang mereka!@00523,YES,terjemahan-ulang-model
-10,3,524,0xAE42,67,"We must hold out! Everybody, make your way to the main camp!@00524","Kita harus bertahan! Semuanya, pergi ke kamp utama!@00524",YES,terjemahan-ulang-model
+10,3,524,0xAE42,67,"We must hold out! Everybody, make your way to the main camp!@00524","Kita harus bertahan! Semuanya, pergi ke kemah utama!@00524",YES,koreksi-manual
 10,3,525,0xAE85,64,Who's the one that set this trap? That's not very nice...@00525,Siapa yang mengatur jebakan ini? Itu tak sangat bagus...@00525,YES,terjemahan-ulang-model
 10,3,526,0xAEC5,60,Huh? What are you doing standing behind those bushes?@00526,Huh? Kenapa kau bersembunyi di balik semak itu?@00526,YES,koreksi-manual
 10,3,527,0xAF01,52,Hey! You really shouldn't scare me like that!@00527,Hei! Kau benar-benar tak boleh buatku kaget!@00527,YES,koreksi-manual
@@ -762,7 +762,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,701,0xDE5F,83,I will follow you to the ends of the earth if need be. You shall not escape!@00701,Aku akan mengikutimu ke ujung bumi jika perlu. Kalian tidak akan selamat!@00701,YES,terjemahan-ulang-model
 10,3,702,0xDEB2,74,Hm?! That base is dangerously undermanned. We must not let it fall!@00702,Hm?! Markas itu kurang penjaga. Jangan sampai jatuh!@00702,YES,koreksi-manual
 10,3,703,0xDEFC,78,The enemy main camp is our only target. We must seize it or die trying!@00703,Markas utama musuh satu-satunya target. Rebut atau mati!@00703,YES,koreksi-manual
-10,3,704,0xDF4A,73,"Forget everything else - if our main camp is lost, then so are we.@00704","Lupakan yang lainnya jika kamp utama kita kalah, maka kita juga.@00704",YES,terjemahan-ulang-model
+10,3,704,0xDF4A,73,"Forget everything else - if our main camp is lost, then so are we.@00704","Lupakan yang lainnya jika kemah utama kita kalah, maka kita juga.@00704",YES,koreksi-manual
 10,3,705,0xDF93,38,A trap! I loathe such trickery!@00705,Jebakan! Aku benci tipu daya!@00705,YES,koreksi-manual
 10,3,706,0xDFB9,37,You call that a surprise?! Ha!@00706,Kau sebut itu kejutan?! Ha!@00706,YES,terjemahan-ulang-model
 10,3,707,0xDFDE,78,"A real warrior fights with honor - man against man, and without deceit.@00707","Pejuang sejati bertarung kehormatan - manusia melawan manusia, tanpa.@00707",YES,koreksi-manual
@@ -882,7 +882,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,821,0xFAF8,61,Isn't there somebody else here who can deal with this?@00821,Apa tak ada orang lain di sini yang bisa menangani?@00821,YES,koreksi-manual
 10,3,822,0xFB35,86,The enemy is sure to target our bases. I suppose we should go and protect them.@00822,Musuh pasti menyasar markas kita. Sebaiknya kita menjaganya.@00822,YES,koreksi-manual
 10,3,823,0xFB8B,79,Why should we exert ourselves as individuals when we can work as a team?@00823,Mengapa kita hendaknya mengerahkan diri perorangan sewaktu kita bekerja?@00823,YES,koreksi-manual
-10,3,824,0xFBDA,98,"If we're not very good at offense, then we should try and focus on defending the main camp.@00824","Jika kita tak pandai menyerang, maka kita harus mencoba dan fokus pada membela kamp utama.@00824",YES,terjemahan-ulang-model
+10,3,824,0xFBDA,98,"If we're not very good at offense, then we should try and focus on defending the main camp.@00824","Jika kita tak pandai menyerang, maka kita harus mencoba dan fokus pada membela kemah utama.@00824",YES,koreksi-manual
 10,3,825,0xFC3C,72,"I saw the trap coming, I was just too lazy to get out of the way.@00825","Aku lihat perangkap datang, aku terlalu malas buat keluar jalan. @00825",YES,terjemahan-ulang-model
 10,3,826,0xFC84,82,What took you so long? I've been waiting for this surprise attack of yours.@00826,Kenapa kau lama sekali? Aku sudah menunggu serangan kejutanmu ini.@00826,YES,terjemahan-ulang-model
 10,3,827,0xFCD6,51,What?! A surprise attack?! I hate surprises.@00827,Apa?! Serangan mendadak?! Aku benci kejutan.@00827,YES,terjemahan-ulang-model
@@ -942,7 +942,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,881,0x10A8D,85,"If we don't deal with that one, this battle will never end... Okay, follow me!@00881","Bila yang itu tak dihabisi, perang ini tak berakhir... Ikuti aku!@00881",YES,koreksi-manual
 10,3,882,0x10AE2,108,We cannot achieve victory if we lose strategic pieces such as our bases! Move to defend them at once!@00882,Kita tak bisa menang bila markas sebagai titik strategis jatuh! Segera bergerak menjaganya!@00882,YES,koreksi-manual
 10,3,883,0x10B4E,86,"It is time to put an end to this battle! Everybody, charge the enemy main camp!@00883","Waktunya buat mengakhiri tempur ini! Semua orang, serbu markas utama musuh!@00883",YES,terjemahan-ulang-model
-10,3,884,0x10BA4,87,"We must resist the enemy's attack! All units, focus on protecting the main camp!@00884","Kita harus melawan serangan musuh! Semua unit, fokus di perlindungan kamp utama!@00884",YES,terjemahan-ulang-model
+10,3,884,0x10BA4,87,"We must resist the enemy's attack! All units, focus on protecting the main camp!@00884","Kita harus melawan serangan musuh! Semua unit, fokus jaga kemah utama!@00884",YES,koreksi-manual
 10,3,885,0x10BFB,62,You would dare incur my wrath with such cheap tactics?!@00885,Kau berani mendatangkan murkaku dengan taktik murahan?!@00885,YES,terjemahan-ulang-model
 10,3,886,0x10C39,63,Hahahaha! What's this supposed to be? A surprise attack?@00886,Hahahaha! Apa ini? Sebuah serangan mendadak?@00886,YES,terjemahan-ulang-model
 10,3,887,0x10C78,58,"What's the enemy doing here? Everyone, remain calm!@00887","Musuh di sini? Semua, tetap tenang!@00887",YES,koreksi-manual
@@ -1181,7 +1181,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,1120,0x14674,109,The Heavens will look favorably upon us if we can protect this place. Have faith and we shall prevail!@01120,Surga akan terlihat baik bagi kita jika kita bisa melindungi tempat ini. Yakinlah kita akan menang!@01120,YES,terjemahan-ulang-model
 10,3,1121,0x146E1,57,I shall deliver divine punishment to that heretic!@01121,Aku akan beri hukuman ilahi buat bid'ah itu!@01121,YES,terjemahan-ulang-model
 10,3,1122,0x1471A,69,This base is a sanctuary of the faithful! It must be defended!@01122,Tempat ini tempat suci orang beriman! Ini harus dipertahankan!@01122,YES,terjemahan-ulang-model
-10,3,1123,0x1475F,96,"My brothers, it is time for us to overcome these hardships! Attack the enemy's main camp!@01123","Saudara-saudaraku, inilah saatnya kita mengatasi kesulitan ini! Serang kamp utama musuh!@01123",YES,terjemahan-ulang-model
+10,3,1123,0x1475F,96,"My brothers, it is time for us to overcome these hardships! Attack the enemy's main camp!@01123","Saudara-saudaraku, inilah saatnya kita mengatasi kesulitan ini! Serang kemah utama musuh!@01123",YES,koreksi-manual
 10,3,1124,0x147BF,87,"This is a test of our dedication... Brothers, we must maintain a steady defense!@01124","Ini ujian pengabdian kita... Saudara, kita harus pertahankan dengan teguh!@01124",YES,koreksi-manual
 10,3,1125,0x14816,61,What? The heretics are capable of their own miracles?!@01125,Apa? Para pengkhianat mampu keajaiban mereka sendiri?!@01125,YES,terjemahan-ulang-model
 10,3,1126,0x14853,55,We are not so stupid as to fall for your ambush!@01126,Kami tak bodoh buat jatuh buat penyergapan kau!@01126,YES,terjemahan-ulang-model
@@ -1301,7 +1301,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,1240,0x16527,88,"We must focus on defending this spot. If we can hold out, we might have a chance.@01240","Kita harus fokus menjaga titik ini. Bila bertahan, kita punya peluang.@01240",YES,koreksi-manual
 10,3,1241,0x1657F,80,"That's the one who is impeding my way! Give chase, and take no prisoners!@01241","Itu orang yang menghalangi jalanku! Jangan menangkap orang, kejar mereka!@01241",YES,terjemahan-ulang-model
 10,3,1242,0x165CF,87,Tighten the defenses around the base. We cannot lose as long as it still stands.@01242,Kencangkan pertahanan di sekitar markas. Kita tak bisa kalah selama berdiri.@01242,YES,terjemahan-ulang-model
-10,3,1243,0x16626,100,"There is no time for subtlety. Everybody, charge the enemy lines and capture their main camp!@01243","Tak ada waktu buat kehalusan. Semua orang, mengisi garis musuh dan tangkap kamp utama mereka!@01243",YES,terjemahan-ulang-model
+10,3,1243,0x16626,100,"There is no time for subtlety. Everybody, charge the enemy lines and capture their main camp!@01243","Tak ada waktu buat kehalusan. Semua orang, serbu garis musuh dan rebut kemah utama!@01243",YES,koreksi-manual
 10,3,1244,0x1668A,99,Stand your ground! We must make the enemy spend their momentum fighting through our shields!@01244,Bertahanlah! Biar musuh kehabisan tenaga menembus perisai kita!@01244,YES,koreksi-manual
 10,3,1245,0x166ED,52,I should have known they'd set a trap here...@01245,Seharusnya aku tahu mereka memasang.@01245,YES,koreksi-manual
 10,3,1246,0x16721,87,I am not worried about surprise attacks. Those sort of tricks don't work on me. @01246,Aku tak khawatir tentang serangan mendadak. Trik semacam itu tak bekerja padaku.@01246,YES,terjemahan-ulang-model
@@ -1331,7 +1331,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,1270,0x16D38,64,"We must defend this place, even if it costs us our lives!@01270","Kita mempertahankan tempat, bahkan mengorbankan hidup!@01270",YES,koreksi-manual
 10,3,1271,0x16D78,54,We cannot allow this enemy to live another day!@01271,Kita tak bisa biarkan musuh hidup lain hari! @01271,YES,terjemahan-ulang-model
 10,3,1272,0x16DAE,82,This base must not be allowed to fall! Send for reinforcements immediately!@01272,Pangkalan ini tidak boleh jatuh! Kirim bantuan segera!@01272,YES,terjemahan-ulang-model
-10,3,1273,0x16E00,87,"Our fate will be decided momentarily! Everybody, move to attack their main camp!@01273","Nasib kita akan diputuskan sebentar lagi! Semuanya, serang kamp utama mereka!@01273",YES,terjemahan-ulang-model
+10,3,1273,0x16E00,87,"Our fate will be decided momentarily! Everybody, move to attack their main camp!@01273","Nasib kita akan diputuskan sebentar lagi! Semuanya, serang kemah utama mereka!@01273",YES,koreksi-manual
 10,3,1274,0x16E57,75,Prepare the defenses! We must hold them off until we see an opening!@01274,Siapkan pertahanan! Tahan mereka sampai ada celah!@01274,YES,koreksi-manual
 10,3,1275,0x16EA2,73,Such underhanded tactics! Show your face and fight like a warrior!@01275,Taktik curang! Tunjukkan wajahmu dan bertarung seperti pejuang!@01275,YES,koreksi-manual
 10,3,1276,0x16EEB,94,"What are you doing there? We expect ambushes in battle, so we aren't surprised by them!@01276","Apa yang kau lakukan? Kami sudah menduga penyergapan, jadi tak terkejut!@01276",YES,koreksi-manual
@@ -1362,7 +1362,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,1301,0x174DE,76,That one is the key to turning the tide... Begin pursuit immediately!@01301,Yang satu itu kunci buat membalikkan keadaan... Cepat mulai kejar!@01301,YES,terjemahan-ulang-model
 10,3,1302,0x1752A,103,"If our base falls, we will have no chance of victory! Bring more men and reinforce the defenses!@01302","Bila markas jatuh, kita tak punya peluang menang! Kirim lebih banyak orang dan perkuat!@01302",YES,koreksi-manual
 10,3,1303,0x17591,73,Now is the time for an all-out assault! Smash the enemy main camp!@01303,Waktu buat serangan habis-habisan! Hancurkan markas utama musuh!@01303,YES,terjemahan-ulang-model
-10,3,1304,0x175DA,67,Assume a defensive formation! We must protect the main camp!@01304,Anggap formasi bertahan! Kita harus melindungi kamp utama!@01304,YES,terjemahan-ulang-model
+10,3,1304,0x175DA,67,Assume a defensive formation! We must protect the main camp!@01304,Anggap formasi bertahan! Kita harus melindungi kemah utama!@01304,YES,koreksi-manual
 10,3,1305,0x1761D,46,What?! How could you know I'd be here?!@01305,Apa?! Kau tahu aku di sini?!@01305,YES,koreksi-manual
 10,3,1306,0x1764B,66,Imbecile! You didn't really think I'd be taken by surprise!@01306,Dasar bodoh! Kau tak berpikir aku akan terkejut!@01306,YES,terjemahan-ulang-model
 10,3,1307,0x1768D,59,An ambush!? Don't move! The enemy wants us to panic!@01307,Penyergapan!? Jangan gerak! Musuh mau kita panik!@01307,YES,koreksi-manual
@@ -1391,7 +1391,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,1330,0x17BFA,59,Our defenses are sound. We can withstand any attack!@01330,Pertahanan kita kuat. Serangan apa pun tertahan!@01330,YES,koreksi-manual
 10,3,1331,0x17C35,70,I'm coming for you! I can't let you keep smashing up the place!@01331,Aku datang untukmu! Aku tak bisa membiarkanmu hancurkan tempat!@01331,YES,koreksi-manual
 10,3,1332,0x17C7B,103,You can't just leave a base unmanned! Fortify the defenses of any that are in danger of falling!@01332,Markas tak boleh tanpa penjaga! Perkuat pertahanan yang hampir jatuh!@01332,YES,koreksi-manual
-10,3,1333,0x17CE2,68,"When it gets like this, we just have to attack the main camp!@01333","Saat keadaan seperti ini, kita harus menyerang kamp utama!@01333",YES,terjemahan-ulang-model
+10,3,1333,0x17CE2,68,"When it gets like this, we just have to attack the main camp!@01333","Saat keadaan seperti ini, kita harus menyerang kemah utama!@01333",YES,koreksi-manual
 10,3,1334,0x17D26,82,"If the main camp falls, we will lose this battle! Don't let anyone through!@01334","Bila markas utama jatuh, kita kalah! Jangan biarkan siapa pun lewat!@01334",YES,koreksi-manual
 10,3,1335,0x17D78,56,Let's see you face me without your little tricks!@01335,Mari kita lihat wajah kau aku tanpa trik kecil!@01335,YES,koreksi-manual
 10,3,1336,0x17DB0,97,Your pathetic attempt at a sneak attack has failed! It is I that will have the last laugh!@01336,Usahamu yang menyedihkan di serangan menyelinap gagal! Akulah yang akan tertawa terakhir!@01336,YES,terjemahan-ulang-model
@@ -1422,7 +1422,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,3,1361,0x1847E,66,I know a troublemaker when I see one... That is our target!@01361,Aku tahu pembuat onar bila melihatnya... Itu target kita!@01361,YES,koreksi-manual
 10,3,1362,0x184C0,88,The base must not fall! Prepare the defenses and rotate in fresh troops! Quickly!@01362,Dasarnya tak boleh jatuh! Siapkan pertahanan dan berputar dalam pasukan segar! @01362,YES,terjemahan-ulang-model
 10,3,1363,0x18518,86,"Altogether now, attack the enemy main camp! It is a simple, yet bold, strategy.@01363","Bersama-sama, serang markas utama musuh! Ini sederhana, namun berani, strategi.@01363",YES,terjemahan-ulang-model
-10,3,1364,0x1856E,92,"The key to victory in battle is to not be defeated... Everyone, defend the main camp!@01364","Kunci menang dalam tempur: jangan sampai kalah... Semuanya, tahan kamp utama!@01364",YES,koreksi-manual
+10,3,1364,0x1856E,92,"The key to victory in battle is to not be defeated... Everyone, defend the main camp!@01364","Kunci menang dalam tempur: jangan sampai kalah... Semuanya, tahan kemah utama!@01364",YES,koreksi-manual
 10,3,1365,0x185CA,71,"If I'd been paying attention, I would have foreseen this trap...@01365","Jika aku memperhatikan, aku akan meramalkan perangkap ini...@01365",YES,terjemahan-ulang-model
 10,3,1366,0x18611,77,There's no point in a surprise attack if the target knows it's coming.@01366,Tidak ada gunanya serangan mendadak jika target tahu itu akan datang.@01366,YES,terjemahan-ulang-model
 10,3,1367,0x1865E,54,Nobody panic! That's just what the enemy wants.@01367,Jangan panik! Itu yang musuh inginkan.@01367,YES,koreksi-manual
@@ -2169,7 +2169,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 10,4,2108,0x2672C,56,Amazing! You are really showing us how it's done.@02108,Luar biasa! Kau benar-benar teladan bagi kami.@02108,YES,koreksi-manual
 10,4,2109,0x26764,53,Shall we go? Let's finish this battle quickly.@02109,Kita pergi? Akhiri perang ini cepat.@02109,YES,koreksi-manual
 10,4,2110,0x26799,91,What? <ESC>C1Gan Ning<ESC>R is all fired up? Argh... He's the last person I want to lose to!@02110,Apa? <ESC>C1Gan Ning<ESC>R sudah panas? Argh... Dia yang paling tak ingin kukalahkan!@02110,YES,koreksi-manual
-10,4,2111,0x267F4,102,"What is it, <ESC>C1Gan Ning<ESC>R? Have you come for a laugh? Anyway, think you could lend a hand here?@02111","Apa itu, <ESC>C1Gan Ning<ESC>R? Apakah kamu datang buat tertawa? Ngomong-ngomong, bisakah kau membantu?@02111",YES,terjemahan-ulang-model
+10,4,2111,0x267F4,102,"What is it, <ESC>C1Gan Ning<ESC>R? Have you come for a laugh? Anyway, think you could lend a hand here?@02111","Apa itu, <ESC>C1Gan Ning<ESC>R? Apakah kau datang buat tertawa? Ngomong-ngomong, bisakah kau membantu?@02111",YES,koreksi-manual
 10,4,2112,0x2685A,114,Why am I not surprised? You always go running off alone. Well at least you seem to be doing okay this time.@02112,Kenapa aku tak terkejut? Kau selalu pergi melarikan diri sendirian. Setidaknya kau baik-baik saja kali ini.@02112,YES,terjemahan-ulang-model
 10,4,2113,0x268CC,113,Hmph! Did the enemy just follow the sound of your little bells? I guess I have to baby-sit you once again.@02113,Hmph! Apakah musuh hanya mengikuti suara lonceng kecil kau? Kurasa aku harus mengasuhmu sekali lagi.@02113,YES,terjemahan-ulang-model
 10,4,2114,0x2693D,77,Unbelievable. You should thank me. I slowed down so you could keep up.@02114,"Tak masuk akal. Berterima kasihlah, aku melambat untukmu.@02114",YES,koreksi-manual
@@ -3607,7 +3607,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,533,0xDEB7,54,Our future is found ahead. We must put the past away.,Masa depan di depan. Buang masa lalu.,YES,
 35,4,534,0xDEED,69,"I see. Zhou Fang, I have decided. We'll use your plan in the battle.","Kupaham. Zhou Fang, kuputus. Kita pakai rencanamu di perang.",YES,
 35,4,535,0xDF32,83,"You do realize that it is you who will be in the most danger. Please, be careful. ","Kau sadar kaulah yang paling berbahaya. Tolong, hati-hati.",YES,koreksi-manual
-35,4,536,0xDF85,93,"Ling Tong, the battle will be fought near Wan Castle. Will you go there and prepare for it? ","Ling Tong, perang di dekat Kastel Wan. Pergi siapkan?",YES,koreksi-manual
+35,4,536,0xDF85,93,"Ling Tong, the battle will be fought near Wan Castle. Will you go there and prepare for it? ","Ling Tong, perang di dekat Istana Wan. Pergi siapkan?",YES,koreksi-manual
 35,4,537,0xDFE2,100,"I will. We're being very cunning this time, aren't we? Imagine the faces on those idiots from Wei. ","Akan. Licik sekali kita kali ini, bukan? Bayangkan wajah idiot Wei.",YES,
 35,4,538,0xE046,29,"Is something wrong, my lord?","Ada masalah, Tuanku?",YES,
 35,4,539,0xE063,45,No.  It just struck me that you had changed.,Tidak. Kusadari kau berubah.,YES,
@@ -3859,7 +3859,7 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,785,0x11FED,89,They know we have the Imperial Seal and that they must take it from me. Be sure of this.,Mereka tau Segel Kaisar padaku dan harus rebut dariku. Yakinlah.,YES,koreksi-manual
 35,4,786,0x12046,81,"They will attack. We must be prepared to meet them in battle, close to Xu Chang.",Mereka serang. Kita siap hadapi dekat Xu Chang.,YES,
 35,4,787,0x12097,97,"I believe that they are merely using Liu Bei as a decoy,  to see whether I will take any action.","Kurasa mereka cuma pakai Liu Bei sebagai umpan, untuk melihat reaksiku.",YES,koreksi-manual
-35,4,788,0x120F8,90,My lord! The armies of Cao Cao have departed Xin Ye and are on the march for Fan Castle. ,Tuanku! Pasukan Cao Cao dari Xin Ye menuju Kastel Fan.,YES,koreksi-manual
+35,4,788,0x120F8,90,My lord! The armies of Cao Cao have departed Xin Ye and are on the march for Fan Castle. ,Tuanku! Pasukan Cao Cao dari Xin Ye menuju Istana Fan.,YES,koreksi-manual
 35,4,789,0x12152,29,Hmm. They are on their way..,Hmm. Mereka di jalan..,YES,
 35,4,790,0x1216F,69,"Now, my tigers. We will meet the enemy! The time has come to fight!!","Kini, harimauku. Hadapi musuh! Saatnya bertarung!!",YES,
 35,4,791,0x121B4,74,We have beaten Lu Bu and Liu Bei. The only one not destroyed is Cao Cao. ,Kita kalahkan Lu Bu dan Liu Bei. Hanya Cao Cao tersisa.,YES,
@@ -4021,10 +4021,10 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 35,4,947,0x1503C,94,My lord! I wish you success in capturing Yi! May we have the privilege of guarding your back!,Tuanku! Sukses rebut Yi! Kehormatan jaga belakangmu!,YES,
 35,4,948,0x1509A,49,"Brother, you have just made your way back to us.","Kakak, baru saja pulang ke kami.",YES,
 35,4,949,0x150CB,62,Come now! It is not as if this is the last day we will meet. ,Ayolah! Ini bukan terakhir kita jumpa.,YES,
-35,4,950,0x15109,87,Father. Are you sure our lord won't be angry? We weren't ordered to attack Fan Castle.,Ayah. Tuan tak marah? Kita tak diperintah serang Kastel Fan.,YES,koreksi-manual
+35,4,950,0x15109,87,Father. Are you sure our lord won't be angry? We weren't ordered to attack Fan Castle.,Ayah. Tuan tak marah? Kita tak diperintah serang Istana Fan.,YES,koreksi-manual
 35,4,951,0x15160,67,I have no time for that. This situation must be taken care of now.,Tak ada waktu. Keadaan ini harus ditangani sekarang.,YES,
 35,4,952,0x151A3,98,"Brother must move to capture Han Zhong soon. Before you reap the harvest, you must cut the weeds!","Kakak harus segera rebut Han Zhong. Sebelum panen, cabut gulma!",YES,
-35,4,953,0x15205,103,"Makes sense. We must keep Fan Castle from being a threat, or we'd need Cheng Du to give us their help.","Masuk akal. Kastel Fan jangan jadi ancaman, atau Cheng Du harus bantu kita.",YES,koreksi-manual
+35,4,953,0x15205,103,"Makes sense. We must keep Fan Castle from being a threat, or we'd need Cheng Du to give us their help.","Masuk akal. Istana Fan jangan jadi ancaman, atau Cheng Du harus bantu kita.",YES,koreksi-manual
 35,4,954,0x1526C,98,So our lord couldn't move on Han Zhong. That means we'll have to spend more time on our conquest.,Jadi tuan tak bisa ke Han Zhong. Berarti penaklukan lebih lama.,YES,
 35,4,955,0x152CE,51,Hm. Sometimes the best way to defend is to attack.,Hm. Kadang bertahan terbaik adalah menyerang.,YES,
 35,4,956,0x15301,41,Oh! The enemy has moved quicker than us!,Oh! Musuh bergerak lebih cepat!,YES,
@@ -7422,7 +7422,7 @@ Letnan Kolonel",YES,koreksi-manual
 81,0,106,0x9d93,45,00The fire attack has proven ineffective!,00Serangan api tidak berhasil!,YES,
 81,0,107,0x9DC0,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,tag-nama-ganda
 81,0,107,0x9dc0,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,tag-nama-ganda
-81,0,108,0x9DD3,52,R have abandoned the main camp and are on the move!,R meninggalkan kamp utama dan bergerak!,YES,
+81,0,108,0x9DD3,52,R have abandoned the main camp and are on the move!,R meninggalkan kemah utama dan bergerak!,YES,koreksi-manual
 81,0,108,0x9dd3,52,R have abandoned the main camp and are on the move!,R tinggalkan kemah utama dan bergerak!,YES,
 81,0,109,0x9E07,49,00It appears they are planning to flee via ship!,00Sepertinya mereka kabur lewat kapal!,YES,koreksi-manual
 81,0,109,0x9e07,52,00It appears they are planning to flee via ship!,00Rupanya mereka mau kabur lewat kapal!,YES,
@@ -12775,7 +12775,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,129,0x21F8,10,C1Guan Yu,C1Guan Yu,YES,
 1450,0,130,0x2202,47,"R requested a duel with him. Soon thereafter, ","R meminta duel dengannya. Tak lama lalu,",YES,
 1450,0,131,0x2231,10,C1Guan Yu,C1Guan Yu,YES,
-1450,0,132,0x223B,34,R returned to the main camp with ,R kembali ke kamp utama dengan,YES,
+1450,0,132,0x223B,34,R returned to the main camp with ,R kembali ke kemah utama dengan,YES,koreksi-manual
 1450,0,133,0x225D,12,C1Hua Xiong,C1Hua Xiong,YES,
 1450,0,134,0x2269,10,R's head.,Kepala R.,YES,
 1450,0,135,0x22CA,22,Battle of Hu Lao Gate,Perang Gerbang Hu Lao,YES,koreksi-manual
@@ -12845,7 +12845,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,199,0x2C32,10,C1Liu Bei,C1Liu Bei,YES,
 1450,0,200,0x2C3C,55,"R his ""little brother,"" and settled into Xu. However, ","R sebagai ""adik kecilnya,"" dan menetap di Xu. Namun,",YES,
 1450,0,201,0x2C73,8,C1Lu Bu,C1Lu Bu,YES,
-1450,0,202,0x2C7B,73,R took advantage of the situation and claimed Xia Pi Castle as his own. ,R memanfaatkan situasi ini dan mengklaim Kastel Xia Pi sebagai miliknya,YES,
+1450,0,202,0x2C7B,73,R took advantage of the situation and claimed Xia Pi Castle as his own. ,R memanfaatkan situasi ini dan mengklaim Istana Xia Pi sebagai miliknya,YES,koreksi-manual
 1450,0,203,0x2CC4,10,C1Liu Bei,C1Liu Bei,YES,
 1450,0,204,0x2CCE,40,R was left with no choice but to serve ,R tak punya pilihan selain melayani,YES,
 1450,0,205,0x2CF6,8,C1Lu Bu,C1Lu Bu,YES,
@@ -12889,14 +12889,14 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,243,0x3071,75,"R was defeated soon afterwards as well, and finally the time had come for ","R dikalahkan tak lama lalu, dan akhirnya tiba saatnya bagi",YES,
 1450,0,244,0x30BC,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,245,0x30C6,23,R himself to mobilize.,R sendiri bergerak.,YES,
-1450,0,246,0x3136,27,The Siege of Xia Pi Castle,Pengepungan Kastel Xia Pi,YES,
+1450,0,246,0x3136,27,The Siege of Xia Pi Castle,Pengepungan Istana Xia Pi,YES,koreksi-manual
 1450,0,247,0x3151,12,"In 198 AD, ","Thn 198 M,",YES,
 1450,0,248,0x315D,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,249,0x3167,23,R's forces surrounded ,Pasukan R terkepung,YES,
 1450,0,250,0x317E,8,C1Lu Bu,C1Lu Bu,YES,
-1450,0,251,0x3186,64,"R at Xia Pi Castle, and through the advice of his strategists, ","R di Kastel Xia Pi, dan atas saran para ahli strateginya,",YES,
+1450,0,251,0x3186,64,"R at Xia Pi Castle, and through the advice of his strategists, ","R di Istana Xia Pi, dan atas saran para ahli strateginya,",YES,koreksi-manual
 1450,0,252,0x31C6,10,C1Cao Cao,C1Cao Cao,YES,
-1450,0,253,0x31D0,143,"R utilized two nearby rivers to flood the interior of the castle. As the muddy water seeped through the walls of Xia Pi Castle, the morale of ","R pakai dua sungai di dekatnya untuk membanjiri bagian dalam kastel. Ketika air berlumpur merembes melalui tembok Kastel Xia Pi, semangat",YES,
+1450,0,253,0x31D0,143,"R utilized two nearby rivers to flood the interior of the castle. As the muddy water seeped through the walls of Xia Pi Castle, the morale of ","R pakai dua sungai di dekatnya untuk membanjiri bagian dalam kastel. Ketika air berlumpur merembes melalui tembok Istana Xia Pi, semangat",YES,koreksi-manual
 1450,0,254,0x325F,8,C1Lu Bu,C1Lu Bu,YES,
 1450,0,255,0x3267,29,R's troops began to plummet.,R mulai merosot tajam.,YES,
 1450,0,256,0x32DA,17,Lu Bu's Downfall,Kejatuhan Lu Bu,YES,
@@ -13086,7 +13086,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,440,0x4F3F,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,441,0x4F49,71,"R's massive invasion force, Liu Zong immediately surrendered, leaving ","R, Liu Zong segera menyerah, meninggalkan",YES,
 1450,0,442,0x4F90,10,C1Liu Bei,C1Liu Bei,YES,
-1450,0,443,0x4F9A,40,R isolated on the border at Fan Castle.,R diisolasi di perbatasan di Kastel Fan,YES,
+1450,0,443,0x4F9A,40,R isolated on the border at Fan Castle.,R diisolasi di perbatasan di Istana Fan,YES,koreksi-manual
 1450,0,444,0x501A,22,The Flight of Liu Bei,Pelarian Liu Bei,YES,
 1450,0,445,0x5031,10,C1Liu Bei,C1Liu Bei,YES,
 1450,0,446,0x503B,55,R quickly surmised that he was currently no match for ,R cepat menyimpulkan saat ini dia bukan tandingan,YES,
@@ -13272,11 +13272,11 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,626,0x72AA,24,The Fall of the Phoenix,Kejatuhan Phoenix,YES,koreksi-manual
 1450,0,627,0x72C2,54,Placed in charge of invading Cheng Du was strategist ,Ditempatkan bertugas serang Cheng Du strategi,YES,
 1450,0,628,0x72F8,12,C1Pang Tong,C1Pang Tong,YES,
-1450,0,629,0x7304,128,"R. He quickly took Fu Shui Gate, and advanced on the key defensive position of Luo Castle, but on the way, he was mistaken for ","R. Dia cepat ambil Gerbang Fu Shui, dan maju pada posisi defensif kunci Kastel Luo, tapi di jalan, ia keliru",YES,koreksi-manual
+1450,0,629,0x7304,128,"R. He quickly took Fu Shui Gate, and advanced on the key defensive position of Luo Castle, but on the way, he was mistaken for ","R. Dia cepat ambil Gerbang Fu Shui, dan maju pada posisi defensif kunci Istana Luo, tapi di jalan, ia keliru",YES,koreksi-manual
 1450,0,630,0x7384,10,C1Liu Bei,C1Liu Bei,YES,
 1450,0,631,0x738E,20,R and assassinated.,R dan dibunuh.,YES,
 1450,0,632,0x73FA,22,Ma Chao and Cheng Du ,Ma Chao dan Cheng Du,YES,
-1450,0,633,0x7410,36,Luo Castle was eventually taken by ,Kastel Luo akhirnya diambil oleh,YES,koreksi-manual
+1450,0,633,0x7410,36,Luo Castle was eventually taken by ,Istana Luo akhirnya diambil oleh,YES,koreksi-manual
 1450,0,634,0x7434,14,C1Zhuge Liang,C1Zhuge Liang,YES,
 1450,0,635,0x7442,7,R and ,R dan,YES,
 1450,0,636,0x7449,12,C1Zhang Fei,C1Zhang Fei,YES,
@@ -13334,9 +13334,9 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,688,0x7B40,11,C1Sun Quan,C1Sun Quan,YES,
 1450,0,689,0x7B4B,27,R holding the middle with ,R memegang tengah dengan,YES,
 1450,0,690,0x7B66,11,C1Zhou Tai,C1Zhou Tai,YES,
-1450,0,691,0x7B71,72,"R. Through the efforts of the advance force, Wu easily took Wan Castle.","R. Melalui upaya kekuatan muka, Wu mudah ambil Kastel Wan.",YES,koreksi-manual
-1450,0,692,0x7C12,27,The Siege of He Fei Castle,Pengepungan Kastel He Fei,YES,koreksi-manual
-1450,0,693,0x7C2D,48,He Fei Castle was protected by three officers: ,Kastel He Fei dilindungi tiga perwira:,YES,koreksi-manual
+1450,0,691,0x7B71,72,"R. Through the efforts of the advance force, Wu easily took Wan Castle.","R. Melalui upaya kekuatan muka, Wu mudah ambil Istana Wan.",YES,koreksi-manual
+1450,0,692,0x7C12,27,The Siege of He Fei Castle,Pengepungan Istana He Fei,YES,koreksi-manual
+1450,0,693,0x7C2D,48,He Fei Castle was protected by three officers: ,Istana He Fei dilindungi tiga perwira:,YES,koreksi-manual
 1450,0,694,0x7C5D,10,C1Li Dian,C1Li Dian,YES,
 1450,0,695,0x7C67,4,"R, ",R,YES,
 1450,0,696,0x7C6B,10,C1Yue Jin,C1Yue Jin,YES,
@@ -13344,7 +13344,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,698,0x7C7C,13,C1Zhang Liao,C1Zhang Liao,YES,
 1450,0,699,0x7C89,4,R. ,R.,YES,koreksi-manual
 1450,0,700,0x7C8D,13,C1Zhang Liao,C1Zhang Liao,YES,
-1450,0,701,0x7C9A,137,"R attempted a rescue of Wan Castle but was too late, and was forced to return and prepare for a siege. There, he received a letter from ","R mencoba selamatkan Kastel Wan tapi sudah terlambat, dan dipaksa kembali dan mempersiapkan pengepungan. Di sana, ia terima surat dari",YES,koreksi-manual
+1450,0,701,0x7C9A,137,"R attempted a rescue of Wan Castle but was too late, and was forced to return and prepare for a siege. There, he received a letter from ","R mencoba selamatkan Istana Wan tapi sudah terlambat, dan dipaksa kembali dan mempersiapkan pengepungan. Di sana, ia terima surat dari",YES,koreksi-manual
 1450,0,702,0x7D23,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,703,0x7D86,17,Cao Cao's Orders,Perintah Cao Cao,YES,
 1450,0,704,0x7D98,10,C1Cao Cao,C1Cao Cao,YES,
@@ -13409,11 +13409,11 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,763,0x8722,10,C1Liu Bei,C1Liu Bei,YES,
 1450,0,764,0x872C,115,"R finally regained Han Zhong, and in 219 AD, gave himself the legendary title of King of Han Zhong. As if on cue, ","R akhirnya kembali Han Zhong, dan di 219 AD, beri dirinya sendiri legendaris judul Raja Han Zhong.",YES,
 1450,0,765,0x879F,10,C1Guan Yu,C1Guan Yu,YES,
-1450,0,766,0x87A9,123,"R, who had been protecting Jing, began to mobilize his troops north for an attack on Fan Castle, protected by Wei officer ","R, melindungi Jing, mulai mengerahkan pasukannya ke utara untuk serang Kastel Fan, dilindungi oleh perwira Wei",YES,koreksi-manual
+1450,0,766,0x87A9,123,"R, who had been protecting Jing, began to mobilize his troops north for an attack on Fan Castle, protected by Wei officer ","R, melindungi Jing, mulai mengerahkan pasukannya ke utara untuk serang Istana Fan, dilindungi oleh perwira Wei",YES,koreksi-manual
 1450,0,767,0x8824,10,C1Cao Ren,C1Cao Ren,YES,
 1450,0,768,0x888A,20,The Battle for Jing,Tempur untuk Jing,YES,
 1450,0,769,0x889F,10,C1Guan Yu,C1Guan Yu,YES,
-1450,0,770,0x88A9,144,"R used a flood attack against Fan Castle, and proved more than a match for the Wei defense force. At the same time, however, Wu Army Commander ","R memakai serangan banjir ke Kastel Fan dan terbukti lebih kuat dari pertahanan Wei. Namun pada saat yang sama, Komandan Pasukan Wu",YES,koreksi-manual
+1450,0,770,0x88A9,144,"R used a flood attack against Fan Castle, and proved more than a match for the Wei defense force. At the same time, however, Wu Army Commander ","R memakai serangan banjir ke Istana Fan dan terbukti lebih kuat dari pertahanan Wei. Namun pada saat yang sama, Komandan Pasukan Wu",YES,koreksi-manual
 1450,0,771,0x8939,10,C1Lu Meng,C1Lu Meng,YES,
 1450,0,772,0x8943,53,R was waiting for an opportunity to take back Jing. ,R sedang menunggu kesempatan ambil kembali Jing.,YES,
 1450,0,773,0x8978,10,C1Lu Meng,C1Lu Meng,YES,
@@ -13432,7 +13432,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,786,0x8B32,10,C1Guan Yu,C1Guan Yu,YES,
 1450,0,787,0x8B3C,28,R from the front and rear. ,R dari depan dan belakang.,YES,
 1450,0,788,0x8B58,10,C1Guan Yu,C1Guan Yu,YES,
-1450,0,789,0x8B62,73,"R was forced to retreat to Mai Castle, where he was eventually captured.","R dipaksa untuk mundur ke Kastel Mai, di mana ia akhirnya ditangkap.",YES,koreksi-manual
+1450,0,789,0x8B62,73,"R was forced to retreat to Mai Castle, where he was eventually captured.","R dipaksa untuk mundur ke Istana Mai, di mana ia akhirnya ditangkap.",YES,koreksi-manual
 1450,0,790,0x8C02,20,The Death of Heroes,Kematian Pahlawan,YES,
 1450,0,791,0x8C17,10,C1Guan Yu,C1Guan Yu,YES,
 1450,0,792,0x8C21,36,R scoffed at the notion of serving ,R mencemooh gagasan melayani,YES,
@@ -13492,7 +13492,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,846,0x945D,162,"R initiated his first offensive, beginning with a large scale fire attack. With their morale all but gone to begin with, the Shu Army crumbled before the attack.","R mulai serangan pertamanya, dimulai dengan serangan api skala besar. Dengan semangat mereka tapi pergi untuk mulai dengan, Tentara Shu hancur sebelum serangan.",YES,
 1450,0,847,0x9556,21,The Death of Liu Bei,Kematian Liu Bei,YES,
 1450,0,848,0x956C,10,C1Liu Bei,C1Liu Bei,YES,
-1450,0,849,0x9576,81,"R escaped into Bai Di Castle, and after leaving the fate of Shu in the hands of ","R melarikan diri ke Kastel Bai Di, dan setelah meninggalkan nasib Shu di tangan",YES,koreksi-manual
+1450,0,849,0x9576,81,"R escaped into Bai Di Castle, and after leaving the fate of Shu in the hands of ","R melarikan diri ke Istana Bai Di, dan setelah meninggalkan nasib Shu di tangan",YES,koreksi-manual
 1450,0,850,0x95C7,14,C1Zhuge Liang,C1Zhuge Liang,YES,
 1450,0,851,0x95D5,212,"R, he passed away in 223 AD. The following month, Liu Chan succeeded his father as Shu Han Emperor, and relations between Wu and Wei began to sour once more. A time of renewal had arrived for the Three Kingdoms.","R, dia meninggal di 223 AD. Bulan berikutnya, Liu Chan berhasil ayahnya sebagai Raja Shu Han, dan hubungan antara Wu dan Wei mulai asam sekali lagi. Waktu pembaharuan tiba untuk Tiga Kerajaan.",YES,
 1450,0,852,0x9702,23,Zhuge Liang goes South,Zhuge Liang pergi,YES,
@@ -14075,7 +14075,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,1429,0x12A70,11,C1Yuan Shu,C1Yuan Shu,YES,
 1450,0,1430,0x12A7B,35,R. He joined the campaign against ,R. Dia bergabung kampanye melawan,YES,
 1450,0,1431,0x12A9E,8,C1Lu Bu,C1Lu Bu,YES,
-1450,0,1432,0x12AA6,102,"R that ultimately ended in failure. Later, he took refuge within Shou Chun Castle, but was killed by ","R akhirnya berakhir dengan kegagalan. Kemudian, ia berlindung di Kastel Shou Chun, tapi dibunuh oleh",YES,koreksi-manual
+1450,0,1432,0x12AA6,102,"R that ultimately ended in failure. Later, he took refuge within Shou Chun Castle, but was killed by ","R akhirnya berakhir dengan kegagalan. Kemudian, ia berlindung di Istana Shou Chun, tapi dibunuh oleh",YES,koreksi-manual
 1450,0,1433,0x12B0C,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,1434,0x12B74,10,Chen Jiao,Chen Jiao,YES,
 1450,0,1435,0x12B7F,43,Minister of Wei. Defended Jiang Ling with ,Menteri Wei. Mempertahankan Jiang Ling,YES,
@@ -14301,7 +14301,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,1655,0x14A54,9,Dian Wei,Dian Wei,YES,
 1450,0,1656,0x14A5E,32,A giant of a man who served as ,Seorang raksasa pria melayani,YES,
 1450,0,1657,0x14A7E,10,C1Cao Cao,C1Cao Cao,YES,
-1450,0,1658,0x14A88,160,"R's personal bodyguard and was constantly by his side. After Zhang Xiu's attack on Wan Castle, he alone stood before the enemy troops, giving his life so that ","Pengawal pribadi R dan selalu di sisinya. Setelah Zhang Xiu menyerang Kastel Wan, ia sendirian menghadang pasukan musuh, menyerahkan nyawanya agar",YES,koreksi-manual
+1450,0,1658,0x14A88,160,"R's personal bodyguard and was constantly by his side. After Zhang Xiu's attack on Wan Castle, he alone stood before the enemy troops, giving his life so that ","Pengawal pribadi R dan selalu di sisinya. Setelah Zhang Xiu menyerang Istana Wan, ia sendirian menghadang pasukan musuh, menyerahkan nyawanya agar",YES,koreksi-manual
 1450,0,1659,0x14B28,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,1660,0x14B32,16,R could escape.,R bisa kabur.,YES,
 1450,0,1661,0x14B9C,10,Diao Chan,Diao Chan,YES,
@@ -14330,7 +14330,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,1684,0x15074,10,Dong Chao,Dong Chao,YES,
 1450,0,1685,0x1507F,34,A Wei officer. In order to allow ,Perwira Wei. Agar dapat biarkan,YES,koreksi-manual
 1450,0,1686,0x150A1,10,C1Cao Ren,C1Cao Ren,YES,
-1450,0,1687,0x150AB,64,"R to escape from Fan Castle, he set out together with Pang De, ","R kabur dari Kastel Fan, dia berangkat bersama Pang De,",YES,koreksi-manual
+1450,0,1687,0x150AB,64,"R to escape from Fan Castle, he set out together with Pang De, ","R kabur dari Istana Fan, dia berangkat bersama Pang De,",YES,koreksi-manual
 1450,0,1688,0x150EB,12,C1Dong Heng,C1Dong Heng,YES,
 1450,0,1689,0x150F7,7,R and ,R dan,YES,
 1450,0,1690,0x150FE,9,C1Yu Jin,C1Yu Jin,YES,
@@ -14368,7 +14368,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,1722,0x15638,10,Dong Heng,Dong Heng,YES,
 1450,0,1723,0x15643,34,A Wei officer. In order to allow ,Perwira Wei. Demi membiarkan,YES,koreksi-manual
 1450,0,1724,0x15665,10,C1Cao Ren,C1Cao Ren,YES,
-1450,0,1725,0x1566F,71,"R to escape from Fan Castle, he set out together with Pang De to face ","R kabur dari Kastel Fan, ia berangkat bersama-sama Pang De hadapi",YES,koreksi-manual
+1450,0,1725,0x1566F,71,"R to escape from Fan Castle, he set out together with Pang De to face ","R kabur dari Istana Fan, ia berangkat bersama-sama Pang De hadapi",YES,koreksi-manual
 1450,0,1726,0x156B6,10,C1Guan Yu,C1Guan Yu,YES,
 1450,0,1727,0x156C0,42,"R. Fearful that Pang De's former master, ","R. Takut bahwa Pang De mantan tuan,",YES,
 1450,0,1728,0x156EA,10,C1Ma Chao,C1Ma Chao,YES,
@@ -14444,7 +14444,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,1798,0x162E5,12,C1Liu Zhang,C1Liu Zhang,YES,
 1450,0,1799,0x162F1,10,R. After ,R,YES,
 1450,0,1800,0x162FB,10,C1Liu Bei,C1Liu Bei,YES,
-1450,0,1801,0x16305,71,"R took Luo Castle, Fei Guan lied in wait for him at Mian Zhu. He sent ","R ambil Kastel Luo, Fei Guan berbohong menunggunya di Mian Zhu.",YES,koreksi-manual
+1450,0,1801,0x16305,71,"R took Luo Castle, Fei Guan lied in wait for him at Mian Zhu. He sent ","R ambil Istana Luo, Fei Guan berbohong menunggunya di Mian Zhu.",YES,koreksi-manual
 1450,0,1802,0x1634C,9,C1Li Yan,C1Li Yan,YES,
 1450,0,1803,0x16355,13,R to engage ,R terlibat,YES,
 1450,0,1804,0x16362,10,C1Liu Bei,C1Liu Bei,YES,
@@ -14611,7 +14611,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,1965,0x17BEF,10,C1Guan Yu,C1Guan Yu,YES,
 1450,0,1966,0x17BF9,33,R took an interest in him. When ,R tertarik padanya. Kapan,YES,
 1450,0,1967,0x17C1A,10,C1Liu Bei,C1Liu Bei,YES,
-1450,0,1968,0x17C24,117,"R took Shu, he and his father protected Jing. Captured by Wu at Mai Castle, he suffered the same fate as his father.","R membawa Shu, dia dan ayahnya melindungi Jing. Ditangkap oleh Wu di Kastel Mai, ia alami nasib sama seperti ayahnya",YES,koreksi-manual
+1450,0,1968,0x17C24,117,"R took Shu, he and his father protected Jing. Captured by Wu at Mai Castle, he suffered the same fate as his father.","R membawa Shu, dia dan ayahnya melindungi Jing. Ditangkap oleh Wu di Istana Mai, ia alami nasib sama seperti ayahnya",YES,koreksi-manual
 1450,0,1969,0x17CF4,9,Guan Suo,Guan Suo,YES,
 1450,0,1970,0x17CFE,19,A Shu officer and ,Perwira Shu,YES,
 1450,0,1971,0x17D11,10,C1Guan Yu,C1Guan Yu,YES,
@@ -14745,7 +14745,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,2099,0x1915F,60,"R, he was sent to Xu Chang still in chains and executed by ","R, dia dikirim ke Xu Chang masih dirantai dan dieksekusi",YES,
 1450,0,2100,0x1919B,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,2101,0x19200,10,Han Zhong,Han Zhong,YES,
-1450,0,2102,0x1920B,66,Yellow turban officer. He takes control of Wan Castle along with ,Perwira Serban Kuning. Dia ambil kendali Kastel Wan bersama,YES,koreksi-manual
+1450,0,2102,0x1920B,66,Yellow turban officer. He takes control of Wan Castle along with ,Perwira Serban Kuning. Dia ambil kendali Istana Wan bersama,YES,koreksi-manual
 1450,0,2103,0x1924D,12,C1Sun Zhong,C1Sun Zhong,YES,
 1450,0,2104,0x19259,7,R and ,R dan,YES,
 1450,0,2105,0x19260,12,C1Zhao Hong,C1Zhao Hong,YES,
@@ -14757,13 +14757,13 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,2111,0x19313,12,C1Zhao Hong,C1Zhao Hong,YES,
 1450,0,2112,0x1931F,16,R is killed by ,R dibunuh oleh,YES,
 1450,0,2113,0x1932F,10,C1Zhu Jun,C1Zhu Jun,YES,
-1450,0,2114,0x19339,118,"R, Han Zhong becomes the new ruler of Wan Castle. He refuses to surrender but is quickly routed by and surrenders to ","R, Han Zhong jadi penguasa baru Kastel Wan. Dia menolak untuk menyerah tapi cepat dialihkan oleh dan menyerah untuk",YES,koreksi-manual
+1450,0,2114,0x19339,118,"R, Han Zhong becomes the new ruler of Wan Castle. He refuses to surrender but is quickly routed by and surrenders to ","R, Han Zhong jadi penguasa baru Istana Wan. Dia menolak untuk menyerah tapi cepat dialihkan oleh dan menyerah untuk",YES,koreksi-manual
 1450,0,2115,0x193AF,10,C1Zhu Jun,C1Zhu Jun,YES,
 1450,0,2116,0x193B9,60,"R. He is then killed by Qin Xie, the Protector of Nan Yang.","R. Dia lalu dibunuh oleh Qin Xie, Pelindung Nan Yang.",YES,
 1450,0,2117,0x19450,9,Hao Meng,Hao Meng,YES,
 1450,0,2118,0x1945A,15,Officer under ,Perwira bawah,YES,koreksi-manual
 1450,0,2119,0x19469,8,C1Lu Bu,C1Lu Bu,YES,
-1450,0,2120,0x19471,63,"R. At the battle of Pu Yang, was lured into Pu Yang Castle by ","R. Pada tempur Pu Yang, terpikat ke Pu Kastel oleh",YES,koreksi-manual
+1450,0,2120,0x19471,63,"R. At the battle of Pu Yang, was lured into Pu Yang Castle by ","R. Pada tempur Pu Yang, terpikat ke Pu Istana oleh",YES,koreksi-manual
 1450,0,2121,0x194B0,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,2122,0x194BA,44,"R, but managed to escape. Sought help from ","R, tapi berhasil kabur. Mencari bantuan",YES,
 1450,0,2123,0x194E6,11,C1Yuan Shu,C1Yuan Shu,YES,
@@ -14846,7 +14846,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,2200,0x19F64,10,Hu Che Er,Hu Che Er,YES,
 1450,0,2201,0x19F6F,107,"Considered the greatest warrior of the Zhang Xiu Army, he was of non-Chinese origin. During the attack on ","Dianggap prajurit terbaik dari Tentara Zhang Xiu, dia bukan berasal dari Cina. Selama serangan",YES,
 1450,0,2202,0x19FDA,10,C1Cao Cao,C1Cao Cao,YES,
-1450,0,2203,0x19FE4,27,"R at Wan Castle, he stole ","R Kastel Wan, dia mencuri",YES,koreksi-manual
+1450,0,2203,0x19FE4,27,"R at Wan Castle, he stole ","R Istana Wan, dia mencuri",YES,koreksi-manual
 1450,0,2204,0x19FFF,11,C1Dian Wei,C1Dian Wei,YES,
 1450,0,2205,0x1A00A,59,"R's weapon, insuring the success of their surprise attack.","Senjata R, menjamin keberhasilan serangan kejutan mereka.",YES,
 1450,0,2206,0x1A0A0,8,Hu Zhen,Hu Zhen,YES,
@@ -15438,7 +15438,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,2792,0x1F492,11,C1Xu Shang,C1Xu Shang,YES,
 1450,0,2793,0x1F49D,18,R and surrounded ,R dikelilingi,YES,
 1450,0,2794,0x1F4AF,10,C1Guan Yu,C1Guan Yu,YES,
-1450,0,2795,0x1F4B9,31,"R, trapping him at Fan Castle.","R, menjebaknya di Kastel Fan.",YES,koreksi-manual
+1450,0,2795,0x1F4B9,31,"R, trapping him at Fan Castle.","R, menjebaknya di Istana Fan.",YES,koreksi-manual
 1450,0,2796,0x1F530,9,Lu Kuang,Lu Kuang,YES,
 1450,0,2797,0x1F53A,15,An officer of ,Perwira,YES,
 1450,0,2798,0x1F549,13,C1Yuan Shang,C1Yuan Shang,YES,
@@ -15611,7 +15611,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,2965,0x20CCD,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,2966,0x20CD7,15,R. He advised ,R.,YES,
 1450,0,2967,0x20CE6,10,C1Cao Ren,C1Cao Ren,YES,
-1450,0,2968,0x20CF0,41,R to defend Fan Castle when attacked by ,R membela Kastel Fan ketika diserang,YES,koreksi-manual
+1450,0,2968,0x20CF0,41,R to defend Fan Castle when attacked by ,R membela Istana Fan ketika diserang,YES,koreksi-manual
 1450,0,2969,0x20D19,10,C1Guan Yu,C1Guan Yu,YES,
 1450,0,2970,0x20D23,30,R and succeeded in repelling ,R dan berhasil mengusir,YES,
 1450,0,2971,0x20D41,10,C1Guan Yu,C1Guan Yu,YES,
@@ -15837,7 +15837,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,3191,0x22E90,9,Sun Huan,Sun Huan,YES,
 1450,0,3192,0x22E9A,47,Officer of Wu. Granted the Sun family name by ,Perwira Wu. Diberi marga Sun oleh,YES,koreksi-manual
 1450,0,3193,0x22EC9,9,C1Sun Ce,C1Sun Ce,YES,
-1450,0,3194,0x22ED2,144,"R. Lost his officers Li Yi and Xie Jing at the battle of Yi Ling. Yi Ling Castle was then surrounded by the Shu Army, but he defended it until ","R. Ia kehilangan perwira Li Yi dan Xie Jing di perang Yi Ling. Kastel Yi Ling lalu dikepung Pasukan Shu, tapi ia bertahan sampai",YES,koreksi-manual
+1450,0,3194,0x22ED2,144,"R. Lost his officers Li Yi and Xie Jing at the battle of Yi Ling. Yi Ling Castle was then surrounded by the Shu Army, but he defended it until ","R. Ia kehilangan perwira Li Yi dan Xie Jing di perang Yi Ling. Istana Yi Ling lalu dikepung Pasukan Shu, tapi ia bertahan sampai",YES,koreksi-manual
 1450,0,3195,0x22F62,9,C1Lu Xun,C1Lu Xun,YES,
 1450,0,3196,0x22F6B,74,R's reinforcements arrived and defeated the Shu forces with fire attacks.,Bala bantuan R tiba dan kalahkan pasukan Shu dengan serangan api.,YES,
 1450,0,3197,0x23010,9,Sun Jian,Sun Jian,YES,
@@ -15924,7 +15924,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,3278,0x23C24,12,C1Ding Feng,C1Ding Feng,YES,
 1450,0,3279,0x23C32,43,"R and others, he achieved a great victory.","R dan lain-lain, ia mencapai menang besar.",YES,
 1450,0,3280,0x23CB8,10,Sun Zhong,Sun Zhong,YES,
-1450,0,3281,0x23CC3,66,Yellow turban officer. He takes control of Wan Castle along with ,Perwira Serban Kuning. Dia ambil kendali Kastel Wan bersama,YES,koreksi-manual
+1450,0,3281,0x23CC3,66,Yellow turban officer. He takes control of Wan Castle along with ,Perwira Serban Kuning. Dia ambil kendali Istana Wan bersama,YES,koreksi-manual
 1450,0,3282,0x23D05,12,C1Han Zhong,C1Han Zhong,YES,
 1450,0,3283,0x23D11,7,R and ,R dan,YES,
 1450,0,3284,0x23D18,12,C1Zhao Hong,C1Zhao Hong,YES,
@@ -15934,7 +15934,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,3288,0x23D63,10,C1Zhu Jun,C1Zhu Jun,YES,
 1450,0,3289,0x23D6D,43,R and is defeated. Shot from his horse by ,R dan dikalahkan. Ditembak dari kudanya,YES,
 1450,0,3290,0x23D98,10,C1Liu Bei,C1Liu Bei,YES,
-1450,0,3291,0x23DA2,126,"R when trying to flee. Historically, is said to have been modeled after the last Yellow Turban leader at Wan Castle, Sun Xia.","R ketika mencoba kabur. Secara historis, dikatakan dimodelkan setelah pemimpin Serban Kuning terakhir di Kastel Wan, Sun Xia.",YES,koreksi-manual
+1450,0,3291,0x23DA2,126,"R when trying to flee. Historically, is said to have been modeled after the last Yellow Turban leader at Wan Castle, Sun Xia.","R ketika mencoba kabur. Secara historis, dikatakan dimodelkan setelah pemimpin Serban Kuning terakhir di Istana Wan, Sun Xia.",YES,koreksi-manual
 1450,0,3292,0x23E78,10,Taishi Ci,Taishi Ci,YES,
 1450,0,3293,0x23E83,101,"An officer of Wu. With his strong sense of duty and a feeling of obligation to his mother, he saved ","Perwira Wu. Dengan rasa tugas dan bakti besar pada ibunya, ia menyelamatkan",YES,koreksi-manual
 1450,0,3294,0x23EE8,12,C1Kong Rong,C1Kong Rong,YES,
@@ -16352,7 +16352,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,3706,0x277A1,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,3707,0x277AB,73,"R labeled him ""A match for Sun Tzu!"" after his victory over the army of ","R berlabel dia ""Pertandingan Sun Tzu!"" kemenangannya atas tentara",YES,
 1450,0,3708,0x277F4,10,C1Guan Yu,C1Guan Yu,YES,
-1450,0,3709,0x277FE,42,R at Fan Castle. He is counted among the ,R di Kastel Fan. Dia dihitung di antara,YES,koreksi-manual
+1450,0,3709,0x277FE,42,R at Fan Castle. He is counted among the ,R di Istana Fan. Dia dihitung di antara,YES,koreksi-manual
 1450,0,3710,0x27828,23,C1Five Generals of Wei,C1Lima Jenderal Wei,YES,koreksi-manual
 1450,0,3711,0x2789B,9,iXu Rong,IXu Rong,YES,
 1450,0,3712,0x278A5,18,An officer under ,Perwira bawah,YES,
@@ -16758,7 +16758,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,4112,0x2AEBD,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,4113,0x2AEC7,35,R since he first raised his army. ,R sejak pertama kali dia angkat.,YES,koreksi-manual
 1450,0,4114,0x2AEEA,10,C1Cao Cao,C1Cao Cao,YES,
-1450,0,4115,0x2AEF4,110,R was very impressed with his cool nature. He surrendered while defending Fan Castle after being defeated by ,R terkesan dengan sifat kerennya. Dia menyerah sementara membela Kastel Fan setelah dikalahkan oleh,YES,koreksi-manual
+1450,0,4115,0x2AEF4,110,R was very impressed with his cool nature. He surrendered while defending Fan Castle after being defeated by ,R terkesan dengan sifat kerennya. Dia menyerah sementara membela Istana Fan setelah dikalahkan oleh,YES,koreksi-manual
 1450,0,4116,0x2AF62,10,C1Guan Yu,C1Guan Yu,YES,
 1450,0,4117,0x2AF6C,4,R. ,R.,YES,koreksi-manual
 1450,0,4118,0x2AF70,11,C1Sun Quan,C1Sun Quan,YES,
@@ -17107,7 +17107,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,4461,0x2E533,12,C1Zhao Tong,C1Zhao Tong,YES,
 1450,0,4462,0x2E53F,164,"R. Was made station general and guarded his father's grave. In official history, he marched under the command of Jiang Wei and died in the front lines at Ta Zhong.","R. Apakah dibuat stasiun umum dan dijaga kuburan ayahnya. Dalam sejarah resmi, ia berbaris di bawah komando Jiang Wei dan meninggal di garis depan di Ta Zhong.",YES,
 1450,0,4463,0x2E63C,10,Zhao Hong,Zhao Hong,YES,
-1450,0,4464,0x2E647,66,Yellow turban officer. He takes control of Wan Castle along with ,Perwira Serban Kuning. Dia ambil kendali Kastel Wan bersama,YES,koreksi-manual
+1450,0,4464,0x2E647,66,Yellow turban officer. He takes control of Wan Castle along with ,Perwira Serban Kuning. Dia ambil kendali Istana Wan bersama,YES,koreksi-manual
 1450,0,4465,0x2E689,12,C1Sun Zhong,C1Sun Zhong,YES,
 1450,0,4466,0x2E695,7,R and ,R dan,YES,
 1450,0,4467,0x2E69C,12,C1Han Zhong,C1Han Zhong,YES,
@@ -17115,7 +17115,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,4469,0x2E6D6,10,C1Zhu Jun,C1Zhu Jun,YES,
 1450,0,4470,0x2E6E0,33,R. Is knocked from his horse by ,R. Apakah mengetuk dari kudanya,YES,
 1450,0,4471,0x2E701,11,C1Sun Jian,C1Sun Jian,YES,
-1450,0,4472,0x2E70C,120,"R, who had entered the fight, and killed. In official history, the Yellow Turban leaders at Wan Castle were, in order, ","R, memasuki tempur, dan membunuh. Dalam sejarah resmi, para pemimpin Serban Kuning di Kastel Wan, dalam rangka,",YES,koreksi-manual
+1450,0,4472,0x2E70C,120,"R, who had entered the fight, and killed. In official history, the Yellow Turban leaders at Wan Castle were, in order, ","R, memasuki tempur, dan membunuh. Dalam sejarah resmi, para pemimpin Serban Kuning di Istana Wan, dalam rangka,",YES,koreksi-manual
 1450,0,4473,0x2E784,18,C1Zhang Man Cheng,C1Zhang Man Cheng,YES,
 1450,0,4474,0x2E796,15,"R, Zhao Hong, ","R, Zhao Hong,",YES,
 1450,0,4475,0x2E7A5,12,C1Han Zhong,C1Han Zhong,YES,
@@ -17208,7 +17208,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,4562,0x2F5A0,10,Zhu Guang,Zhu Guang,YES,
 1450,0,4563,0x2F5AB,18,An officer under ,Perwira bawah,YES,
 1450,0,4564,0x2F5BD,10,C1Cao Cao,C1Cao Cao,YES,
-1450,0,4565,0x2F5C7,104,"R. When Cao retreated from Ru Xu, he was entrusted with the defense of Wan Castle. The next year, when ","R. Ketika Cao mundur dari Ru Xu, ia dipercayakan dengan pertahanan Kastel Wan. Tahun depan, ketika",YES,koreksi-manual
+1450,0,4565,0x2F5C7,104,"R. When Cao retreated from Ru Xu, he was entrusted with the defense of Wan Castle. The next year, when ","R. Ketika Cao mundur dari Ru Xu, ia dipercayakan dengan pertahanan Istana Wan. Tahun depan, ketika",YES,koreksi-manual
 1450,0,4566,0x2F62F,11,C1Sun Quan,C1Sun Quan,YES,
 1450,0,4567,0x2F63A,65,"R attacks, he defends the castle bravely but is knocked down by ","Serangan R, dia pertahankan benteng berani tapi dijatuhkan oleh",YES,
 1450,0,4568,0x2F67B,11,C1Gan Ning,C1Gan Ning,YES,
@@ -17290,7 +17290,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,4644,0x304CC,10,C1Liu Bei,C1Liu Bei,YES,
 1450,0,4645,0x304D6,21,R's officer. Served ,Perwira R.,YES,koreksi-manual
 1450,0,4646,0x304EB,12,C1Liu Zhang,C1Liu Zhang,YES,
-1450,0,4647,0x304F7,69,"R, but at the Battle for Luo Castle, surrendered when he learned of ","R, tapi pada Tempur Kastel Luo, menyerah ketika ia belajar",YES,koreksi-manual
+1450,0,4647,0x304F7,69,"R, but at the Battle for Luo Castle, surrendered when he learned of ","R, tapi pada Tempur Istana Luo, menyerah ketika ia belajar",YES,koreksi-manual
 1450,0,4648,0x3053C,12,C1Zhang Ren,C1Zhang Ren,YES,
 1450,0,4649,0x30548,20,R's capture. After ,R ditangkap,YES,
 1450,0,4650,0x3055C,10,C1Liu Bei,C1Liu Bei,YES,
@@ -17512,7 +17512,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,4866,0x31E27,10,C1Cao Cao,C1Cao Cao,YES,
 1450,0,4867,0x31E31,37,"R after taking He Bei. Outnumbered, ",R setelah ambil He Bei.,YES,
 1450,0,4868,0x31E56,10,C1Cao Cao,C1Cao Cao,YES,
-1450,0,4869,0x31E60,64,"R holed up in Guan Du Castle and a standoff ensued. Meanwhile, ",R bersembunyi di Kastel Guan Du dan penyanderaan terjadi.,YES,koreksi-manual
+1450,0,4869,0x31E60,64,"R holed up in Guan Du Castle and a standoff ensued. Meanwhile, ",R bersembunyi di Istana Guan Du dan penyanderaan terjadi.,YES,koreksi-manual
 1450,0,4870,0x31EA0,9,C1Sun Ce,C1Sun Ce,YES,
 1450,0,4871,0x31EA9,41,R was planning to attack Xu Chang while ,R berencana serang Xu Chang.,YES,
 1450,0,4872,0x31ED2,10,C1Cao Cao,C1Cao Cao,YES,
@@ -17600,7 +17600,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,4954,0x328A2,10,C1Liu Xun,C1Liu Xun,YES,
 1450,0,4955,0x328AE,7,R and ,R dan,YES,
 1450,0,4956,0x328B5,12,C1Zhang Ren,C1Zhang Ren,YES,
-1450,0,4957,0x328C1,40,R at Luo Castle. Suffering the loss of ,R di Kastel Luo. Menderita kehilangan,YES,koreksi-manual
+1450,0,4957,0x328C1,40,R at Luo Castle. Suffering the loss of ,R di Istana Luo. Menderita kehilangan,YES,koreksi-manual
 1450,0,4958,0x328E9,12,C1Pang Tong,C1Pang Tong,YES,
 1450,0,4959,0x328F5,19,"R at Luo Feng Po, ","R di Luo Feng Po,",YES,
 1450,0,4960,0x32908,10,C1Liu Bei,C1Liu Bei,YES,
@@ -17707,14 +17707,14 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,5061,0x333A7,14,C1Huang Zhong,C1Huang Zhong,YES,
 1450,0,5062,0x333B5,8,R slew ,R,YES,
 1450,0,5063,0x333BD,14,C1Xiahou Yuan,C1Xiahou Yuan,YES,
-1450,0,5064,0x33421,22,`Battle of Fan Castle,`Perang Kastel Fan,YES,koreksi-manual
+1450,0,5064,0x33421,22,`Battle of Fan Castle,`Perang Istana Fan,YES,koreksi-manual
 1450,0,5065,0x33438,11,Following ,Mengikuti,YES,
 1450,0,5066,0x33443,10,C1Liu Bei,C1Liu Bei,YES,
 1450,0,5067,0x3344D,28,"R's conquest of Han Zhong, ","Penaklukan Han Zhong R,",YES,
 1450,0,5068,0x33469,10,C1Guan Yu,C1Guan Yu,YES,
 1450,0,5069,0x33473,42,R began marching north. He laid siege to ,R mulai berbaris ke utara. Dia mengepung,YES,
 1450,0,5070,0x3349D,10,C1Cao Ren,C1Cao Ren,YES,
-1450,0,5071,0x334A7,47,R at Fan Castle and then marched on Xu Chang. ,R di Kastel Fan dan lalu berbaris di Xu Chang,YES,koreksi-manual
+1450,0,5071,0x334A7,47,R at Fan Castle and then marched on Xu Chang. ,R di Istana Fan dan lalu berbaris di Xu Chang,YES,koreksi-manual
 1450,0,5072,0x334D6,11,C1Sun Quan,C1Sun Quan,YES,
 1450,0,5073,0x334E1,22,R joined forces with ,R bergabung dengan,YES,
 1450,0,5074,0x334F7,10,C1Cao Cao,C1Cao Cao,YES,
@@ -17728,7 +17728,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,5082,0x33552,10,C1Mi Fang,C1Mi Fang,YES,
 1450,0,5083,0x3355C,69,"R and conquered Jing Province. Pressured from both north and south, ","R dan menaklukkan Provinsi Jing. Tekanan dari utara dan selatan,",YES,
 1450,0,5084,0x335A1,10,C1Guan Yu,C1Guan Yu,YES,
-1450,0,5085,0x335AB,92,"R abandoned Fan Castle, choosing to hole up at Mai Castle. Besieged by a massive Wu force, ","R meninggalkan Kastel Fan dan bertahan di Kastel Mai. Dikepung pasukan Wu yang besar,",YES,koreksi-manual
+1450,0,5085,0x335AB,92,"R abandoned Fan Castle, choosing to hole up at Mai Castle. Besieged by a massive Wu force, ","R meninggalkan Istana Fan dan bertahan di Istana Mai. Dikepung pasukan Wu yang besar,",YES,koreksi-manual
 1450,0,5086,0x33607,10,C1Guan Yu,C1Guan Yu,YES,
 1450,0,5087,0x33611,64,R tried to escape to Yi Province but was captured and slain by ,R mencoba kabur ke Provinsi Yi tapi ditangkap dan dibunuh oleh,YES,
 1450,0,5088,0x33651,11,C1Sun Quan,C1Sun Quan,YES,
@@ -17747,7 +17747,7 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,5101,0x33835,9,C1Lu Xun,C1Lu Xun,YES,
 1450,0,5102,0x3383E,90,R waited until nightfall to set the Shu encampments ablaze and launch incessant attacks. ,R menunggu sampai malam mengatur markas Shu terbakar meluncurkan serangan tak.,YES,koreksi-manual
 1450,0,5103,0x33898,10,C1Liu Bei,C1Liu Bei,YES,
-1450,0,5104,0x338A2,99,R was forced to flee to Bai Di Castle after losing more than half of his men in the ensuing chaos.,R dipaksa kabur ke Kastel Bai Di setelah kehilangan setengah anak buahnya kekacauan berikutnya.,YES,koreksi-manual
+1450,0,5104,0x338A2,99,R was forced to flee to Bai Di Castle after losing more than half of his men in the ensuing chaos.,R dipaksa kabur ke Istana Bai Di setelah kehilangan setengah anak buahnya kekacauan berikutnya.,YES,koreksi-manual
 1450,0,5105,0x33959,21,bBattle of Han Zhong,BPerang Han Zhong,YES,
 1450,0,5106,0x3396F,7,After ,Usai,YES,
 1450,0,5107,0x33976,14,C1Xiahou Yuan,C1Xiahou Yuan,YES,
@@ -17813,12 +17813,12 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,5167,0x3402F,37,R was reluctantly forced to execute ,R enggan untuk mengeksekusi,YES,
 1450,0,5168,0x34054,8,C1Ma Su,C1Ma Su,YES,
 1450,0,5169,0x3405C,33,R to punish him for his mistake.,R hukum dia karena kesalahannya.,YES,
-1450,0,5170,0x340D1,25,dBattle of He Fei Castle,DPerang Kastel He Fei,YES,koreksi-manual
+1450,0,5170,0x340D1,25,dBattle of He Fei Castle,DPerang Istana He Fei,YES,koreksi-manual
 1450,0,5171,0x340EB,24,Following the death of ,Setelah kematian,YES,
 1450,0,5172,0x34103,10,C1Cao Xiu,C1Cao Xiu,YES,
 1450,0,5173,0x3410D,4,"R, ",R,YES,
 1450,0,5174,0x34111,12,C1Man Chong,C1Man Chong,YES,
-1450,0,5175,0x3411D,74,R built the nearly impregnable He Fei Castle in northern He Fei. Joining ,R membangun Kastel He Fei nyaris tak tertembus di utara He Fei. Ikut,YES,koreksi-manual
+1450,0,5175,0x3411D,74,R built the nearly impregnable He Fei Castle in northern He Fei. Joining ,R membangun Istana He Fei nyaris tak tertembus di utara He Fei. Ikut,YES,koreksi-manual
 1450,0,5176,0x34167,14,C1Zhuge Liang,C1Zhuge Liang,YES,
 1450,0,5177,0x34175,33,"R's Northern Expedition in 234, ","Ekspedisi Utara R pada 234,",YES,koreksi-manual
 1450,0,5178,0x34196,11,C1Sun Quan,C1Sun Quan,YES,
@@ -18833,12 +18833,12 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,6187,0x3FB63,5,R : ,R:,YES,
 1450,0,6188,0x3FB68,10,C1Liu Bei,C1Liu Bei,YES,
 1450,0,6189,0x3FB72,48,R conquers Han Zhong and declares himself king.,R menaklukkan Han Zhong menyatakan dirinya.,YES,koreksi-manual
-1450,0,6190,0x3FBD1,23,C1Battle of Fan Castle,C1Perang Kastel Fan,YES,koreksi-manual
+1450,0,6190,0x3FBD1,23,C1Battle of Fan Castle,C1Perang Istana Fan,YES,koreksi-manual
 1450,0,6191,0x3FBE8,5,R : ,R:,YES,
 1450,0,6192,0x3FBED,10,C1Guan Yu,C1Guan Yu,YES,
 1450,0,6193,0x3FBF7,38,R takes Xiang Yang and lays siege to ,R merebut Xiang Yang dan mengepung,YES,koreksi-manual
 1450,0,6194,0x3FC1D,10,C1Cao Ren,C1Cao Ren,YES,
-1450,0,6195,0x3FC27,17,R at Fan Castle.,R di Kastel Fan.,YES,koreksi-manual
+1450,0,6195,0x3FC27,17,R at Fan Castle.,R di Istana Fan.,YES,koreksi-manual
 1450,0,6196,0x3FC65,10,C1Lu Meng,C1Lu Meng,YES,
 1450,0,6197,0x3FC6F,24,R raids Jing Prov. and ,Serangan R Jing Prov,YES,
 1450,0,6198,0x3FC87,11,C1Sun Quan,C1Sun Quan,YES,
@@ -18942,10 +18942,10 @@ Letnan Kolonel",YES,koreksi-manual
 1450,0,6296,0x409BA,14,C1Zhuge Liang,C1Zhuge Liang,YES,
 1450,0,6297,0x409C8,47,R advances onto Wu Zhang Plains and confronts ,R maju ke Wu Zhang Plains dan konfrontasi,YES,
 1450,0,6298,0x409F7,10,C1Sima Yi,C1Sima Yi,YES,
-1450,0,6299,0x40A31,26,C1Battle of He Fei Castle,C1Perang Kastel He Fei,YES,koreksi-manual
+1450,0,6299,0x40A31,26,C1Battle of He Fei Castle,C1Perang Istana He Fei,YES,koreksi-manual
 1450,0,6300,0x40A4B,5,R : ,R:,YES,
 1450,0,6301,0x40A50,11,C1Sun Quan,C1Sun Quan,YES,
-1450,0,6302,0x40A5B,42,R personally lays siege to He Fei Castle.,R secara pribadi serang Kastel He Fei.,YES,koreksi-manual
+1450,0,6302,0x40A5B,42,R personally lays siege to He Fei Castle.,R secara pribadi serang Istana He Fei.,YES,koreksi-manual
 1450,0,6303,0x40AB5,14,C1Zhuge Liang,C1Zhuge Liang,YES,
 1450,0,6304,0x40AC3,46,R dies on the battlefield of Wu Zhang Plains.,R mati di medan perang Wu Zhang Plains.,YES,
 1450,0,6305,0x40B21,10,C1Wei Yan,C1Wei Yan,YES,
@@ -19097,7 +19097,7 @@ Letnan Kolonel",YES,koreksi-manual
 1461,0,20,0x1B36,323,"Though victory was achieved at the Battle of Chi Bi thanks to the valiant fighting of Dian Wei, the resistance of Liu Bei and Sun Quan sapped Cao Cao of his momentum and made progress hard to come by. Afterwards, Liu Bei gained the land of Shu and The Three Kingdoms period of Cao Cao, Sun Quan and Liu Bei had come to be.","Meskipun kemenangan diraih dalam Pertempuran Chi Bi berkat pertempuran gagah berani Dian Wei, perlawanan Liu Bei dan Sun Quan melemahkan momentum Cao Cao dan membuat kemajuan sulit dicapai. Setelah itu, Liu Bei merebut wilayah Shu dan dimulailah periode Tiga Kerajaan, yaitu Cao Cao, Sun Quan, dan Liu Bei.",YES,
 1461,0,21,0x1C79,238,"Guan Yu, the defender of Jing Province, had become a threat to both Wei and Wu. To defeat him, they decided to fight together. With many different thoughts whirling through him, Dian Wei stood upon the battlefield, ever loyal to Cao Cao.","Guan Yu, pembela Provinsi Jing, jadi ancaman bagi Wei dan Wu. Kalahkan dia, mereka putuskan bertempur bersama. Berbagai pikiran berputar di benak, Dian Wei berdiri di medan perang, selalu setia Cao Cao.",YES,
 1461,0,22,0x1D67,275,"Guan Yu's death shocked the world. Liu Bei, distraught over the loss of his sworn brother, was felled in the land of Yi Ling, and the retainers who survived him fell before the Wei forces at Han Zhong. Dian Wei's actions resulted in the break-down of the three-way deadlock.","Kematian Guan Yu mengejutkan dunia. Liu Bei, terpukul atas kehilangan saudara angkatnya, tewas di wilayah Yi Ling, dan para pengikutnya selamat dari Liu Bei tewas di tangan pasukan Wei di Han Zhong. Tindakan Dian Wei mengakibatkan berakhirnya kebuntuan tiga pihak.",YES,
-1461,0,23,0x1E7A,266,"When the dust settled, only Cao Cao and Sun Quan remained, just two great generals with firmly held, fortified territories. Dian Wei headed to He Fei Castle, the field of what would surely be a decisive battle, so that his hero Cao Cao might triumph over the world.","Debu reda, hanya Cao Cao dan Sun Quan tersisa, dua jenderal hebat wilayahnya kokoh diperkuat. Dian Wei menuju Kastel He Fei, medan pasti pertempuran menentukan, agar pahlawannya Cao Cao taklukkan dunia.",YES,
+1461,0,23,0x1E7A,266,"When the dust settled, only Cao Cao and Sun Quan remained, just two great generals with firmly held, fortified territories. Dian Wei headed to He Fei Castle, the field of what would surely be a decisive battle, so that his hero Cao Cao might triumph over the world.","Debu reda, hanya Cao Cao dan Sun Quan tersisa, dua jenderal hebat wilayahnya kokoh diperkuat. Dian Wei menuju Istana He Fei, medan pasti pertempuran menentukan, agar pahlawannya Cao Cao taklukkan dunia.",YES,koreksi-manual
 1461,0,24,0x1F84,293,"At the end of the 2nd Century, the world was drawing towards a time of war as the Han Dynasty, which had ruled for centuries, lost its influence. Among the great generals, one above all shined with a powerful brilliance. His name was Cao Cao, and he would come to be known as a Hero of Chaos.","Pada akhir abad ke-2, dunia menuju ke masa perang ketika Dinasti Han, berkuasa selama berabad-abad, kehilangan pengaruhnya. Di antara para jenderal hebat, ada satu paling menonjol dengan kecemerlangan luar biasa. Namanya Cao Cao, dan ia akan dikenal sebagai Pahlawan Kekacauan.",YES,
 1461,0,25,0x20A9,255,"After unifying the north of China, Cao Cao decided to proceed south to face Wu, who had extended its influence into the land of Jiang Dong. Swept up in that momentum, the hermit Sima Yi became fascinated by Cao Cao's genius and agreed to serve under him.","Satukan Tiongkok utara, Cao Cao putuskan maju ke selatan hadapi Wu, perluas pengaruh ke Jiang Dong. Terbawa momentum, pertapa Sima Yi terpesona kecerdasan Cao Cao dan setuju jadi bawahannya.",YES,
 1461,0,26,0x21A8,218,"Though the Battle of Chi Bi was won, it did not result in a halt to the war. Instead, the land entered into the Three Kingdoms period, with the three great generals- Cao Cao, Sun Quan, and Liu Bei each holding ground.","Meskipun Pertempuran Chi Bi dimenangkan, perang tidak berhenti. Sebaliknya, negeri ini memasuki masa Tiga Kerajaan, dengan tiga jenderal besar-Cao Cao, Sun Quan, dan Liu Bei-masing-masing mempertahankan wilayahnya.",YES,
@@ -19121,7 +19121,7 @@ Letnan Kolonel",YES,koreksi-manual
 1461,0,44,0x32E7,224,"Zhang Liao drove Wu out of He Fei, however Mt. Ding Jun to the west was captured by Liu Bei. With things repeatedly going back and forth, Cao Cao assumed the title of King of Wei while Liu Bei named himself the King of Shu.","Zhang Liao mengusir Wu dari He Fei, namun Gunung Ding Jun di barat direbut Liu Bei. Situasi berganti-ganti, Cao Cao mengambil gelar Raja Wei sementara Liu Bei menobatkan diri Raja Shu.",YES,koreksi-manual
 1461,0,45,0x33C7,274,"During the confusion, the Wu general, Zhou Fang, offered to surrender to Wei. Was this another Wu trap? Or perhaps an opportunity to conquer them? Whichever it was, Zhang Liao meant to support Cao Cao's ambitions on the battlefield. Bravely, he headed off towards Shi Ting.","Di tengah kacau, Jenderal Wu Zhou Fang tawarkan diri menyerah ke Wei. Jebakan Wu lain? Atau kesempatan taklukkan mereka? Zhang Liao bermaksud dukung ambisi Cao Cao di medan perang. Dengan berani, ia menuju Shi Ting.",YES,
 1461,0,46,0x34D9,295,"Zhang Liao's mission was to block Wu's northerly movement. At the same time, the forces of Wei continued to push back the Shu invaders. From both the south and the west, the exhausted Shu and Wu put everything on the line and brought all their men and officers up to begin their advance on Wei.","Misi Zhang Liao untuk menghalangi pergerakan Wu ke arah utara. Pada saat sama, pasukan Wei terus mendorong mundur para penyerbu Shu. Dari selatan dan barat, Shu dan Wu kelelahan mempertaruhkan segalanya dan mengerahkan semua prajurit dan perwiranya untuk mulai menyerang Wei.",YES,
-1461,0,47,0x3600,290,"Seeing an opportunity to gain control of the land, Cao Cao formed up his lines against Wu and Shu in a tried and true formation. Needless to say, the champion of He Fei, Zhang Liao, joined the fight against Wu at He Fei Castle. His prowess was poised to bring the war to a much-needed end.","Lihat peluang kuasai wilayah, Cao Cao susun barisan lawan Wu dan Shu formasi teruji. Tak perlu kata lagi, juara He Fei Zhang Liao gabung tempur lawan Wu di Kastel He Fei. Kehebatan siap akhiri perang dibutuhkan.",YES,
+1461,0,47,0x3600,290,"Seeing an opportunity to gain control of the land, Cao Cao formed up his lines against Wu and Shu in a tried and true formation. Needless to say, the champion of He Fei, Zhang Liao, joined the fight against Wu at He Fei Castle. His prowess was poised to bring the war to a much-needed end.","Lihat peluang kuasai wilayah, Cao Cao susun barisan lawan Wu dan Shu formasi teruji. Tak perlu kata lagi, juara He Fei Zhang Liao gabung tempur lawan Wu di Istana He Fei. Kehebatan siap akhiri perang dibutuhkan.",YES,koreksi-manual
 1461,0,48,0x3722,269,"At the end of the 2nd Century, the Later Han Dynasty was approaching its end. It was a time of war, beginning with a popular uprising known as the Yellow Turban Rebellion. It was during this time that one provincial governor came to prominence. His name was Dong Zhuo.","Pada akhir abad ke-2, Dinasti Han Timur mendekati akhir kekuasaannya. Itu masa perang, dimulai dengan pemberontakan rakyat dikenal sebagai Pemberontakan Serban Kuning. Pada masa inilah seorang gubernur provinsi menjadi terkenal. Namanya Dong Zhuo.",YES,koreksi-manual
 1461,0,49,0x382F,247,"Opposing Dong Zhuo's tyrannical, heavy-handed regime, the governors formed an alliance, and moved to overthrow him. Though they all burned with ambition, Cao Cao alone turned his thoughts to the future that awaited them at the end of this battle.","Menentang rezim Dong Zhuo tirani dan keras, para gubernur membentuk aliansi dan bergerak untuk menggulingkannya. Meskipun mereka semua membara dengan ambisi, hanya Cao Cao memikirkan masa depan menanti mereka di akhir pertempuran ini.",YES,
 1461,0,50,0x3926,268,"The governors succeeded in deposing Dong Zhuo, and each soon began plotting to take power for themselves. Cao Cao took the Emperor into custody to keep him out of political matters, and set up Xu Chang as his base, intent on steadily strengthening his position there.","Gubernur-gubernur berhasil gulingkan Dong Zhuo, masing-masing segera bersekongkol merebut kekuasaan untuk diri sendiri. Cao Cao tahan Kaisar jauh dari politik, jadikan Xu Chang markasnya, terus perkuat posisinya di sana.",YES,
@@ -19151,13 +19151,13 @@ Letnan Kolonel",YES,koreksi-manual
 1461,0,74,0x5299,301,"Just when it seemed that Xu Chang would be captured, Sun Ce was felled by the enemy and Wu was forced to withdraw. Afterwards, with Sun Quan as their leader, Wu joined forces with Liu Bei and routed Cao Cao at Chi Bi. As a result, the time arose where these three men vied for dominion over the land.","Xu Chang hampir tertangkap, Sun Ce tumbang oleh musuh, Wu mundur. Sun Quan lalu pimpin Wu gabung Liu Bei kalahkan Cao Cao di Chi Bi. Tibalah masa tiga pria ini bersaing rebut kuasa negeri.",YES,
 1461,0,75,0x53C6,273,"The problem now for Wu was that after seizing Yi Province, Liu Bei had an army stationed in Jing. Being caught under the thumb of the strategic Jing Province would be decidedly disadvantageous. As the tension climbed amongst Wu's forces, Lu Xun returned from the frontier.","Masalah dihadapi Wu saat ini bahwa setelah merebut Provinsi Yi, Liu Bei menempatkan pasukan di Jing. Terjebak di bawah kendali Provinsi Jing strategis jelas akan merugikan. Ketika ketegangan meningkat di antara pasukan Wu, Lu Xun kembali dari perbatasan.",YES,
 1461,0,76,0x54D7,222,"Although Lu Xun attained a measure of success in the battle in Jing Province, he was unable to fully expel Liu Bei's forces. Amongst them was Liu Bei's right-hand, Guan Yu, who continued his stubborn resistance from Jing.","Walau Lu Xun raih keberhasilan di Provinsi Jing, ia tak mampu usir penuh pasukan Liu Bei. Di antaranya tangan kanan Liu Bei, Guan Yu, terus lawan keras dari Jing.",YES,
-1461,0,77,0x55B5,267,"Thinking that Cao Cao must want Guan Yu gone as much as Wu, Lu Xun advised Sun Quan to join forces with Wei. Strategy, bravery and ulterior motives...  these symbols of the chaos poured out into the battlefield at Fan Castle, which was battered by the wind and rain.","Anggap Cao Cao mau Guan Yu pergi seperti Wu, Lu Xun sarankan Sun Quan gabung Wei. Strategi, keberanian, motif tersembunyi... Simbol kekacauan tumpah ke medan perang Kastel Fan, diterpa angin hujan.",YES,
+1461,0,77,0x55B5,267,"Thinking that Cao Cao must want Guan Yu gone as much as Wu, Lu Xun advised Sun Quan to join forces with Wei. Strategy, bravery and ulterior motives...  these symbols of the chaos poured out into the battlefield at Fan Castle, which was battered by the wind and rain.","Anggap Cao Cao mau Guan Yu pergi seperti Wu, Lu Xun sarankan Sun Quan gabung Wei. Strategi, keberanian, motif tersembunyi... Simbol kekacauan tumpah ke medan perang Istana Fan, diterpa angin hujan.",YES,koreksi-manual
 1461,0,78,0x56C0,275,"The combined Wei and Wu army defeated Guan Yu. This led to Wu's capturing most of Jing, but they also suffered a blow with the loss of the wise and brave general, Lu Meng. Lu Meng's final recommendation was that Lu Xun be entrusted with full authority over the forces of Wu.","Pasukan gabungan Wei dan Wu mengalahkan Guan Yu. Hal ini menyebabkan Wu merebut sebagian besar Jing, tetapi mereka menderita pukulan dengan kehilangan jenderal bijak dan pemberani, Lu Meng. Rekomendasi terakhir Lu Meng agar Lu Xun diberi wewenang penuh atas pasukan Wu.",YES,
 1461,0,79,0x57D3,284,"Meanwhile, in Shu, Liu Bei was enraged over the loss of his sworn brother. He organized a huge army, and began to march towards Wu. Seeing that there was no way to avoid this confrontation, Sun Quan determined to put an end to Shu and positioned his army at Yi Ling, ready to strike.","Di Shu, Liu Bei marah kehilangan saudara angkatnya. Ia kumpulkan pasukan besar, mulai baris ke Wu. Tak bisa hindari konfrontasi, Sun Quan tekad akhiri Shu, tempatkan pasukan di Yi Ling siap serang.",YES,
 1461,0,80,0x58EF,290,"The era of the three kingdoms came to an end when Liu Bei fell at Yi Ling. If only Cao Cao could be defeated, Wu would claim dominion over the land. However, even with the annexation of Liu Bei's Yi Province, there was still a large gap between the military strength of Wu and that of Wei.","Era Tiga Kerajaan berakhir ketika Liu Bei kalah di Yi Ling. Jika saja Cao Cao bisa dikalahkan, Wu akan menguasai negeri ini. Namun, meskipun Provinsi Yi milik Liu Bei dianeksasi, masih ada kesenjangan besar antara kekuatan militer Wu dan Wei.",YES,
 1461,0,81,0x5A11,251,"Seeking to overturn this disparity, Lu Xun put Zhou Fang's tactical advice to use; fielding his men at Shi Ting in formations that made use of their individual strengths. Lu Xun was determined to scale even greater heights as an officer and as a man.","Balik ketimpangan, Lu Xun pakai saran taktis Zhou Fang; tempatkan pasukan di Shi Ting formasi manfaatkan kekuatan masing-masing. Tekad capai puncak lebih tinggi sebagai perwira dan pria.",YES,
 1461,0,82,0x5B0C,313,"Victorious at Shi Ting, Wu succeeded in greatly diminishing Cao Cao's military strength. However, they would not be able to surprise their enemy a second time. Going forward, Wu would need to fight Wei head-on to seize control of the land, and it would take all the courage and wisdom they could muster to do so.","Menang di Shi Ting, Wu kurangi signifikan kekuatan militer Cao Cao. Tapi tak bisa kejutkan musuh kedua kali. Kedepan Wu harus tempur langsung lawan Wei rebut kendali wilayah, butuh semua keberanian dan kebijaksanaan terkumpul.",YES,
-1461,0,83,0x5C45,318,"Staking everything on the coming battle, Sun Quan advanced his forces to He Fei Castle. This indeed, would be the final showdown. For the sake of the future that would follow, the crimson tigers roared forward. Lu Xun had shown Sun Quan the path he must take, and his mind was ablaze in thought as the end approached.","Bertaruh segala pada tempur mendatang, Sun Quan kerahkan pasukan ke Kastel He Fei. Ini pertarungan terakhir. Demi masa depan, harimau merah meraung maju. Lu Xun tunjukkan Sun Quan jalan harus diambil, pikirannya berkobar berbagai pertimbangan akhir tempur mendekat.",YES,
+1461,0,83,0x5C45,318,"Staking everything on the coming battle, Sun Quan advanced his forces to He Fei Castle. This indeed, would be the final showdown. For the sake of the future that would follow, the crimson tigers roared forward. Lu Xun had shown Sun Quan the path he must take, and his mind was ablaze in thought as the end approached.","Bertaruh segala pada tempur mendatang, Sun Quan kerahkan pasukan ke Istana He Fei. Ini pertarungan terakhir. Demi masa depan, harimau merah meraung maju. Lu Xun tunjukkan Sun Quan jalan harus diambil, pikirannya berkobar berbagai pertimbangan akhir tempur mendekat.",YES,koreksi-manual
 1461,0,84,0x5D83,322,"It was a time of war, of heroes hastening to join battles as the sound of their rise and fall echoed across the land. Throughout China, great warlords competed for dominion. Following their ambitions and aspirations, they faced each other with steel against steel. It was into such a world that Sun Shang Xiang was born. ","Masa perang, pahlawan bergegas gabung tempur, suara bangkit-jatuhnya bergema se-negeri. Seluruh Tiongkok, panglima perang hebat bersaing rebut kuasa. Demi ambisi cita-cita, saling hadap pedang terhunus. Di dunia begini Sun Shang Xiang lahir.",YES,
 1461,0,85,0x5EC5,232,"Following the wishes of their deceased father, Sun Jian, Sun Shang Xiang's brother Sun Ce took up the fight to establish the Sun family as rulers over the land. Wanting to support her brother, she decided to follow him into battle.","Sesuai wasiat ayah almarhum Sun Jian, kakak Sun Shang Xiang, Sun Ce, lanjutkan juang jadikan keluarga Sun penguasa negeri. Dukung saudaranya, ia putuskan ikut ke medan perang.",YES,
 1461,0,86,0x5FAD,321,"His spirit rising to the heavens and across the land, Sun Ce was able to recapture the Wu Territory, which was the ancestral land of the Sun family. It was in the midst of that battle that Sun Shang Xiang met a man named Liu Bei. In his calm demeanor, she recognized a certain something that reminded her of her brother.","Dengan semangatnya membubung ke langit dan melintasi negeri, Sun Ce berhasil merebut kembali Wilayah Wu, merupakan tanah leluhur keluarga Sun. Di tengah-tengah pertempuran itu, Sun Shang Xiang bertemu dengan seorang pria bernama Liu Bei. Dalam sikapnya tenang, dia melihat sesuatu mengingatkannya pada kakaknya.",YES,
@@ -19166,10 +19166,10 @@ Letnan Kolonel",YES,koreksi-manual
 1461,0,89,0x6346,302,"Meanwhile, Cao Cao was rapidly increasing his power, and the time came when he marched on Jiang Dong. Public opinion in Wu was split between surrender and resistance. Nevertheless, Sun Quan decided to fight back. Joining forces with the fugitive Liu Bei, he moved to meet Cao Cao in battle at Chi Bi. ","Cao Cao cepat tingkatkan kekuatan, tiba masa ia serbu Jiang Dong. Pendapat publik Wu terbelah menyerah atau lawan. Sun Quan putuskan lawan. Kerja sama Liu Bei kabur, hadapi Cao Cao di Chi Bi.",YES,
 1461,0,90,0x6474,277,"The combined Sun and Liu forces were victorious at Chi Bi and Cao Cao fled back to Xu Chang. At the same time, Liu Bei overwhelmed the independent province of Jing in order to acquire a base of his own. Using that as a foothold, he began to move his forces toward Yi Province.","Pasukan gabungan Sun-Liu menang di Chi Bi, Cao Cao kabur kembali ke Xu Chang. Saat sama Liu Bei kalahkan provinsi Jing merdeka dapat markas sendiri. Pakai tempat itu pijakan, gerakkan pasukan ke Provinsi Yi.",YES,
 1461,0,91,0x6589,263,"Meanwhile, talks of Sun Shang Xiang and Liu Bei's betrothal emerged. Forestalling Sun Quan, who sensed a political meaning behind it, Sun Shang Xiang declared that she was going over to Liu Bei. There was no longer anyone among the heroes of Wu whom she admired.","Sementara itu, kabar pertunangan Sun Shang Xiang dan Liu Bei mulai beredar. Menghalangi Sun Quan, merasakan makna politik di baliknya, Sun Shang Xiang menyatakan bahwa dia akan pergi ke Liu Bei. Tidak ada lagi orang di antara para pahlawan Wu dia kagumi.",YES,
-1461,0,92,0x6690,313,"Liu Bei subjugated Cheng Du, and brought all of Yi Province under his control. The world now entered the period of the three kingdoms of Wu, led by Sun Quan; Wei, led by Cao Cao; and Shu, led by Liu Bei. In such confusing times, Liu Bei's sworn brother, Guan Yu, fell to the enemy at Fan Castle in Jing Province.","Liu Bei taklukkan Cheng Du, seluruh Provinsi Yi dalam kendali. Dunia masuk masa Tiga Kerajaan; Wu Sun Quan, Wei Cao Cao, Shu Liu Bei. Di masa kacau itu, saudara angkat Liu Bei Guan Yu kalah dari musuh di Kastel Fan Provinsi Jing.",YES,koreksi-manual
+1461,0,92,0x6690,313,"Liu Bei subjugated Cheng Du, and brought all of Yi Province under his control. The world now entered the period of the three kingdoms of Wu, led by Sun Quan; Wei, led by Cao Cao; and Shu, led by Liu Bei. In such confusing times, Liu Bei's sworn brother, Guan Yu, fell to the enemy at Fan Castle in Jing Province.","Liu Bei taklukkan Cheng Du, seluruh Provinsi Yi dalam kendali. Dunia masuk masa Tiga Kerajaan; Wu Sun Quan, Wei Cao Cao, Shu Liu Bei. Di masa kacau itu, saudara angkat Liu Bei Guan Yu kalah dari musuh di Istana Fan Provinsi Jing.",YES,koreksi-manual
 1461,0,93,0x67C9,213,"Hearing the news of Guan Yu's death, Liu Bei was consumed by rage and marched his army toward Yi Ling. Caught in the middle of this cruel twist of fate, Sun Shang Xiang was forced to choose between her loyalties.","Dengar kabar mati Guan Yu, Liu Bei dikuasai amarah, kerahkan pasukan ke Yi Ling. Terjebak belokan takdir kejam, Sun Shang Xiang terpaksa pilih antara kesetiaannya.",YES,
 1461,0,94,0x689E,271,"Liu Bei beat Sun Quan at Yi Ling and Wu came under the control of Shu. But for the mercy of Liu Bei, Wu's lord and sovereign, Sun Quan, would have been slain. It was the best ending Sun Shang Xiang could have hoped for in this battle between two people she loved dearly.","Liu Bei mengalahkan Sun Quan di Yi Ling dan Wu berada di bawah kendali Shu. Namun, karena belas kasihan Liu Bei, penguasa dan raja Wu, Sun Quan, tidak dibunuh. Itu akhir terbaik bisa diharapkan Sun Shang Xiang dalam pertempuran antara dua orang dia cintai ini.",YES,
-1461,0,95,0x69AD,277,"Only one enemy remained before Liu Bei. Joining forces with Wu, he decided to participate in a joint attack against Cao Cao with Sun Shang Xiang fighting alongside the Wu forces at He Fei Castle. Thinking of her love far off in Han Zhong, she approached her final battlefield.","Hanya satu musuh tersisa hadapi Liu Bei. Kerja sama Wu, ia ikut serangan gabungan lawan Cao Cao, Sun Shang Xiang tempur bersama pasukan Wu di Kastel He Fei. Pikir kekasih jauh di Han Zhong, ia dekati medan perang terakhirnya.",YES,
+1461,0,95,0x69AD,277,"Only one enemy remained before Liu Bei. Joining forces with Wu, he decided to participate in a joint attack against Cao Cao with Sun Shang Xiang fighting alongside the Wu forces at He Fei Castle. Thinking of her love far off in Han Zhong, she approached her final battlefield.","Hanya satu musuh tersisa hadapi Liu Bei. Kerja sama Wu, ia ikut serangan gabungan lawan Cao Cao, Sun Shang Xiang tempur bersama pasukan Wu di Istana He Fei. Pikir kekasih jauh di Han Zhong, ia dekati medan perang terakhirnya.",YES,koreksi-manual
 1461,0,96,0x6AC2,313,"It was the turn of the 3rd Century. The chaos left in the wake of the Yellow Turban Rebellion introduced a period when rival warlords fought for dominion over the land. Though he was serving under Huang Zu, former pirate Gan Ning used Sun Quan's attack on his master as an opportunity to become an officer of Wu.","Awal abad ke-3. Kekacauan usai Pemberontakan Serban Kuning tandai awal masa panglima perang bersaing rebut kuasa wilayah. Walau tugas di bawah Huang Zu, mantan bajak laut Gan Ning pakai serangan Sun Quan ke tuannya sebagai kesempatan jadi perwira Wu.",YES,koreksi-manual
 1461,0,97,0x6BFB,201,"Soon after, Cao Cao marched south to attack Wu. He knew nothing of how Wu fought, so all he could do was kill and move forward. Keeping his eyes on Cao Cao's armada, Gan Ning's fighting spirit flared.","Tak lama, Cao Cao bergerak ke selatan serang Wu. Ia tak tahu cara Wu bertempur, hanya bisa membunuh dan maju. Awasi armada Cao Cao, semangat juang Gan Ning berkobar.",YES,
 1461,0,98,0x6CC4,250,"Gan Ning and the combined Sun and Liu forces defeated Cao Cao and marched on his capital of Xu Chang. Using Jing Province as a foothold, Liu Bei captured Yi Province in Ba Shu. Now the world welcomed the era of the three kingdoms of Wu, Wei and Shu.","Gan Ning dan pasukan gabungan Sun-Liu kalahkan Cao Cao, serbu ibu kota Xu Chang. Pakai Provinsi Jing pijakan, Liu Bei rebut Provinsi Yi di Ba Shu. Kini era Tiga Kerajaan: Wu, Wei, Shu.",YES,
@@ -19178,10 +19178,10 @@ Letnan Kolonel",YES,koreksi-manual
 1461,0,101,0x6F9E,260,"Seeing Cao Cao as a common enemy, Wu and Shu formed a loose alliance and simultaneously invaded Cao Cao. Wu's target was He Fei, which was guarded by the fierce general Zhang Liao. Gan Ning was eager to test his skills in battle against such worthy opponents.","Cao Cao musuh bersama, Wu dan Shu aliansi longgar, serang Cao Cao bersamaan. Target Wu He Fei dijaga jenderal ganas Zhang Liao. Gan Ning semangat uji kemampuan lawan tangguh seperti itu.",YES,
 1461,0,102,0x70A2,341,"Driving through Cao Cao's forces at He Fei, the threat from the north subsided for the moment. In addition, Liu Bei also defeated Cao Cao at Mt. Ding Jun and was steadily building up his power. Liu Bei's sworn brother Guan Yu, remaining in Jing Province and imposing himself on Wei and Wu, had become a problem that needed to be dealt with.","Setelah menerobos pasukan Cao Cao di He Fei, ancaman dari utara mereda untuk sementara. Selain itu Liu Bei juga mengalahkan Cao Cao di Gunung Ding Jun dan terus membangun kekuatannya. Guan Yu, saudara angkat Liu Bei, yang bertahan di Provinsi Jing dan menekan Wei serta Wu, menjadi masalah yang harus ditangani.",YES,koreksi-manual
 1461,0,103,0x71F7,257,"Lu Xun proposed an alliance with Wei to both deal with the threat of Guan Yu and to take Jing Province for Wu. Distrusting in schemes and plots to influence the tides of battle, Gan Ning proceeded to the battlefield in search of a good old-fashioned fight.","Lu Xun usul aliansi Wei hadapi ancaman Guan Yu, rebut Provinsi Jing untuk Wu. Tak percaya tipu daya rencana ubah jalannya tempur, Gan Ning menuju medan perang cari tempur jujur apa adanya.",YES,
-1461,0,104,0x72F8,314,"Guan Yu was defeated at Fan Castle, and Liu Bei, furious over his loss, fell to Wu's forces at Yi Ling. The three-way balance was disrupted and if Cao Cao could be defeated, the dominion of Wu would be realized. However, the gap between the military might of Wei and that of Wu was overwhelmingly disadvantageous.","Guan Yu dikalahkan di Kastel Fan, dan Liu Bei, murka atas kekalahannya, takluk di tangan pasukan Wu di Yi Ling. Keseimbangan tiga pihak terganggu dan jika Cao Cao bisa dikalahkan, kekuasaan Wu akan terwujud. Namun, kesenjangan antara kekuatan militer Wei dan Wu merugikan.",YES,
+1461,0,104,0x72F8,314,"Guan Yu was defeated at Fan Castle, and Liu Bei, furious over his loss, fell to Wu's forces at Yi Ling. The three-way balance was disrupted and if Cao Cao could be defeated, the dominion of Wu would be realized. However, the gap between the military might of Wei and that of Wu was overwhelmingly disadvantageous.","Guan Yu dikalahkan di Istana Fan, dan Liu Bei, murka atas kekalahannya, takluk di tangan pasukan Wu di Yi Ling. Keseimbangan tiga pihak terganggu dan jika Cao Cao bisa dikalahkan, kekuasaan Wu akan terwujud. Namun, kesenjangan antara kekuatan militer Wei dan Wu merugikan.",YES,koreksi-manual
 1461,0,105,0x7432,314,"In order to overturn this disparity, Wu made use of a tactical trick, and lured the Wei army to Shi Ting. While the other officers put all their cunning and bravery to good use, Gan Ning began to think about working as part of the whole. This was a quiet, yet significant change in the life of this former pirate.","Balik ketimpangan, Wu pakai tipu muslihat taktis pancing pasukan Wei ke Shi Ting. Perwira lain pakai seluruh kecerdikan keberanian sebaiknya, Gan Ning mulai pikir kerja sebagai kesatuan. Perubahan tenang namun signifikan bagi mantan bajak laut ini.",YES,
 1461,0,106,0x756C,313,"Victorious at Shi Ting, Wu succeeded in greatly diminishing Cao Cao's military strength. However, they would not be able to surprise their enemy a second time. Going forward, Wu would need to fight Wei head-on to seize control of the land, and it would take all the courage and wisdom they could muster to do so.","Menang di Shi Ting, Wu kurangi signifikan kekuatan militer Cao Cao. Tapi tak bisa kejutkan musuh kedua kali. Kedepan Wu harus tempur langsung lawan Wei rebut kendali wilayah, butuh semua keberanian dan kebijaksanaan terkumpul.",YES,
-1461,0,107,0x76A5,311,"Staking everything on the coming battle, Sun Quan advanced his forces to He Fei Castle. This indeed, would be the final showdown. For the sake of the future that would follow, the crimson tigers roared forward. Gan Ning also eagerly awaited his chance to shine on this grand stage that had been set before him.","Dengan mempertaruhkan segalanya dalam pertempuran akan datang, Sun Quan mengerahkan pasukannya ke Kastel He Fei. Ini memang akan menjadi pertarungan terakhir. Demi masa depan akan datang, harimau merah melesat ke depan. Gan Ning menantikan kesempatan untuk bersinar di panggung besar disiapkan di hadapannya.",YES,
+1461,0,107,0x76A5,311,"Staking everything on the coming battle, Sun Quan advanced his forces to He Fei Castle. This indeed, would be the final showdown. For the sake of the future that would follow, the crimson tigers roared forward. Gan Ning also eagerly awaited his chance to shine on this grand stage that had been set before him.","Dengan mempertaruhkan segalanya dalam pertempuran akan datang, Sun Quan mengerahkan pasukannya ke Istana He Fei. Ini memang akan menjadi pertarungan terakhir. Demi masa depan akan datang, harimau merah melesat ke depan. Gan Ning menantikan kesempatan untuk bersinar di panggung besar disiapkan di hadapannya.",YES,koreksi-manual
 1461,0,108,0x77DC,261,"At the end of the 2nd century, the Han Dynasty was approaching the twilight of its existence after 400 years of continuous rule. People who felt unease with the corrupt government launched a large-scale revolt under the self-proclaimed Grand Master Zhang Jiao.","Akhir abad ke-2, Dinasti Han dekati akhir setelah 400 tahun berkuasa terus. Rakyat gelisah oleh pemerintah korup lancarkan pemberontakan besar di bawah Mahaguru Zhang Jiao nobatkan diri sendiri.",YES,
 1461,0,109,0x78E1,248,"In response, the Han Dynasty sent orders out to the provinces to raise an army and oust the villain. Coming forward to assist with the situation, the Tiger of Jiang Dong, Sun Jian, joined the coalition, setting forth on a quest to quell the chaos.","Tanggapi, Han kirim perintah ke provinsi-provinsi bentuk pasukan usir penjahat. Bantu atasi, Harimau Jiang Dong Sun Jian gabung koalisi, mulai misi redam kacau.",YES,
 1461,0,110,0x79D9,312,"Even after the Yellow Turban Rebellion was suppressed, peace did not return to the land. The eunuchs surrounding the Emperor carried on their corrupting ways and a plot was hatched to eliminate them. Taking advantage of the disorder, Dong Zhuo was able to seize power, and the realm fell further into confusion.","Walau Pemberontakan Serban Kuning dipadamkan, damai tak kembali. Kasim sekeliling Kaisar terus korup, rencana susun singkirkan mereka. Manfaatkan kacau, Dong Zhuo rebut kuasa, kerajaan makin terpuruk kacau.",YES,koreksi-manual
@@ -19190,9 +19190,9 @@ Letnan Kolonel",YES,koreksi-manual
 1461,0,113,0x7D61,307,"Sun Jian's plan met with success and a survivor of Dong Zhuo's army, Lu Bu, moved against him to take the Imperial Seal. Confident that he could secure a victory by hitting Lu Bu first, Sun Jian broke camp and led his men towards Xia Pi. Face to face with the ferocious Lu Bu, the Tiger roared into battle.","Rencana Sun Jian berhasil, selamat pasukan Dong Zhuo Lu Bu bergerak lawan ia rebut Cap Kekaisaran. Yakin menang serang Lu Bu lebih dulu, Sun Jian tinggalkan markas pimpin pasukan ke Xia Pi. Hadapi Lu Bu ganas langsung, si Harimau meraung masuk medan perang.",YES,
 1461,0,114,0x7E94,324,"Victorious over Lu Bu, the acclaim of Sun Jian resounded throughout the land. But the governors were not pleased that he possessed the seal, and they became even more cautious of his actions. Among them, the self-proclaimed descendant of the Han, Liu Bei, regarded Sun Jian as a traitor, and marched his forces against him.","Usai menang atas Lu Bu, pujian Sun Jian bergema se-negeri. Gubernur tak senang ia pegang cap kekaisaran, waspada tindakannya. Di antara mereka Liu Bei mengaku keturunan Han, anggap Sun Jian pengkhianat, kerahkan pasukan serangnya.",YES,
 1461,0,115,0x7FD8,257,"Sun Jian was unable to avoid the misunderstandings and charges leveled against him after dangling the seal as bait. Knowing this full well, he began a glorious march to cross swords against Liu Bei. These loyal servants of the Han clashed in Jing Province.","Sun Jian tak hindari salah paham tuduhan usai pakai meterai umpan. Tahu betul, ia mulai pawai agung adu pedang lawan Liu Bei. Pelayan setia Han ini bentrok di Provinsi Jing.",YES,
-1461,0,116,0x80D9,234,"Sun Jian decimated Liu Bei's forces at Jing, and forced him to flee northward, where he holed up in Fan Castle. Speculating that some outside power was behind Liu Bei's actions, Sun Jian took command of all his forces and gave chase.","Sun Jian musnahkan pasukan Liu Bei di Jing, paksa Liu Bei kabur ke utara sembunyi Kastel Fan. Duga ada kekuatan luar di balik Liu Bei, Sun Jian ambil komando seluruh pasukan, lakukan pengejaran.",YES,
-1461,0,117,0x81C3,320,"At that time, Fan Castle was under the control of Cao Cao, another claimant to power who had kept the Emperor out of the war. Cao Cao guarded Liu Bei's rear flank, making it easy to see why Liu Bei fled there. The Tiger's eyes were fixed upon his prey, and an image of the full course of the war was reflected in them. ","Kastel Fan bawah kendali Cao Cao, penantang kuasa lain jaga Kaisar tak terlibat perang. Cao Cao jaga sayap belakang Liu Bei, mudah dipahami Liu Bei kabur ke sana. Mata Harimau tertuju mangsa, gambaran seluruh perang terpantul di dalamnya.",YES,
-1461,0,118,0x8303,271,"The Tiger found himself caught in a trap. He launched a fierce attack against Fan Castle to capture Cao Cao, but Cao Cao anticipated this and had already fled south with his army. Hearing word of this, Sun Jian clinched his fist in anger and cursed his own carelessness.","Si Harimau terjebak perangkap. Ia serang hebat Kastel Fan tangkap Cao Cao, tetapi Cao Cao antisipasi, kabur ke selatan bersama pasukan. Dengar kabar, Sun Jian kepalkan tangan marah, kutuk kelalaiannya.",YES,
+1461,0,116,0x80D9,234,"Sun Jian decimated Liu Bei's forces at Jing, and forced him to flee northward, where he holed up in Fan Castle. Speculating that some outside power was behind Liu Bei's actions, Sun Jian took command of all his forces and gave chase.","Sun Jian musnahkan pasukan Liu Bei di Jing, paksa Liu Bei kabur ke utara sembunyi Istana Fan. Duga ada kekuatan luar di balik Liu Bei, Sun Jian ambil komando seluruh pasukan, lakukan pengejaran.",YES,koreksi-manual
+1461,0,117,0x81C3,320,"At that time, Fan Castle was under the control of Cao Cao, another claimant to power who had kept the Emperor out of the war. Cao Cao guarded Liu Bei's rear flank, making it easy to see why Liu Bei fled there. The Tiger's eyes were fixed upon his prey, and an image of the full course of the war was reflected in them. ","Istana Fan bawah kendali Cao Cao, penantang kuasa lain jaga Kaisar tak terlibat perang. Cao Cao jaga sayap belakang Liu Bei, mudah dipahami Liu Bei kabur ke sana. Mata Harimau tertuju mangsa, gambaran seluruh perang terpantul di dalamnya.",YES,koreksi-manual
+1461,0,118,0x8303,271,"The Tiger found himself caught in a trap. He launched a fierce attack against Fan Castle to capture Cao Cao, but Cao Cao anticipated this and had already fled south with his army. Hearing word of this, Sun Jian clinched his fist in anger and cursed his own carelessness.","Si Harimau terjebak perangkap. Ia serang hebat Istana Fan tangkap Cao Cao, tetapi Cao Cao antisipasi, kabur ke selatan bersama pasukan. Dengar kabar, Sun Jian kepalkan tangan marah, kutuk kelalaiannya.",YES,koreksi-manual
 1461,0,119,0x8412,327,"However, this turned out to be a great opportunity. The only warlord in the land who wielded significant power was Cao Cao. If Sun Jian could defeat him and take the Emperor Xian into custody, his dream of returning to the Imperial Court would come true. The Tiger eagerly approached this challenge with teeth and claws bared.","Namun ini jadi peluang besar. Satu-satunya panglima perang berkuasa besar Cao Cao. Kalahkan dia, tahan Kaisar Xian, mimpi Sun Jian kembali Istana Kekaisaran jadi nyata. Si Harimau hadapi tantangan gigi cakar terhunus.",YES,
 1461,0,120,0x8559,269,"At the end of the 2nd Century, the Later Han Dynasty was approaching its end. It was a time of war, beginning with a popular uprising known as the Yellow Turban Rebellion. It was during this time that one provincial governor came to prominence. His name was Dong Zhuo.","Pada akhir abad ke-2, Dinasti Han Timur mendekati akhir kekuasaannya. Itu masa perang, dimulai dengan pemberontakan rakyat dikenal sebagai Pemberontakan Serban Kuning. Pada masa inilah seorang gubernur provinsi menjadi terkenal. Namanya Dong Zhuo.",YES,koreksi-manual
 1461,0,121,0x8666,290,"The governors formed a coalition in response to Dong Zhuo's villainy, and moved to depose the tyrant. Amidst these troubled times, Zhao Yun wandered the land searching for a place to fight and a worthy master to serve. This day, he found himself fighting under the banner of Gongsun Zan.  ","Gubernur bentuk koalisi tanggapi kejahatan Dong Zhuo, bergerak gulingkan tiran. Di masa sulit ini Zhao Yun kelana cari tempat tempur tuan layak dilayani. Hari ini ia tempur di bawah panji Gongsun Zan.",YES,
@@ -19215,19 +19215,19 @@ Letnan Kolonel",YES,koreksi-manual
 1461,0,138,0x9950,264,"Believing his participation in the fighting in Guan Du fulfilled his duty to Cao Cao, Guan Yu rushed to the side of Liu Bei. The three sworn brothers, their spirits lifted by their reunion, avoided Cao Cao's pursuers and joined Sun Quan at his base in Jiang Dong.","Yakin ikut tempur Guan Du penuhi kewajiban ke Cao Cao, Guan Yu bergegas temui Liu Bei. Tiga saudara angkat semangat bangkit bersatu kembali, hindari pengejar Cao Cao gabung Sun Quan di markas Jiang Dong.",YES,
 1461,0,139,0x9A58,282,"Meanwhile, Cao Cao raised a navy and declared war on Sun Quan, intending to subdue the southlands. In response, Sun Quan joined Liu Bei and went on the offensive. There to support Liu Bei, Guan Yu faced the same men he had once fought alongside as allies while he was with Cao Cao.","Cao Cao bentuk armada laut, nyatakan perang lawan Sun Quan maksud taklukkan selatan. Tanggapi, Sun Quan gabung Liu Bei lancarkan serangan. Dukung Liu Bei, Guan Yu hadapi orang sama pernah tempur bersamanya sekutu saat bersama Cao Cao.",YES,
 1461,0,140,0x9B72,283,"Meeting defeat before the mighty Guan Yu and the combined forces of Liu Bei and Sun Quan, Cao Cao retreated to his capital of Xu Chang. Afterwards, Liu Bei used Jing Province as a foothold to conquer Yi Province and the land entered the era of the Three Kingdoms of Wu, Wei and Shu.","Usai kalah hadapi Guan Yu perkasa dan pasukan gabungan Liu Bei-Sun Quan, Cao Cao mundur ke ibu kota Xu Chang. Liu Bei pakai Provinsi Jing pijakan taklukkan Provinsi Yi, wilayah masuk era Tiga Kerajaan Wu Wei Shu.",YES,
-1461,0,141,0x9C8D,255,"Guan Yu chose to remain in Jing Province and bolster its defenses against Wei and Wu. Then word came from Wu that Cao Cao was concentrating his forces on Jing Province. Thinking to deal with this himself and protect Liu Bei, Guan Yu rushed to Fan Castle.","Guan Yu tetap di Provinsi Jing perkuat pertahanan lawan Wei Wu. Kabar dari Wu Cao Cao pusatkan pasukan di Provinsi Jing. Tangani sendiri lindungi Liu Bei pikirnya, Guan Yu bergegas ke Kastel Fan.",YES,
+1461,0,141,0x9C8D,255,"Guan Yu chose to remain in Jing Province and bolster its defenses against Wei and Wu. Then word came from Wu that Cao Cao was concentrating his forces on Jing Province. Thinking to deal with this himself and protect Liu Bei, Guan Yu rushed to Fan Castle.","Guan Yu tetap di Provinsi Jing perkuat pertahanan lawan Wei Wu. Kabar dari Wu Cao Cao pusatkan pasukan di Provinsi Jing. Tangani sendiri lindungi Liu Bei pikirnya, Guan Yu bergegas ke Istana Fan.",YES,koreksi-manual
 1461,0,142,0x9D8C,268,"Guan Yu fought a difficult battle against both Wei and Wu, leaving nearly all of Jing Province under the control of Shu. Afterwards, Wei and Wu resumed hostility towards one another, with the Wei army invading Jian Ye from He Fei, delivering a devastating blow to Wu.","Guan Yu menjalani pertempuran sulit melawan Wei dan Wu, sehingga hampir seluruh Provinsi Jing berada di bawah kendali Shu. Setelah itu, Wei dan Wu kembali bermusuhan saling, dengan pasukan Wei menyerbu Jian Ye dari He Fei, memberikan pukulan telak bagi Wu.",YES,
 1461,0,143,0x9E98,288,"The three-way balance collapsed leaving Liu Bei and Cao Cao as the only remaining powers in the land. Liu Bei recalled Guan Yu, and led his forces to the plains of Wu Zhang in a bid to decide the final victor. Sensing a chance to end the chaos, Guan Yu burnished his blade one last time.","Keseimbangan runtuh, tinggal Liu Bei dan Cao Cao kekuatan tersisa. Liu Bei panggil Guan Yu, pimpin pasukan ke dataran Wu Zhang tentukan pemenang terakhir. Rasa kesempatan akhiri kacau, Guan Yu poles pedangnya terakhir kali.",YES,
 1461,0,144,0x9FB8,261,"At the end of the 2nd century, the Han Dynasty was approaching the twilight of its existence after 400 years of continuous rule. People who felt unease with the corrupt government launched a large-scale revolt under the self-proclaimed Grand Master Zhang Jiao.","Akhir abad ke-2, Dinasti Han dekati akhir setelah 400 tahun berkuasa terus. Rakyat gelisah oleh pemerintah korup lancarkan pemberontakan besar di bawah Mahaguru Zhang Jiao nobatkan diri sendiri.",YES,
 1461,0,145,0xA0BD,301,"In response, the Han Dynasty sent orders out to the provinces to raise an army against the rebellion. At the time, Zhang Fei was trading in meat and wine, but relying on his great strength, he applied to join the volunteer army. This would prove to be a decision that would greatly alter his destiny.","Tanggapi, Han kirim perintah provinsi-provinsi bentuk pasukan lawan pemberontakan. Saat itu Zhang Fei dagang daging anggur, bekal kekuatan besar gabung pasukan sukarelawan. Keputusan terbukti ubah nasibnya.",YES,
 1461,0,146,0xA1EA,317,"After the Yellow Turban Rebellion was quelled, the Imperial Court was corrupted by the infestation of the eunuchs and later, Dong Zhuo and others eager for the throne. It was in such times that Liu Bei, Guan Yu and Zhang Fei met and became great friends. Together, they took to the battlefield in the province of Xu.","Usai Pemberontakan Serban Kuning dipadamkan, istana korup pengaruh kasim lalu Dong Zhuo dan lain mau takhta. Masa begitulah Liu Bei, Guan Yu, Zhang Fei bertemu jadi sahabat karib. Bersama maju ke medan perang provinsi Xu.",YES,koreksi-manual
 1461,0,147,0xA327,303,"Liu Bei won the hearts of the people of Xu Province, but was attacked by a survivor of Dong Zhuo's forces known as Lu Bu. He and his brothers escaped and sought assistance from Cao Cao with the intention to recapture Xu. Zhang Fei felt as if his heart was ready to burst with thoughts of sweet revenge.","Liu Bei menangkan hati rakyat Provinsi Xu, diserang selamat pasukan Dong Zhuo Lu Bu. Ia dan saudara kabur minta bantuan Cao Cao maksud rebut kembali Xu. Zhang Fei rasa hati meledak pikir balas dendam manis.",YES,
-1461,0,148,0xA456,236,"After defeating Lu Bu at Xia Pi Castle, Zhang Fei and Liu Bei returned to Xu Chang with Cao Cao's army. Waiting for them there was news that Yuan Shu had acquired the Imperial Seal and was planning to claim the throne in Yang Province.","Setelah mengalahkan Lu Bu di Kastel Xia Pi, Zhang Fei dan Liu Bei kembali ke Xu Chang bersama pasukan Cao Cao. Di sana, mereka mendengar kabar bahwa Yuan Shu memperoleh Cap Kerajaan dan berencana untuk merebut takhta di Provinsi Yang.",YES,
+1461,0,148,0xA456,236,"After defeating Lu Bu at Xia Pi Castle, Zhang Fei and Liu Bei returned to Xu Chang with Cao Cao's army. Waiting for them there was news that Yuan Shu had acquired the Imperial Seal and was planning to claim the throne in Yang Province.","Setelah mengalahkan Lu Bu di Istana Xia Pi, Zhang Fei dan Liu Bei kembali ke Xu Chang bersama pasukan Cao Cao. Di sana, mereka mendengar kabar bahwa Yuan Shu memperoleh Cap Kerajaan dan berencana untuk merebut takhta di Provinsi Yang.",YES,koreksi-manual
 1461,0,149,0xA542,254,"To the court, and specifically Liu Bei, who hoped to revive the name of the Liu family, it was unforgivable. Under the condition that Guan Yu would stay with Cao Cao's army, Liu Bei borrowed a number of troops from Cao Cao and headed to attack Yuan Shu.","Bagi istana, terutama Liu Bei harap hidupkan nama keluarga Liu, tak termaafkan. Syarat Guan Yu tetap bersama pasukan Cao Cao, Liu Bei pinjam pasukan dari Cao Cao berangkat serang Yuan Shu.",YES,
 1461,0,150,0xA640,237,"Liu Bei and Zhang Fei succeeded in pulling down the traitor Yuan Shu, but Cao Cao secretly plotted to eliminate Liu Bei. Beating back Cao Cao's assassins, Liu Bei and Zhang Fei escaped safely to Jing Province with their soldiers in tow.","Liu Bei dan Zhang Fei jatuhkan pengkhianat Yuan Shu, Cao Cao diam-diam sekongkol singkirkan Liu Bei. Usai kalahkan pembunuh Cao Cao, Liu Bei Zhang Fei kabur selamat ke Provinsi Jing bersama prajurit.",YES,
 1461,0,151,0xA72D,262,"Afterwards, Liu Bei improved his reputation in Jing and was even reunited with Guan Yu. However, Cao Cao was leading his massive army there to destroy Liu Bei. Once again, Liu Bei continued his flight, bringing along the commoners and soldiers that revered him.","Liu Bei tingkatkan reputasi di Jing, bertemu kembali Guan Yu. Cao Cao pimpin pasukan besar hancurkan Liu Bei. Lagi Liu Bei kabur bawa rakyat jelata dan prajurit pemujanya.",YES,
 1461,0,152,0xA833,296,"Escaping the predicament in Chang Ban, Liu Bei allied his forces with Sun Quan from Jiang Dong and defeated Cao Cao's army. Afterwards, Liu Bei used Jing Province as a foothold to expand his territory as far as Yi Province. The land was now divided between the three kingdoms of Shu, Wei and Wu.","Lolos sulit di Chang Ban, Liu Bei galang kekuatan dengan Sun Quan Jiang Dong kalahkan pasukan Cao Cao. Pakai Provinsi Jing pijakan perluas wilayah ke Provinsi Yi. Kini terbagi tiga kerajaan Shu Wei Wu.",YES,
-1461,0,153,0xA95B,236,"During the ensuing back and forth between each of the three kingdoms, Wu and Wei joined forces to attack Fan Castle, killing Guan Yu in the process. News of the loss of Liu Bei's right-hand and sworn brother shook Shu to its very core.","Wu dan Wei gabung serang Kastel Fan, tewaskan Guan Yu prosesnya. Kabar hilang tangan kanan saudara angkat Liu Bei guncang Shu sampai dasar hati.",YES,
+1461,0,153,0xA95B,236,"During the ensuing back and forth between each of the three kingdoms, Wu and Wei joined forces to attack Fan Castle, killing Guan Yu in the process. News of the loss of Liu Bei's right-hand and sworn brother shook Shu to its very core.","Wu dan Wei gabung serang Istana Fan, tewaskan Guan Yu prosesnya. Kabar hilang tangan kanan saudara angkat Liu Bei guncang Shu sampai dasar hati.",YES,koreksi-manual
 1461,0,154,0xAA47,288,"Burning to avenge Guan Yu, Liu Bei's anger scorched the heavens, and Wu fell to him at Yi Ling. As a result, the world came to be divided between only Cao Cao and himself. But the disparity between them was massive, and it was clear to all that Liu Bei was at a significant disadvantage.","Terbakar amarah balas dendam Guan Yu, Liu Bei bakar langit, Wu takluk di Yi Ling. Dunia terbagi hanya Cao Cao dan dirinya. Tapi perbedaan besar, semua tahu Liu Bei posisi kurang untung.",YES,
 1461,0,155,0xAB67,286,"Even so, Liu Bei never hesitated in leading the core of his army to Han Zhong. The defeat of Cao Cao, and the fulfillment of Liu Bei's long-cherished dream of the dawn of a new age would be his offering to the spirit of Guan Yu. Zhang Fei set forth to help his lord realize his desire.",Liu Bei tak ragu pimpin pasukan inti ke Han Zhong. Kalah Cao Cao wujud mimpi lama era baru jadi persembahan arwah Guan Yu. Zhang Fei berangkat bantu tuan wujudkan keinginan.,YES,
 1461,0,156,0xAC85,310,"At the turn of the 3rd century, the Han Dynasty was in decline and the land was thrust into a time of rival warlords struggling for power. While all the various sages competed to think of brilliant strategies, the cleverest man in the land, Zhuge Liang, merely tended his fields, serving no particular master.","Pergantian abad ke-3, Dinasti Han mundur, negeri terjerumus masa panglima perang bersaing rebut kuasa. Ahli bijak berlomba pikir strategi brilian, terpintar negeri Zhuge Liang hanya urus ladang tak layani tuan tertentu.",YES,
@@ -19263,8 +19263,8 @@ Letnan Kolonel",YES,koreksi-manual
 1461,0,186,0xCC93,224,"Diao Chan's forces defeated Liu Bei in Jing Province, but Cao Cao sent his elite troops against them. Before long, their temporary shelter of Xia Pi fell into Cao Cao's hands, and they had no choice but to flee once again. ","Pasukan Diao Chan kalahkan Liu Bei di Provinsi Jing, Cao Cao kirim pasukan elit lawan mereka. Tak lama tempat perlindungan sementara Xia Pi jatuh ke Cao Cao, terpaksa kabur lagi.",YES,
 1461,0,187,0xCD73,270,"Diao Chan thought she needed to establish a base from which to rebuild her influence. Accepting Chen Gong's proposal, she headed west to acquire Han Zhong. With the approaching Wei army at her back, Diao Chan confronted the army of Liu Zhang, the defender of Han Zhong.","Diao Chan berpikir bahwa dia perlu membangun markas untuk membangun kembali pengaruhnya. Menerima usulan Chen Gong, dia menuju ke barat untuk merebut Han Zhong. Dengan pasukan Wei mendekat di belakangnya, Diao Chan menghadapi pasukan Liu Zhang, pembela Han Zhong.",YES,
 1461,0,188,0xCE81,293,"Diao Chan's forces fought off Cao Cao's attack and readied their troops at the fortress of Han Zhong. But with the way events had transpired, first fleeing Luo Yang for Xia Pi, and from there to Han Zhong; Diao Chan dared not hope to achieve her goal of returning peace to the Imperial Court.","Pasukan Diao Chan tangkis serangan Cao Cao, siapkan pasukan di benteng Han Zhong. Namun peristiwa jadi, pertama kabur Luo ke Xia Pi, lalu Han Zhong; Diao Chan tak berani harap capai tujuan kembalikan damai Istana Kekaisaran.",YES,
-1461,0,189,0xCFA6,301,"Meanwhile, Cao Cao swept across the land using the prestige of the Imperial Court as a shield. When she learned of this, Diao Chan knew Cao Cao to be a traitor who was just using the Emperor, and made up her mind to stop him. She and her forces signaled the launch of a counterattack from Fan Castle.","Sementara itu, Cao Cao menyapu negeri dengan memakai wibawa Istana Kekaisaran sebagai tameng. Saat mendengar ini, Diao Chan tahu Cao Cao pengkhianat yang memanfaatkan Kaisar, dan memutuskan menghentikannya. Ia dan pasukannya memberi isyarat serangan balasan dari Kastel Fan.",YES,koreksi-manual
-1461,0,190,0xD0D3,282,"Diao Chan's determined forces defeated the army that Cao Cao had fielded below Fan Castle and used that victory as a bridge for the attack on Cao Cao himself. If they could move north to Xu Chang, take down Cao Cao and recover Emperor Xian, Diao Chan's ardent wish would come true.","Pasukan Diao Chan tekad bulat kalahkan pasukan Cao Cao di bawah Kastel Fan, pakai kemenangan jembatan serang Cao Cao. Bergerak utara ke Xu Chang, kalahkan Cao Cao, bebaskan Kaisar Xian, harapan besar Diao Chan jadi nyata.",YES,
+1461,0,189,0xCFA6,301,"Meanwhile, Cao Cao swept across the land using the prestige of the Imperial Court as a shield. When she learned of this, Diao Chan knew Cao Cao to be a traitor who was just using the Emperor, and made up her mind to stop him. She and her forces signaled the launch of a counterattack from Fan Castle.","Sementara itu, Cao Cao menyapu negeri dengan memakai wibawa Istana Kekaisaran sebagai tameng. Saat mendengar ini, Diao Chan tahu Cao Cao pengkhianat yang memanfaatkan Kaisar, dan memutuskan menghentikannya. Ia dan pasukannya memberi isyarat serangan balasan dari Istana Fan.",YES,koreksi-manual
+1461,0,190,0xD0D3,282,"Diao Chan's determined forces defeated the army that Cao Cao had fielded below Fan Castle and used that victory as a bridge for the attack on Cao Cao himself. If they could move north to Xu Chang, take down Cao Cao and recover Emperor Xian, Diao Chan's ardent wish would come true.","Pasukan Diao Chan tekad bulat kalahkan pasukan Cao Cao di bawah Istana Fan, pakai kemenangan jembatan serang Cao Cao. Bergerak utara ke Xu Chang, kalahkan Cao Cao, bebaskan Kaisar Xian, harapan besar Diao Chan jadi nyata.",YES,koreksi-manual
 1461,0,191,0xD1ED,263,"To her surprise, Lu Bu continued wielding arms in Diao Chan's name even after he figured out her plans and motives. Enveloped in the protective cloak proffered by the might and mind of this unequaled warrior, Diao Chan's majestic dance approached its conclusion.","Mengejutkannya, Lu Bu terus mengangkat senjata atas nama Diao Chan bahkan setelah dia mengetahui rencana dan motifnya. Diselimuti jubah pelindung ditawarkan oleh kekuatan dan kecerdasan prajurit tiada tara ini, tarian megah Diao Chan mendekati puncaknya.",YES,
 1461,0,192,0xD2F4,249,"At the end of the 2nd Century, the world was in turmoil, and the Han Dynasty was being increasingly weakened by the traitorous Dong Zhuo. His preeminent general, Lu Bu, participated in a plot with the beautiful Diao Chan to slay the evil Dong Zhuo.","Pada akhir abad ke-2, dunia sedang kacau, dan Dinasti Han semakin melemah akibat pengkhianatan Dong Zhuo. Jenderal utamanya, Lu Bu, ikut serta dalam rencana bersama Diao Chan cantik untuk membunuh Dong Zhuo jahat.",YES,
 1461,0,193,0xD3ED,288,"Following this, Dong Zhuo's servant Guo Si and his men overran Chang An. Though he should be hailed as the hero who brought down Dong Zhuo, Lu Bu was chased from the capital he had helped save. After wandering for a time, he eventually came to Xia Pi, which was watched over by Liu Bei. ","Setelah itu, Guo Si, pelayan Dong Zhuo, dan anak buahnya menyerbu Chang An. Meskipun seharusnya ia dipuji sebagai pahlawan menjatuhkan Dong Zhuo, Lu Bu diusir dari ibu kota ia bantu selamatkan. Setelah mengembara selama beberapa waktu, akhirnya dia tiba di Xia Pi, diawasi oleh Liu Bei.",YES,
@@ -19283,8 +19283,8 @@ Letnan Kolonel",YES,koreksi-manual
 1461,0,206,0xE112,316,"Flush with confidence after his victory over Lu Bu, Cao Cao ordered the invasion of He Bei, which was the seat of the Imperial dynasty. The current ruler, Yuan Shao, responded by raising a massive army and rode to meet Cao Cao at Guan Du. Despite having superior numbers, Yuan Shao fell to Cao Cao's shrewd tactics.","Percaya diri usai menang Lu Bu, Cao Cao perintah invasi He Bei pusat kuasa Dinasti Kekaisaran. Penguasa Yuan Shao tanggapi kerahkan pasukan besar hadapi Cao Cao di Guan Du. Walau lebih banyak, Yuan Shao kalah taktik cerdik Cao Cao.",YES,
 1461,0,207,0xE24E,226,"Yuan Shao's army suffered heavy losses. Yet, the Yuan name had deep roots within He Bei. It would take more than one defeat to destroy it. Cao Pi rode at the head of an army to finish personally what his father had started...",Pasukan Yuan Shao menderita kerugian besar. Namun nama Yuan berakar kuat di He Bei; satu kekalahan tak cukup untuk menghancurkannya. Cao Pi memimpin pasukan untuk menuntaskan sendiri apa yang ayahnya mulai...,YES,koreksi-manual
 1461,0,208,0xE330,318,"Despite gaining considerable power with his victory at He Bei, Cao Cao suffered a terrible defeat at Chi Bi against the alliance of Sun Quan and Liu Bei. Taking advantage of this opportunity, Wu entrenched themselves at Jiang Dong while Shu gained sovereignty over Jing. The era of the Three Kingdoms had been formed.","Meskipun mendapatkan kekuasaan cukup besar dengan kemenangannya di He Bei, Cao Cao mengalami kekalahan telak di Chi Bi melawan aliansi Sun Quan dan Liu Bei. Memanfaatkan kesempatan ini, Wu mengokohkan diri di Jiang Dong, sementara Shu memperoleh kedaulatan atas Jing. Masa Tiga Kerajaan terbentuk.",YES,
-1461,0,209,0xE46E,241,"Fresh off their victory, Shu moved to attack, with Guan Yu targeting Fan Castle. If successful, they would be poised to strike at the very heart of Wei, Xu Chang. Knowing this, Cao Pi moved with all haste to reinforce the beseiged castle...","Baru menang, Shu bergerak serang, Guan Yu bidik Kastel Fan. Berhasil, siap serang jantung Wei Xu Chang. Tahu ini Cao Pi bergerak secepatnya perkuat benteng dikepung...",YES,
-1461,0,210,0xE55F,231,"News of the victory at Fan Castle reached Cao Cao just as he fell ill, and he died soon after. His son, Cao Pi, was determined to realize the ambitions of his father. Even with Cao Cao gone, the path of Wei would proceed unabated.","Kabar menang Kastel Fan sampai Cao Cao jatuh sakit, meninggal tak lama. Putranya Cao Pi tekad wujudkan ambisi ayahnya. Walau Cao Cao tiada, perjalanan Wei lanjut tanpa hambatan.",YES,
+1461,0,209,0xE46E,241,"Fresh off their victory, Shu moved to attack, with Guan Yu targeting Fan Castle. If successful, they would be poised to strike at the very heart of Wei, Xu Chang. Knowing this, Cao Pi moved with all haste to reinforce the beseiged castle...","Baru menang, Shu bergerak serang, Guan Yu bidik Istana Fan. Berhasil, siap serang jantung Wei Xu Chang. Tahu ini Cao Pi bergerak secepatnya perkuat benteng dikepung...",YES,koreksi-manual
+1461,0,210,0xE55F,231,"News of the victory at Fan Castle reached Cao Cao just as he fell ill, and he died soon after. His son, Cao Pi, was determined to realize the ambitions of his father. Even with Cao Cao gone, the path of Wei would proceed unabated.","Kabar menang Istana Fan sampai Cao Cao jatuh sakit, meninggal tak lama. Putranya Cao Pi tekad wujudkan ambisi ayahnya. Walau Cao Cao tiada, perjalanan Wei lanjut tanpa hambatan.",YES,koreksi-manual
 1461,0,211,0xE646,258,"Amidst all this, the Wu General, Zhou Fang, suddenly offered to defect to Wei. Although suspecting a trap, Cao Pi accepted the offer and advanced on Wu. Together with the great strategist, Sima Yi, he sought to move one step closer towards total conquest...","Di tengah ini, Jenderal Wu Zhou Fang tiba-tiba tawarkan belot ke Wei. Curiga jebakan, Cao Pi terima maju serang Wu. Bersama ahli strategi Sima Yi, usaha langkah dekat penaklukan total...",YES,
 1461,0,212,0xE748,216,"At Shi Ting, Wei nearly annihilated the Wu forces. Growing ever stronger, the balance of power shifted heavily towards Wei. Sensing imminent danger, Shu chose to strike, embarking on a northern campaign against Wei.","Di Shi Ting, Wei hampir musnahkan pasukan Wu. Makin kuat, keseimbangan kekuatan bergeser tajam ke Wei. Bahaya mengancam, Shu putuskan serang mulai kampanye utara lawan Wei.",YES,
 1461,0,213,0xE820,315,"Liu Bei was the ruler of Shu and rival to Cao Pi's father. He strove to create a new age which was in direct conflict with Cao Pi's vision. The two could not coexist, for destiny decreed that only one could stand while the other must fall. The fate of these two great men would be decided on the Wu Zhang Plains...","Liu Bei penguasa Shu saingan ayah Cao Pi. Ia upaya cipta zaman baru lawan langsung visi Cao Pi. Keduanya tak bisa hidup berdampingan, takdir tetapkan hanya satu bertahan lain tumbang. Nasib dua tokoh hebat diputuskan di Dataran Wu Zhang...",YES,
@@ -19311,7 +19311,7 @@ Letnan Kolonel",YES,koreksi-manual
 1461,0,234,0xFDF6,207,"At He Fei, Wu dealt a massive defeat to the Wei forces. However, Wei would prove tenacious as it once again advanced south. Shortly thereafter, a new battlefront presented itself on the fields of Ru Xu Kou.","Di He Fei, Wu memberikan kekalahan telak kepada pasukan Wei. Namun, Wei membuktikan ketangguhannya saat kembali maju ke selatan. Tak lama lalu, medan pertempuran baru muncul di dataran Ru Xu Kou.",YES,
 1461,0,235,0xFEC5,282,"Cao Cao was nowhere to be found amidst the Wei army. However, Wu found that it posed just as great a threat even without Cao Cao at its helm. Facing a difficult situation, Ling Tong was forced to set aside his differences with Gan Ning once again to protect Wu from annihilation...","Cao Cao tak terlihat antara pasukan Wei. Wu dapati ancaman sama besar walau tanpa Cao Cao pemimpin. Hadapi sulit, Ling Tong terpaksa kesampingkan perselisihan Gan Ning lindungi Wu dari hancur...",YES,
 1461,0,236,0xFFDF,260,"As Wei and Wu were locked in stalemate, Shu increased its grip on Jing as Guan Yu moved to reinforce Shu's position. Incensed by the loss of such a strategic location, Wu joined with Wei to put an end to Guan Yu, who had become a thorn in both of their sides.","Wei Wu terjebak kebuntuan, Shu perkuat cengkeraman Jing saat Guan Yu perkuat posisi Shu. Geram hilang lokasi strategis, Wu gabung Wei singkirkan Guan Yu duri daging keduanya.",YES,
-1461,0,237,0x100E3,297,"Wu, Wei and Shu... all would take part in the battle at Fan Castle. Following Wei's instructions, the Wu forces would move to trap Guan Yu in Fan Castle and finish him. Once again, Ling Tong found himself conflicted as he struggled to come to terms with his increasing friendship with Gan Ning...","Wu, Wei, dan Shu... Semuanya akan ikut serta dalam pertempuran di Kastel Fan. Mengikuti perintah Wei, pasukan Wu akan bergerak untuk menjebak Guan Yu di Kastel Fan dan menghabisinya. Sekali lagi, Ling Tong merasa bimbang saat ia berusaha menerima persahabatannya semakin erat dengan Gan Ning...",YES,
+1461,0,237,0x100E3,297,"Wu, Wei and Shu... all would take part in the battle at Fan Castle. Following Wei's instructions, the Wu forces would move to trap Guan Yu in Fan Castle and finish him. Once again, Ling Tong found himself conflicted as he struggled to come to terms with his increasing friendship with Gan Ning...","Wu, Wei, dan Shu... Semuanya akan ikut serta dalam pertempuran di Istana Fan. Mengikuti perintah Wei, pasukan Wu akan bergerak untuk menjebak Guan Yu di Istana Fan dan menghabisinya. Sekali lagi, Ling Tong merasa bimbang saat ia berusaha menerima persahabatannya semakin erat dengan Gan Ning...",YES,koreksi-manual
 1461,0,238,0x1020C,268,"The menace of Guan Yu was no more. With this obstacle out of the way, Wu moved to reclaim Jing, thereby gaining enough strength to conquer even Wei. However, enraged at the death of Guan Yu by the hands of Wu, Liu Bei embarked on a campaign of vengeance against them.","Ancaman Guan Yu tiada. Hilang penghalang, Wu rebut kembali Jing cukup kuat taklukkan bahkan Wei. Liu Bei murka atas mati Guan Yu tangan Wu mulai kampanye balas dendam.",YES,
 1461,0,239,0x10318,280,"The Shu army attacked Wu with great ferocity. However, if Wu were to defeat Shu in this battle, their authority over the land would be uncontested. In addition, Ling Tong and Gan Ning had finally come to an understanding of one another and had formed a devastating combination...","Tentara Shu menyerang Wu dengan ganas. Namun, jika Wu mengalahkan Shu dalam pertempuran ini, kekuasaan mereka atas wilayah ini tidak akan terbantahkan. Selain itu, Ling Tong dan Gan Ning akhirnya saling memahami dan membentuk kombinasi dahsyat...",YES,
 1461,0,240,0x10430,348,"It was the twilight of the later Han Dynasty. Led by Zhang Jiao, the religious movement known as The Way of Peace rose in rebellion against the corrupt Imperial government. In response, the Imperial Court sent out pleas for help across the land. Ironically, it was this call to quell the rebellion that would lead to even greater times of turmoil.","Senja Dinasti Han Akhir. Di bawah Zhang Jiao, Jalan Perdamaian bangkit lawan pemerintah Kekaisaran korup. Istana kirim permohonan bantuan se-negeri. Ironisnya seruan tumpas pemberontakan ini picu masa kacau lebih hebat.",YES,
@@ -19325,7 +19325,7 @@ Letnan Kolonel",YES,koreksi-manual
 1461,0,248,0x10C58,250,"Wu paid the ultimate price for victory, the life of Sun Ce. The loss of their leader threw the Wu ranks into confusion and they were forced to withdraw from Xu Chang. Using this to their advantage, Wei recovered and again rose to attack Shu and Wu. ",Wu bayar harga tertinggi kemenangan: nyawa Sun Ce. Hilang pemimpin barisan Wu kacau mundur Xu Chang. Manfaatkan situasi Wei bangkit lagi serang Shu Wu.,YES,
 1461,0,249,0x10D52,253,"Fearing the Wei onslaught, Wu and Shu agreed to a joint attack on Wei. Sun Quan, the new leader of Wu, chose to attack He Fei. Although mired in depression over the death of Sun Ce, Taishi Ci resolved to help Sun Quan and realize his friend's dreams...","Takut serangan Wei, Wu Shu sepakat serang Wei bersama. Sun Quan pemimpin baru Wu pilih serang He Fei. Walau sedih mati Sun Ce, Taishi Ci tekad bantu Sun Quan wujudkan mimpi sahabatnya...",YES,
 1461,0,250,0x10E4F,226,"During the battle between Wei and Wu, Liu Bei took the opportunity to seize Han Zhong and declare himself its king. Appalled by this turn of events, Sun Quan made a pact with Wei to take back the land that Liu Bei had stolen.","Wei Wu tempur, Liu Bei rebut Han Zhong nyatakan raja sana. Terkejut, Sun Quan buat perjanjian Wei rebut kembali wilayah rampasan Liu Bei.",YES,
-1461,0,251,0x10F31,292,"As long as Wei and Shu existed, it would be impossible for Wu to achieve victory. The Wu that Sun Ce fought so hard for was but a mere shadow of its former self. The hope for victory faded day by day. However, undeterred, Taishi Ci marched towards Fan Castle with a sense of determination...","Selama Wei dan Shu masih ada, Wu tidak mungkin meraih kemenangan. Wu diperjuangkan Sun Ce begitu keras hanyalah bayangan dari kejayaannya di masa lalu. Harapan untuk meraih kemenangan memudar hari demi hari. Namun, tanpa gentar, Taishi Ci berbaris menuju Kastel Fan dengan tekad bulat...",YES,
+1461,0,251,0x10F31,292,"As long as Wei and Shu existed, it would be impossible for Wu to achieve victory. The Wu that Sun Ce fought so hard for was but a mere shadow of its former self. The hope for victory faded day by day. However, undeterred, Taishi Ci marched towards Fan Castle with a sense of determination...","Selama Wei dan Shu masih ada, Wu tidak mungkin meraih kemenangan. Wu diperjuangkan Sun Ce begitu keras hanyalah bayangan dari kejayaannya di masa lalu. Harapan untuk meraih kemenangan memudar hari demi hari. Namun, tanpa gentar, Taishi Ci berbaris menuju Istana Fan dengan tekad bulat...",YES,koreksi-manual
 1461,0,252,0x11055,308,"Amidst the turmoil of the Yellow Turban Rebellion and Dong Zhuo's tyranny, it was Cao Cao who seized the central plains and claimed the Imperial throne. Furthermore, after defeating Yuan Shao and taking the lands of He Bei, he began to look to the south and west to realize his ambition of uniting the land.","Di tengah kacau Pemberontakan Serban Kuning tirani Dong Zhuo, Cao Cao rebut dataran tengah klaim takhta kekaisaran. Kalahkan Yuan Shao rebut He Bei, arah pandangan selatan barat satukan negeri.",YES,koreksi-manual
 1461,0,253,0x11189,306,"Ma Chao's father, Ma Teng, was a devout supporter of the Han Dynasty. When Cao Cao seized the throne, he plotted Cao Cao's assassination but was discovered and executed. Seeking revenge for his father's murder, Ma Chao, garnered the support of the lords of Guan Zhong and set out to claim his vengeance...","Ayah Ma Chao Ma Teng pendukung setia Han. Cao Cao rebut takhta, ia rencana bunuh Cao Cao, terbongkar dihukum mati. Balas dendam ayah, Ma Chao dapat dukungan penguasa Guan Zhong berangkat balas...",YES,
 1461,0,254,0x112BB,302,"Despite having won the battle, Ma Chao's alliance soon fell apart due to Cao Cao's scheming. Ma Chao was allowed to escape by joining with Zhang Lu. Afterwards, Cao Cao further consolidated his power in He Bei but suffered a massive defeat at Chi Bi, leaving the balance of power in a delicate state. ","Walau menang, aliansi Ma Chao segera bubar tipu daya Cao Cao. Ma Chao kabur gabung Zhang Lu. Cao Cao perkuat kuasa He Bei, kalah telak Chi Bi keseimbangan tak stabil.",YES,

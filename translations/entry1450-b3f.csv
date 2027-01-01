@@ -868,12 +868,12 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,6187,0x3FB63,5,R : ,R:,YES,Entry1450 ensik cepat
 1450,0,6188,0x3FB68,10,C1Liu Bei,C1Liu Bei,YES,Entry1450 ensik cepat
 1450,0,6189,0x3FB72,48,R conquers Han Zhong and declares himself king.,R menaklukkan Han Zhong menyatakan dirinya.,YES,Entry1450 ensik cepat
-1450,0,6190,0x3FBD1,23,C1Battle of Fan Castle,C1Perang Kastel Fan,YES,Entry1450 ensik cepat
+1450,0,6190,0x3FBD1,23,C1Battle of Fan Castle,C1Perang Istana Fan,YES,Entry1450 ensik cepat
 1450,0,6191,0x3FBE8,5,R : ,R:,YES,Entry1450 ensik cepat
 1450,0,6192,0x3FBED,10,C1Guan Yu,C1Guan Yu,YES,Entry1450 ensik cepat
 1450,0,6193,0x3FBF7,38,R takes Xiang Yang and lays siege to ,R merebut Xiang Yang dan mengepung,YES,Entry1450 ensik cepat
 1450,0,6194,0x3FC1D,10,C1Cao Ren,C1Cao Ren,YES,Entry1450 ensik cepat
-1450,0,6195,0x3FC27,17,R at Fan Castle.,R di Kastel Fan.,YES,Entry1450 ensik cepat
+1450,0,6195,0x3FC27,17,R at Fan Castle.,R di Istana Fan.,YES,Entry1450 ensik cepat
 1450,0,6196,0x3FC65,10,C1Lu Meng,C1Lu Meng,YES,Entry1450 ensik cepat
 1450,0,6197,0x3FC6F,24,R raids Jing Prov. and ,Serangan R Jing Prov,YES,Entry1450 ensik cepat
 1450,0,6198,0x3FC87,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
@@ -977,10 +977,10 @@ Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
 1450,0,6296,0x409BA,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,6297,0x409C8,47,R advances onto Wu Zhang Plains and confronts ,R maju ke Wu Zhang Plains dan konfrontasi,YES,Entry1450 ensik cepat
 1450,0,6298,0x409F7,10,C1Sima Yi,C1Sima Yi,YES,Entry1450 ensik cepat
-1450,0,6299,0x40A31,26,C1Battle of He Fei Castle,C1Perang Kastel He Fei,YES,Entry1450 ensik cepat
+1450,0,6299,0x40A31,26,C1Battle of He Fei Castle,C1Perang Istana He Fei,YES,Entry1450 ensik cepat
 1450,0,6300,0x40A4B,5,R : ,R:,YES,Entry1450 ensik cepat
 1450,0,6301,0x40A50,11,C1Sun Quan,C1Sun Quan,YES,Entry1450 ensik cepat
-1450,0,6302,0x40A5B,42,R personally lays siege to He Fei Castle.,R secara pribadi serang Kastel He Fei.,YES,Entry1450 ensik cepat
+1450,0,6302,0x40A5B,42,R personally lays siege to He Fei Castle.,R secara pribadi serang Istana He Fei.,YES,Entry1450 ensik cepat
 1450,0,6303,0x40AB5,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry1450 ensik cepat
 1450,0,6304,0x40AC3,46,R dies on the battlefield of Wu Zhang Plains.,R mati di medan perang Wu Zhang Plains.,YES,Entry1450 ensik cepat
 1450,0,6305,0x40B21,10,C1Wei Yan,C1Wei Yan,YES,Entry1450 ensik cepat

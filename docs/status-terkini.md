@@ -11,6 +11,8 @@ Angka di bawah dihasilkan dari `translations/master-id-validated.csv`
 | Kata ganda (`yang yang`, `di di`, dst.) | **0** |
 | Tanda kutip tidak berpasangan (selisih > 1) | **0** |
 | `slot-nominal` (SlotLen < panjang asli → bukan batas nyata) | 220 (semuanya entry `10`) |
+| Konsistensi glosarium (`Kastel`/`kamp utama`/`Anda`/`kamu`) | **0** sisa (169 baris dirapikan) |
+| Kunci ganda di `tools/overrides.tsv` | **0** (2.782 kunci unik) |
 | Mepet tanpa sisa (muat, tak bisa ditambah karakter) | 2.080 |
 | Kalimat utuh yang dipadatkan < 55% panjang asli | 28 (sebagian wajar: teriakan perang, label UI) |
 | Entri tanpa CSV terjemahan | `1462` — **diverifikasi lewat render**: bukan LZP2, `TIM2: 0`, 0 string ASCII → data non-teks |
@@ -31,6 +33,7 @@ python tools/cek-overrides.py
 python tools/perbaiki-terjemahan.py
 python tools/validasi-terjemahan.py        # target: 0 pelanggaran
 python tools/laporan-slot.py --out docs/laporan-slot-sempit.md   # rincian baris mepet
+python tools/cek-overrides.py             # format overrides.tsv, 0 kunci ganda
 md5sum translations/master-id-validated.csv  # jalankan dua kali: harus sama (idempoten)
 ```
 
