@@ -1,0 +1,139 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+117,0,0,0x132c,10,Ye Castle,Istana Ye,YES,Entry 117 pesan stage
+117,0,1,0x1336,15,East Watchpost,Pos Jaga Tim.,YES,Entry 117 pesan stage
+117,0,2,0x1345,10,East Post,Pos Tim.,YES,Entry 117 pesan stage
+117,0,3,0x134f,15,Ye Castle Post,Pos Istana Ye,YES,Entry 117 pesan stage
+117,0,4,0x135e,13,Central Post,Pos Pusat,YES,Entry 117 pesan stage
+117,0,5,0x136b,10,West Post,Pos Bar.,YES,Entry 117 pesan stage
+117,0,6,0x1375,11,South Post,Pos Sel.,YES,Entry 117 pesan stage
+117,0,7,0x1380,16,South Watchpost,Pos Jaga Sel.,YES,Entry 117 pesan stage
+117,0,8,0x1390,20,Cao Cao's Main Camp,Kemah Utama Cao Cao,YES,Entry 117 pesan stage
+117,0,9,0x13a4,12,Second Gate,Gerbang 2,YES,Entry 117 pesan stage
+117,0,10,0x13b0,13,Central Gate,Gerbang Tgh,YES,Entry 117 pesan stage
+117,0,11,0x13bd,19,First Gate,Gerbang 1,YES,Entry 117 pesan stage
+117,0,12,0x13d0,17915,Ye Castle Main Camp,Kemah Utama Ist. Ye,YES,Entry 117 pesan stage
+117,0,13,0x59cb,21,C2Yuan Shao's Forces,C2Pas. Yuan Shao,YES,Entry 117 pesan stage
+117,0,14,0x59e0,27,R have produced catapults!,R sudah membuat katapel!,YES,Entry 117 pesan stage
+117,0,15,0x59fb,11,23More of,23Sisanya,YES,Entry 117 pesan stage
+117,0,16,0x5a06,21,C2Yuan Shao's Forces,C2Pas. Yuan Shao,YES,Entry 117 pesan stage
+117,0,17,0x5a1b,46,R have come out of hiding on the clifftop!,R keluar dari persembunyian di tebing!,YES,Entry 117 pesan stage
+117,0,18,0x5a49,12,C2Yuan Tang,C2Yuan Tang,YES,Entry 117 pesan stage
+117,0,19,0x5a55,7,R and,R dan,YES,Entry 117 pesan stage
+117,0,20,0x5a5c,13,C2Yuan Shang,C2Yuan Shang,YES,Entry 117 pesan stage
+117,0,21,0x5a69,16,R have arrived!,R sudah tiba!,YES,Entry 117 pesan stage
+117,0,22,0x5a79,10,00Defeat,00Kalahi,YES,Entry 117 pesan stage
+117,0,23,0x5a83,12,C2Yuan Shao,C2Yuan Shao,YES,Entry 117 pesan stage
+117,0,24,0x5a8f,41,R and trigger a battle for successor!,R dan picu perebutan takhta!,YES,Entry 117 pesan stage
+117,0,25,0x5ab8,21,C2Yuan Shao's Forces,C2Pas. Yuan Shao,YES,Entry 117 pesan stage
+117,0,26,0x5acd,24,R have been divided!,R sudah terpecah!,YES,Entry 117 pesan stage
+117,0,27,0x5ae5,10,C2Yuan Xi,C2Yuan Xi,YES,Entry 117 pesan stage
+117,0,28,0x5aef,18,R has arrived!,R sudah tiba!,YES,Entry 117 pesan stage
+117,0,29,0x5b01,21,C2Yuan Shao's Forces,C2Pas. Yuan Shao,YES,Entry 117 pesan stage
+117,0,30,0x5b16,38,R have launched a full-scale assault!,R melancarkan serbuan besar!,YES,Entry 117 pesan stage
+117,0,31,0x5b3c,16,00The gates to,00Gerbang ke,YES,Entry 117 pesan stage
+117,0,32,0x5b4c,12,C4Ye Castle,C4Istana Ye,YES,Entry 117 pesan stage
+117,0,33,0x5b58,18,R have opened!,R sudah buka!,YES,Entry 117 pesan stage
+117,0,34,0x5b6a,19,C1Cao Cao's Forces,C1Pas. Cao Cao,YES,Entry 117 pesan stage
+117,0,35,0x5b7d,26,R have changed direction!,R ganti arah!,YES,Entry 117 pesan stage
+117,0,36,0x5b97,64,23The attempt to trigger a battle for succession has failed!,23Upaya memicu perebutan takhta gagal!,YES,Entry 117 pesan stage
+117,0,37,0x5bd7,21,C2Yuan Shao's Forces,C2Pas. Yuan Shao,YES,Entry 117 pesan stage
+117,0,38,0x5bec,17,R are united!,R bersatu!,YES,Entry 117 pesan stage
+117,0,39,0x5bfd,10,C2Yuan Xi,C2Yuan Xi,YES,Entry 117 pesan stage
+117,0,40,0x5c07,17,R is enraged!,R murka!,YES,Entry 117 pesan stage
+117,0,41,0x5c18,21,C2Yuan Shao's forces,C2Pas. Yuan Shao,YES,Entry 117 pesan stage
+117,0,42,0x5c2d,24,R have begun defending,R mulai bertahan,YES,Entry 117 pesan stage
+117,0,43,0x5c45,30,C4Ye Castle's Main Gate,C4Gerbang Utama Ye,YES,Entry 117 pesan stage
+117,0,44,0x5c63,12,C2Yuan Shao,C2Yuan Shao,YES,Entry 117 pesan stage
+117,0,45,0x5c6f,35,R's elite forces have appeared!,Pas. Elit R muncul!,YES,Entry 117 pesan stage
+117,0,46,0x5c92,12,C2Yuan Shao,C2Yuan Shao,YES,Entry 117 pesan stage
+117,0,47,0x5c9e,47,R is rallying to uphold his family's honor!,R bangkit membela kehormatan keluarga!,YES,Entry 117 pesan stage
+117,0,48,0x5ccd,9,C1Cao Pi,C1Cao Pi,YES,Entry 117 pesan stage
+117,0,49,0x5cd6,222,R's forces are advancing!,Pas. R bergerak maju!,YES,Entry 117 pesan stage
+117,0,50,0x5db4,19,"With our numbers,","Jumlah kita,",YES,Entry 117 pesan stage
+117,0,51,0x5dc7,12,C2Yuan Shao,C2Yuan Shao,YES,Entry 117 pesan stage
+117,0,52,0x5dd3,80,R will be easily crushed... Take down the castle and bury him underneath.@03962,R akan remuk... Rebut istananya dan kubur dia di sana.@03962,YES,Entry 117 pesan stage
+117,0,53,0x5e23,24,My lord! The armies of,Tuanku! Pasukan,YES,Entry 117 pesan stage
+117,0,54,0x5e3b,11,C2Yuan Tan,C2Yuan Tan,YES,Entry 117 pesan stage
+117,0,55,0x5e46,7,R and,R dan,YES,Entry 117 pesan stage
+117,0,56,0x5e4d,13,C2Yuan Shang,C2Yuan Shang,YES,Entry 117 pesan stage
+117,0,57,0x5e5a,25,R are approaching!@03963,R mendekat!@03963,YES,Entry 117 pesan stage
+117,0,58,0x5e73,17,"So, the sons of","Jadi, putra",YES,Entry 117 pesan stage
+117,0,59,0x5e84,12,C2Yuan Shao,C2Yuan Shao,YES,Entry 117 pesan stage
+117,0,60,0x5e90,117,"R have come to save their pathetic father. Excellent, it will save me the nuisance of hunting them down later.@03964","R datang menyelamatkan ayah mereka yang memalukan. Bagus, aku tak perlu repot memburu mereka nanti.@03964",YES,Entry 117 pesan stage
+117,0,61,0x5f05,8,Ahh...,Ahh...,YES,Entry 117 pesan stage
+117,0,62,0x5f0d,6,C2Tan,C2Tan,YES,Entry 117 pesan stage
+117,0,63,0x5f13,4,"R,","R,",YES,Entry 117 pesan stage
+117,0,64,0x5f17,8,C2Shang,C2Shang,YES,Entry 117 pesan stage
+117,0,65,0x5f1f,76,R... It's about time! Now come and help me teach this enemy a lesson.@03965,R... Saatnya! Ayo bantu aku menghajar musuh ini.@03965,YES,Entry 117 pesan stage
+117,0,66,0x5f6b,62,"Leave it to me, father. I will cut him down personally!@03966","Serahkan padaku, Ayah. Aku akan menebasnya sendiri!@03966",YES,Entry 117 pesan stage
+117,0,67,0x5fa9,123,"No, this is too great a task to ask of one so young and unskilled. As the eldest, it is my duty to defeat the enemy!@03967","Tidak, tugas ini terlalu berat untuk yang semuda kau. Sebagai yang tertua, tugasku mengalahkan musuh!@03967",YES,Entry 117 pesan stage
+117,0,68,0x6024,119,"Brother, you seem intent on taking all the glory for yourself. Could it be you fear I am father's rightful heir?@03968","Kau ingin ambil semua kejayaan sendiri, Kakak? Apa kau takut akulah pewaris Ayah?@03968",YES,Entry 117 pesan stage
+117,0,69,0x609b,105,Hmph... This familial squabbling is amusing. Like watching a litter of pigs bickering over scraps.@03969,Hmph... Percekcokan keluarga ini lucu. Seperti melihat anak babi berebut sisa makanan.@03969,YES,Entry 117 pesan stage
+117,0,70,0x6104,14,My lord! Now,Tuanku! Kini,YES,Entry 117 pesan stage
+117,0,71,0x6112,10,C2Yuan Xi,C2Yuan Xi,YES,Entry 117 pesan stage
+117,0,72,0x611c,60,R has been sighted approaching with his army as well!@03970,R juga terlihat mendekat dengan pasukannya!@03970,YES,Entry 117 pesan stage
+117,0,73,0x6158,72,"Although incompetent, there is strength to be found in numbers. Defeat","Walau tak cakap, jumlah besar pun jadi kekuatan. Kalahkan",YES,Entry 117 pesan stage
+117,0,74,0x61a0,12,C2Yuan Shao,C2Yuan Shao,YES,Entry 117 pesan stage
+117,0,75,0x61ac,32,R before any more arrive!@03971,R sebelum yang lain tiba!@03971,YES,Entry 117 pesan stage
+117,0,76,0x61cc,88,"To die such an ignoble death... The future of our name rests with you, my sons...@03972","Mati tanpa kehormatan... Masa depan nama kita di tanganmu, putraku...@03972",YES,Entry 117 pesan stage
+117,0,77,0x6224,84,"F-Father?! No, there is no time for grief! I will lead our family to victory!@03973",A-Ayah?! Tak ada waktu berduka! Aku bawa keluarga kita menang!@03973,YES,Entry 117 pesan stage
+117,0,78,0x6278,89,"What are you saying?! As the eldest, it my birthright to lead! Stand down at once!@03974","Apa maksudmu?! Sebagai yang tertua, aku berhak memimpin! Mundur sekarang!@03974",YES,Entry 117 pesan stage
+117,0,79,0x62d1,120,Hmph... I knew they would fall apart... Now's our chance. Let us put an end to their quarreling once and for all.@03975,Hmph... Kutebak memang begini... Sekarang kesempatan kita. Akhiri pertengkaran mereka.@03975,YES,Entry 117 pesan stage
+117,0,80,0x6349,94,"Excellent. Now the collective force of the Yuans is ready to strike! All units, attack!@03976","Bagus. Kini seluruh pasukan Yuan siap menyerang! Semua unit, maju!@03976",YES,Entry 117 pesan stage
+117,0,81,0x63a7,140,For our family to bicker so... our departed lord surely weeps from the heavens. You must seize control and pull this family together!@03977,Keluarga kita bertengkar begini... Almarhum junjungan kita menangis di langit. Kau harus ambil kendali dan satukan keluarga ini!@03977,YES,Entry 117 pesan stage
+117,0,82,0x6433,93,"Hmm... Yes, you're right! Now is the time to show the world the strength of the Yuans!@03978","Hmm... Ya, kau benar! Kini saatnya menunjukkan kekuatan Yuan pada dunia!@03978",YES,Entry 117 pesan stage
+117,0,83,0x6490,124,So they've managed to band together. Surprising from one who bears the Yuan name. He must have someone helping him...@03979,Jadi mereka bisa bersatu juga. Mengejutkan untuk orang bermarga Yuan. Pasti ada yang membantunya...@03979,YES,Entry 117 pesan stage
+117,0,84,0x650c,140,For one as beautiful as you to be allowed to wilt in these suffocating environs is a tragedy. Join me... I will allow you to blossom.@03980,Keindahan sepertimu layu di tempat sesak ini adalah tragedi. Bergabunglah... Akan kubiarkan kau berbunga.@03980,YES,Entry 117 pesan stage
+117,0,85,0x6598,71,You arrogant lout. Sully the air with your filthy words no more.@03981,Dasar kurang ajar. Hentikan kata-kata kotormu.@03981,YES,Entry 117 pesan stage
+117,0,86,0x65df,73,How dare you try and seduce my wife in my presence! You shall die!@03982,Beraninya kau menggoda istriku di depanku! Kau akan mati!@03982,YES,Entry 117 pesan stage
+117,0,87,0x6628,30,"Now then, come with me.@03983","Sekarang, ikut aku.@03983",YES,Entry 117 pesan stage
+117,0,88,0x6646,97,"Such incredible strength... Nothing like my husband. Very well, I shall agree to join you.@03984","Kekuatan luar biasa... Tak seperti suamiku. Baiklah, aku setuju ikut.@03984",YES,Entry 117 pesan stage
+117,0,89,0x66a7,39,Wh-Whaat?! What are you saying?!@03985,A-Apa?! Apa maksudmu?!@03985,YES,Entry 117 pesan stage
+117,0,90,0x66ce,99,"Listen carefully! No matter what happens, as long as I remain, the Yuan family will triumph!@03986","Dengar! Apa pun yang terjadi, selama aku masih ada, keluarga Yuan akan menang!@03986",YES,Entry 117 pesan stage
+117,0,91,0x6731,6,I am,Aku,YES,Entry 117 pesan stage
+117,0,92,0x6737,11,C2Yuan Tan,C2Yuan Tan,YES,Entry 117 pesan stage
+117,0,93,0x6742,43,"R, rightful heir to the Yuan legacy!@03987","R, pewaris sah warisan Yuan!@03987",YES,Entry 117 pesan stage
+117,0,94,0x676d,86,Hmph! The only place your family's pathetic legacy belongs is in the afterlife!@03988,Hmph! Warisan keluargamu hanya layak di alam baka!@03988,YES,Entry 117 pesan stage
+117,0,95,0x67c3,103,The one to succeed the Yuan family should be one of skill! I will defeat you and prove my worth!@03989,Pewaris keluarga Yuan harus yang cakap! Aku kalahkan kau dan buktikan kemampuanku!@03989,YES,Entry 117 pesan stage
+117,0,96,0x682a,106,Boast all you like. The only legacy you leave behind will be that etched into your faded headstone.@03990,Bermegah saja. Warisan yang kau tinggalkan hanya nama di batu nisanmu.@03990,YES,Entry 117 pesan stage
+117,0,97,0x6894,77,He Bei is ours. Prepare to move out. We return to Xu Chang in triumph!@03991,He Bei milik kita. Bersiap. Kita kembali ke Xu Chang dengan jaya!@03991,YES,Entry 117 pesan stage
+117,0,98,0x68e1,30,Hmph. This must not be.@02780,Hmph. Ini tak boleh!@02780,YES,Entry 117 pesan stage
+117,0,99,0x68ff,44,"Leave the thinking to me, and defend.@00674","Biar aku yang berpikir, kau bertahan.@00674",YES,Entry 117 pesan stage
+117,0,100,0x692b,22,Such insolence!@04168,Kurang ajar!@04168,YES,Entry 117 pesan stage
+117,0,101,0x6941,24,Learn your place!@04169,Tahu tempatmu!@04169,YES,Entry 117 pesan stage
+117,0,102,0x6959,37,To be beaten by such as you...@02984,Dikalahkan orang sepertimu...@02984,YES,Entry 117 pesan stage
+117,0,103,0x697e,62,I can't believe it. I've never met someone so strong...@02991,Tak percaya. Belum pernah ada yang sekuat ini...@02991,YES,Entry 117 pesan stage
+117,0,104,0x69bc,36,I lost to someone like you...@02998,Kalah dari orang sepertimu...@02998,YES,Entry 117 pesan stage
+117,0,105,0x69e0,6,I am,Aku,YES,Entry 117 pesan stage
+117,0,106,0x69e6,11,C3Yuan Tan,C3Yuan Tan,YES,Entry 117 pesan stage
+117,0,107,0x69f1,43,"R, rightful heir to the Yuan legacy!@03987","R, pewaris sah warisan Yuan!@03987",YES,Entry 117 pesan stage
+117,0,108,0x6a1c,94,"Let us go! Our destruction of the enemy shall be swift, final and above all, beautiful!@00628","Maju! Kehancuran musuh akan cepat, tuntas, dan indah!@00628",YES,Entry 117 pesan stage
+117,0,109,0x6a7a,53,It takes more than that to get the jump on me!@00106,Butuh lebih dari itu untuk mengejutkanku!@00106,YES,Entry 117 pesan stage
+117,0,110,0x6aaf,46,Such a pathetic excuse for an ambush...@00676,Penyergapan yang menyedihkan...@00676,YES,Entry 117 pesan stage
+117,0,111,0x6add,91,"The banner of my house must not fall! Do whatever it takes, but stop the enemy here!@01090","Panji keluargaku tak boleh jatuh! Lakukan apa saja, hentikan musuh di sini!@01090",YES,Entry 117 pesan stage
+117,0,112,0x6b38,97,"The enemy is quite formidable... but, little do they know that my forces cannot be beaten!@01083",Musuh cukup tangguh... Tapi mereka tak tahu pasukanku tak terkalahkan!@01083,YES,Entry 117 pesan stage
+117,0,113,0x6b99,199,No... impossible. My clan has never known defeat...@01085,Tidak... Mustahil. Klan-ku belum pernah kalah...@01085,YES,Entry 117 pesan stage
+117,0,114,0x6c60,8,Defeat,Kalahi,YES,Entry 117 pesan stage
+117,0,115,0x6c68,5,C2%s,C2%s,YES,Entry 117 pesan stage
+117,0,116,0x6c6d,4,"R,","R,",YES,Entry 117 pesan stage
+117,0,117,0x6c71,5,C2%s,C2%s,YES,Entry 117 pesan stage
+117,0,118,0x6c76,4,"R,","R,",YES,Entry 117 pesan stage
+117,0,119,0x6c7a,5,C2%s,C2%s,YES,Entry 117 pesan stage
+117,0,120,0x6c7f,7,R and,R dan,YES,Entry 117 pesan stage
+117,0,121,0x6c86,9,C2%s,C2%s,YES,Entry 117 pesan stage
+117,0,122,0x6c8f,5,C1%s,C1%s,YES,Entry 117 pesan stage
+117,0,123,0x6c94,13,R withdraws.,R mundur.,YES,Entry 117 pesan stage
+117,0,124,0x6ca1,14,The gates of,Gerbang,YES,Entry 117 pesan stage
+117,0,125,0x6caf,5,C4%s,C4%s,YES,Entry 117 pesan stage
+117,0,126,0x6cb4,23,R open within 10 mins.,R buka dalam 10mnt.,YES,Entry 117 pesan stage
+117,0,127,0x6ccb,27,Enemy forces do not enter,Musuh tak boleh masuk,YES,Entry 117 pesan stage
+117,0,128,0x6ce6,8,C4%s,C4%s,YES,Entry 117 pesan stage
+117,0,129,0x6cee,794,Eliminate all enemy units.,Musnahkan semua musuh.,YES,Entry 117 pesan stage
+117,0,130,0x7008,37,There are three different routes to,Ada tiga jalur berbeda menuju,YES,Entry 117 pesan stage
+117,0,131,0x702d,12,C4Ye Castle,C4Istana Ye,YES,Entry 117 pesan stage
+117,0,132,0x7039,166,"R, and with the battlefield under your control, none of them should prove too strenuous. Once you break through the castle gates, all that remains will be to defeat","R, dan dengan medan perang di bawah kendalimu, tak satu pun terlalu berat. Setelah menembus gerbang istana, yang tersisa hanya mengalahkan",YES,Entry 117 pesan stage
+117,0,133,0x70df,12,C2Yuan Shao,C2Yuan Shao,YES,Entry 117 pesan stage
+117,0,134,0x70eb,70,"R. He is a proud man, however, and will not go easily. The fact that","R. Ia orang yang angkuh, tak akan menyerah mudah. Fakta bahwa",YES,Entry 117 pesan stage
+117,0,135,0x7131,17,C2his three sons,C2tiga putranya,YES,Entry 117 pesan stage
+117,0,136,0x7142,279,"R are nowhere to be seen is also a concern. Do not underestimate your enemy, and pay close attention to any changes in the balance of the battlefield.","R tak terlihat juga mengkhawatirkan. Jangan meremehkan musuh, dan awasi setiap perubahan keseimbangan medan perang.",YES,Entry 117 pesan stage
+117,0,137,0x7259,15,Ye Castle,Istana Ye,YES,Entry 117 pesan stage

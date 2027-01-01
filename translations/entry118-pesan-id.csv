@@ -1,0 +1,181 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+118,0,0,0x132c,20,Cao Cao's Main Camp,Kemah Utama Cao Cao,YES,Entry 118 pesan stage
+118,0,1,0x1340,17,North River Post,Pos S. Utara,YES,Entry 118 pesan stage
+118,0,2,0x1351,16,River Watchpost,Pos Jaga S.,YES,Entry 118 pesan stage
+118,0,3,0x1361,21,Tong Gate North Post,Pos Utara Tong Gate,YES,Entry 118 pesan stage
+118,0,4,0x1376,16,East River Post,Pos S. Timur,YES,Entry 118 pesan stage
+118,0,5,0x1386,20,Tong Gate East Post,Pos Timur Tong Gate,YES,Entry 118 pesan stage
+118,0,6,0x139a,19,Alliance Main Camp,Kemah Ut. Sekutu,YES,Entry 118 pesan stage
+118,0,7,0x13ad,17,North River Gate,Gerbang S. Utara,YES,Entry 118 pesan stage
+118,0,8,0x13be,30,East River Gate,Gerbang S.Timur,YES,Entry 118 pesan stage
+118,0,9,0x13dc,20,Tong Gate West Gate,Gerbang B.Tong Gate,YES,Entry 118 pesan stage
+118,0,10,0x13f0,21547,Tong Gate East Gate,Gerbang T.Tong Gate,YES,Entry 118 pesan stage
+118,0,11,0x681b,16,C1Allied Forces,C1Pas. Sekutu,YES,Entry 118 pesan stage
+118,0,12,0x682b,30,R have successfully defended,R berhasil dipertahankan,YES,Entry 118 pesan stage
+118,0,13,0x6849,18,C4Tong Gate,C4Tong Gate,YES,Entry 118 pesan stage
+118,0,14,0x685b,16,C1Allied Forces,C1Pas. Sekutu,YES,Entry 118 pesan stage
+118,0,15,0x686b,25,R have failed to defend,R gagal dipertahankan,YES,Entry 118 pesan stage
+118,0,16,0x6884,18,C4Tong Gate,C4Tong Gate,YES,Entry 118 pesan stage
+118,0,17,0x6896,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,Entry 118 pesan stage
+118,0,18,0x68a9,34,R in the river are retreating!,Pas. R di sungai mundur!,YES,Entry 118 pesan stage
+118,0,19,0x68cb,12,C4Tong Gate,C4Tong Gate,YES,Entry 118 pesan stage
+118,0,20,0x68d7,17,R has opened!,R sudah buka!,YES,Entry 118 pesan stage
+118,0,21,0x68e8,16,C1Allied Forces,C1Pas. Sekutu,YES,Entry 118 pesan stage
+118,0,22,0x68f8,17,R are advancing!,R maju!,YES,Entry 118 pesan stage
+118,0,23,0x6909,11,23More of,23Sisanya,YES,Entry 118 pesan stage
+118,0,24,0x6914,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,Entry 118 pesan stage
+118,0,25,0x6927,27,R have come out of hiding!,R keluar dari sembunyi!,YES,Entry 118 pesan stage
+118,0,26,0x6942,11,00Aid the,00Bantu,YES,Entry 118 pesan stage
+118,0,27,0x694d,16,C1Allied Forces,C1Pas. Sekutu,YES,Entry 118 pesan stage
+118,0,28,0x695d,24,R and turn them toward,R dan arahkan ke,YES,Entry 118 pesan stage
+118,0,29,0x6975,18,C4Tong Gate,C4Tong Gate,YES,Entry 118 pesan stage
+118,0,30,0x6987,12,C1Cheng Yin,C1Cheng Yin,YES,Entry 118 pesan stage
+118,0,31,0x6993,21,R has turned toward,R berbelok ke,YES,Entry 118 pesan stage
+118,0,32,0x69a8,18,C4Tong Gate,C4Tong Gate,YES,Entry 118 pesan stage
+118,0,33,0x69ba,11,C1Hou Xuan,C1Hou Xuan,YES,Entry 118 pesan stage
+118,0,34,0x69c5,21,R has turned toward,R berbelok ke,YES,Entry 118 pesan stage
+118,0,35,0x69da,18,C4Tong Gate,C4Tong Gate,YES,Entry 118 pesan stage
+118,0,36,0x69ec,11,C1Cheng Yi,C1Cheng Yi,YES,Entry 118 pesan stage
+118,0,37,0x69f7,21,R has turned toward,R berbelok ke,YES,Entry 118 pesan stage
+118,0,38,0x6a0c,18,C4Tong Gate,C4Tong Gate,YES,Entry 118 pesan stage
+118,0,39,0x6a1e,10,C2Cao Cao,C2Cao Cao,YES,Entry 118 pesan stage
+118,0,40,0x6a28,33,R's fleet is about to arrive!,Armada R hampir tiba!,YES,Entry 118 pesan stage
+118,0,41,0x6a49,10,C1Han Sui,C1Han Sui,YES,Entry 118 pesan stage
+118,0,42,0x6a53,16,R has rejected,R menolak,YES,Entry 118 pesan stage
+118,0,43,0x6a63,10,C1Ma Chao,C1Ma Chao,YES,Entry 118 pesan stage
+118,0,44,0x6a6d,16,R's request!,Permintaan R,YES,Entry 118 pesan stage
+118,0,45,0x6a7d,10,C1Ma Chao,C1Ma Chao,YES,Entry 118 pesan stage
+118,0,46,0x6a87,38,R is on the move toward the docks!,R bergerak ke dermaga!,YES,Entry 118 pesan stage
+118,0,47,0x6aad,9,C1Ma Dai,C1Ma Dai,YES,Entry 118 pesan stage
+118,0,48,0x6ab6,38,R is on the move toward the docks!,R bergerak ke dermaga!,YES,Entry 118 pesan stage
+118,0,49,0x6adc,10,C2Cao Cao,C2Cao Cao,YES,Entry 118 pesan stage
+118,0,50,0x6ae6,26,R's fleet has arrived!,Armada R sudah tiba!,YES,Entry 118 pesan stage
+118,0,51,0x6b00,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,Entry 118 pesan stage
+118,0,52,0x6b13,24,R are advancing toward,R maju menuju,YES,Entry 118 pesan stage
+118,0,53,0x6b2b,15,C4Tong Gate,C4Tong Gate,YES,Entry 118 pesan stage
+118,0,54,0x6b3a,22,23Reinforcements for,23Bala bantuan,YES,Entry 118 pesan stage
+118,0,55,0x6b50,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,Entry 118 pesan stage
+118,0,56,0x6b63,16,R have arrived!,R sudah tiba!,YES,Entry 118 pesan stage
+118,0,57,0x6b73,15,00Destroy the,00Hancurkan,YES,Entry 118 pesan stage
+118,0,58,0x6b82,19,C4floodgates,C4pintu air,YES,Entry 118 pesan stage
+118,0,59,0x6b95,9,C2Xu Zhu,C2Xu Zhu,YES,Entry 118 pesan stage
+118,0,60,0x6b9e,16,R is advancing!,R maju!,YES,Entry 118 pesan stage
+118,0,61,0x6bae,30,00The attempt to destroy the,00Upaya menghancurkan,YES,Entry 118 pesan stage
+118,0,62,0x6bcc,13,C4floodgates,C4pintu air,YES,Entry 118 pesan stage
+118,0,63,0x6bd9,22,R has been abandoned!,R telah ditinggalkan!,YES,Entry 118 pesan stage
+118,0,64,0x6bef,18,00Escape by ship!,00Kabur via kapal,YES,Entry 118 pesan stage
+118,0,65,0x6c01,63,41The flooding of the river has caused major casualties among,41Banjir sungai menimbulkan korban besar di,YES,Entry 118 pesan stage
+118,0,66,0x6c40,25,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,Entry 118 pesan stage
+118,0,67,0x6c59,9,C1Ma Dai,C1Ma Dai,YES,Entry 118 pesan stage
+118,0,68,0x6c62,19,R is advancing!,R maju!,YES,Entry 118 pesan stage
+118,0,69,0x6c75,10,C1Ma Chao,C1Ma Chao,YES,Entry 118 pesan stage
+118,0,70,0x6c7f,19,R is advancing!,R maju!,YES,Entry 118 pesan stage
+118,0,71,0x6c92,10,C1Han Sui,C1Han Sui,YES,Entry 118 pesan stage
+118,0,72,0x6c9c,58,R has defected! Ambush troops have come out of hiding!,R membelot! Pasukan sergap keluar dari sembunyi!,YES,Entry 118 pesan stage
+118,0,73,0x6cd6,16,C1Allied Forces,C1Pas. Sekutu,YES,Entry 118 pesan stage
+118,0,74,0x6ce6,38,R have been thrown into confusion by,R jadi kacau karena,YES,Entry 118 pesan stage
+118,0,75,0x6d0c,10,C2Han Sui,C2Han Sui,YES,Entry 118 pesan stage
+118,0,76,0x6d16,15,R's defection!,Pembelotan R!,YES,Entry 118 pesan stage
+118,0,77,0x6d25,27,33Several officers of the,33Beberapa perwira dari,YES,Entry 118 pesan stage
+118,0,78,0x6d40,16,C1Allied Forces,C1Pas. Sekutu,YES,Entry 118 pesan stage
+118,0,79,0x6d50,20,R have defected!,R membelot!,YES,Entry 118 pesan stage
+118,0,80,0x6d64,19,C2Cao Cao's Forces,C2Pasukan Cao Cao,YES,Entry 118 pesan stage
+118,0,81,0x6d77,41,R have launched a full-scale assault!,R melancarkan serbuan besar!,YES,Entry 118 pesan stage
+118,0,82,0x6da0,19,C1Ma Chao's Forces,C1Pas. Ma Chao,YES,Entry 118 pesan stage
+118,0,83,0x6db3,25,R have been isolated!,R terisolasi!,YES,Entry 118 pesan stage
+118,0,84,0x6dcc,10,C2Cao Cao,C2Cao Cao,YES,Entry 118 pesan stage
+118,0,85,0x6dd6,17,R has retreated!,R telah mundur!,YES,Entry 118 pesan stage
+118,0,86,0x6de7,7,00The,00Itu,YES,Entry 118 pesan stage
+118,0,87,0x6dee,13,C4Flood Gate,C4Pintu Air,YES,Entry 118 pesan stage
+118,0,88,0x6dfb,209,R appears to be firmly shut!,R tampak tertutup rapat!,YES,Entry 118 pesan stage
+118,0,89,0x6ecc,46,"Here at Tong Gate, I will have my revenge on","Di Tong Gate ini, kubalas dendam pada",YES,Entry 118 pesan stage
+118,0,90,0x6efa,10,C2Cao Cao,C2Cao Cao,YES,Entry 118 pesan stage
+118,0,91,0x6f04,52,"R! First, wipe out the enemy's forward bases!@03992",R! Hancurkan dulu markas depan musuh!@03992,YES,Entry 118 pesan stage
+118,0,92,0x6f38,70,The enemy attack is faltering... Now's our chance to retaliate!@03993,Serangan musuh melemah... Sekarang saatnya balas!@03993,YES,Entry 118 pesan stage
+118,0,93,0x6f7e,87,Wait! There's something not right about the enemy's movements. I suspect a trap.@03994,Tunggu! Gerak musuh mencurigakan. Aku curiga jebakan.@03994,YES,Entry 118 pesan stage
+118,0,94,0x6fd5,20,"Surely not, Master","Tak mungkin, Tuan",YES,Entry 118 pesan stage
+118,0,95,0x6fe9,10,C1Ma Chao,C1Ma Chao,YES,Entry 118 pesan stage
+118,0,96,0x6ff3,82,"R. Look at them flee! We can't win through defense alone! Everyone, attack!@03995","R. Lihat mereka kabur! Bertahan saja tak cukup! Semua, serang!@03995",YES,Entry 118 pesan stage
+118,0,97,0x7045,73,"Here they come... Now, surround them and leave none left standing!@03996",Mereka datang... Kepung dan habisi semuanya!@03996,YES,Entry 118 pesan stage
+118,0,98,0x708e,106,My lord! Enemy ships have been sighted approaching from the east! They appear headed for Tong Gate!@03997,Tuanku! Kapal musuh terlihat dari timur! Sepertinya menuju Tong Gate!@03997,YES,Entry 118 pesan stage
+118,0,99,0x70f8,70,"So this was their plan?! Everyone, move to reinforce Tong Gate!@03998","Jadi ini rencana mereka?! Semua, perkuat Tong Gate!@03998",YES,Entry 118 pesan stage
+118,0,100,0x713e,8,Master,Tuan,YES,Entry 118 pesan stage
+118,0,101,0x7146,10,C1Han Sui,C1Han Sui,YES,Entry 118 pesan stage
+118,0,102,0x7150,46,R! Attack the approaching naval forces!@03999,R! Serang armada yang mendekat!@03999,YES,Entry 118 pesan stage
+118,0,103,0x717e,95,"I can't, I must defend the main camp. Forgive me, for I cannot spare any additional men.@04000","Tak bisa, aku harus jaga kemah utama. Maaf, aku tak punya orang lebih.@04000",YES,Entry 118 pesan stage
+118,0,104,0x71dd,16,Does that fool,Apa si bodoh,YES,Entry 118 pesan stage
+118,0,105,0x71ed,10,C1Han Sui,C1Han Sui,YES,Entry 118 pesan stage
+118,0,106,0x71f7,38,R not see what is happening...?@04001,R tak lihat apa yang terjadi?@04001,YES,Entry 118 pesan stage
+118,0,107,0x721d,88,I have no choice... I must face them myself. Hurry! Intercept their naval forces!@04002,Tak ada pilihan... Aku hadapi sendiri. Cepat! Cegat armada mereka!@04002,YES,Entry 118 pesan stage
+118,0,108,0x7275,98,My lord! The rain has pushed the floodgate past its limit. It could collapse at any moment!@04003,Tuanku! Hujan membuat pintu air melewati batas. Bisa runtuh kapan saja!@04003,YES,Entry 118 pesan stage
+118,0,109,0x72d7,105,"That's it! Hurry, destroy the floodgate! Wash those boats away before the enemy reaches Tong Gate!@04004","Itu dia! Cepat, hancurkan pintu air! Hanyutkan kapal itu sebelum musuh tiba di Tong Gate!@04004",YES,Entry 118 pesan stage
+118,0,110,0x7340,53,This rain... combined with the enemy's movements...,Hujan ini... Ditambah gerak musuh...,YES,Entry 118 pesan stage
+118,0,111,0x7375,9,C2Xu Zhu,C2Xu Zhu,YES,Entry 118 pesan stage
+118,0,112,0x737e,47,R! Go and protect the floodgate at once!@04005,R! Jaga pintu air sekarang juga!@04005,YES,Entry 118 pesan stage
+118,0,113,0x73ad,103,The enemy has penetrated our defenses! Forget the floodgate! Protect the main camp at all costs!@04006,Musuh menembus pertahanan kita! Lupakan pintu air! Jaga kemah utama!@04006,YES,Entry 118 pesan stage
+118,0,114,0x7414,14,"Well played,","Bagus,",YES,Entry 118 pesan stage
+118,0,115,0x7422,10,C1Ma Chao,C1Ma Chao,YES,Entry 118 pesan stage
+118,0,116,0x742c,46,R. Men of your caliber are rare indeed.@04007,R. Orang sepertimu jarang ada.@04007,YES,Entry 118 pesan stage
+118,0,117,0x745a,11,Hmm... So,"Hmm, jadi",YES,Entry 118 pesan stage
+118,0,118,0x7465,10,C2Cao Cao,C2Cao Cao,YES,Entry 118 pesan stage
+118,0,119,0x746f,50,R's soldiers have infiltrated Tong Gate...@04008,Pasukan R sudah masuk Tong Gate...@04008,YES,Entry 118 pesan stage
+118,0,120,0x74a1,10,C1Ma Chao,C1Ma Chao,YES,Entry 118 pesan stage
+118,0,121,0x74ab,38,"R, your meddling is interfering with","R, campur tanganmu mengganggu",YES,Entry 118 pesan stage
+118,0,122,0x74d1,10,C2Cao Cao,C2Cao Cao,YES,Entry 118 pesan stage
+118,0,123,0x74db,19,R's plans...@04009,Rencana R...@04009,YES,Entry 118 pesan stage
+118,0,124,0x74ee,62,"I've had enough! From now on, I will side with Cao Cao!@04010",Cukup sudah! Mulai kini aku berpihak ke Cao Cao!@04010,YES,Entry 118 pesan stage
+118,0,125,0x752c,64,Now's as good a time as any. I hereby declare my allegiance to,Kini saat yang tepat. Kuserahkan kesetiaanku kepada,YES,Entry 118 pesan stage
+118,0,126,0x756c,10,C2Cao Cao,C2Cao Cao,YES,Entry 118 pesan stage
+118,0,127,0x7576,9,R!@04011,R!@04011,YES,Entry 118 pesan stage
+118,0,128,0x757f,7,Argh!,Argh!,YES,Entry 118 pesan stage
+118,0,129,0x7586,10,C2Han Sui,C2Han Sui,YES,Entry 118 pesan stage
+118,0,130,0x7590,16,"R, why...@04012","R, kenapa@04012",YES,Entry 118 pesan stage
+118,0,131,0x75a0,4,So,So,YES,Entry 118 pesan stage
+118,0,132,0x75a4,10,C2Han Sui,C2Han Sui,YES,Entry 118 pesan stage
+118,0,133,0x75ae,35,"R has made his move, has he?@04013","R sudah bergerak, ya?@04013",YES,Entry 118 pesan stage
+118,0,134,0x75d1,63,Soldiers of Guan Zhong! You have no chance at victory! Follow,Prajurit Guan Zhong! Kalian tak mungkin menang! Ikuti,YES,Entry 118 pesan stage
+118,0,135,0x7610,10,C2Han Sui,C2Han Sui,YES,Entry 118 pesan stage
+118,0,136,0x761a,39,R and join me or face your doom!@04014,R dan ikut aku atau binasa!@04014,YES,Entry 118 pesan stage
+118,0,137,0x7641,59,I'm not prepared to die... I have no choice but to follow,Aku belum siap mati... Terpaksa aku ikuti,YES,Entry 118 pesan stage
+118,0,138,0x767c,10,C2Cao Cao,C2Cao Cao,YES,Entry 118 pesan stage
+118,0,139,0x7686,10,R!@04015,R!@04015,YES,Entry 118 pesan stage
+118,0,140,0x7690,10,C2Han Sui,C2Han Sui,YES,Entry 118 pesan stage
+118,0,141,0x769a,30,R?! You've been working with,R?! Kau bekerja dengan,YES,Entry 118 pesan stage
+118,0,142,0x76b8,10,C2Cao Cao,C2Cao Cao,YES,Entry 118 pesan stage
+118,0,143,0x76c2,20,R all along?!@04016,R dari dulu?!@04016,YES,Entry 118 pesan stage
+118,0,144,0x76d6,108,Treasonous cur! My blade will be the last thing your traitorous hide ever sees before it impales you!@04017,Dasar pengkhianat! Pedangku yang terakhir kau lihat sebelum menembus tubuhmu!@04017,YES,Entry 118 pesan stage
+118,0,145,0x7742,48,"Can't you read the times, you fool? No one but","Tak paham situasi, bodoh? Hanya",YES,Entry 118 pesan stage
+118,0,146,0x7772,10,C2Cao Cao,C2Cao Cao,YES,Entry 118 pesan stage
+118,0,147,0x777c,35,R has a chance for victory!@04018,R yang bisa menang!@04018,YES,Entry 118 pesan stage
+118,0,148,0x779f,10,C1Ma Chao,C1Ma Chao,YES,Entry 118 pesan stage
+118,0,149,0x77a9,77,"R, you fought well. There is no need to throw your life away. Join me!@04019","R, kau bertarung bagus. Tak perlu buang hidupmu. Bergabunglah!@04019",YES,Entry 118 pesan stage
+118,0,150,0x77f6,96,I would endure the pain and anguish of a thousand deaths before joining the likes of you!@04020,Kutanggung sakit seribu kematian daripada ikut orang sepertimu!@04020,YES,Entry 118 pesan stage
+118,0,151,0x7856,74,Their forces have been split and weakened. That's enough for today.@04021,Pasukan mereka terpecah dan lemah. Cukup untuk hari ini.@04021,YES,Entry 118 pesan stage
+118,0,152,0x78a0,67,Victory is mine... but at what cost? I've lost everything...@04022,Kemenangan milikku... Tapi apa harganya? Semua hilang...@04022,YES,Entry 118 pesan stage
+118,0,153,0x78e3,53,My lord! Enemy reinforcements are approaching!@03273,Tuanku! Bala bantuan musuh mendekat!@03273,YES,Entry 118 pesan stage
+118,0,154,0x7918,56,"Hmph... So, this is as far as we go... No matter.@03731",Hmph... Sampai di sini... Tak apa.@03731,YES,Entry 118 pesan stage
+118,0,155,0x7950,24,A new challenger!@04130,Penantang baru!@04130,YES,Entry 118 pesan stage
+118,0,156,0x7968,17,We've won!@04131,Menang!@04131,YES,Entry 118 pesan stage
+118,0,157,0x7979,58,You thought you could escape? Now stop and face me!@02981,Kau kira bisa kabur? Berhenti dan hadapi aku!@02981,YES,Entry 118 pesan stage
+118,0,158,0x79b3,68,"I must defeat you! My duty demands it. Now, come and face me!@02987",Aku harus kalahkan kau! Tugasku menuntut itu. Ayo hadapi aku!@02987,YES,Entry 118 pesan stage
+118,0,159,0x79f7,50,You have no one to accompany you? Then die!@02993,Tak ada yang menemanimu? Mati saja!@02993,YES,Entry 118 pesan stage
+118,0,160,0x7a29,63,Attack is the best form of defense. Move forward as one!@00639,Serangan adalah pertahanan terbaik. Maju bersama!@00639,YES,Entry 118 pesan stage
+118,0,161,0x7a68,200,We'll break through the enemy lines by force of will!@00909,Kita tembus barisan musuh dengan tekad!@00909,YES,Entry 118 pesan stage
+118,0,162,0x7b30,8,Defeat,Kalahi,YES,Entry 118 pesan stage
+118,0,163,0x7b38,9,C2%s,C2%s,YES,Entry 118 pesan stage
+118,0,164,0x7b41,5,C1%s,C1%s,YES,Entry 118 pesan stage
+118,0,165,0x7b46,13,R withdraws.,R mundur.,YES,Entry 118 pesan stage
+118,0,166,0x7b53,6,Take,Raih,YES,Entry 118 pesan stage
+118,0,167,0x7b59,5,C4%s,C4%s,YES,Entry 118 pesan stage
+118,0,168,0x7b5e,7,R and,R dan,YES,Entry 118 pesan stage
+118,0,169,0x7b65,5,C4%s,C4%s,YES,Entry 118 pesan stage
+118,0,170,0x7b6a,17,R within 5 mins.,R 5mnt lagi,YES,Entry 118 pesan stage
+118,0,171,0x7b7b,27,Eliminate all enemy units.,Musnahkan semua musuh.,YES,Entry 118 pesan stage
+118,0,172,0x7b96,794,None of your units withdraw.,Tak ada unitmu yang mundur.,YES,Entry 118 pesan stage
+118,0,173,0x7eb0,34,Enemy forces are laying siege to,Musuh sedang mengepung,YES,Entry 118 pesan stage
+118,0,174,0x7ed2,12,C4Tong Gate,C4Tong Gate,YES,Entry 118 pesan stage
+118,0,175,0x7ede,47,R. The first priority is to keep them at bay.,R. Prioritas utama adalah menahan mereka.,YES,Entry 118 pesan stage
+118,0,176,0x7f0d,12,C4Tong Gate,C4Tong Gate,YES,Entry 118 pesan stage
+118,0,177,0x7f19,26,"R is well fortified, but","R dibentengi kuat, tapi",YES,Entry 118 pesan stage
+118,0,178,0x7f33,10,C2Cao Cao,C2Cao Cao,YES,Entry 118 pesan stage
+118,0,179,0x7f3d,371,"R is sure to have devised a strategy to break through. It will be no easy matter to see through the enemy's plans, but you have the geographical advantage. Maintain your composure, and deal flexibly with whatever the enemy throws at you.","R pasti sudah menyusun siasat untuk menembus. Menerka rencana musuh tak mudah, tapi kau punya keunggulan geografis. Jaga ketenangan, dan hadapi apa pun yang dilempar musuh dengan lentur.",YES,Entry 118 pesan stage

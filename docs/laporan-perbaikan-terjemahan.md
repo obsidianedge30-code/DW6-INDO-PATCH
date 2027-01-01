@@ -1081,3 +1081,23 @@ Berkas: `entry115-pesan-id.csv`, `entry116-pesan-id.csv`.
 `Blue Dragon` → `Naga Biru`, nama tokoh/tempat dibiarkan asli.
 Delapan baris dipendekkan sebelum CSV ditulis agar muat slot (`@03929`, `@03937`,
 `@03941`, `@03948`, `@03957`, `@03718`, `@03734`).
+
+### Batch kedua puluh lima: entry 117 (138) + 118 (180) string — selesai
+
+Istana Ye (perebutan takhta antar putra Yuan Shao) dan Tong Gate (Ma Chao vs.
+Cao Cao: pintu air, armada sungai, pembelotan Han Sui).
+Berkas: `entry117-pesan-id.csv`, `entry118-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `R and trigger a battle for successor!` | `R dan picu perebutan takhta!` |
+| `R has defected! Ambush troops have come out of hiding!` | `R membelot! Pasukan sergap keluar dari sembunyi!` |
+| `00Escape by ship!` | `00Kabur via kapal` |
+| `Enemy forces are laying siege to` | `Musuh sedang mengepung` |
+
+`Watchpost` → `Pos Jaga`, `River` → `S.` (`Pos S. Utara`, `Gerbang S.Timur`),
+`floodgates` → `pintu air`, `Alliance Main Camp` → `Kemah Ut. Sekutu`,
+`docks` → `dermaga`, `Defeat`/`Eliminate` → `Kalahi`/`Musnahkan`.
+Tujuh baris dipendekkan sebelum CSV ditulis (`@03971`, `@03977`, `@03991`,
+`@02780`, `@02998`, `@04001`, `@04012`); fragmen nama (`C2Yuan Tan`, `C2Tan`)
+dan placeholder `%s` dibiarkan apa adanya.
