@@ -1,0 +1,13 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+110,0,0,0x5fe8,62,00Defeat as many enemies as possible before time runs out!,00Habiskan musuh sebanyak mungkin sebelum waktu habis!,YES,Entry110 pesan stage Wu Zhang
+110,0,1,0x6026,8,C2Lu Bu,C2Lu Bu,YES,Entry110 pesan stage Wu Zhang
+110,0,2,0x602e,16,R has appeared!,R muncul!,YES,Entry110 pesan stage Wu Zhang
+110,0,3,0x603e,62,00Enemy reinforcements have arrived!,00Bala bantuan musuh sudah tiba!,YES,Entry110 pesan stage Wu Zhang
+110,0,4,0x607c,208,"This will be the final battle. My friends, lend me your aid!@03660","Ini perang terakhir. Kawan, bantu aku!@03660",YES,Entry110 pesan stage Wu Zhang
+110,0,5,0x614c,8,Defeat,Kalahi,YES,Entry110 pesan stage Wu Zhang
+110,0,6,0x6154,9,C2%s,C2%s,YES,Entry110 pesan stage Wu Zhang
+110,0,7,0x615d,5,C1%s,C1%s,YES,Entry110 pesan stage Wu Zhang
+110,0,8,0x6162,13,R withdraws.,R mundur.,YES,Entry110 pesan stage Wu Zhang
+110,0,9,0x616f,5,Void,Nol,YES,Entry110 pesan stage Wu Zhang
+110,0,10,0x6174,5,Void,Nol,YES,Entry110 pesan stage Wu Zhang
+110,0,11,0x6179,907,Void,Nol,YES,Entry110 pesan stage Wu Zhang

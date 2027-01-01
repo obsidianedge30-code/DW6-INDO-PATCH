@@ -1032,3 +1032,18 @@ Berkas: `entry106`, `entry107`, `entry108` (`-pesan-id.csv`).
 Glosarium baru: `wind trap` → `jr. angin`, `fire pit` → `lubang api`,
 `flame battery` → `baterai api`, `central passage` → `lorong tengah`,
 `palace square` → `alun-alun`.
+
+### Batch kedua puluh dua: entry 109 (149) + 110 (12) + 111 (11) string — selesai
+
+**Wu Zhang** (rencana dua tahap Zhuge Liang, Wei Yan memberontak) plus dua entry kecil
+mode tantangan Lu Bu.
+Berkas: `entry109`, `entry110`, `entry111` (`-pesan-id.csv`).
+
+| Sebelum | Sesudah |
+|---|---|
+| `R's first plan has succeeded!` / `second plan` | `Rencana pertama R berhasil!` / `Rencana kedua R berhasil!` |
+| `Grrr... Enemy... no escape... Me... pursue!` | `Grrr... Musuh... tak lolos... Kejar!` |
+| `Prime Minister! Our forces have arrived!` | `Perdana Menteri! Pasukan kita sudah tiba` |
+| `00Survive a battlefield where a single blow can claim your life!` | `00Bertahan di medan perang di mana satu pukulan bisa mematikan!` |
+
+Placeholder `Void` pada entry 110/111 → `Nol`.

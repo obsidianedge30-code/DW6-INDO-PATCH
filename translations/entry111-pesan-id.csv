@@ -1,0 +1,12 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+111,0,0,0x517f,8,C2Lu Bu,C2Lu Bu,YES,Entry111 pesan stage Wu Zhang
+111,0,1,0x5187,16,R has appeared!,R muncul!,YES,Entry111 pesan stage Wu Zhang
+111,0,2,0x5197,89,00Survive a battlefield where a single blow can claim your life!,00Bertahan di medan perang di mana satu pukulan bisa mematikan!,YES,Entry111 pesan stage Wu Zhang
+111,0,3,0x51f0,208,"This will be the final battle. My friends, lend me your aid!@03660","Ini perang terakhir. Kawan, bantu aku!@03660",YES,Entry111 pesan stage Wu Zhang
+111,0,4,0x52c0,8,Defeat,Kalahi,YES,Entry111 pesan stage Wu Zhang
+111,0,5,0x52c8,9,C2%s,C2%s,YES,Entry111 pesan stage Wu Zhang
+111,0,6,0x52d1,5,C1%s,C1%s,YES,Entry111 pesan stage Wu Zhang
+111,0,7,0x52d6,13,R withdraws.,R mundur.,YES,Entry111 pesan stage Wu Zhang
+111,0,8,0x52e3,5,Void,Nol,YES,Entry111 pesan stage Wu Zhang
+111,0,9,0x52e8,5,Void,Nol,YES,Entry111 pesan stage Wu Zhang
+111,0,10,0x52ed,907,Void,Nol,YES,Entry111 pesan stage Wu Zhang
