@@ -19,6 +19,11 @@ Angka di bawah dihasilkan dari `translations/master-id-validated.csv`
 Entry yang sudah diterjemahkan penuh: `10`, `35`, `36`, `81`, `1450`, `1459`,
 `1460`, `1461`, `65`–`127`, dan `SLUS`.
 
+## Cara memasang patch
+
+Panduan lengkap (jalur pemain & jalur build dari repo, plus error umum):
+[`docs/CARA-PASANG.md`](CARA-PASANG.md).
+
 ## Cara memverifikasi sendiri
 
 ```bash

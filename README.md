@@ -6,6 +6,10 @@ Repositori ini berisi skrip dan data kerja untuk membuat patch lokalisasi
 > Status: **WIP — belum final**. Skrip menulis ke salinan ISO kerja dan tidak
 > mengubah ISO asli.
 
+**Baru di sini? Baca dulu → [`docs/CARA-PASANG.md`](docs/CARA-PASANG.md)**
+(panduan memasang ISO hasil patch, atau membangun sendiri dari repo, langkah
+demi langkah + daftar error umum).
+
 ## Status patch
 
 Sudah dikerjakan (per commit terakhir):
@@ -17,7 +21,7 @@ Sudah dikerjakan (per commit terakhir):
 - Seluruh bank pesan stage `65`–`127` (63 entry, 7.121 string) — tuntas.
 - Pembuatan salinan ISO, patch entry, pembaruan indeks, dan verifikasi hasil.
 
-Belum selesai:
+Catatan yang sudah ditutup (disimpan sebagai jejak audit):
 
 - **Entri `65`–`127`** (bank pesan per stage: label peta, objektif, pengumuman,
   briefing taktis): **SELESAI 63/63** — 7.121 string, entry `65`–`127`.
@@ -43,7 +47,14 @@ Belum selesai:
   *mepet tanpa sisa* (muat sempurna, hanya tidak bisa ditambah karakter).
   Rincian per entry: `docs/laporan-slot-sempit.md`
   (`python tools/laporan-slot.py --out docs/laporan-slot-sempit.md`).
-- Beberapa layout perlu dicek visual di PCSX2 (`docs/cek-akhir.txt`).
+
+Sisa pekerjaan (opsional, tidak menghalangi bermain):
+
+- **Cek visual di PCSX2** (`docs/cek-akhir.txt`) — laporkan layar yang tumpang
+  tindih/terpotong.
+- **Bagian yang butuh berkas di luar repo**: menu `SLUS_217.74` dan label menu
+  berupa gambar. Rinciannya di
+  [`docs/CARA-PASANG.md` bagian C](docs/CARA-PASANG.md#c-bagian-yang-belum-bisa-diotomasi-dari-repo).
 
 ## Status terjemahan
 
@@ -60,7 +71,10 @@ Pakai CSV gabungan yang sudah tervalidasi:
 .\scripts\14b-patch-massal.ps1  -TranslationCsv .\translations\master-id-validated.csv
 ```
 
-## Persiapan
+## Persiapan (ringkas)
+
+Panduan lengkap + perintah siap tempel ada di
+[`docs/CARA-PASANG.md`](docs/CARA-PASANG.md). Ringkasnya:
 
 - Windows dengan PowerShell 5.1 atau lebih baru.
 - 7-Zip (`7z.exe`) terpasang.
@@ -122,12 +136,14 @@ skrip tersebut.
 - `translations/` — CSV terjemahan per entry + payload biner untuk splice (lihat `translations/README.md`).
 - `linkdata-idx-benar.csv` — referensi indeks LINKDATA.
 - `peta-iso.csv` — pemetaan file hasil ekstraksi ISO.
+- `docs/CARA-PASANG.md` — **panduan memasang/membangun ISO patch** (jalur pemain & jalur build, error umum).
 - `docs/catatan-analisis-awal.md` — catatan format LINKDATA, SLUS, dan hasil analisis.
 - `docs/cek-akhir.txt` — daftar pemeriksaan visual di PCSX2.
 - `docs/laporan-perbaikan-terjemahan.md` — laporan perbaikan terjemahan (sebelum/sesudah), 22 lapis pemeriksaan.
 - `docs/status-terkini.md` — snapshot angka audit terkini + cara memverifikasi sendiri.
+- `docs/laporan-slot-sempit.md` — daftar baris "mepet" per entry (hasil `tools/laporan-slot.py`).
 - `tools/README.md` — penjelasan tiap skrip bantu dan aturan menambah override.
-- `tools/` — skrip bantu Python (`perbaiki-terjemahan.py`, `validasi-terjemahan.py`, `cek-overrides.py`) + `overrides.tsv`.
+- `tools/` — skrip bantu Python (`perbaiki-terjemahan.py`, `validasi-terjemahan.py`, `cek-overrides.py`, `laporan-slot.py`, `render-entry.py`) + `overrides.tsv`.
 - `CONTRIBUTING.md` — aturan kontribusi, data, dan pemeriksaan sebelum commit.
 - `.gitignore` — mengabaikan ISO, biner, arsip, hasil kerja, dan file sampah.
 
