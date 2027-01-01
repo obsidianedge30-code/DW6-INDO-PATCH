@@ -1,0 +1,81 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+86,0,0,0x132c,18,Jiang Ling Castle,Istana Jiang Ling,YES,Entry86 pesan stage
+86,0,1,0x133e,23,Jiang Ling Castle Post,Pos Istana Jiang Ling,YES,Entry86 pesan stage
+86,0,2,0x1355,17,Chang Sha Castle,Istana Chang Sha,YES,Entry86 pesan stage
+86,0,3,0x1366,20,Chang Sha East Fort,Benteng T Chang Sha,YES,Entry86 pesan stage
+86,0,4,0x137a,15,Wu Ling Castle,Istana Wu Ling,YES,Entry86 pesan stage
+86,0,5,0x1389,15,Ling Ling Post,Pos Ling Ling,YES,Entry86 pesan stage
+86,0,6,0x1398,19,Wu Ling South Fort,Benteng S. Wu Ling,YES,Entry86 pesan stage
+86,0,7,0x13ab,21,Chang Sha South Post,Pos Slt. Chang Sha,YES,Entry86 pesan stage
+86,0,8,0x13c0,21,Chang Sha South Camp,Kemah Sel. Chang Sha,YES,Entry86 pesan stage
+86,0,9,0x13d5,17,Ling Ling Castle,Istana Ling Ling,YES,Entry86 pesan stage
+86,0,10,0x13e6,10129,Ling Ling Castle Post,Pos Istana Ling Ling,YES,Entry86 pesan stage
+86,0,11,0x3b77,17,C1Lu Bu's Forces,C1Pasukan Lu Bu,YES,Entry86 pesan stage
+86,0,12,0x3b88,20,R are advancing!,R maju!,YES,Entry86 pesan stage
+86,0,13,0x3b9c,10,C2Liu Bei,C2Liu Bei,YES,Entry86 pesan stage
+86,0,14,0x3ba6,39,R's reinforcements are approaching!,Bala bantuan R mendekat!,YES,Entry86 pesan stage
+86,0,15,0x3bcd,11,C2Zhao Yun,C2Zhao Yun,YES,Entry86 pesan stage
+86,0,16,0x3bd8,28,R's Forces have arrived!,Pasukan R sudah tiba!,YES,Entry86 pesan stage
+86,0,17,0x3bf4,12,C2Guan Ping,C2Guan Ping,YES,Entry86 pesan stage
+86,0,18,0x3c00,28,R's Forces have arrived!,Pasukan R sudah tiba!,YES,Entry86 pesan stage
+86,0,19,0x3c1c,11,C2Yue Ying,C2Yue Ying,YES,Entry86 pesan stage
+86,0,20,0x3c27,28,R's Forces have arrived!,Pasukan R sudah tiba!,YES,Entry86 pesan stage
+86,0,21,0x3c43,10,C2Guan Yu,C2Guan Yu,YES,Entry86 pesan stage
+86,0,22,0x3c4d,19,R is advancing!,R maju ke,YES,Entry86 pesan stage
+86,0,23,0x3c60,12,C2Zhang Fei,C2Zhang Fei,YES,Entry86 pesan stage
+86,0,24,0x3c6c,19,R is advancing!,R maju ke,YES,Entry86 pesan stage
+86,0,25,0x3c7f,11,C2Yue Ying,C2Yue Ying,YES,Entry86 pesan stage
+86,0,26,0x3c8a,18,R is inspired!,R semangat!,YES,Entry86 pesan stage
+86,0,27,0x3c9c,12,C2Guan Ping,C2Guan Ping,YES,Entry86 pesan stage
+86,0,28,0x3ca8,15,R is inspired!,R semangat!,YES,Entry86 pesan stage
+86,0,29,0x3cb7,11,23More of,23Lagi,YES,Entry86 pesan stage
+86,0,30,0x3cc2,10,C2Liu Bei,C2Liu Bei,YES,Entry86 pesan stage
+86,0,31,0x3ccc,41,R's soldiers have come out of hiding!,Pasukan R keluar dari persembunyian!,YES,Entry86 pesan stage
+86,0,32,0x3cf5,19,C4Ling Ling Castle,C4Istana Ling Ling,YES,Entry86 pesan stage
+86,0,33,0x3d08,104,R has fallen!,R gugur!,YES,Entry86 pesan stage
+86,0,34,0x3d70,87,Hmph! You dare to measure yourself against me. I will crush you where you stand!@03383,Hmph! Berani kau mengukur diri padaku. Kuhancurkan kau di tempatmu!@03383,YES,Entry86 pesan stage
+86,0,35,0x3dc7,73,Numbers matter very little against me! Forget about them! Forward!@03384,Jumlah tak berarti lawanku! Lupakan itu! Maju!@03384,YES,Entry86 pesan stage
+86,0,36,0x3e10,6,I am,Aku,YES,Entry86 pesan stage
+86,0,37,0x3e16,12,C2Guan Ping,C2Guan Ping,YES,Entry86 pesan stage
+86,0,38,0x3e22,11,"R, son of","R, anak",YES,Entry86 pesan stage
+86,0,39,0x3e2d,10,C2Guan Yu,C2Guan Yu,YES,Entry86 pesan stage
+86,0,40,0x3e37,27,R! I shall face you!@03385,R! Kuhadapi kau!@03385,YES,Entry86 pesan stage
+86,0,41,0x3e52,86,Things have gone as I expected. Now is the time. Let us show them our strength!@03386,Semua sesuai dugaanku. Kini saatnya. Tunjukkan kekuatan kita!@03386,YES,Entry86 pesan stage
+86,0,42,0x3ea8,57,"You will be punished for your acts of injustice! And I,","Kau akan dihukum karena ketidakadilanmu! Dan aku,",YES,Entry86 pesan stage
+86,0,43,0x3ee1,10,C2Guan Yu,C2Guan Yu,YES,Entry86 pesan stage
+86,0,44,0x3eeb,36,"R, shall be the one to do it!@03387","R, yang akan melakukannya!@03387",YES,Entry86 pesan stage
+86,0,45,0x3f0f,88,"I see, so you would leave the center open? Then we shall start our attack there.@03388","Oh, kau biarkan tengah terbuka? Kami mulai serangan dari sana.@03388",YES,Entry86 pesan stage
+86,0,46,0x3f67,8,C1Lu Bu,C1Lu Bu,YES,Entry86 pesan stage
+86,0,47,0x3f6f,91,"R, I have come to repay you for our last encounter! This time, you will not survive!@03389","R, aku datang membalas pertemuan terakhir kita! Kali ini kau takkan hidup!@03389",YES,Entry86 pesan stage
+86,0,48,0x3fca,88,"That look.. I can see some purpose in your eyes. Yet, I have my duty! I will win!@03390",Tatapan itu.. Ada tujuan di matamu. Tapi aku punya tugas! Aku menang!@03390,YES,Entry86 pesan stage
+86,0,49,0x4022,81,"Fight a woman? I can't... No, in war there is no man or woman. To battle!!@03391","Melawan wanita? Aku tak bisa... Tidak, dalam perang tak ada beda. Maju!!@03391",YES,Entry86 pesan stage
+86,0,50,0x4073,29,You should have listened to,Kau harusnya dengar,YES,Entry86 pesan stage
+86,0,51,0x4090,12,C1Diao Chan,C1Diao Chan,YES,Entry86 pesan stage
+86,0,52,0x409c,41,"R when you had the chance, vermin!@03392","R saat masih sempat, hama!@03392",YES,Entry86 pesan stage
+86,0,53,0x40c5,81,My lord! Enemy reinforcements appear to be pushing in from multiple sides!@03361,Tuanku! Bala bantuan musuh tampak mendesak dari berbagai arah!@03361,YES,Entry86 pesan stage
+86,0,54,0x4116,59,"With this spear, I shall drive off the enemies of my lord","Dengan tombak ini, kausir musuh tuanku",YES,Entry86 pesan stage
+86,0,55,0x4151,10,C2Liu Bei,C2Liu Bei,YES,Entry86 pesan stage
+86,0,56,0x415b,9,R!@03377,R!@03377,YES,Entry86 pesan stage
+86,0,57,0x4164,15,"For honor! I,","Demi hormat,",YES,Entry86 pesan stage
+86,0,58,0x4173,11,C2Yue Ying,C2Yue Ying,YES,Entry86 pesan stage
+86,0,59,0x417e,62,"R, wife of the Sleeping Dragon, shall be your opponent!@03379","R, istri Naga Tidur, jadi lawanmu!@03379",YES,Entry86 pesan stage
+86,0,60,0x41bc,25,"Now, a fair fight!@04118","Sekarang, adil!@04118",YES,Entry86 pesan stage
+86,0,61,0x41d5,29,Huh? You running away?@04119,Hah? Mau kabur?@04119,YES,Entry86 pesan stage
+86,0,62,0x41f2,27,"Hey, this'll be fun!@04120","Hei, ini akan seru!@04120",YES,Entry86 pesan stage
+86,0,63,0x420d,163,"Not today, pal!@04121",Tidak hari ini!@04121,YES,Entry86 pesan stage
+86,0,64,0x42b0,8,Defeat,Kalahi,YES,Entry86 pesan stage
+86,0,65,0x42b8,9,C2%s,C2%s,YES,Entry86 pesan stage
+86,0,66,0x42c1,5,C1%s,C1%s,YES,Entry86 pesan stage
+86,0,67,0x42c6,13,R withdraws.,R mundur.,YES,Entry86 pesan stage
+86,0,68,0x42d3,6,Take,Raih,YES,Entry86 pesan stage
+86,0,69,0x42d9,5,C4%s,C4%s,YES,Entry86 pesan stage
+86,0,70,0x42de,7,R and,R dan,YES,Entry86 pesan stage
+86,0,71,0x42e5,5,C4%s,C4%s,YES,Entry86 pesan stage
+86,0,72,0x42ea,13,R in 10 min.,R 10mnt lagi,YES,Entry86 pesan stage
+86,0,73,0x42f7,41,Defeat 10 or more enemy units in 15 min.,Habiskan 10+ unit musuh dalam 15mnt.,YES,Entry86 pesan stage
+86,0,74,0x4320,812,Player maintains at least 60%% Life for 10 min.,Nyawa pemain tetap minimal 60%% selama 10mnt.,YES,Entry86 pesan stage
+86,0,75,0x464c,30,To reach the enemy commander,Untuk capai komandan musuh,YES,Entry86 pesan stage
+86,0,76,0x466a,10,C2Liu Bei,C2Liu Bei,YES,Entry86 pesan stage
+86,0,77,0x4674,222,"R, you must first defeat the northern or eastern group of enemy bases. At first, your army will be surrounded by enemy forces, making it risky to get overly involved in either attack. To make matters worse, the enemy has","R, kau harus dulu menghabisi kelompok markas musuh di utara atau timur. Awalnya pasukanmu dikepung musuh, jadi berisiko terlibat terlalu jauh di salah satu serangan. Lebih buruk lagi, musuh punya",YES,Entry86 pesan stage
+86,0,78,0x4752,14,C2Zhuge Liang,C2Zhuge Liang,YES,Entry86 pesan stage
+86,0,79,0x4760,208,R as their strategist. There can be no doubt that they are up to something.,R sebagai ahli siasat. Tak diragukan lagi mereka merencanakan sesuatu.,YES,Entry86 pesan stage

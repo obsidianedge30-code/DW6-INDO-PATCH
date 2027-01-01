@@ -885,3 +885,17 @@ Berkas: `translations/entry84-pesan-id.csv`, `translations/entry85-pesan-id.csv`
 
 Nama tempat tetap asli: `Jiang Ling`, `Chang Sha`, `Wu Ling`, `Ling Ling`, `Jing`.
 `Imperial Seal` → `Segel Kaisar`, `Sleeping Dragon` → `Naga Tidur` (konsisten).
+
+### Batch kedua belas: entry 86 (80 string) & entry 87 (89 string) — selesai
+
+Lanjutan **Jing** (Lu Bu vs Shu) dan **He Fei** (Wei vs Wu).
+Berkas: `translations/entry86-pesan-id.csv`, `translations/entry87-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `Numbers matter very little against me! Forget about them! Forward!` | `Jumlah tak berarti lawanku! Lupakan itu! Maju!` |
+| `You should have listened to` … `when you had the chance, vermin!` | `Kau harusnya dengar` … `R saat masih sempat, hama!` |
+| `R would've had our heads if we had lost He Fei.` | `Kepala kita melayang bila He Fei jatuh, R.` |
+| `R has fallen to the` … `East He Fei Castle` | `R gugur karena` … `C4Istana T He Fei` |
+
+`drawbridge` → `jembatan`, `Watchpost` → `Pos Jaga`, singkatan arah `T./B./BL/TL`.

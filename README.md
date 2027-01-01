@@ -20,7 +20,7 @@ Belum selesai:
 
 - **Entri `65`–`127`** (bank pesan per stage: label peta, objektif, pengumuman,
   briefing taktis) baru terbuka setelah ekstraksi ISO: **6.900 string**, baru
-  entry `65`–`85` yang selesai. Sisanya dikerjakan bertahap.
+  entry `65`–`87` yang selesai. Sisanya dikerjakan bertahap.
 - **Entri `1462`** (3.857 byte) tidak memuat string yang bisa diterjemahkan
   (hasil ekstraksi: 0 string) — kemungkinan data grafis/padding atau LZP2.
   Perlu render `31`/`32` untuk memastikan tidak ada teks yang terlewat.
@@ -30,7 +30,7 @@ Belum selesai:
 
 ## Status terjemahan
 
-Seluruh 15.236 baris terjemahan sudah divalidasi: **0 baris** yang akan dilewati
+Seluruh 15.405 baris terjemahan sudah divalidasi: **0 baris** yang akan dilewati
 `14/14b-patch-massal.ps1`, tidak ada lagi token `R`, `<ESC>xx`, `%s`, atau tag `@NNNN`
 yang hilang, dan 4 baris kontaminasi tafsir di ensiklopedia sudah diganti.
 Dialog entry `10` (3.072 baris) ditulis ulang karena urutan kalimatnya terbalik.

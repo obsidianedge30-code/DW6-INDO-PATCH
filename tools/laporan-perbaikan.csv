@@ -8089,6 +8089,175 @@ Letnan Kolonel"
 85,0,66,0x45cc,132,130,93,muat-slot,tidak,,"Your army is making a three-pronged advance toward the enemy's main camp from the north, the east and up the center. The enemy has","Pasukanmu maju tiga arah menuju kemah utama musuh: dari utara, timur, dan tengah. Musuh punya"
 85,0,67,0x4650,14,13,13,muat-slot,tidak,,C2Zhuge Liang,C2Zhuge Liang
 85,0,68,0x465e,334,201,173,muat-slot,tidak,,"R as their tactician, which means they must be up to something. The key to victory here will hinge on whether you can use the battle unfolding on all sides to turn the tactical situation in your favor.","R sebagai ahli siasat, pasti ada sesuatu. Kunci kemenangan di sini: bisa atau tidak kau memanfaatkan perang di semua sisi untuk membalik keadaan taktik jadi menguntungkanmu."
+86,0,0,0x132c,18,17,17,muat-slot,tidak,,Jiang Ling Castle,Istana Jiang Ling
+86,0,1,0x133e,23,22,21,muat-slot,tidak,,Jiang Ling Castle Post,Pos Istana Jiang Ling
+86,0,2,0x1355,17,16,16,muat-slot,tidak,,Chang Sha Castle,Istana Chang Sha
+86,0,3,0x1366,20,19,19,muat-slot,tidak,,Chang Sha East Fort,Benteng T Chang Sha
+86,0,4,0x137a,15,14,14,muat-slot,tidak,,Wu Ling Castle,Istana Wu Ling
+86,0,5,0x1389,15,14,13,muat-slot,tidak,,Ling Ling Post,Pos Ling Ling
+86,0,6,0x1398,19,18,18,muat-slot,tidak,,Wu Ling South Fort,Benteng S. Wu Ling
+86,0,7,0x13ab,21,20,18,muat-slot,tidak,,Chang Sha South Post,Pos Slt. Chang Sha
+86,0,8,0x13c0,21,20,20,muat-slot,tidak,,Chang Sha South Camp,Kemah Sel. Chang Sha
+86,0,9,0x13d5,17,16,16,muat-slot,tidak,,Ling Ling Castle,Istana Ling Ling
+86,0,10,0x13e6,10129,21,20,muat-slot,tidak,,Ling Ling Castle Post,Pos Istana Ling Ling
+86,0,11,0x3b77,17,16,15,muat-slot,tidak,,C1Lu Bu's Forces,C1Pasukan Lu Bu
+86,0,12,0x3b88,20,16,7,muat-slot,tidak,,R are advancing!,R maju!
+86,0,13,0x3b9c,10,9,9,muat-slot,tidak,,C2Liu Bei,C2Liu Bei
+86,0,14,0x3ba6,39,35,24,muat-slot,tidak,,R's reinforcements are approaching!,Bala bantuan R mendekat!
+86,0,15,0x3bcd,11,10,10,muat-slot,tidak,,C2Zhao Yun,C2Zhao Yun
+86,0,16,0x3bd8,28,24,21,muat-slot,tidak,,R's Forces have arrived!,Pasukan R sudah tiba!
+86,0,17,0x3bf4,12,11,11,muat-slot,tidak,,C2Guan Ping,C2Guan Ping
+86,0,18,0x3c00,28,24,21,muat-slot,tidak,,R's Forces have arrived!,Pasukan R sudah tiba!
+86,0,19,0x3c1c,11,10,10,muat-slot,tidak,,C2Yue Ying,C2Yue Ying
+86,0,20,0x3c27,28,24,21,muat-slot,tidak,,R's Forces have arrived!,Pasukan R sudah tiba!
+86,0,21,0x3c43,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+86,0,22,0x3c4d,19,15,9,muat-slot,tidak,,R is advancing!,R maju ke
+86,0,23,0x3c60,12,11,11,muat-slot,tidak,,C2Zhang Fei,C2Zhang Fei
+86,0,24,0x3c6c,19,15,9,muat-slot,tidak,,R is advancing!,R maju ke
+86,0,25,0x3c7f,11,10,10,muat-slot,tidak,,C2Yue Ying,C2Yue Ying
+86,0,26,0x3c8a,18,14,11,muat-slot,tidak,,R is inspired!,R semangat!
+86,0,27,0x3c9c,12,11,11,muat-slot,tidak,,C2Guan Ping,C2Guan Ping
+86,0,28,0x3ca8,15,14,11,muat-slot,tidak,,R is inspired!,R semangat!
+86,0,29,0x3cb7,11,9,6,muat-slot,tidak,,23More of,23Lagi
+86,0,30,0x3cc2,10,9,9,muat-slot,tidak,,C2Liu Bei,C2Liu Bei
+86,0,31,0x3ccc,41,37,36,muat-slot,tidak,,R's soldiers have come out of hiding!,Pasukan R keluar dari persembunyian!
+86,0,32,0x3cf5,19,18,18,muat-slot,tidak,,C4Ling Ling Castle,C4Istana Ling Ling
+86,0,33,0x3d08,104,13,8,muat-slot,tidak,,R has fallen!,R gugur!
+86,0,34,0x3d70,87,86,73,muat-slot,tidak,,Hmph! You dare to measure yourself against me. I will crush you where you stand!@03383,Hmph! Berani kau mengukur diri padaku. Kuhancurkan kau di tempatmu!@03383
+86,0,35,0x3dc7,73,72,52,muat-slot,tidak,,Numbers matter very little against me! Forget about them! Forward!@03384,Jumlah tak berarti lawanku! Lupakan itu! Maju!@03384
+86,0,36,0x3e10,6,4,3,muat-slot,tidak,,I am,Aku
+86,0,37,0x3e16,12,11,11,muat-slot,tidak,,C2Guan Ping,C2Guan Ping
+86,0,38,0x3e22,11,9,7,muat-slot,tidak,,"R, son of","R, anak"
+86,0,39,0x3e2d,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+86,0,40,0x3e37,27,26,22,muat-slot,tidak,,R! I shall face you!@03385,R! Kuhadapi kau!@03385
+86,0,41,0x3e52,86,85,67,muat-slot,tidak,,Things have gone as I expected. Now is the time. Let us show them our strength!@03386,Semua sesuai dugaanku. Kini saatnya. Tunjukkan kekuatan kita!@03386
+86,0,42,0x3ea8,57,55,49,muat-slot,tidak,,"You will be punished for your acts of injustice! And I,","Kau akan dihukum karena ketidakadilanmu! Dan aku,"
+86,0,43,0x3ee1,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+86,0,44,0x3eeb,36,35,32,muat-slot,tidak,,"R, shall be the one to do it!@03387","R, yang akan melakukannya!@03387"
+86,0,45,0x3f0f,88,86,68,muat-slot,tidak,,"I see, so you would leave the center open? Then we shall start our attack there.@03388","Oh, kau biarkan tengah terbuka? Kami mulai serangan dari sana.@03388"
+86,0,46,0x3f67,8,7,7,muat-slot,tidak,,C1Lu Bu,C1Lu Bu
+86,0,47,0x3f6f,91,90,80,muat-slot,tidak,,"R, I have come to repay you for our last encounter! This time, you will not survive!@03389","R, aku datang membalas pertemuan terakhir kita! Kali ini kau takkan hidup!@03389"
+86,0,48,0x3fca,88,87,75,muat-slot,tidak,,"That look.. I can see some purpose in your eyes. Yet, I have my duty! I will win!@03390",Tatapan itu.. Ada tujuan di matamu. Tapi aku punya tugas! Aku menang!@03390
+86,0,49,0x4022,81,80,78,muat-slot,tidak,,"Fight a woman? I can't... No, in war there is no man or woman. To battle!!@03391","Melawan wanita? Aku tak bisa... Tidak, dalam perang tak ada beda. Maju!!@03391"
+86,0,50,0x4073,29,27,19,muat-slot,tidak,,You should have listened to,Kau harusnya dengar
+86,0,51,0x4090,12,11,11,muat-slot,tidak,,C1Diao Chan,C1Diao Chan
+86,0,52,0x409c,41,40,32,muat-slot,tidak,,"R when you had the chance, vermin!@03392","R saat masih sempat, hama!@03392"
+86,0,53,0x40c5,81,80,68,muat-slot,tidak,,My lord! Enemy reinforcements appear to be pushing in from multiple sides!@03361,Tuanku! Bala bantuan musuh tampak mendesak dari berbagai arah!@03361
+86,0,54,0x4116,59,57,38,muat-slot,tidak,,"With this spear, I shall drive off the enemies of my lord","Dengan tombak ini, kausir musuh tuanku"
+86,0,55,0x4151,10,9,9,muat-slot,tidak,,C2Liu Bei,C2Liu Bei
+86,0,56,0x415b,9,8,8,muat-slot,tidak,,R!@03377,R!@03377
+86,0,57,0x4164,15,13,12,muat-slot,tidak,,"For honor! I,","Demi hormat,"
+86,0,58,0x4173,11,10,10,muat-slot,tidak,,C2Yue Ying,C2Yue Ying
+86,0,59,0x417e,62,61,40,muat-slot,tidak,,"R, wife of the Sleeping Dragon, shall be your opponent!@03379","R, istri Naga Tidur, jadi lawanmu!@03379"
+86,0,60,0x41bc,25,24,21,muat-slot,tidak,,"Now, a fair fight!@04118","Sekarang, adil!@04118"
+86,0,61,0x41d5,29,28,21,muat-slot,tidak,,Huh? You running away?@04119,Hah? Mau kabur?@04119
+86,0,62,0x41f2,27,26,25,muat-slot,tidak,,"Hey, this'll be fun!@04120","Hei, ini akan seru!@04120"
+86,0,63,0x420d,163,21,21,muat-slot,tidak,,"Not today, pal!@04121",Tidak hari ini!@04121
+86,0,64,0x42b0,8,6,6,muat-slot,tidak,,Defeat,Kalahi
+86,0,65,0x42b8,9,4,4,muat-slot,tidak,,C2%s,C2%s
+86,0,66,0x42c1,5,4,4,muat-slot,tidak,,C1%s,C1%s
+86,0,67,0x42c6,13,12,9,muat-slot,tidak,,R withdraws.,R mundur.
+86,0,68,0x42d3,6,4,4,muat-slot,tidak,,Take,Raih
+86,0,69,0x42d9,5,4,4,muat-slot,tidak,,C4%s,C4%s
+86,0,70,0x42de,7,5,5,muat-slot,tidak,,R and,R dan
+86,0,71,0x42e5,5,4,4,muat-slot,tidak,,C4%s,C4%s
+86,0,72,0x42ea,13,12,12,muat-slot,tidak,,R in 10 min.,R 10mnt lagi
+86,0,73,0x42f7,41,40,36,muat-slot,tidak,,Defeat 10 or more enemy units in 15 min.,Habiskan 10+ unit musuh dalam 15mnt.
+86,0,74,0x4320,812,47,45,muat-slot,tidak,,Player maintains at least 60%% Life for 10 min.,Nyawa pemain tetap minimal 60%% selama 10mnt.
+86,0,75,0x464c,30,28,26,muat-slot,tidak,,To reach the enemy commander,Untuk capai komandan musuh
+86,0,76,0x466a,10,9,9,muat-slot,tidak,,C2Liu Bei,C2Liu Bei
+86,0,77,0x4674,222,220,195,muat-slot,tidak,,"R, you must first defeat the northern or eastern group of enemy bases. At first, your army will be surrounded by enemy forces, making it risky to get overly involved in either attack. To make matters worse, the enemy has","R, kau harus dulu menghabisi kelompok markas musuh di utara atau timur. Awalnya pasukanmu dikepung musuh, jadi berisiko terlibat terlalu jauh di salah satu serangan. Lebih buruk lagi, musuh punya"
+86,0,78,0x4752,14,13,13,muat-slot,tidak,,C2Zhuge Liang,C2Zhuge Liang
+86,0,79,0x4760,208,75,70,muat-slot,tidak,,R as their strategist. There can be no doubt that they are up to something.,R sebagai ahli siasat. Tak diragukan lagi mereka merencanakan sesuatu.
+87,0,0,0x132c,19,18,18,muat-slot,tidak,,He Fei West Castle,Istana Brt. He Fei
+87,0,1,0x133f,23,22,21,muat-slot,tidak,,He Fei North Watchpost,Pos Jaga Utara He Fei
+87,0,2,0x1356,23,22,18,muat-slot,tidak,,Chao Hu Northwest Fort,Benteng BL Chao Hu
+87,0,3,0x136d,23,22,18,muat-slot,tidak,,Chao Hu Northeast Fort,Benteng TL Chao Hu
+87,0,4,0x1384,22,21,21,muat-slot,tidak,,He Fei East Watchpost,Pos Jaga Timur He Fei
+87,0,5,0x139a,19,18,18,muat-slot,tidak,,He Fei East Castle,Istana Tim. He Fei
+87,0,6,0x13ad,22,21,21,muat-slot,tidak,,He Fei West Watchpost,Pos Jaga Barat He Fei
+87,0,7,0x13c3,18,17,17,muat-slot,tidak,,Chao Hu West Fort,Benteng B Chao Hu
+87,0,8,0x13d5,18,17,17,muat-slot,tidak,,Chao Hu East Fort,Benteng T Chao Hu
+87,0,9,0x13e7,13,12,8,muat-slot,tidak,,Wu Main Camp,Kemah Wu
+87,0,10,0x13f4,19,18,18,muat-slot,tidak,,Chao Hu South Fort,Benteng S. Chao Hu
+87,0,11,0x1407,10945,23,23,muat-slot,tidak,,He Fei West Castle Gate,Gerbang Istana B He Fei
+87,0,12,0x3ec8,14,12,8,muat-slot,tidak,,02Do not let,02Jangan
+87,0,13,0x3ed6,30,29,21,muat-slot,tidak,,C4East and West He Fei Castle,C4Istana He Fei T.&B.
+87,0,14,0x3ef4,11,7,7,muat-slot,tidak,,R fall!,R jatuh
+87,0,15,0x3eff,13,12,12,muat-slot,tidak,,C1Zhang Liao,C1Zhang Liao
+87,0,16,0x3f0c,30,29,25,muat-slot,tidak,,R has left the front for now!,R tinggalkan garis depan!
+87,0,17,0x3f2a,7,5,2,muat-slot,tidak,,02The,02
+87,0,18,0x3f31,12,11,9,muat-slot,tidak,,C2Wu Forces,C2Pas. Wu
+87,0,19,0x3f3d,20,18,16,muat-slot,tidak,,R have lowered the,R sudah turunkan
+87,0,20,0x3f51,19,12,10,muat-slot,tidak,,C4drawbridge,C4jembatan
+87,0,21,0x3f64,13,12,12,muat-slot,tidak,,C1Zhang Liao,C1Zhang Liao
+87,0,22,0x3f71,19,15,9,muat-slot,tidak,,R has appeared!,R muncul!
+87,0,23,0x3f84,11,10,10,muat-slot,tidak,,C2Gan Ning,C2Gan Ning
+87,0,24,0x3f8f,25,24,21,muat-slot,tidak,,R's Forces have arrived!,Pasukan R sudah tiba!
+87,0,25,0x3fa8,13,11,10,muat-slot,tidak,,00Lower the,00Turunkan
+87,0,26,0x3fb5,13,12,10,muat-slot,tidak,,C4drawbridge,C4jembatan
+87,0,27,0x3fc2,30,26,25,muat-slot,tidak,,R by attacking its planks!,R dengan serang papannya!
+87,0,28,0x3fe0,10,9,9,muat-slot,tidak,,C2Lu Meng,C2Lu Meng
+87,0,29,0x3fea,16,15,7,muat-slot,tidak,,R is advancing!,R maju!
+87,0,30,0x3ffa,7,5,2,muat-slot,tidak,,11The,11
+87,0,31,0x4001,13,12,10,muat-slot,tidak,,C1Wei Forces,C1Pas. Wei
+87,0,32,0x400e,35,34,29,muat-slot,tidak,,R have launched an all-out attack!,R melancarkan serangan total!
+87,0,33,0x4031,7,5,2,muat-slot,tidak,,23The,23
+87,0,34,0x4038,12,11,9,muat-slot,tidak,,C2Wu Forces,C2Pas. Wu
+87,0,35,0x4044,16,14,13,muat-slot,tidak,,R have entered,R telah masuk
+87,0,36,0x4054,24,20,17,muat-slot,tidak,,C4West He Fei Castle,C4Istana B He Fei
+87,0,37,0x406c,7,5,2,muat-slot,tidak,,23The,23
+87,0,38,0x4073,12,11,9,muat-slot,tidak,,C2Wu Forces,C2Pas. Wu
+87,0,39,0x407f,16,14,13,muat-slot,tidak,,R have entered,R telah masuk
+87,0,40,0x408f,24,20,17,muat-slot,tidak,,C4East He Fei Castle,C4Istana T He Fei
+87,0,41,0x40a7,8,6,5,muat-slot,tidak,,02Help,02Tlg
+87,0,42,0x40af,24,20,17,muat-slot,tidak,,C4West He Fei Castle,C4Istana B He Fei
+87,0,43,0x40c7,8,6,5,muat-slot,tidak,,02Help,02Tlg
+87,0,44,0x40cf,27,20,17,muat-slot,tidak,,C4East He Fei Castle,C4Istana T He Fei
+87,0,45,0x40ea,21,20,17,muat-slot,tidak,,C4East He Fei Castle,C4Istana T He Fei
+87,0,46,0x40ff,21,19,14,muat-slot,tidak,,R has fallen to the,R gugur karena
+87,0,47,0x4114,18,11,9,muat-slot,tidak,,C2Wu Forces,C2Pas. Wu
+87,0,48,0x4126,21,20,17,muat-slot,tidak,,C4West He Fei Castle,C4Istana B He Fei
+87,0,49,0x413b,21,19,14,muat-slot,tidak,,R has fallen to the,R gugur karena
+87,0,50,0x4150,80,11,9,muat-slot,tidak,,C2Wu Forces,C2Pas. Wu
+87,0,51,0x41a0,103,102,88,muat-slot,tidak,,We must fight to protect our lord's vision! Forward! Drive off the Wu forces and protect He Fei!@03393,Kita harus bertarung menjaga visi tuan! Maju! Usir pasukan Wu dan lindungi He Fei!@03393
+87,0,52,0x4207,81,79,74,muat-slot,tidak,,I must leave the front lines to prepare an attack! I am depending on you!@03394,Aku harus tinggalkan garis depan untuk siapkan serangan! Kuserahkan!@03394
+87,0,53,0x4258,11,10,10,muat-slot,tidak,,C2Sun Quan,C2Sun Quan
+87,0,54,0x4263,89,88,63,muat-slot,tidak,,R has pulled back and the enemy is confused! Now is our chance to drive them back!@03395,R mundur dan musuh bingung! Kini saatnya mengusir mereka!@03395
+87,0,55,0x42bc,53,52,42,muat-slot,tidak,,My lord! Enemy reinforcements are approaching!@03396,Tuanku! Bala bantuan musuh mendekat!@03396
+87,0,56,0x42f1,71,70,56,muat-slot,tidak,,Sorry to keep you waiting! Now step back and let me handle this!@03397,"Maaf membuatmu menunggu! Minggir, biar kuurus ini!@03397"
+87,0,57,0x4338,70,69,69,muat-slot,tidak,,We have fulfilled our duty and earned a victory to be proud of!@03398,Kita tunaikan tugas dan raih kemenangan yang patut dibanggakan!@03398
+87,0,58,0x437e,20,18,14,muat-slot,tidak,,We won! Good work!,Menang! Bagus!
+87,0,59,0x4392,10,9,9,muat-slot,tidak,,C1Cao Cao,C1Cao Cao
+87,0,60,0x439c,54,53,48,muat-slot,tidak,,R would've had our heads if we had lost He Fei.@03399,"Kepala kita melayang bila He Fei jatuh, R.@03399"
+87,0,61,0x43d2,28,27,23,muat-slot,ya,,Fight me if you dare.@04148,Lawan aku berani.@04148
+87,0,62,0x43ee,30,29,29,muat-slot,tidak,,I have won this battle.@04149,Perang ini kumenangkan.@04149
+87,0,63,0x440c,30,29,24,muat-slot,tidak,,You're certainly brave!@04112,Kau memang berani!@04112
+87,0,64,0x442a,170,29,23,muat-slot,tidak,,You spineless little...@04113,Dasar pengecut...@04113
+87,0,65,0x44d4,27,25,21,muat-slot,tidak,,Wipe out all enemy units.,Habiskan semua musuh.
+87,0,66,0x44ef,5,4,4,muat-slot,tidak,,C4%s,C4%s
+87,0,67,0x44f4,6,4,2,muat-slot,tidak,,R or,"R,"
+87,0,68,0x44fa,5,4,4,muat-slot,tidak,,C4%s,C4%s
+87,0,69,0x44ff,8,7,7,muat-slot,tidak,,R fall.,R Gugur
+87,0,70,0x4507,6,4,4,muat-slot,tidak,,Take,Raih
+87,0,71,0x450d,5,4,4,muat-slot,tidak,,C4%s,C4%s
+87,0,72,0x4512,17,15,14,muat-slot,tidak,,R and lower the,R dan turunkan
+87,0,73,0x4523,13,12,10,muat-slot,tidak,,C4drawbridge,C4jembatan
+87,0,74,0x4530,13,12,12,muat-slot,tidak,,R in 10 min.,R 10mnt lagi
+87,0,75,0x453d,8,6,6,muat-slot,tidak,,Defeat,Kalahi
+87,0,76,0x4545,5,4,4,muat-slot,tidak,,C2%s,C2%s
+87,0,77,0x454a,7,5,5,muat-slot,tidak,,R and,R dan
+87,0,78,0x4551,5,4,4,muat-slot,tidak,,C2%s,C2%s
+87,0,79,0x4556,13,12,12,muat-slot,tidak,,R in 20 min.,R 20mnt lagi
+87,0,80,0x4563,798,57,57,muat-slot,tidak,,Achieve Target 1 and Target 2 and win in 20 min. or less.,Capai Target 1 dan 2 lalu menang dalam 20mnt atau kurang.
+87,0,81,0x4881,35,10,8,muat-slot,tidak,,Drawbridge,Jembatan
+87,0,82,0x48a4,8,6,4,muat-slot,tidak,,Defend,Jaga
+87,0,83,0x48ac,30,29,21,muat-slot,tidak,,C4East and West He Fei Castle,C4Istana He Fei T.&B.
+87,0,84,0x48ca,72,70,60,muat-slot,tidak,,R at all costs. Enemy forces will likely launch a fierce attack on the,R apa pun caranya. Musuh mungkin lancarkan serangan hebat ke
+87,0,85,0x4912,24,23,18,muat-slot,tidak,,C4east and west castles,C4istana T. Dan B.
+87,0,86,0x492a,154,152,129,muat-slot,tidak,,R from a central strong point. Crush the enemy's front line position with help from your allies so that they will not be able to directly strike at both,R dari satu titik kuat di tengah. Hancurkan garis depan musuh dengan bantuan sekutu agar mereka tak bisa menyerang langsung kedua
+87,0,87,0x49c4,10,9,8,muat-slot,tidak,,C4castles,C4istana
+87,0,88,0x49ce,238,105,76,muat-slot,tidak,,"R. Assist your allies to raise their spirit, and then counterattack when the opportunity presents itself.","R. Bantu sekutumu menaikkan semangat, lalu serang balik saat ada kesempatan."
 1450,0,1,0x98E,16,15,12,muat-slot,tidak,,Fall of the Han,Jatuhnya Han
 1450,0,2,0x99E,317,316,241,muat-slot,tidak,,"By the end of the 2nd Century, the once infallible Han Dynasty suffered from internal strife and corruption, and had become a shadow of its former self. The land fell into chaos, and the people, no longer able to rely on the authority of the Han, turned to a religious sect known as ""The Way of Peace"" for salvation.","Akhir abad ke-2, Dinasti Han tak tergoyahkan dulunya menderita perselisihan internal dan korupsi, jadi bayangan kejayaan dahulu. Negeri jatuh kacau, rakyat tak lagi andalkan kuasa Han, beralih sekte agama ""Jalan Perdamaian"" cari keselamatan."
 1450,0,3,0xB32,19,18,18,muat-slot,tidak,,Seeds of Rebellion,Awal Pemberontakan
