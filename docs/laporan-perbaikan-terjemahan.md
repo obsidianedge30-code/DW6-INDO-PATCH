@@ -855,3 +855,18 @@ Catatan: pipeline otomatis mengembalikan tag `@03314`/`@03771` yang sempat
 terpotong saat baris dipendekkan (diverifikasi di CSV).
 Entry `81` memuat satu string penanda internal `00DUMMY!` yang sengaja
 dibiarkan apa adanya.
+
+### Batch kesepuluh: entry 82 (140 string) & entry 83 (137 string) — selesai
+
+Chi Bi versi Lu Bu dan penaklukan Shu/Cheng Du.
+Berkas: `translations/entry82-pesan-id.csv`, `translations/entry83-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `R have halted after losing their commander!` | `R terhenti setelah komandannya gugur!` |
+| `Fighting a battle aboard ships. How interesting!` | `Perang di atas kapal. Menarik sekali!` |
+| `R, am the victor of Chi Bi! I must admit it had its interesting moments.` | `R, pemenang Chi Bi! Kuakui perangnya menarik juga.` |
+| `There you are! You shall not pass here!` | `Itu kalian! Kau takkan lolos di sini!` |
+
+Nama tempat Shu tetap asli: `Fujiang`, `Luo`, `Mian Zhu`, `Fu Castle`, `Cheng Du`,
+`Luo Feng Po`. Label gerbang diberi angka: `Gerbang 1/2/3`.

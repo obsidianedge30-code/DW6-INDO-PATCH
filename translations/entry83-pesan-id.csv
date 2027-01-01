@@ -1,0 +1,138 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+83,0,0,0x132c,24,Fujiang North Watchpost,Pos Jaga Utara Fujiang,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,1,0x1344,18,Fujiang West Post,Pos Barat Fujiang,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,2,0x1356,18,Fujiang East Post,Pos Timur Fujiang,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,3,0x1368,24,Cheng Du Southeast Fort,Benteng TG Cheng Du,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,4,0x1380,23,Fujiang East Watchpost,Pos Jaga Timur Fujiang,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,5,0x1397,20,Luo North Watchpost,Pos Jaga Utara Luo,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,6,0x13ab,23,Fujiang Hill Watchpost,Pos Jaga Bkt. Fujiang,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,7,0x13c2,11,Luo Castle,Istana Luo,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,8,0x13cd,19,Luo East Watchpost,Pos Jaga Timur Luo,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,9,0x13e0,24,Fujiang South Watchpost,Pos Jaga Slt. Fujiang,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,10,0x13f8,19,Luo West Watchpost,Pos Jaga Barat Luo,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,11,0x140b,14,Mian Zhu Fort,Benteng M.Zhu,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,12,0x1419,20,Luo South Watchpost,Pos Jaga Slt. Luo,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,13,0x142d,21,Fu Castle North Post,Pos Utara Istana Fu,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,14,0x1442,20,Fu Castle West Post,Pos Barat Istana Fu,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,15,0x1456,10,Fu Castle,Istana Fu,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,16,0x1460,16,Cheng Du Castle,Istana Cheng Du,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,17,0x1470,11,Third Gate,Gerbang 3,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,18,0x147b,12,Second Gate,Gerbang 2,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,19,0x1487,11872,First Gate,Gerbang 1,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,20,0x42e7,12,C1Pang Tong,C1Pang Tong,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,21,0x42f3,20,R has turned west!,R ke barat!,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,22,0x4307,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,23,0x4315,34,R has ordered a pincer attack on,R perintahkan serangan jepit ke,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,24,0x4337,24,C4Cheng Du Castle,C4Istana Cheng Du,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,25,0x434f,21,C2Liu Zhang's Forces,C2Pasukan Liu Zhang,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,26,0x4364,38,R have appeared in various places!,R muncul di berbagai tempat!,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,27,0x438a,10,C2Gao Pei,C2Gao Pei,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,28,0x4394,51,R's Forces have appeared and started advancing!,Pasukan R muncul dan mulai maju!,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,29,0x43c7,9,C2Fei Yi,C2Fei Yi,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,30,0x43d0,51,R's Forces have appeared and started advancing!,Pasukan R muncul dan mulai maju!,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,31,0x4403,12,C2Liu Zhang,C2Liu Zhang,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,32,0x440f,39,R's reinforcements are approaching!,Bala bantuan R mendekat!,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,33,0x4436,10,C2Ma Chao,C2Ma Chao,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,34,0x4440,28,R's Forces have arrived!,Pasukan R sudah tiba!,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,35,0x445c,12,C1Pang Tong,C1Pang Tong,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,36,0x4468,27,R suggests you be wary of,R menyarankan waspadai,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,37,0x4483,17,C4Mian Zhu,C4Mian Zhu,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,38,0x4494,9,C2Li Yan,C2Li Yan,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,39,0x449d,29,R's Forces have appeared!,Pasukan R muncul!,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,40,0x44ba,12,C2Yang Huai,C2Yang Huai,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,41,0x44c6,29,R's Forces have appeared!,Pasukan R muncul!,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,42,0x44e3,12,C2Zhang Ren,C2Zhang Ren,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,43,0x44ef,29,R's Forces have appeared!,Pasukan R muncul!,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,44,0x450c,12,C1Pang Tong,C1Pang Tong,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,45,0x4518,21,R has been slain!,R telah gugur!,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,46,0x452d,12,C2Liu Zhang,C2Liu Zhang,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,47,0x4539,26,R has appeared leading a,R muncul memimpin,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,48,0x4553,11,C2catapult,C2katapel,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,49,0x455e,11,R unit!,Unit R!,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,50,0x4569,10,C2Liu Han,C2Liu Han,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,51,0x4573,26,R has appeared leading a,R muncul memimpin,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,52,0x458d,11,C2crossbow,C2busur,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,53,0x4598,11,R unit!,Unit R!,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,54,0x45a3,10,C1Liu Bei,C1Liu Bei,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,55,0x45ad,39,R's reinforcements are approaching!,Bala bantuan R mendekat!,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,56,0x45d4,12,C1Zhang Fei,C1Zhang Fei,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,57,0x45e0,28,R's Forces have arrived!,Pasukan R sudah tiba!,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,58,0x45fc,12,C1Zhang Bao,C1Zhang Bao,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,59,0x4608,28,R's Forces have arrived!,Pasukan R sudah tiba!,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,60,0x4624,10,C1Liu Bei,C1Liu Bei,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,61,0x462e,29,R's Forces are advancing!,Pasukan R maju!,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,62,0x464b,19,C1Liu Bei's Forces,C1Pasukan Liu Bei,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,63,0x465e,23,R have broken through,R telah menembus,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,64,0x4675,127,C4Luo Feng Po,C4Luo Feng Po,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,65,0x46f4,136,"We must go on. Even at the expense of virtue. My friends, I ask that you place your trust in me and accompany me to a new future!@03331","Kita harus lanjut, walau harus mengorbankan kebajikan. Kawan, percayalah padaku dan temani aku menuju masa depan baru!@03331",YES,Entry83 pesan stage Shu/Cheng Du
+83,0,66,0x477c,36,We shall swing around to the west.,Kita akan berbelok ke barat.,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,67,0x47a0,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,68,0x47ae,34,"R, I leave the rest to you.@03332","R, sisanya kau urus.@03332",YES,Entry83 pesan stage Shu/Cheng Du
+83,0,69,0x47d0,70,I understand. Together we shall prepare the stage for victory!@03333,Aku paham. Bersama kita siapkan panggung kemenangan!@03333,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,70,0x4816,10,C1Liu Bei,C1Liu Bei,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,71,0x4820,87,R is a liar and a thief! He shall not have this land of Shu! Prepare for battle!@03334,R pembohong dan pencuri! Dia takkan dapat tanah Shu ini! Bersiap perang!@03334,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,72,0x4877,77,Do not allow them to bring war to our land! We must protect the peace!@03335,Jangan biarkan perang masuk negeri kami! Kita harus jaga kedamaian!@03335,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,73,0x48c4,93,The people of Yi reject the chaos of war! Specter of ambition! I shall drive you back!@03336,Rakyat Yi menolak kekacauan perang! Hantu ambisi! Kausir kau kembali!@03336,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,74,0x4921,94,My lord! A possibly hostile force is approaching at great speed. From Liang we believe.@03337,Tuanku! Ada pasukan mungkin bermusuhan mendekat cepat. Kukira dari Liang.@03337,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,75,0x497f,62,I have come to fight those who forget honor and duty! Master,Aku datang melawan yang lupa kehormatan dan tugas! Tuan,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,76,0x49bd,12,C2Liu Zhang,C2Liu Zhang,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,77,0x49c9,43,"R, there is no longer need to worry!@03338","R, tak perlu khawatir lagi!@03338",YES,Entry83 pesan stage Shu/Cheng Du
+83,0,78,0x49f4,72,"This is an excellent forest, a perfect place to set up an ambush.@03339","Hutan ini bagus, tempat sempurna untuk penyergapan.@03339",YES,Entry83 pesan stage Shu/Cheng Du
+83,0,79,0x4a3c,46,There you are! You shall not pass here!@03340,Itu kalian! Kau takkan lolos di sini!@03340,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,80,0x4a6a,6,Lord,Tuan,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,81,0x4a70,12,C2Liu Zhang,C2Liu Zhang,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,82,0x4a7c,54,"R, the peace of Cheng Du. We shall protect all!@03341","R, kedamaian Cheng Du. Kami jaga semuanya!@03341",YES,Entry83 pesan stage Shu/Cheng Du
+83,0,83,0x4ab2,81,What fools come rushing through a forest? This mistake shall be your last!@03342,Bodoh sekali menyerbu lewat hutan? Kesalahan ini yang terakhirmu!@03342,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,84,0x4b03,8,Master,Tuan,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,85,0x4b0b,10,C1Liu Bei,C1Liu Bei,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,86,0x4b15,83,"R, never lose sight of what is important. And for that, give it your all...@03343","R, jangan lupa yang penting. Untuk itu, berikan segalanya...@03343",YES,Entry83 pesan stage Shu/Cheng Du
+83,0,87,0x4b68,12,C1Pang Tong,C1Pang Tong,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,88,0x4b74,49,R! You are right. I will honor your words!@03344,R! Kau benar. Akan kuingat kata-katamu!@03344,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,89,0x4ba5,13,"Forgive me,","Maafkan,",YES,Entry83 pesan stage Shu/Cheng Du
+83,0,90,0x4bb2,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,91,0x4bc0,61,R. But I know that you will make everything work out.@03345,R. Tapi aku tahu kau akan buat semuanya berhasil.@03345,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,92,0x4bfd,12,C1Pang Tong,C1Pang Tong,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,93,0x4c09,55,"R... Yes, I shall bring about our lord's vision!@03346","R... Ya, akan kuwujudkan visi tuanku!@03346",YES,Entry83 pesan stage Shu/Cheng Du
+83,0,94,0x4c40,100,Hahahaha! Do you realize you now have no place to run? This boulder will smash you to pieces!@03347,Hahahaha! Sadar kau tak punya tempat lari? Batu ini akan menghancurkanmu!@03347,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,95,0x4ca4,12,"From here,","Dari sini,",YES,Entry83 pesan stage Shu/Cheng Du
+83,0,96,0x4cb0,10,C1Liu Bei,C1Liu Bei,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,97,0x4cba,80,R's forces are sitting ducks. Prepare your bows. We will fire on my mark!@03348,Pasukan R empuk. Siapkan busur. Tembak saat isyaratku!@03348,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,98,0x4d0a,52,"Sorry I'm late! I'll be right there, brother!@03349","Maaf terlambat! Aku segera ke sana, kakak!@03349",YES,Entry83 pesan stage Shu/Cheng Du
+83,0,99,0x4d3e,6,I am,Aku,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,100,0x4d44,12,C1Zhang Bao,C1Zhang Bao,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,101,0x4d50,11,"R, son of","R, anak",YES,Entry83 pesan stage Shu/Cheng Du
+83,0,102,0x4d5b,12,C1Zhang Fei,C1Zhang Fei,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,103,0x4d67,54,R! To battle! I shall guide my lord to victory!@03350,R! Maju! Kuantar tuanku ke kemenangan!@03350,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,104,0x4d9d,43,How could I have lost? What strength does,Mana mungkin aku kalah? Kekuatan apa yang,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,105,0x4dc8,10,C1Liu Bei,C1Liu Bei,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,106,0x4dd2,50,R possess that can surpass that of justice?@03351,R punya hingga melebihi keadilan?@03351,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,107,0x4e04,252,"It was an unpleasant battle, but I thank you for your aid! Our path to the future begins here, from Shu!@03352","Perangnya tak enak, tapi terima kasih atas bantuanmu! Jalan ke masa depan mulai di sini, dari Shu!@03352",YES,Entry83 pesan stage Shu/Cheng Du
+83,0,108,0x4f00,8,Defeat,Kalahi,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,109,0x4f08,9,C2%s,C2%s,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,110,0x4f11,5,C1%s,C1%s,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,111,0x4f16,13,R withdraws.,R mundur.,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,112,0x4f23,6,Take,Raih,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,113,0x4f29,5,C4%s,C4%s,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,114,0x4f2e,7,R and,R dan,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,115,0x4f35,5,C4%s,C4%s,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,116,0x4f3a,13,R in 10 min.,R 10mnt lagi,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,117,0x4f47,6,Take,Raih,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,118,0x4f4d,5,C4%s,C4%s,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,119,0x4f52,4,"R,","R,",YES,Entry83 pesan stage Shu/Cheng Du
+83,0,120,0x4f56,5,C4%s,C4%s,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,121,0x4f5b,7,R and,R dan,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,122,0x4f62,5,C4%s,C4%s,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,123,0x4f67,14,R in 10 min.,R 10mnt lagi,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,124,0x4f75,5,C1%s,C1%s,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,125,0x4f7a,786,R does not withdraw.,R tidak mundur.,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,126,0x528c,27,There are three routes to,Ada tiga jalur ke,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,127,0x52a7,18,C4Cheng Du Castle,C4Istana Cheng Du,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,128,0x52b9,17,R: west through,R: barat lewat,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,129,0x52ca,11,C4Mian Zhu,C4Mian Zhu,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,130,0x52d5,18,"R, east over the","R, timur lewat",YES,Entry83 pesan stage Shu/Cheng Du
+83,0,131,0x52e7,9,C4byroad,C4jalan,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,132,0x52f0,30,"R, or the middle way through","R, atau tengah lewat",YES,Entry83 pesan stage Shu/Cheng Du
+83,0,133,0x530e,13,C4Luo Castle,C4Istana Luo,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,134,0x531b,382,"R. In all three cases, the terrain is complex, with many changes in elevation. Select your route carefully. The enemy is also believed to have set traps and ambushes here and there. A clear grasp of the terrain and a cool head will be key to your success.","R. Dalam ketiga kasus, medannya rumit dengan banyak turun-naik. Pilih jalurmu hati-hati. Musuh juga diduga memasang jebakan dan penyergapan di sana-sini. Pemahaman medan dan kepala dingin jadi kunci keberhasilanmu.",YES,Entry83 pesan stage Shu/Cheng Du
+83,0,135,0x5499,9,Byroad,Jln,YES,Entry83 pesan stage Shu/Cheng Du
+83,0,136,0x54a2,10,Mian Zhu,Mian Zhu,YES,Entry83 pesan stage Shu/Cheng Du
