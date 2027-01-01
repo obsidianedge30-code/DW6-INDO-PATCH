@@ -1,0 +1,88 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+105,0,0,0x132c,24,Shi Ting Northwest Camp,Kemah BL Shi Ting,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,1,0x1344,20,Shi Ting North Post,Pos Utara Shi Ting,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,2,0x1358,18,Lu Bu's Main Camp,Kemah Utama Lu Bu,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,3,0x136a,21,Wan Castle Watchpost,Pos Jaga Istana Wan,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,4,0x137f,22,East Canyon Watchpost,Pos Jaga Ngarai T,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,5,0x1395,22,West Canyon Watchpost,Pos Jaga Ngarai B,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,6,0x13ab,11,Wan Castle,Istana Wan,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,7,0x13b6,20,Shi Ting South Post,Pos Slt. Shi Ting,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,8,0x13ca,24,Shi Ting Southeast Camp,Kemah TG Shi Ting,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,9,0x13e2,22,Wan Castle North Gate,Gerbang U Istana Wan,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,10,0x13f8,21,Wan Castle East Gate,Gerbang T Istana Wan,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,11,0x140d,8846,Wan Castle South Gate,Gerbang S Istana Wan,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,12,0x369b,9,C2Allied,C2Sekutu,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,13,0x36a4,31,R reinforcements have arrived!,Bala bantuan R sudah tiba!,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,14,0x36c3,7,23The,23,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,15,0x36ca,16,C2Allied Forces,C2Pas. Sekutu,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,16,0x36da,16,R are charging,R menyerbu,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,17,0x36ea,14,C1Lu Bu,C1Lu Bu,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,18,0x36f8,20,C2Yuan Shu's Forces,C2Pasukan Yuan Shu,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,19,0x370c,19,R have arrived!,R sudah tiba!,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,20,0x371f,20,C2Yuan Shu's Forces,C2Pasukan Yuan Shu,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,21,0x3733,19,R are charging!,R menyerbu!,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,22,0x3746,12,C2Yan Baihu,C2Yan Baihu,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,23,0x3752,18,R is inspired!,R semangat!,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,24,0x3764,12,C2Wang Lang,C2Wang Lang,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,25,0x3770,18,R is inspired!,R semangat!,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,26,0x3782,11,C2Liu Yong,C2Liu Yong,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,27,0x378d,143,R is inspired to fight!,R bersemangat tempur!,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,28,0x381c,96,"Hmph! There is nothing but worthless scum here! Oh well, at least I won't die of boredom.@03602",Hmph! Cuma sampah tak berguna di sini! Setidaknya aku tak mati bosan.@03602,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,29,0x387c,62,We cannot allow them to beat us! Call for aid! We must drive,Kita tak boleh kalah! Minta bantuan! Kita harus usir,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,30,0x38ba,8,C1Lu Bu,C1Lu Bu,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,31,0x38c2,14,R away!@03603,R pergi@03603,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,32,0x38d0,50,My lord! More enemy troops are approaching!@03604,Tuanku! Pasukan musuh lagi mendekat!@03604,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,33,0x3902,89,Perfect! Hopefully there is one among them who can make things interesting for me!@03605,Sempurna! Semoga ada di antara mereka yang membuat ini menarik!@03605,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,34,0x395b,32,We must stand together against,Kita harus bersatu melawan,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,35,0x397b,8,C1Lu Bu,C1Lu Bu,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,36,0x3983,43,R! Move in tandem and surround him!@03606,R! Bergerak bersama dan kepung dia!@03606,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,37,0x39ae,8,C1Lu Bu,C1Lu Bu,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,38,0x39b6,35,R! Face me! I challenge you!@03607,R! Hadapi aku! Kutantang!@03607,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,39,0x39d9,51,I will not run! This land is mine! Fight me!@03608,Aku takkan lari! Tanah ini milikku! Lawan!@03608,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,40,0x3a0c,55,He's so powerful... No! I am not scared of him!@03609,Dia sangat kuat... Tidak! Aku tak takut!@03609,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,41,0x3a43,8,C1Lu Bu,C1Lu Bu,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,42,0x3a4b,72,R! I challenge you! You will pay the price for your lawless ways!@03610,R! Kutantang kau! Kau akan bayar perbuatan biadabmu!@03610,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,43,0x3a93,91,Ah! You look at least somewhat interesting. Now I have someone to amuse myself with!@03611,Ah! Kau tampak agak menarik. Kini ada yang bisa kuhibur!@03611,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,44,0x3aee,41,How could I have been so easily beaten?,Bagaimana aku bisa kalah semudah itu?,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,45,0x3b17,8,C1Lu Bu,C1Lu Bu,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,46,0x3b1f,49,R is truly worthy of his lofty reputation!@03612,R memang layak akan namanya yang besar!@03612,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,47,0x3b50,73,Is this the best that they could bring? That wasn't nearly enough.@03613,Cuma ini yang bisa mereka bawa? Kurang sekali.@03613,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,48,0x3b99,74,What? Finished all ready? And they dared stand before me with this?@03614,Apa? Sudah habis? Beraninya mereka melawanku dengan ini?@03614,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,49,0x3be3,18,Master Liu Yong!,Tuan Liu Yong!,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,50,0x3bf5,8,C1Lu Bu,C1Lu Bu,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,51,0x3bfd,88,R is a powerful fighter! I wish to cross blades with him! Let me go to the front!@03615,R pejuang kuat! Aku ingin beradu pedang dengannya! Biar ke garis depan!@03615,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,52,0x3c55,12,"Forget it,","Lupakan,",YES,Entry105 pesan stage Wan/Shi Ting
+105,0,53,0x3c61,12,C2Taishi Ci,C2Taishi Ci,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,54,0x3c6d,49,R! You were ordered to protect that base!@03616,R! Kau diperintahkan menjaga markas itu!@03616,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,55,0x3c9e,12,C2Taishi Ci,C2Taishi Ci,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,56,0x3caa,51,R! What are you doing?! Come out already and face,R! Apa kau lakukan?! Keluar dan hadapi,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,57,0x3cdd,8,C1Lu Bu,C1Lu Bu,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,58,0x3ce5,9,R!@03617,R!@03617,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,59,0x3cee,39,My thanks! I will be there soon!@03618,Terima kasih! Aku segera ke sana@03618,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,60,0x3d15,83,We will join up with our allies and sweep the enemy away in one strong push!@01254,Kita gabung dengan sekutu dan sapu musuh dalam satu serbuan kuat!@01254,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,61,0x3d68,62,Storm the enemy main camp! Crush them in a single blow!@01258,Serbu kemah utama musuh! Hancurkan mereka sekali pukul!@01258,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,62,0x3da6,66,We make a stand here! Charge their lines and wipe them out!@01239,Kita bertahan di sini! Serbu barisan mereka dan habisi!@01239,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,63,0x3de8,64,What is going on here? Why are you fighting over my land?@03109,Apa yang terjadi? Kenapa kalian berperang di tanahku?@03109,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,64,0x3e28,78,We have received word from our scouts. An unknown force is approaching!@03127,Kabar dari pengintai. Ada pasukan tak dikenal mendekat!@03127,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,65,0x3e76,27,Time for some sport!@04142,Waktunya bermain!@04142,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,66,0x3e91,167,Where're you going?@04143,Mau ke mana?@04143,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,67,0x3f38,27,Wipe out all enemy units.,Habiskan semua musuh.,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,68,0x3f53,5,C1%s,C1%s,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,69,0x3f58,13,R withdraws.,R mundur.,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,70,0x3f65,8,Defeat,Kalahi,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,71,0x3f6d,8,C2%s,C2%s,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,72,0x3f75,6,Take,Raih,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,73,0x3f7b,5,C4%s,C4%s,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,74,0x3f80,4,"R,","R,",YES,Entry105 pesan stage Wan/Shi Ting
+105,0,75,0x3f84,5,C4%s,C4%s,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,76,0x3f89,7,R and,R dan,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,77,0x3f90,5,C4%s,C4%s,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,78,0x3f95,13,R in 15 min.,R 15mnt lagi,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,79,0x3fa2,814,At least 4 of your units survive until victory.,Sedikitnya 4 unitmu bertahan sampai menang.,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,80,0x42d0,42,The main enemy force is deploying around,Pasukan utama musuh bersiap di sekitar,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,81,0x42fa,13,C4Wan Castle,C4Istana Wan,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,82,0x4307,94,R in a semicircle. Your forces are outnumbered. An over reliance on military force would put,R dalam setengah lingkaran. Pasukanmu lebih sedikit. Terlalu andalkan kekuatan akan membuat,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,83,0x4365,20,C4Lu Bu's Main Camp,C4Kemah Utama Lu Bu,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,84,0x4379,44,R at risk. The sole threat to the enemy is,R berisiko. Ancaman bagi musuh hanyalah,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,85,0x43a5,12,C2Taishi Ci,C2Taishi Ci,YES,Entry105 pesan stage Wan/Shi Ting
+105,0,86,0x43b1,219,R standing by in the southwest. Avoid showdowns when none of your allies are around.,R yang siaga di barat daya. Hindari bentrokan saat sekutumu tak ada di dekatmu.,YES,Entry105 pesan stage Wan/Shi Ting

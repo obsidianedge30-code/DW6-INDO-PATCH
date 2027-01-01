@@ -1,0 +1,67 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+104,0,0,0x132c,14,Wei Main Camp,Kemah Wei,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,1,0x133a,20,Shi Ting North Post,Pos Utara Shi Ting,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,2,0x134e,14,Shi Ting Fort,Benteng ST,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,3,0x135c,21,Wan Castle Watchpost,Pos Jaga Istana Wan,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,4,0x1371,22,East Canyon Watchpost,Pos Jaga Ngarai T,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,5,0x1387,22,West Canyon Watchpost,Pos Jaga Ngarai B,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,6,0x139d,11,Wan Castle,Istana Wan,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,7,0x13a8,20,Shi Ting South Post,Pos Slt. Shi Ting,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,8,0x13bc,13,Wu Main Camp,Kemah Wu,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,9,0x13c9,22,Wan Castle North Gate,Gerbang U Istana Wan,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,10,0x13df,21,Wan Castle East Gate,Gerbang T Istana Wan,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,11,0x13f4,10051,Wan Castle South Gate,Gerbang S Istana Wan,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,12,0x3b37,6,C2Wei,C2Wei,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,13,0x3b3d,34,R reinforcements have arrived!,Bala bantuan R sudah tiba!,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,14,0x3b5f,6,C2Shu,C2Shu,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,15,0x3b65,37,R reinforcements are approaching!,Bala bantuan R mendekat!,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,16,0x3b8a,6,C2Wei,C2Wei,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,17,0x3b90,34,R reinforcements have arrived!,Bala bantuan R sudah tiba!,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,18,0x3bb2,10,C2Cao Xiu,C2Cao Xiu,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,19,0x3bbc,22,R has withdrawn from,R mundur dari,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,20,0x3bd2,19,C4Wan Castle,C4Istana Wan,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,21,0x3be5,10,C2Cao Xiu,C2Cao Xiu,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,22,0x3bef,23,R is withdrawing from,R sedang mundur dari,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,23,0x3c06,78,C4Wan Castle,C4Istana Wan,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,24,0x3c54,19,"The enemy leader,","Pemimpin musuh,",YES,Entry104 pesan stage Wan/Shi Ting
+104,0,25,0x3c67,10,C2Cao Xiu,C2Cao Xiu,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,26,0x3c71,41,"R, has fallen for our plan. He believed","R, terkena rencana kita. Dia percaya",YES,Entry104 pesan stage Wan/Shi Ting
+104,0,27,0x3c9a,12,C1Zhou Fang,C1Zhou Fang,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,28,0x3ca6,44,R's surrender and entered Wan Castle.@03595,Menyerahnya R dan masuk Istana Wan.@03595,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,29,0x3cd2,63,Then move the men from the west cliff into Wan Castle and cut,Lalu kirim orang dari tebing barat ke Istana Wan dan tebas,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,30,0x3d11,10,C2Cao Xiu,C2Cao Xiu,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,31,0x3d1b,61,"R down! While Wei is confused, we shall wipe them out!@03596","R! Selagi Wei bingung, kita habisi mereka!@03596",YES,Entry104 pesan stage Wan/Shi Ting
+104,0,32,0x3d58,31,Wan Castle... the place where,Istana Wan... Tempat di mana,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,33,0x3d77,12,C1Xiao Qiao,C1Xiao Qiao,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,34,0x3d83,64,R and I met. I wish the flames of war had not touched it.@03597,R dan aku bertemu. Kuharap api perang tak menyentuhnya.@03597,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,35,0x3dc3,31,This is the castle where Lord,Ini istana tempat Tuan,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,36,0x3de2,10,C1Zhou Yu,C1Zhou Yu,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,37,0x3dec,41,R and I met. I have to fight here?@03598,R dan aku bertemu. Lawan di sini?@03598,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,38,0x3e15,29,What?! This castle is where,Apa?! Istana ini tempat,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,39,0x3e32,12,C1Zhou Fang,C1Zhou Fang,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,40,0x3e3e,61,R said he was going to surrender... I've been tricked!@03599,R bilang mau menyerah... Aku tertipu!@03599,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,41,0x3e7b,55,My lord! More enemy troops are headed this way!@03600,Tuanku! Pasukan musuh lagi menuju ke sini!@03600,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,42,0x3eb2,12,C1Zhou Fang,C1Zhou Fang,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,43,0x3ebe,94,R and all the rest of you. Well done! This victory proves the wisdom and courage of Wu!@03601,R dan kalian semua. Kerja bagus! Kemenangan ini bukti kebijaksanaan dan keberanian Wu!@03601,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,44,0x3f1c,60,"With me here, our plan is sure to succeed! Prepare to die,","Aku di sini, rencana kita pasti berhasil! Bersiaplah mati,",YES,Entry104 pesan stage Wan/Shi Ting
+104,0,45,0x3f58,10,C2Cao Xiu,C2Cao Xiu,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,46,0x3f62,9,R!@03585,R!@03585,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,47,0x3f6b,34,I'm hoping for a challenge!@04102,Kuharap ada tantangan!@04102,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,48,0x3f8d,159,Pitiful...@04103,Kasihan...@04103,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,49,0x402c,8,Defeat,Kalahi,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,50,0x4034,9,C2%s,C2%s,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,51,0x403d,5,C1%s,C1%s,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,52,0x4042,13,R withdraws.,R mundur.,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,53,0x404f,40,Secure 5 or more enemy bases in 10 min.,Kuasai 5+ markas musuh dalam 10mnt.,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,54,0x4077,37,Player maintains at least 40%% Life.,Nyawa pemain tetap minimal 40%%.,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,55,0x409c,36,At least 7 of your units including,Sedikitnya 7 unitmu termasuk,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,56,0x40c0,5,C1%s,C1%s,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,57,0x40c5,792,R survive until victory.,R selamat hingga menang.,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,58,0x43dd,12,C1Zhou Fang,C1Zhou Fang,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,59,0x43e9,65,"R's strategy succeeded, but the enemy is regrouping its forces.","Siasat R berhasil, tapi musuh menyusun ulang pasukannya.",YES,Entry104 pesan stage Wan/Shi Ting
+104,0,60,0x442a,13,C4Wan Castle,C4Istana Wan,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,61,0x4437,97,"R, now in dire straits, will likely face successive waves of enemy reinforcements. Quickly take","R kini terjepit, mungkin menghadapi gelombang bala bantuan. Cepat rebut",YES,Entry104 pesan stage Wan/Shi Ting
+104,0,62,0x4498,13,C4Wan Castle,C4Istana Wan,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,63,0x44a5,127,"R and then along with allied troops, defeat the bases that dot the area. Complicating matters, there are several roads to the","R lalu bersama pasukan sekutu, kalahkan markas yang tersebar. Lebih rumit, ada beberapa jalan menuju",YES,Entry104 pesan stage Wan/Shi Ting
+104,0,64,0x4524,23,C4Wei Forces main camp,C4kemah utama Pas. Wei,YES,Entry104 pesan stage Wan/Shi Ting
+104,0,65,0x453b,173,R. Advance your forces with great care.,R. Maju dengan sangat hati-hati.,YES,Entry104 pesan stage Wan/Shi Ting

@@ -1001,3 +1001,18 @@ Berkas: `translations/entry100`, `entry101`, `entry102` (`-pesan-id.csv`).
 
 Catatan: mulai batch ini **tiga entry per `d`** agar lebih cepat.
 `Central Fort` → `Benteng Psat`, `byroads` → `jalan kecil`.
+
+### Batch kedua puluh: entry 103 (110) + 104 (66) + 105 (87) string — selesai
+
+**Shi Ting / Wan Castle** — jebakan bagi Cao Xiu dan pertempuran Lu Bu.
+Berkas: `translations/entry103`, `entry104`, `entry105` (`-pesan-id.csv`).
+
+| Sebelum | Sesudah |
+|---|---|
+| `R has been cut off!` | `R sudah terputus!` |
+| `R is dead! The rescue failed!` / `R was rescued!` | `R tewas! Penyelamatan gagal!` / `R tertolong!` |
+| `Pitiful...` | `Kasihan...` |
+| `Is this the best that they could bring? That wasn't nearly enough.` | `Cuma ini yang bisa mereka bawa? Kurang sekali.` |
+
+`Watchpost` → `Pos Jaga`, `Canyon` → `Ngarai`, `Wan Castle` → `Istana Wan`,
+`Shi Ting` tetap asli.
