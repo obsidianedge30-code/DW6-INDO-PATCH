@@ -1,189 +1,242 @@
-# Cara pasang / cara membuat ISO patch
+# CARA PASANG — bahasa sederhana
 
-Panduan langkah-demi-langkah. Ada dua jalur:
-
-- **A. Pakai ISO yang sudah dipatch** — kalau kamu menerima `DW6-ID.iso` dari
-  orang lain (atau rilis). Ini jalur pemain.
-- **B. Bangun sendiri dari repo ini** — butuh ISO asli versi USA. Ini jalur yang
-  benar-benar bisa diulang dari isi repo.
-
-> Repo ini **tidak** membagikan ISO, `LINKDATA.BIN`, `SLUS_217.74`, atau data
-> game apa pun (semua masuk `.gitignore`). Kamu wajib punya ISO original sendiri.
+Halaman ini ditulis dengan kalimat pendek dan kata sehari-hari.
+Tujuannya: siapa pun bisa mengikuti, walau belum pernah mengoprek game.
 
 ---
 
-## 0. Yang harus ada dulu
+## 1. Ini apa, singkatnya
 
-| Kebutuhan | Keterangan |
-|---|---|
-| Windows 10/11 | Skrip patch berbasis PowerShell 5.1 + `System.Drawing` (tidak jalan di Linux/WSL) |
-| PowerShell 5.1 | Bawaan Windows. Cek: `$PSVersionTable.PSVersion` |
-| 7-Zip | Perintah `7z` harus bisa dipanggil. Cek: `7z` (munculkan bantuan) |
-| ISO **Dynasty Warriors 6 (USA)** | Harus versi USA (`SLUS_217.74`). Versi PAL/Jepang tidak didukung |
-| Ruang disk | ± 2× ukuran ISO (ISO asli + `DW6-ID.iso` + folder `hasil-*`) |
-| Repo ini | Clone git **atau** unduh ZIP dari GitHub, lalu ekstrak |
+Kamu punya file game Dynasty Warriors 6 untuk PS2.
+Aslinya bahasanya Inggris.
 
-Clone repo:
+Kami sudah menerjemahkan teksnya ke Bahasa Indonesia.
+Terjemahan itu disimpan di repo ini.
+
+Ada dua cara menikmatinya:
+
+| Cara | Kamu perlu apa | Cocok untuk |
+|---|---|---|
+| **A. Pakai file game yang sudah jadi** (`DW6-ID.iso`) | File ISO yang sudah dipatch, dari orang lain | Yang cuma mau main |
+| **B. Buat sendiri** | ISO game asli + komputer Windows | Yang mau membuat sendiri |
+
+> Repo ini **tidak** berisi file game. Kami tidak membagikan game.
+> Kamu harus punya file ISO game sendiri.
+
+---
+
+## 2. Cara A — paling gampang (5 menit)
+
+Kalau kamu sudah punya file bernama `DW6-ID.iso`:
+
+1. Buka aplikasi **PCSX2** di komputer.
+2. Klik menu **CDVD**, pilih **ISO Selector**, klik **Browse**.
+3. Pilih file `DW6-ID.iso`. Klik **Open**.
+4. Klik **System**, lalu **Boot ISO**.
+5. Main. Teksnya sudah Indonesia.
+
+Selesai. Tidak ada langkah lain.
+
+Kalau kamu main di PS2 asli (bukan komputer), lihat bagian 6.
+
+---
+
+## 3. Cara B — buat sendiri (30–60 menit)
+
+Ikuti urutannya. Jangan lompat.
+Kalau satu langkah error, berhenti dulu. Jangan lanjut.
+
+### Yang harus ada
+
+Centang satu per satu:
+
+- [ ] Komputer **Windows** (bukan HP, bukan Mac, bukan Linux)
+- [ ] **PowerShell** — sudah ada di Windows, tidak perlu dipasang
+- [ ] **7-Zip** — kalau belum ada, unduh gratis di 7-zip.org
+- [ ] **File ISO game versi USA** — kalau ragu, cek: versi USA punya kode `SLUS_217.74`
+- [ ] Ruang kosong di disk **± 6 GB**
+- [ ] Repo ini sudah diunduh (lihat langkah B1)
+
+### B1. Ambil isi repo ini
+
+Cara gampang tanpa aplikasi tambahan:
+
+1. Buka halaman repo ini di GitHub.
+2. Klik tombol hijau **Code**.
+3. Klik **Download ZIP**.
+4. Ekstrak ZIP-nya. Misalnya ke `D:\PROJECT-TRANSLATE`.
+
+Sekarang di dalam folder itu ada `scripts`, `translations`, `tools`, `docs`.
+
+### B2. Taruh file game di folder itu
+
+1. Pindahkan file ISO game ke `D:\PROJECT-TRANSLATE`.
+2. Ganti namanya jadi `dw6-usa.iso` (huruf kecil semua, supaya tidak salah ketik).
+
+### B3. Buka PowerShell di folder itu
+
+1. Buka folder `D:\PROJECT-TRANSLATE`.
+2. Klik kanan di ruang kosong, pilih **Open in Terminal** atau **Buka PowerShell di sini**.
+3. Ketik perintah `dir` lalu Enter.
+4. Kamu harus melihat `dw6-usa.iso`, `scripts`, `translations`.
+
+Kalau `dw6-usa.iso` tidak terlihat, kamu salah folder. Ulangi dari B2.
+
+### B4. Keluarkan dua file besar dari ISO
+
+Ketik satu baris, Enter, tunggu sampai selesai:
 
 ```powershell
-cd D:\
-git clone https://github.com/obsidianedge30-code/DW6-INDO-PATCH.git PROJECT-TRANSLATE
-cd D:\PROJECT-TRANSLATE
-```
-
-Kalau tidak punya git: klik **Code → Download ZIP** di GitHub, ekstrak ke
-`D:\PROJECT-TRANSLATE`.
-
-Letakkan ISO di folder repo dan beri nama sederhana, mis.:
-
-```
-D:\PROJECT-TRANSLATE\dw6-usa.iso
-```
-
----
-
-## A. Jalur pemain — memakai ISO yang sudah dipatch
-
-1. Simpan `DW6-ID.iso` di folder mana pun.
-2. **PCSX2** (paling mudah): `CDVD → ISO Selector → Browse`, pilih `DW6-ID.iso`,
-   lalu `System → Boot ISO`. Tidak perlu setting tambahan.
-3. **OPL (PS2 asli)**: salin ISO ke USB/HDD lewat `USBUtil`/`OPL Manager`,
-   mode **DVD**, lalu jalankan dari menu OPL. Jangan ganti nama file setelah
-   diinstal.
-4. **Bakar ke DVD** (opsional): butuh DVD±R dan imgburn; boot seperti game biasa.
-
-Catatan: patch ini **tidak** mengubah struktur ISO — hanya isi teks di dalam
-`LINKDATA.BIN` dan (kalau ikut dipatch) `SLUS_217.74`, jadi ISO tetap bisa
-di-boot seperti game asli.
-
----
-
-## B. Jalur membangun sendiri dari repo
-
-Semua perintah dijalankan di PowerShell, dari `D:\PROJECT-TRANSLATE`.
-Jalankan bertahap; jangan lanjut kalau satu langkah error.
-
-### B1. Ekstrak `LINKDATA.BIN` + `LINKDATA.IDX` dari ISO
-
-Skrip repo **tidak** mengekstrak dua berkas besar ini (sengaja: ukurannya
-ratusan MB), jadi lakukan manual dengan 7-Zip:
-
-```powershell
-New-Item -ItemType Directory -Force hasil-03 | Out-Null
 7z x .\dw6-usa.iso -ohasil-03 LINKDATA.BIN LINKDATA.IDX
-Get-ChildItem hasil-03 | Select-Object Name,Length
 ```
 
-Hasil yang benar: `LINKDATA.BIN` (± 300 MB, boleh beda tergantung rilis) dan
-`LINKDATA.IDX` (± 23 KB). Kalau `LINKDATA.IDX` kosong/tidak ada, ISO-nya salah.
+Sekarang ada folder baru `hasil-03`.
+Isinya dua file: `LINKDATA.BIN` (besar, ratusan MB) dan `LINKDATA.IDX` (kecil).
 
-### B2. Cek struktur indeks (opsional, cepat)
+Kalau perintah `7z` tidak dikenal: 7-Zip belum masuk PATH.
+Ganti perintahnya jadi:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\03-pindai-linkdata.ps1
+& "C:\Program Files\7-Zip\7z.exe" x .\dw6-usa.iso -ohasil-03 LINKDATA.BIN LINKDATA.IDX
 ```
 
-Harus melaporkan header `SM4L` dengan 1.463 entri. Kalau bukan `SM4L`, berhenti —
-ISO-mu bukan versi yang didukung.
-
-### B3. Pecah teks per entry
+### B5. Pecah teks game
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\scripts\04-ambil-teks-entri.ps1
 ```
 
-Menghasilkan `hasil-04\entri\entry_XXXX.bin` (dipakai patcher) dan
-`teks-entri.txt` (untuk dibaca manusia).
+Tunggu. Muncul folder `hasil-04`.
+Kalau selesai tanpa tulisan merah, lanjut.
 
-### B4. Validasi CSV terjemahan SEBELUM patch
+### B6. Periksa terjemahan (penting)
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\35-validasi-csv.ps1 `
-  -TranslationCsv .\translations\master-id-validated.csv
+powershell -ExecutionPolicy Bypass -File .\scripts\35-validasi-csv.ps1 -TranslationCsv .\translations\master-id-validated.csv
 ```
 
-Target: **0 baris bermasalah**. Kalau ada yang dilaporkan, jangan lanjut —
-baris itu akan dilewati patcher dan teksnya tetap Inggris.
+Yang dicari: tulisan **0** bermasalah.
 
-### B5. Siapkan salinan kerja ISO
+Kalau ada baris bermasalah, jangan lanjut. Baris itu akan tetap berbahasa Inggris.
+
+### B7. Buat salinan file game
 
 ```powershell
 Copy-Item .\dw6-usa.iso .\DW6-ID.iso
 ```
 
-Skrip patcher menulis ke `DW6-ID.iso`; **ISO asli tidak pernah disentuh**.
+Sekarang ada dua file: asli dan salinan.
+Kami **hanya** mengubah salinan. File asli aman.
 
-### B6. Patch massal semua teks + sambung ke ISO
+### B8. Tempel terjemahan ke salinan
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\14b-patch-massal.ps1 `
-  -TranslationCsv .\translations\master-id-validated.csv `
-  -IsoPath .\DW6-ID.iso
+powershell -ExecutionPolicy Bypass -File .\scripts\14b-patch-massal.ps1 -TranslationCsv .\translations\master-id-validated.csv -IsoPath .\DW6-ID.iso
 ```
 
-Skrip ini membaca `hasil-04\entri\entry_NNNN.bin`, menulis hasil ke
-`hasil-batch\entry_NNNN_id.bin`, lalu menimpa entry itu di dalam `DW6-ID.iso`
-pada extent ISO9660-nya (ukuran tidak berubah, jadi ISO tetap valid).
+Tunggu sampai selesai. Bisa beberapa menit.
 
-### B7. Uji di PCSX2
+### B9. Mainkan
 
-Boot `DW6-ID.iso`, lalu ikuti checklist `docs/cek-akhir.txt`. Minimal periksa:
-layar judul, menu utama, judul stage, briefing, hasil pertempuran.
+Buka PCSX2, pilih `DW6-ID.iso`, klik **Boot ISO**.
+Cek beberapa layar: judul, menu, nama stage, briefing, hasil pertempuran.
 
-Selesai. Sampai titik ini **seluruh teks dialog, ensiklopedi, bio, briefing, dan
-bank pesan stage `65`–`127`** sudah Bahasa Indonesia.
+Selesai. `DW6-ID.iso` itu hasil karyamu. Simpan baik-baik.
 
 ---
 
-## C. Bagian yang belum bisa diotomasi dari repo
+## 4. Kalau ada masalah
 
-Dua hal ini butuh berkas yang **tidak** ada di repo (dulu dibuat di mesin
-pembuat patch). Kalau kamu tidak punya berkasnya, lewati saja — game tetap
-jalan, hanya bagian itu yang masih Inggris.
+Cari tulisan yang muncul di layar, lalu lihat kanan.
 
-| Bagian | Berkas yang dibutuhkan | Keterangan |
+| Tulisan di layar | Artinya | Yang harus dilakukan |
 |---|---|---|
-| Menu sistem (`SLUS_217.74`) | `hasil-slus\SLUS_217.74_id.bin` | Dipasang dengan `scripts\09-sambung-slus.ps1`. Belum ada skrip yang membangun berkas ini dari nol; `master-slus-id-validated.csv` (442 baris) adalah datanya |
-| Label menu berupa gambar (`1435`, `1444`, `1451`–`1458`) | potongan `entryNNNN-id-part1.txt` / `part2.txt` di folder kerja | Dipasang dengan `scripts\20b`–`29-*splice-lzp2*.ps1`. Skrip splice menolak jalan kalau potongan itu tidak ada |
+| `Tidak ada: .\hasil-03\LINKDATA.BIN` | Langkah B4 belum jalan | Ulangi B4 |
+| `LINKDATA.IDX tidak valid` | ISO salah versi, atau ekstrak gagal | Pastikan ISO versi **USA**, ulangi B4 |
+| `Output sudah ada: .\DW6-ID.iso` | Salinan sudah pernah dibuat | Hapus `DW6-ID.iso`, ulangi B7 lalu B8 |
+| `'7z' is not recognized` | 7-Zip belum terpasang | Pasang 7-Zip, atau pakai perintah lengkap di B4 |
+| `running scripts is disabled` | Windows melarang skrip | Semua perintah di atas sudah memakai `-ExecutionPolicy Bypass`. Salin persis |
+| Sudah dipatch tapi teks masih Inggris | CSV salah, atau ada baris dilewati | Ulangi B6, pastikan hasilnya 0 |
+| Teks kepotong atau tumpang tindih | Ada baris terlalu panjang | Catat nama stage, laporkan di GitHub Issues |
 
-Kalau kamu punya `SLUS_217.74` asli hasil ekstrak ISO, berkas menu bisa
-ditambal dengan patcher generik:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\06-patch-umum.ps1 `
-  -EntryBin .\hasil-slus\SLUS_217.74 `
-  -TranslationCsv .\translations\master-slus-id-validated.csv `
-  -OutputBin .\hasil-slus\SLUS_217.74_id.bin
-
-powershell -ExecutionPolicy Bypass -File .\scripts\09-sambung-slus.ps1 `
-  -IsoPath .\DW6-ID.iso
-```
-
-Langkah ini **belum diuji** end-to-end di repo (offset SLUS harus cocok dengan
-kolom `OffsetHex` di CSV). Kalau ragu, lewati — tidak mempengaruhi teks dialog.
+Masih bingung? Buka **Issues** di halaman GitHub repo ini, tulis pertanyaan.
+Sertakan foto layar PowerShell-nya.
 
 ---
 
-## D. Error yang sering muncul
+## 5. Bagian yang mungkin masih Inggris
 
-| Pesan | Arti & solusi |
-|---|---|
-| `Tidak ada: .\hasil-03\LINKDATA.BIN` | Langkah B1 belum dijalankan, atau nama foldernya beda (`hasil-03`) |
-| `LINKDATA.IDX tidak valid` / bukan `SM4L` | ISO bukan versi USA, atau ekstraksi 7-Zip gagal (ulangi B1) |
-| `Output sudah ada: .\DW6-ID.iso` | Hapus dulu `DW6-ID.iso`, lalu ulangi B5–B6 |
-| `isexpected 7z` / `'7z' is not recognized` | 7-Zip belum masuk PATH. Pakai `& "C:\Program Files\7-Zip\7z.exe" x ...` |
-| `running scripts is disabled on this system` | Tambahkan `-ExecutionPolicy Bypass` (semua contoh di atas sudah memakai) |
-| Patch jalan tapi teks masih Inggris | CSV yang dipakai bukan `master-id-validated.csv`, atau B4 melaporkan baris yang dilewati |
-| Teks terpotong / tumpang tindih | Catat entry + index-nya, laporkan sebagai issue; perbaikan lewat `tools/overrides.tsv` |
+Dua bagian kecil belum ikut otomatis:
+
+1. **Menu sistem** (simpan/muat, opsi).
+2. **Beberapa label menu berupa gambar.**
+
+Berkas untuk bagian itu dulu dibuat di komputer pembuat patch, dan tidak ikut
+diunggah ke repo.
+
+Artinya: kalau kamu hanya menjalankan langkah B1–B9, dua bagian itu bisa masih
+Inggris. **Game tetap jalan normal.** Teks cerita, dialog, ensiklopedi, nama
+stage, dan briefing sudah Indonesia.
 
 ---
 
-## E. Cek cepat bahwa patch benar-benar masuk
+## 6. Main di PS2 asli (bukan komputer)
+
+Pilih salah satu:
+
+**Lewat USB / hard disk (OPL)**
+1. Pasang aplikasi **OPL** di PS2 dan **OPL Manager** di komputer.
+2. Kirim `DW6-ID.iso` ke USB atau hard disk lewat OPL Manager.
+3. Pilih mode **DVD**.
+4. Jalankan dari menu OPL di PS2.
+
+**Bakar ke DVD**
+1. Siapkan DVD kosong dan aplikasi pembakar (mis. ImgBurn).
+2. Bakar `DW6-ID.iso`.
+3. Masukkan ke PS2, main seperti biasa.
+
+---
+
+## 7. Kalau kamu mau ikut memperbaiki terjemahan
+
+Semua teks ada di folder `translations`, bentuknya file CSV.
+Bisa dibuka dengan Excel atau Notepad.
+
+Aturannya singkat:
+
+- Jangan hapus tanda khusus seperti `%s`, `R`, `@03929`, `<ESC>C4`.
+  Tanda itu "kode" yang dipakai game.
+- Terjemahan **tidak boleh lebih panjang** dari teks Inggris aslinya.
+- Kalau sudah mengubah, jalankan pemeriksaan:
 
 ```powershell
 python tools\validasi-terjemahan.py
-python tools\laporan-slot.py
 ```
 
-Yang pertama harus berakhir `0 pelanggaran`. Yang kedua menampilkan berapa baris
-yang "mepet" (informasi saja, bukan error).
+Harus berakhir dengan **0 pelanggaran**.
+Cara mengirim perbaikan: lihat `CONTRIBUTING.md`.
+
+---
+
+## 8. Kamus mini (istilah yang sering muncul)
+
+| Istilah | Arti gampangnya |
+|---|---|
+| **ISO** | Satu file besar berisi seluruh isi kepingan DVD game |
+| **Patch** | Tambalan. Di sini: mengganti tulisan Inggris jadi Indonesia |
+| **PowerShell** | Aplikasi ketik-perintah bawaan Windows |
+| **Skrip** | File berisi deretan perintah untuk komputer |
+| **Terminal / PowerShell di sini** | Jendela untuk mengetik perintah di dalam satu folder |
+| **PATH** | Daftar folder yang dikenali Windows saat kamu mengetik nama program |
+| **CSV** | Tabel sederhana yang bisa dibuka Excel |
+| **Entry** | Satu "buku catatan" kecil di dalam file game |
+| **Patch massal** | Menambal banyak bagian sekaligus, otomatis |
+
+---
+
+## 9. Ringkasan super singkat
+
+- Punya `DW6-ID.iso`? → buka PCSX2, pilih file itu, main.
+- Belum punya? → ikuti B1 sampai B9 di atas, urut, jangan lompat.
+- Error? → lihat tabel bagian 4.
+- Bingung? → tanya di GitHub Issues, sertakan foto layar.

@@ -7,8 +7,9 @@ Repositori ini berisi skrip dan data kerja untuk membuat patch lokalisasi
 > mengubah ISO asli.
 
 **Baru di sini? Baca dulu → [`docs/CARA-PASANG.md`](docs/CARA-PASANG.md)**
-(panduan memasang ISO hasil patch, atau membangun sendiri dari repo, langkah
-demi langkah + daftar error umum).
+Panduan pasang ditulis dengan **bahasa sederhana** (kalimat pendek, tanpa istilah
+rumit): cara memakai ISO yang sudah dipatch, atau membuatnya sendiri dari repo,
+plus tabel "kalau muncul tulisan ini, lakukan itu".
 
 ## Status patch
 
@@ -54,7 +55,7 @@ Sisa pekerjaan (opsional, tidak menghalangi bermain):
   tindih/terpotong.
 - **Bagian yang butuh berkas di luar repo**: menu `SLUS_217.74` dan label menu
   berupa gambar. Rinciannya di
-  [`docs/CARA-PASANG.md` bagian C](docs/CARA-PASANG.md#c-bagian-yang-belum-bisa-diotomasi-dari-repo).
+  [`docs/CARA-PASANG.md` bagian 5](docs/CARA-PASANG.md#5-bagian-yang-mungkin-masih-inggris).
 
 ## Status terjemahan
 
