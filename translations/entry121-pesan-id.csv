@@ -1,0 +1,145 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+121,0,0,0x132c,14,Wei Main Camp,Kemah Ut. Wei,YES,Entry 121 pesan stage
+121,0,1,0x133a,15,Northeast Post,Pos TL,YES,Entry 121 pesan stage
+121,0,2,0x1349,15,Northwest Post,Pos BL,YES,Entry 121 pesan stage
+121,0,3,0x1358,20,Ru Xu Kou East Post,Pos Timur Ru Xu Kou,YES,Entry 121 pesan stage
+121,0,4,0x136c,18,Plateau West Post,Pos Barat Datar,YES,Entry 121 pesan stage
+121,0,5,0x137e,18,Plateau East Post,Pos Timur Datar,YES,Entry 121 pesan stage
+121,0,6,0x1390,21,Plateau Central Post,Pos Pusat Datar,YES,Entry 121 pesan stage
+121,0,7,0x13a5,21,Ru Xu Kou South Post,Pos Sel. Ru Xu Kou,YES,Entry 121 pesan stage
+121,0,8,0x13ba,16102,Wu Main Camp,Kemah Ut. Wu,YES,Entry 121 pesan stage
+121,0,9,0x52a0,49,00Continue to capture the front line fortresses!,00Lanjut rebut benteng garis depan!,YES,Entry 121 pesan stage
+121,0,10,0x52d1,7,00The,00,YES,Entry 121 pesan stage
+121,0,11,0x52d8,13,C2Wei Forces,C2Pas. Wei,YES,Entry 121 pesan stage
+121,0,12,0x52e5,40,R are advancing via the eastern byroad!,R maju lewat jalan kecil timur!,YES,Entry 121 pesan stage
+121,0,13,0x530d,8,00Lead,00Bawa,YES,Entry 121 pesan stage
+121,0,14,0x5315,11,C1Gan Ning,C1Gan Ning,YES,Entry 121 pesan stage
+121,0,15,0x5320,28,R towards the southeastern,R menuju,YES,Entry 121 pesan stage
+121,0,16,0x533c,11,C4docks,C4Dermg,YES,Entry 121 pesan stage
+121,0,17,0x5347,8,00Lead,00Bawa,YES,Entry 121 pesan stage
+121,0,18,0x534f,10,C1Zhu Ran,C1Zhu Ran,YES,Entry 121 pesan stage
+121,0,19,0x5359,28,R towards the southeastern,R menuju,YES,Entry 121 pesan stage
+121,0,20,0x5375,14,C4docks,C4Dermg,YES,Entry 121 pesan stage
+121,0,21,0x5383,11,C1Gan Ning,C1Gan Ning,YES,Entry 121 pesan stage
+121,0,22,0x538e,22,R has arrived at the,R sudah tiba di,YES,Entry 121 pesan stage
+121,0,23,0x53a4,14,C4docks,C4Dermg,YES,Entry 121 pesan stage
+121,0,24,0x53b2,10,C1Zhu Ran,C1Zhu Ran,YES,Entry 121 pesan stage
+121,0,25,0x53bc,22,R has arrived at the,R sudah tiba di,YES,Entry 121 pesan stage
+121,0,26,0x53d2,11,C4docks,C4Dermg,YES,Entry 121 pesan stage
+121,0,27,0x53dd,29,00Defeat all enemies at the,00Kalahkan semua musuh di,YES,Entry 121 pesan stage
+121,0,28,0x53fa,14,C4docks,C4Dermg,YES,Entry 121 pesan stage
+121,0,29,0x5408,11,C1Gan Ning,C1Gan Ning,YES,Entry 121 pesan stage
+121,0,30,0x5413,25,R has set sail from the,R berlayar dari,YES,Entry 121 pesan stage
+121,0,31,0x542c,14,C4docks,C4Dermg,YES,Entry 121 pesan stage
+121,0,32,0x543a,10,C1Zhu Ran,C1Zhu Ran,YES,Entry 121 pesan stage
+121,0,33,0x5444,25,R has set sail from the,R berlayar dari,YES,Entry 121 pesan stage
+121,0,34,0x545d,11,C4docks,C4Dermg,YES,Entry 121 pesan stage
+121,0,35,0x5468,7,00The,00,YES,Entry 121 pesan stage
+121,0,36,0x546f,12,C1Wu Forces,C1Pas. Wu,YES,Entry 121 pesan stage
+121,0,37,0x547b,32,R have abandoned their plan!,R batalkan rencana mereka!,YES,Entry 121 pesan stage
+121,0,38,0x549b,11,C1Gan Ning,C1Gan Ning,YES,Entry 121 pesan stage
+121,0,39,0x54a6,41,R has launched a surprise attack on the,R melancarkan serangan kejutan pada,YES,Entry 121 pesan stage
+121,0,40,0x54cf,19,C2Wei Forces,C2Pas. Wei,YES,Entry 121 pesan stage
+121,0,41,0x54e2,10,C1Zhu Ran,C1Zhu Ran,YES,Entry 121 pesan stage
+121,0,42,0x54ec,41,R has launched a surprise attack on the,R melancarkan serangan kejutan pada,YES,Entry 121 pesan stage
+121,0,43,0x5515,16,C2Wei Forces,C2Pas. Wei,YES,Entry 121 pesan stage
+121,0,44,0x5525,7,00The,00,YES,Entry 121 pesan stage
+121,0,45,0x552c,13,C2Wei Forces,C2Pas. Wei,YES,Entry 121 pesan stage
+121,0,46,0x5539,49,R have been forced south by the surprise attack!,R terdesak ke selatan oleh serangan kejutan!,YES,Entry 121 pesan stage
+121,0,47,0x556a,7,11The,11,YES,Entry 121 pesan stage
+121,0,48,0x5571,12,C1Wu Forces,C1Pas. Wu,YES,Entry 121 pesan stage
+121,0,49,0x557d,30,R have triggered a rockslide!,R memicu longsor batu!,YES,Entry 121 pesan stage
+121,0,50,0x559b,34,00The rockslide has been stopped!,00Longsor batu telah dihentikan!,YES,Entry 121 pesan stage
+121,0,51,0x55bd,7,00The,00,YES,Entry 121 pesan stage
+121,0,52,0x55c4,12,C1Wu Forces,C1Pas. Wu,YES,Entry 121 pesan stage
+121,0,53,0x55d0,20,R are advancing!,R maju!,YES,Entry 121 pesan stage
+121,0,54,0x55e4,10,C2Cao Cao,C2Cao Cao,YES,Entry 121 pesan stage
+121,0,55,0x55ee,25,R's Forces have arrived!,Pas. R sudah tiba!,YES,Entry 121 pesan stage
+121,0,56,0x5607,7,00The,00,YES,Entry 121 pesan stage
+121,0,57,0x560e,13,C2Wei Forces,C2Pas. Wei,YES,Entry 121 pesan stage
+121,0,58,0x561b,24,R have regrouped under,R berkumpul di bawah,YES,Entry 121 pesan stage
+121,0,59,0x5633,10,C2Cao Cao,C2Cao Cao,YES,Entry 121 pesan stage
+121,0,60,0x563d,19,R's leadership!,Pimpinan R!,YES,Entry 121 pesan stage
+121,0,61,0x5650,13,C2Zhang Liao,C2Zhang Liao,YES,Entry 121 pesan stage
+121,0,62,0x565d,27,R is advancing toward the,R maju menuju,YES,Entry 121 pesan stage
+121,0,63,0x5678,21,C4Wu main camp,C4kemah Ut. Wu,YES,Entry 121 pesan stage
+121,0,64,0x568d,13,C2Zhang Liao,C2Zhang Liao,YES,Entry 121 pesan stage
+121,0,65,0x569a,23,R is fighting bravely!,R bertarung gagah!,YES,Entry 121 pesan stage
+121,0,66,0x56b1,7,00The,00,YES,Entry 121 pesan stage
+121,0,67,0x56b8,12,C1Wu Forces,C1Pas. Wu,YES,Entry 121 pesan stage
+121,0,68,0x56c4,17,R have defeated,R kalahkan,YES,Entry 121 pesan stage
+121,0,69,0x56d5,16,C2Zhang Liao,C2Zhang Liao,YES,Entry 121 pesan stage
+121,0,70,0x56e5,49,00Continue to capture the front line fortresses!,00Lanjut rebut benteng garis depan!,YES,Entry 121 pesan stage
+121,0,71,0x5716,10,11Due to,11Karena,YES,Entry 121 pesan stage
+121,0,72,0x5720,13,C2Zhang Liao,C2Zhang Liao,YES,Entry 121 pesan stage
+121,0,73,0x572d,17,"R's defeat, the","Kalahnya R,",YES,Entry 121 pesan stage
+121,0,74,0x573e,12,C1Wu Forces,C1Pas. Wu,YES,Entry 121 pesan stage
+121,0,75,0x574a,178,R' morale is rising!,Semangat R naik!,YES,Entry 121 pesan stage
+121,0,76,0x57fc,103,Ahh... it's been a while since I led the way. I need to show the boys that I haven't grown soft.@04023,Ahh... Sudah lama aku tak memimpin jalan. Aku harus tunjukkan pada mereka bahwa aku belum lemah.@04023,YES,Entry 121 pesan stage
+121,0,77,0x5863,57,"I have an idea. First, secure that enemy fortress!@04024",Aku punya ide. Rebut dulu benteng musuh itu!@04024,YES,Entry 121 pesan stage
+121,0,78,0x589c,130,"It looks like I have to cover for you again. Just so you know, if you screw this up, I'll never let you hear the end of it.@04025","Rupanya aku harus menutupimu lagi. Ketahuilah, kalau kau gagal, aku tak akan berhenti mengungkitnya.@04025",YES,Entry 121 pesan stage
+121,0,79,0x591e,98,"Who do you think you're talking to? Screwing up is your territory, if I remember correctly?@04026","Kau pikir bicara pada siapa? Gagal itu keahlianmu, kalau aku tak salah ingat?@04026",YES,Entry 121 pesan stage
+121,0,80,0x5980,72,"Well done! Now, go and take the rest of their fortresses as well!@04027",Bagus! Sekarang rebut juga benteng mereka yang lain!@04027,YES,Entry 121 pesan stage
+121,0,81,0x59c8,84,"The fortresses on the front line look to be secure. Next, send out the boats!@04028","Benteng di garis depan tampak aman. Berikutnya, kirim perahunya!@04028",YES,Entry 121 pesan stage
+121,0,82,0x5a1c,89,The boats can't be launched with the enemy there. I'm gonna have to clear 'em out!@04029,Perahu tak bisa diluncurkan selama musuh di sana. Harus kusingkirkan dulu!@04029,YES,Entry 121 pesan stage
+121,0,83,0x5a75,51,"We can't launch the boats... Somebody, help!@04030",Perahu tak bisa diluncurkan... Tolong!@04030,YES,Entry 121 pesan stage
+121,0,84,0x5aa8,81,"Alright, prepare to launch! Let's ram these ships down the enemy's throat!@04031","Baik, bersiap meluncurkan! Hantam kapal ini ke tenggorokan musuh!@04031",YES,Entry 121 pesan stage
+121,0,85,0x5af9,77,"Now, launch the boats! We just need to hold on for a few moments more!@04032","Sekarang, luncurkan perahu! Kita hanya perlu bertahan sedikit lagi!@04032",YES,Entry 121 pesan stage
+121,0,86,0x5b46,84,Whatever! Just hurry up already! I hope that idiot doesn't screw things up...@04033,Terserah! Cepat saja! Kuharap si bodoh itu tak mengacaukannya...@04033,YES,Entry 121 pesan stage
+121,0,87,0x5b9a,69,"Oh yeah! When the bells are a ringin', death comes a swingin'!@04034","Oh ya! Saat lonceng berbunyi, maut pun datang!@04034",YES,Entry 121 pesan stage
+121,0,88,0x5bdf,53,Wha?! The enemy is attacking us from the rear!@04035,Apa?! Musuh menyerang dari belakang!@04035,YES,Entry 121 pesan stage
+121,0,89,0x5c14,18,"It's about time,","Sudah waktunya,",YES,Entry 121 pesan stage
+121,0,90,0x5c26,11,C1Gan Ning,C1Gan Ning,YES,Entry 121 pesan stage
+121,0,91,0x5c31,47,R... Maybe we can rely on you after all.@04036,R... Mungkin kau bisa diandalkan juga.@04036,YES,Entry 121 pesan stage
+121,0,92,0x5c60,68,"Alright! The enemy is starting to move, just like we planned!@04037","Bagus! Musuh mulai bergerak, seperti rencana kita!@04037",YES,Entry 121 pesan stage
+121,0,93,0x5ca4,52,Now! Drop the rocks! Crush those Wei cowards!@04038,Kini! Jatuhkan batu! Remukkan pengecut Wei!@04038,YES,Entry 121 pesan stage
+121,0,94,0x5cd8,40,Huh?! It's a rockslide! Look out!@04039,Hah?! Longsor batu! Awas!@04039,YES,Entry 121 pesan stage
+121,0,95,0x5d00,81,"Now, while they're still in shock! Charge and finish off the rest of them!@04040","Sekarang, selagi mereka kaget! Serang dan habisi sisanya!@04040",YES,Entry 121 pesan stage
+121,0,96,0x5d51,61,My lord! The main body of the Wei army is approaching!@04041,Tuanku! Pasukan utama Wei mendekat!@04041,YES,Entry 121 pesan stage
+121,0,97,0x5d8e,130,"What a mess you all have gotten into. Pull yourselves together! Fall back, regroup and face the enemy as true Wei soldiers!@04042","Kacau sekali kalian. Kumpulkan diri! Mundur, berkumpul, dan hadapi musuh sebagai prajurit Wei sejati!@04042",YES,Entry 121 pesan stage
+121,0,98,0x5e10,87,The best way to counter a surprise attack is with an even stronger attack of our own.,Cara terbaik melawan serangan kejutan adalah serangan kita yang lebih kuat.,YES,Entry 121 pesan stage
+121,0,99,0x5e67,13,C2Zhang Liao,C2Zhang Liao,YES,Entry 121 pesan stage
+121,0,100,0x5e74,27,"R, strike them down!@04043","R, habisi mereka!@04043",YES,Entry 121 pesan stage
+121,0,101,0x5e8f,74,"Yes, my lord! I will send the sons of Wu straight to the afterlife!@04044","Baik, Tuanku! Kukirim putra Wu langsung ke alam baka!@04044",YES,Entry 121 pesan stage
+121,0,102,0x5ed9,111,"Those who value their lives, leave now! Any who remain will be rewarded with the sweet slumber of death!@04045","Yang menghargai hidup, pergi sekarang! Yang tinggal akan menikmati tidur maut yang manis!@04045",YES,Entry 121 pesan stage
+121,0,103,0x5f48,35,"Ahh! Everybody, follow after Lord","Ahh! Semua, ikuti Tuan",YES,Entry 121 pesan stage
+121,0,104,0x5f6b,13,C2Zhang Liao,C2Zhang Liao,YES,Entry 121 pesan stage
+121,0,105,0x5f78,9,R!@04046,R!@04046,YES,Entry 121 pesan stage
+121,0,106,0x5f81,114,"Are there none among Wu brave enough to stand before me?! Then, the fate of this battle is all but certain.@04047",Tak ada orang Wu yang berani menghadangku?! Maka hasil perang ini sudah pasti.@04047,YES,Entry 121 pesan stage
+121,0,107,0x5ff3,10,My lord!,Tuanku!,YES,Entry 121 pesan stage
+121,0,108,0x5ffd,13,C2Zhang Liao,C2Zhang Liao,YES,Entry 121 pesan stage
+121,0,109,0x600a,44,R is advancing towards our main camp!@04048,R maju menuju kemah utama kita!@04048,YES,Entry 121 pesan stage
+121,0,110,0x6036,67,"No! We must not allow them to enter the main camp! Somebody, stop","Tidak! Cegah mereka masuk kemah utama! Seseorang, hentikan",YES,Entry 121 pesan stage
+121,0,111,0x6079,13,C2Zhang Liao,C2Zhang Liao,YES,Entry 121 pesan stage
+121,0,112,0x6086,9,R!@04049,R!@04049,YES,Entry 121 pesan stage
+121,0,113,0x608f,109,"All of the other Wu officers were but mere chaff, useless and quivering. You, however, seem different.@04050","Semua perwira Wu lain hanya sekam, tak berguna dan gemetar. Kau, berbeda.@04050",YES,Entry 121 pesan stage
+121,0,114,0x60fc,119,"If I ran from this fight, Gan Ning would never let me hear the end of it. I refuse to give him the satisfaction.@04051","Kalau aku kabur dari perang ini, Gan Ning tak akan berhenti mengungkitnya. Aku tak mau memuaskannya.@04051",YES,Entry 121 pesan stage
+121,0,115,0x6173,93,We managed to pull through somehow... I guess that knucklehead has his uses after all.@04052,Kita berhasil lewat entah bagaimana... Rupanya si dungu itu ada gunanya juga.@04052,YES,Entry 121 pesan stage
+121,0,116,0x61d0,26,I am your opponent!@04138,Aku lawanmu!@04138,YES,Entry 121 pesan stage
+121,0,117,0x61ea,35,"Hmph, you going to run away?@04139","Hmph, kau mau kabur?@04139",YES,Entry 121 pesan stage
+121,0,118,0x620d,56,Charge! The enemy shall crumble before our might!@00099,Serang! Musuh remuk di hadapan kekuatan kita!@00099,YES,Entry 121 pesan stage
+121,0,119,0x6245,215,Attack! Our might shall lead us to victory over the untrained enemy!@00579,Serang! Kekuatan kita membawa kemenangan atas musuh tak terlatih!@00579,YES,Entry 121 pesan stage
+121,0,120,0x631c,8,Defeat,Kalahi,YES,Entry 121 pesan stage
+121,0,121,0x6324,9,C2%s,C2%s,YES,Entry 121 pesan stage
+121,0,122,0x632d,5,C1%s,C1%s,YES,Entry 121 pesan stage
+121,0,123,0x6332,13,R withdraws.,R mundur.,YES,Entry 121 pesan stage
+121,0,124,0x633f,49,At least 4 of your units survive until you take,Sedikitnya 4 unitmu bertahan sampai kau rebut,YES,Entry 121 pesan stage
+121,0,125,0x6370,8,C4%s,C4%s,YES,Entry 121 pesan stage
+121,0,126,0x6378,8,Defeat,Kalahi,YES,Entry 121 pesan stage
+121,0,127,0x6380,5,C2%s,C2%s,YES,Entry 121 pesan stage
+121,0,128,0x6385,4,"R,","R,",YES,Entry 121 pesan stage
+121,0,129,0x6389,5,C2%s,C2%s,YES,Entry 121 pesan stage
+121,0,130,0x638e,7,R and,R dan,YES,Entry 121 pesan stage
+121,0,131,0x6395,8,C2%s,C2%s,YES,Entry 121 pesan stage
+121,0,132,0x639d,6,Take,Raih,YES,Entry 121 pesan stage
+121,0,133,0x63a3,5,C4%s,C4%s,YES,Entry 121 pesan stage
+121,0,134,0x63a8,4,"R,","R,",YES,Entry 121 pesan stage
+121,0,135,0x63ac,5,C4%s,C4%s,YES,Entry 121 pesan stage
+121,0,136,0x63b1,7,R and,R dan,YES,Entry 121 pesan stage
+121,0,137,0x63b8,5,C4%s,C4%s,YES,Entry 121 pesan stage
+121,0,138,0x63bd,783,R within 7 mins.,R 7mnt lagi,YES,Entry 121 pesan stage
+121,0,139,0x66cc,119,The swarming hordes of the enemy forces have already secured the central plateau. News has also filtered through that,Pasukan musuh yang membanjir sudah menguasai dataran tengah. Tersiar juga kabar bahwa,YES,Entry 121 pesan stage
+121,0,140,0x6743,10,C2Cao Cao,C2Cao Cao,YES,Entry 121 pesan stage
+121,0,141,0x674d,28,R is leading his forces to,R memimpin pasukannya ke,YES,Entry 121 pesan stage
+121,0,142,0x6769,12,C4Ru Xu Kou,C4Ru Xu Kou,YES,Entry 121 pesan stage
+121,0,143,0x6775,267,R. It is vital that you seize the initiative before he arrives. If only there were some way to trap the enemy forces all at once...,R. Penting bagimu merebut inisiatif sebelum ia tiba. Andai ada cara menjerat seluruh pasukan musuh sekaligus...,YES,Entry 121 pesan stage

@@ -1,0 +1,105 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+122,0,0,0x132c,14,Wei Main Camp,Kemah Ut. Wei,YES,Entry 122 pesan stage
+122,0,1,0x133a,20,Jie Ting North Post,Pos Utara Jie Ting,YES,Entry 122 pesan stage
+122,0,2,0x134e,24,Jie Ting Northwest Post,Pos BL Jie Ting,YES,Entry 122 pesan stage
+122,0,3,0x1366,22,Jie Ting Central Camp,Kemah Pusat Jie Ting,YES,Entry 122 pesan stage
+122,0,4,0x137c,19,Central North Post,Pos Utara Pusat,YES,Entry 122 pesan stage
+122,0,5,0x138f,21,Foothills North Post,Pos Utara K. Bukit,YES,Entry 122 pesan stage
+122,0,6,0x13a4,19,Central South Post,Pos Selatan Pusat,YES,Entry 122 pesan stage
+122,0,7,0x13b7,23,Foothills Central Post,Pos Pusat K. Bukit,YES,Entry 122 pesan stage
+122,0,8,0x13ce,24,Jie Ting Southwest Post,Pos BD Jie Ting,YES,Entry 122 pesan stage
+122,0,9,0x13e6,21,Foothills South Post,Pos Sel. K. Bukit,YES,Entry 122 pesan stage
+122,0,10,0x13fb,24,Jie Ting Southeast Post,Pos TG Jie Ting,YES,Entry 122 pesan stage
+122,0,11,0x1413,14,Shu Main Camp,Kemah Ut. Shu,YES,Entry 122 pesan stage
+122,0,12,0x1421,12707,Jie Ting Watchpost,Pos Jaga Jie Ting,YES,Entry 122 pesan stage
+122,0,13,0x45c4,25,00The first wave of the,00Gelombang pertama,YES,Entry 122 pesan stage
+122,0,14,0x45dd,13,C2Shu Forces,C2Pas. Shu,YES,Entry 122 pesan stage
+122,0,15,0x45ea,27,R is advancing toward the,R maju menuju,YES,Entry 122 pesan stage
+122,0,16,0x4605,19,C4Wei main camp,C4kemah Ut. Wei,YES,Entry 122 pesan stage
+122,0,17,0x4618,7,00The,00,YES,Entry 122 pesan stage
+122,0,18,0x461f,13,C2Shu Forces,C2Pas. Shu,YES,Entry 122 pesan stage
+122,0,19,0x462c,74,R are waiting for the arrival of their main forces on the mountaintop!,R menunggu kedatangan pasukan utama di puncak gunung!,YES,Entry 122 pesan stage
+122,0,20,0x4676,12,C2Wang Ping,C2Wang Ping,YES,Entry 122 pesan stage
+122,0,21,0x4682,74,R is moving toward the foot of the mountain to protect the fortresses!,R bergerak ke kaki gunung untuk melindungi benteng!,YES,Entry 122 pesan stage
+122,0,22,0x46cc,10,C2Ma Chao,C2Ma Chao,YES,Entry 122 pesan stage
+122,0,23,0x46d6,7,R and,R dan,YES,Entry 122 pesan stage
+122,0,24,0x46dd,10,C2Wei Yan,C2Wei Yan,YES,Entry 122 pesan stage
+122,0,25,0x46e7,16,R have arrived!,R sudah tiba!,YES,Entry 122 pesan stage
+122,0,26,0x46f7,7,11The,11,YES,Entry 122 pesan stage
+122,0,27,0x46fe,13,C1Wei Forces,C1Pas. Wei,YES,Entry 122 pesan stage
+122,0,28,0x470b,30,R have surrounded the summit!,R telah mengepung puncak!,YES,Entry 122 pesan stage
+122,0,29,0x4729,7,00The,00,YES,Entry 122 pesan stage
+122,0,30,0x4730,13,C2Shu Forces,C2Pas. Shu,YES,Entry 122 pesan stage
+122,0,31,0x473d,33,R on the summit are charging!,R di puncak menyerbu!,YES,Entry 122 pesan stage
+122,0,32,0x475e,10,C1Sima Yi,C1Sima Yi,YES,Entry 122 pesan stage
+122,0,33,0x4768,26,R has abandoned his plan!,R batalkan rencananya!,YES,Entry 122 pesan stage
+122,0,34,0x4782,7,23The,23,YES,Entry 122 pesan stage
+122,0,35,0x4789,13,C2Shu Forces,C2Pas. Shu,YES,Entry 122 pesan stage
+122,0,36,0x4796,26,R' main unit has arrived!,Unit utama R sudah tiba!,YES,Entry 122 pesan stage
+122,0,37,0x47b0,7,00The,00,YES,Entry 122 pesan stage
+122,0,38,0x47b7,13,C2Shu Forces,C2Pas. Shu,YES,Entry 122 pesan stage
+122,0,39,0x47c4,17,R are advancing!,R maju!,YES,Entry 122 pesan stage
+122,0,40,0x47d5,7,00The,00,YES,Entry 122 pesan stage
+122,0,41,0x47dc,13,C1Wei Forces,C1Pas. Wei,YES,Entry 122 pesan stage
+122,0,42,0x47e9,47,R have abandoned their siege of the summit!,R batalkan pengepungan puncak!,YES,Entry 122 pesan stage
+122,0,43,0x4818,10,C1Sima Yi,C1Sima Yi,YES,Entry 122 pesan stage
+122,0,44,0x4822,29,R has triggered a rockslide!,R memicu longsor batu!,YES,Entry 122 pesan stage
+122,0,45,0x483f,7,11The,11,YES,Entry 122 pesan stage
+122,0,46,0x4846,13,C2Shu Forces,C2Pas. Shu,YES,Entry 122 pesan stage
+122,0,47,0x4853,35,R have been thrown into confusion!,Pasukan R jadi kacau!,YES,Entry 122 pesan stage
+122,0,48,0x4876,7,11The,11,YES,Entry 122 pesan stage
+122,0,49,0x487d,13,C1Wei Forces,C1Pas. Wei,YES,Entry 122 pesan stage
+122,0,50,0x488a,45,R have launched a fire attack on the summit!,R melancarkan serangan api ke puncak!,YES,Entry 122 pesan stage
+122,0,51,0x48b7,173,00The fire on the summit has been extinguished!,00Api di puncak telah dipadamkan!,YES,Entry 122 pesan stage
+122,0,52,0x4964,65,Forward! We hold the higher ground! The advantage is ours!@04053,Maju! Kita pegang tanah tinggi! Keunggulan milik kita!@04053,YES,Entry 122 pesan stage
+122,0,53,0x49a5,69,"So, they've taken up camp on the summit... How stupid of them.@04054","Jadi, mereka berkemah di puncak... Bodoh sekali.@04054",YES,Entry 122 pesan stage
+122,0,54,0x49ea,68,I must take this opportunity to educate them of their foolishness.,Aku harus memanfaatkan ini untuk mengajari mereka kebodohannya.,YES,Entry 122 pesan stage
+122,0,55,0x4a2e,11,C1Zhang He,C1Zhang He,YES,Entry 122 pesan stage
+122,0,56,0x4a39,61,"R, take care of the enemies approaching our main camp!@04055","R, urus musuh yang mendekati kemah utama kita!@04055",YES,Entry 122 pesan stage
+122,0,57,0x4a76,126,I thought we could win through numbers alone... We must wait for the main force. Maintain your positions on the summit!@04056,Kukira jumlah saja cukup... Kita harus menunggu pasukan utama. Tahan posisi di puncak!@04056,YES,Entry 122 pesan stage
+122,0,58,0x4af4,143,"Just as I predicted, they've isolated themselves on the summit. Now, the fortresses at the base of the mountain are ours for the taking!@04057","Seperti kuduga, mereka mengisolasi diri di puncak. Kini benteng di kaki gunung bisa kita rebut!@04057",YES,Entry 122 pesan stage
+122,0,59,0x4b83,100,"Now then, allow me to carry out your beautiful design with the grace of a sleek mountain cat!@04058","Sekarang, biar kujalankan rencanamu yang indah dengan kelincahan kucing gunung!@04058",YES,Entry 122 pesan stage
+122,0,60,0x4be7,106,"If they  manage to secure the base of the mountain, then we'll be helpless... I must do something!@04059","Kalau mereka kuasai kaki gunung, kita tak berdaya... Aku harus bertindak!@04059",YES,Entry 122 pesan stage
+122,0,61,0x4c51,10,C2Ma Chao,C2Ma Chao,YES,Entry 122 pesan stage
+122,0,62,0x4c5b,114,"R has arrived to claim this battlefield as his own! Everyone, take heart! We will repel the enemy together!@04060","R datang mengklaim medan perang ini! Semua, bersemangat! Kita usir musuh bersama!@04060",YES,Entry 122 pesan stage
+122,0,63,0x4ccd,26,I... destroy...Wei!@04061,Aku..hancurkan..@04061,YES,Entry 122 pesan stage
+122,0,64,0x4ce7,58,Now! Set fire to the mountain! Burn them all alive!@04062,Sekarang! Bakar gunungnya! Bakar mereka hidup!@04062,YES,Entry 122 pesan stage
+122,0,65,0x4d21,79,The battle isn't over yet! The warriors of Shu are not so easily beaten!@04063,Perang belum usai! Prajurit Shu tak mudah dikalahkan!@04063,YES,Entry 122 pesan stage
+122,0,66,0x4d70,111,"Poor butterfly, your beautiful wings have been singed by the flames. I shall put you out of your misery.@04064","Kupu-kupu malang, sayapmu yang indah terbakar api. Aku akan mengakhiri deritamu.@04064",YES,Entry 122 pesan stage
+122,0,67,0x4ddf,43,"Prime Minister, please forgive me...@04065","Perdana Menteri, maafkan aku...@04065",YES,Entry 122 pesan stage
+122,0,68,0x4e0a,88,"Apparently, my grand genius was not even required... Finish the rest of them off!@04066",Rupanya kejeniusanku tak dibutuhkan... Habisi sisanya!@04066,YES,Entry 122 pesan stage
+122,0,69,0x4e62,59,My lord! The enemy main army is approaching rapidly!@04067,Tuanku! Pasukan utama musuh mendekat cepat!@04067,YES,Entry 122 pesan stage
+122,0,70,0x4e9d,59,My lord! The enemy main army will arrive any moment!@04068,Tuanku! Pasukan utama musuh segera tiba!@04068,YES,Entry 122 pesan stage
+122,0,71,0x4ed8,133,"We must finish off these Shu vermin before the rest of their army arrives. Everybody, hurry and take the remaining fortresses!@04069","Kita harus habisi sampah Shu ini sebelum pasukan mereka tiba. Semua, cepat rebut benteng sisanya!@04069",YES,Entry 122 pesan stage
+122,0,72,0x4f5d,73,"Forward, everyone! We must drive these Wei invaders from Jie Ting!@04070","Maju, semua! Kita usir penjajah Wei dari Jie Ting!@04070",YES,Entry 122 pesan stage
+122,0,73,0x4fa6,111,"Mwahaha! You're too late, Liu Bei! You're going to need to do better than that if you want to defeat me!@04071","Mwahaha! Kau terlambat, Liu Bei! Kau perlu lebih baik dari itu untuk mengalahkanku!@04071",YES,Entry 122 pesan stage
+122,0,74,0x5015,106,"Curses, the enemy reinforcements have arrived. Call off the siege. Repel the incoming enemy forces!@04072","Sial, bala bantuan musuh tiba. Hentikan pengepungan. Usir pasukan yang datang!@04072",YES,Entry 122 pesan stage
+122,0,75,0x507f,102,"Ha, did you think I didn't plan on your interference? I'll bury you beneath your own arrogance!@04073","Ha, kau pikir aku tak memperhitungkan ulahmu? Kubur kau dengan kesombonganmu sendiri!@04073",YES,Entry 122 pesan stage
+122,0,76,0x50e5,102,"You were prepared for the enemy reinforcements... I knew to expect a beautiful performance from you,","Kau sudah siapkan bala bantuan musuh... Aku tahu kau akan tampil indah,",YES,Entry 122 pesan stage
+122,0,77,0x514b,10,C1Sima Yi,C1Sima Yi,YES,Entry 122 pesan stage
+122,0,78,0x5155,9,R!@04074,R!@04074,YES,Entry 122 pesan stage
+122,0,79,0x515e,128,"Such a magnificent strategy led to our victory today! Surely, it is beauty that will bring an end to these chaotic times.@04075",Siasat luar biasa membawa kemenangan kita hari ini! Keindahanlah yang akan mengakhiri masa kacau ini.@04075,YES,Entry 122 pesan stage
+122,0,80,0x51de,23,Defeat... you...@04160,Kalahkan... Kau@04160,YES,Entry 122 pesan stage
+122,0,81,0x51f5,21,You... weak...@04161,Kau... Lemah@04161,YES,Entry 122 pesan stage
+122,0,82,0x520a,214,A..A fire attack?! Put out the flames or we'll be roasted alive!@04080,A.. Serangan api?! Padamkan apinya atau kita terbakar hidup!@04080,YES,Entry 122 pesan stage
+122,0,83,0x52e0,8,Defeat,Kalahi,YES,Entry 122 pesan stage
+122,0,84,0x52e8,9,C2%s,C2%s,YES,Entry 122 pesan stage
+122,0,85,0x52f1,5,C1%s,C1%s,YES,Entry 122 pesan stage
+122,0,86,0x52f6,13,R withdraws.,R mundur.,YES,Entry 122 pesan stage
+122,0,87,0x5303,8,Defeat,Kalahi,YES,Entry 122 pesan stage
+122,0,88,0x530b,8,C2%s,C2%s,YES,Entry 122 pesan stage
+122,0,89,0x5313,48,At least 4 of your units survive until victory.,Sedikitnya 4 unitmu bertahan sampai menang.,YES,Entry 122 pesan stage
+122,0,90,0x5343,6,Take,Raih,YES,Entry 122 pesan stage
+122,0,91,0x5349,5,C4%s,C4%s,YES,Entry 122 pesan stage
+122,0,92,0x534e,4,"R,","R,",YES,Entry 122 pesan stage
+122,0,93,0x5352,5,C4%s,C4%s,YES,Entry 122 pesan stage
+122,0,94,0x5357,7,R and,R dan,YES,Entry 122 pesan stage
+122,0,95,0x535e,5,C4%s,C4%s,YES,Entry 122 pesan stage
+122,0,96,0x5363,785,R within 10 mins.,R 10mnt lagi,YES,Entry 122 pesan stage
+122,0,97,0x5674,5,The,The,YES,Entry 122 pesan stage
+122,0,98,0x5679,13,C2Shu Forces,C2Pas. Shu,YES,Entry 122 pesan stage
+122,0,99,0x5686,94,"R are ensconced in the mountains to the southwest, giving them the positional edge. However,","R terkepung di pegunungan barat daya, memberi mereka keunggulan posisi. Namun,",YES,Entry 122 pesan stage
+122,0,100,0x56e4,10,C1Sima Yi,C1Sima Yi,YES,Entry 122 pesan stage
+122,0,101,0x56ee,76,R has devised a plan to use this geographical disparity to your advantage.,R menyusun siasat memakai selisih geografis itu untuk keuntunganmu.,YES,Entry 122 pesan stage
+122,0,102,0x573a,10,C2Liu Bei,C2Liu Bei,YES,Entry 122 pesan stage
+122,0,103,0x5744,240,"R is on his way, bringing enemy reinforcements, so swift execution of the plan is of the utmost importance.","R sedang dalam perjalanan membawa bala bantuan musuh, jadi siasat harus cepat dijalankan.",YES,Entry 122 pesan stage

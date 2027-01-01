@@ -1121,3 +1121,25 @@ Berkas: `entry119-pesan-id.csv`, `entry120-pesan-id.csv`.
 `within N mins.` → `dlm N mnt.`/`Nmnt lagi`.
 Delapan baris dipendekkan sebelum CSV ditulis (`@03787`, `@03790`, `@03830`,
 `@03836`, `@03839`, `@04163`, baris `R... Aku... hancur`, `Rebut semua markas 20mnt.`).
+
+### Batch kedua puluh tujuh: entry 121 (144) + 122 (104) string — selesai
+
+Ru Xu Kou (Wu vs. Wei; Gan Ning & Zhu Ran lewat dermaga, longsor batu, bala
+bantuan Zhang Liao) dan Jie Ting (Sima Yi & Zhang He vs. Shu; perkemahan di
+puncak, pengepungan, serangan api).
+Berkas: `entry121-pesan-id.csv`, `entry122-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `00Defeat all enemies at the` | `00Kalahkan semua musuh di` |
+| `R have triggered a rockslide!` | `R memicu longsor batu!` |
+| `The fire on the summit has been extinguished!` | `Api di puncak telah dipadamkan!` |
+| `Prime Minister, please forgive me...@04065` | `Perdana Menteri, maafkan aku...@04065` |
+
+`Plateau` → `Datar`, `Foothills` → `K. Bukit`, `summit` → `puncak`,
+`rockslide` → `longsor batu`, `docks` → `Dermg`, `Northeast/Northwest/Southeast/
+Southwest Post` → `Pos TL/BL/TG/BD`, `byroad` → `jalan kecil`.
+Kata sandang murni (`00The`, `11The`, `23The`) diterjemahkan menjadi token warna
+saja (`00`, `11`, `23`), mengikuti pola yang sudah ada di master.
+Delapan baris dipendekkan sebelum CSV ditulis (`@00099`, `@00579`, `@04061`,
+`@04062`, `@04160`, `@04161`, `@04076`, rentang slot `Pos Sel.`).
