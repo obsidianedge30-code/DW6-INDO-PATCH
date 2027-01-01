@@ -9209,7 +9209,7 @@ Letnan Kolonel"
 96,0,116,0x66e1,81,80,68,muat-slot,tidak,,My lord! Enemy reinforcements appear to be pushing in from multiple sides!@03361,Tuanku! Bala bantuan musuh tampak mendesak dari berbagai arah!@03361
 96,0,117,0x6732,49,48,42,muat-slot,tidak,,My lord! Enemy reinforcements approaching!@03424,Tuanku! Bala bantuan musuh mendekat!@03424
 96,0,118,0x6763,42,41,38,muat-slot,tidak,,My lord! More enemy reinforcements!@03671,Tuanku! Bala bantuan musuh lagi!@03671
-96,0,119,0x678d,28,27,23,muat-slot,ya,,Fight me if you dare.@04148,Lawan aku berani.@04148
+96,0,119,0x678d,28,27,23,muat-slot,tidak,,Fight me if you dare.@04148,Lawan aku berani.@04148
 96,0,120,0x67a9,171,29,29,muat-slot,tidak,,I have won this battle.@04149,Perang ini kumenangkan.@04149
 96,0,121,0x6854,8,6,6,muat-slot,tidak,,Defeat,Kalahi
 96,0,122,0x685c,9,4,4,muat-slot,tidak,,C2%s,C2%s
@@ -9304,6 +9304,338 @@ Letnan Kolonel"
 97,0,71,0x6dd9,183,181,142,muat-slot,tidak,,R at the early stage of the battle. The enemy troops are overwhelming in number and you have received word that they have reinforcements. You should take the west and south gates of,R di awal perang. Pasukan musuh jauh lebih banyak dan kau dapat kabar mereka punya bala bantuan. Kau sebaiknya rebut gerbang barat dan selatan
 97,0,72,0x6e90,13,12,12,muat-slot,tidak,,C4Fan Castle,C4Istana Fan
 97,0,73,0x6e9d,299,163,148,muat-slot,tidak,,"R as soon as possible. However, with your inferior numbers, the loss of even one of your allies will lead to your defeat. Cooperation with your allies will be key.","R secepat mungkin. Namun, dengan jumlahmu yang lebih sedikit, kehilangan satu sekutu saja akan membuatmu kalah. Kerja sama dengan sekutu jadi kunci."
+98,0,0,0x132c,14,13,9,muat-slot,tidak,,Shu Main Camp,Kemah Shu
+98,0,1,0x133a,11,10,5,muat-slot,tidak,,North Post,Pos U
+98,0,2,0x1345,15,14,10,muat-slot,tidak,,Northeast Fort,Benteng TL
+98,0,3,0x1354,15,14,6,muat-slot,tidak,,Northeast Post,Pos TL
+98,0,4,0x1363,10,9,9,muat-slot,tidak,,West Fort,Benteng B
+98,0,5,0x136d,15,14,10,muat-slot,tidak,,East Watchpost,Pos Jaga T
+98,0,6,0x137c,10,9,5,muat-slot,tidak,,East Post,Pos T
+98,0,7,0x1386,15,14,6,muat-slot,tidak,,Southwest Post,Pos BD
+98,0,8,0x1395,15,14,6,muat-slot,tidak,,Southeast Post,Pos TG
+98,0,9,0x13a4,13,12,8,muat-slot,tidak,,Wu Main Camp,Kemah Wu
+98,0,10,0x13b1,18,17,14,muat-slot,tidak,,Second South Post,Pos Selatan II
+98,0,11,0x13c3,21668,16,13,muat-slot,tidak,,First South Post,Pos Selatan I
+98,0,12,0x6867,10,9,9,muat-slot,tidak,,C1Zhu Ran,C1Zhu Ran
+98,0,13,0x6871,30,28,21,muat-slot,tidak,,R's Forces are moving to the,Pasukan R bergerak ke
+98,0,14,0x688f,26,22,20,muat-slot,tidak,,C4fire attack position,C4titik serangan api
+98,0,15,0x68a9,7,5,2,muat-slot,tidak,,00The,00
+98,0,16,0x68b0,23,22,20,muat-slot,tidak,,C4east side of Yi Ling,C4sisi timur Yi Ling
+98,0,17,0x68c7,16,15,11,muat-slot,tidak,,R is in flames!,R terbakar!
+98,0,18,0x68d7,20,18,10,muat-slot,tidak,,11The enemy on the,11Musuh di
+98,0,19,0x68eb,23,22,20,muat-slot,tidak,,C4east side of Yi Ling,C4sisi timur Yi Ling
+98,0,20,0x6902,32,28,13,muat-slot,tidak,,R has suffered heavy losses!,R rugi besar!
+98,0,21,0x6922,10,9,9,muat-slot,tidak,,C1Zhu Ran,C1Zhu Ran
+98,0,22,0x692c,60,59,37,muat-slot,tidak,,R's Forces have been decimated! The fire attack has failed!,Pasukan R hancur! Serangan api gagal!
+98,0,23,0x6968,23,21,13,muat-slot,tidak,,00The entrance to the,00Pintu masuk
+98,0,24,0x697f,22,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+98,0,25,0x6995,14,13,12,muat-slot,tidak,,R has opened!,R sudah buka
+98,0,26,0x69a3,7,5,2,muat-slot,tidak,,23The,23
+98,0,27,0x69aa,13,12,10,muat-slot,tidak,,C2Shu Forces,C2Pas. Shu
+98,0,28,0x69b7,34,33,28,muat-slot,tidak,,R have arrived as reinforcements!,R tiba sebagai bala bantuan!
+98,0,29,0x69d9,14,12,9,muat-slot,tidak,,23The hidden,23Pasukan
+98,0,30,0x69e7,13,12,10,muat-slot,tidak,,C2Shu Forces,C2Pas. Shu
+98,0,31,0x69f4,27,25,18,muat-slot,tidak,,R have reemerged from the,R muncul lagi dari
+98,0,32,0x6a0f,25,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+98,0,33,0x6a28,7,5,2,muat-slot,tidak,,11The,11
+98,0,34,0x6a2f,13,12,10,muat-slot,tidak,,C2Shu Forces,C2Pas. Shu
+98,0,35,0x6a3c,17,15,13,muat-slot,tidak,,R hiding in the,R sembunyi di
+98,0,36,0x6a4d,22,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+98,0,37,0x6a63,18,17,15,muat-slot,tidak,,R have withdrawn!,R telah mundur!
+98,0,38,0x6a75,7,5,2,muat-slot,tidak,,00The,00
+98,0,39,0x6a7c,12,11,9,muat-slot,tidak,,C1Wu Forces,C1Pas. Wu
+98,0,40,0x6a88,17,16,7,muat-slot,tidak,,R are advancing!,R maju!
+98,0,41,0x6a99,20,18,12,muat-slot,tidak,,23Something in the,23Sesuatu di
+98,0,42,0x6aad,22,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+98,0,43,0x6ac3,32,28,24,muat-slot,tidak,,R is healing the Shu Forces!,R menyembuhkan Pas. Shu!
+98,0,44,0x6ae3,9,8,8,muat-slot,tidak,,C2Wu Ban,C2Wu Ban
+98,0,45,0x6aec,26,25,17,muat-slot,tidak,,R's Forces have appeared!,Pasukan R muncul!
+98,0,46,0x6b06,7,5,2,muat-slot,tidak,,11The,11
+98,0,47,0x6b0d,22,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+98,0,48,0x6b23,30,26,21,muat-slot,tidak,,R has stopped functioning!,R tak berfungsi lagi!
+98,0,49,0x6b41,8,7,7,muat-slot,tidak,,C2Ma Su,C2Ma Su
+98,0,50,0x6b49,26,24,17,muat-slot,tidak,,R has withdrawn into the,R mundur ke dalam
+98,0,51,0x6b63,28,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+98,0,52,0x6b7f,10,9,9,muat-slot,tidak,,C2Fei Shi,C2Fei Shi
+98,0,53,0x6b89,26,24,17,muat-slot,tidak,,R has withdrawn into the,R mundur ke dalam
+98,0,54,0x6ba3,28,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+98,0,55,0x6bbf,11,10,10,muat-slot,tidak,,C2Guan Suo,C2Guan Suo
+98,0,56,0x6bca,26,24,17,muat-slot,tidak,,R has withdrawn into the,R mundur ke dalam
+98,0,57,0x6be4,28,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+98,0,58,0x6c00,9,8,8,muat-slot,tidak,,C2Ma Dai,C2Ma Dai
+98,0,59,0x6c09,26,24,17,muat-slot,tidak,,R has withdrawn into the,R mundur ke dalam
+98,0,60,0x6c23,28,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+98,0,61,0x6c3f,13,12,12,muat-slot,tidak,,C2Huang Quan,C2Huang Quan
+98,0,62,0x6c4c,26,24,17,muat-slot,tidak,,R has withdrawn into the,R mundur ke dalam
+98,0,63,0x6c66,28,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+98,0,64,0x6c82,9,8,8,muat-slot,tidak,,C2Li Yan,C2Li Yan
+98,0,65,0x6c8b,26,24,17,muat-slot,tidak,,R has withdrawn into the,R mundur ke dalam
+98,0,66,0x6ca5,28,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+98,0,67,0x6cc1,11,10,10,muat-slot,tidak,,C2Zhang Yi,C2Zhang Yi
+98,0,68,0x6ccc,26,24,17,muat-slot,tidak,,R has withdrawn into the,R mundur ke dalam
+98,0,69,0x6ce6,28,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+98,0,70,0x6d02,13,12,12,muat-slot,tidak,,C2Xiang Lang,C2Xiang Lang
+98,0,71,0x6d0f,26,24,17,muat-slot,tidak,,R has withdrawn into the,R mundur ke dalam
+98,0,72,0x6d29,28,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+98,0,73,0x6d45,14,13,13,muat-slot,tidak,,C2Xiang Chong,C2Xiang Chong
+98,0,74,0x6d53,26,24,17,muat-slot,tidak,,R has withdrawn into the,R mundur ke dalam
+98,0,75,0x6d6d,28,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+98,0,76,0x6d89,12,11,11,muat-slot,tidak,,C2Zhang Bao,C2Zhang Bao
+98,0,77,0x6d95,26,24,17,muat-slot,tidak,,R has withdrawn into the,R mundur ke dalam
+98,0,78,0x6daf,25,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+98,0,79,0x6dc8,8,6,6,muat-slot,tidak,,23More,23Lagi
+98,0,80,0x6dd0,13,12,10,muat-slot,tidak,,C2Shu Forces,C2Pas. Shu
+98,0,81,0x6ddd,199,26,23,muat-slot,tidak,,R have come out of hiding!,R keluar dari sembunyi!
+98,0,82,0x6ea4,22,20,19,muat-slot,tidak,,We only need to stop,Kita cukup hentikan
+98,0,83,0x6eba,10,9,9,muat-slot,tidak,,C2Liu Bei,C2Liu Bei
+98,0,84,0x6ec4,43,41,39,muat-slot,tidak,,R! Do not fear his forces. Forward!@03506,R! Jangan takut pasukannya. Maju!@03506
+98,0,85,0x6eef,10,9,9,muat-slot,tidak,,C1Zhou Yu,C1Zhou Yu
+98,0,86,0x6ef9,4,2,2,muat-slot,tidak,,"R,","R,"
+98,0,87,0x6efd,7,6,6,muat-slot,tidak,,C1Quan,C1Quan
+98,0,88,0x6f04,76,75,66,muat-slot,tidak,,"R, everyone. Let's go! Let us end this chaos and forge our own world!@03507","R, semua. Ayo! Akhiri kekacauan ini dan ciptakan dunia kita!@03507"
+98,0,89,0x6f50,78,77,76,muat-slot,tidak,,"My lord, this is it! We must win and bring an end to this horrible war!@03508","Tuanku, inilah saatnya! Harus menang dan akhiri perang mengerikan ini!@03508"
+98,0,90,0x6f9e,72,71,59,muat-slot,tidak,,You are right. It is our duty to see an end to this age of chaos!@03509,Kau benar. Tugas kita mengakhiri zaman kekacauan ini!@03509
+98,0,91,0x6fe6,42,40,27,muat-slot,tidak,,We will sweep aside the enemy with fire!,Kita sapu musuh dengan api!
+98,0,92,0x7010,10,9,9,muat-slot,tidak,,C1Zhu Ran,C1Zhu Ran
+98,0,93,0x701a,79,77,56,muat-slot,tidak,,R will move to the eastern shore. The rest of you will aid his advance!@03510,R akan ke pesisir timur. Kalian bantu kemajuannya!@03510
+98,0,94,0x7069,10,9,9,muat-slot,tidak,,C1Zhu Ran,C1Zhu Ran
+98,0,95,0x7073,83,82,64,muat-slot,tidak,,R's unit has been routed? That ends our chance to use fire. How unfortunate.@03511,Unit R terpukul? Peluang memakai api habis. Sayang sekali.@03511
+98,0,96,0x70c6,118,117,104,muat-slot,tidak,,We are left with no choice but to use brute force. Inform the commanders! They are to rush the enemy main camp!@03512,Tak ada pilihan selain kekuatan kasar. Kabari para komandan! Mereka harus serbu kemah utama musuh!@03512
+98,0,97,0x713c,79,78,61,muat-slot,tidak,,Those cowards from Wu are using fire?! I should have seen this coming...@03513,Pengecut Wu memakai api?! Harusnya kuduga sejak awal...@03513
+98,0,98,0x718b,69,68,59,muat-slot,tidak,,Report from the scouts. An enemy force is approaching Yi Ling!@03514,Laporan pengintai. Pasukan musuh mendekat ke Yi Ling!@03514
+98,0,99,0x71d0,23,21,20,muat-slot,tidak,,Ah... I was too late.,Ah... Aku terlambat.
+98,0,100,0x71e7,11,10,10,muat-slot,tidak,,C2Ma Liang,C2Ma Liang
+98,0,101,0x71f2,43,41,39,muat-slot,tidak,,"R, it is up to us to open a path for Lord","R, kita yang harus buka jalan bagi Tuan"
+98,0,102,0x721d,10,9,9,muat-slot,tidak,,C2Liu Bei,C2Liu Bei
+98,0,103,0x7227,9,8,8,muat-slot,tidak,,R!@03515,R!@03515
+98,0,104,0x7230,88,87,65,muat-slot,tidak,,This place is obviously an enemy trap. But we must find a way to pass through it!@03516,Tempat ini jelas jebakan musuh. Tapi kita harus bisa lewat!@03516
+98,0,105,0x7288,53,51,45,muat-slot,tidak,,This place is fearsome indeed. Is this some trap of,Tempat ini sangat menakutkan. Apa ini jebakan
+98,0,106,0x72bd,14,13,13,muat-slot,tidak,,C2Zhuge Liang,C2Zhuge Liang
+98,0,107,0x72cb,17,16,8,muat-slot,tidak,,R's doing?@03517,R?@03517
+98,0,108,0x72dc,91,90,74,muat-slot,tidak,,The Stone Sentinels will let no one through but us. Those who enter will not return.@03518,Labirin Batu hanya membiarkan kami lewat. Yang masuk takkan kembali.@03518
+98,0,109,0x7337,62,61,46,muat-slot,tidak,,It was a fearsome trap. And yet I have made it through!@03519,Jebakan mengerikan. Tapi aku bisa lewat!@03519
+98,0,110,0x7375,26,24,20,muat-slot,tidak,,We have made it through.,Kita berhasil lewat.
+98,0,111,0x738f,14,13,13,muat-slot,tidak,,C2Zhuge Liang,C2Zhuge Liang
+98,0,112,0x739d,28,26,22,muat-slot,tidak,,R's trap has failed!@03520,Jebakan R gagal!@03520
+98,0,113,0x73b9,12,11,11,muat-slot,tidak,,C2Zhang Fei,C2Zhang Fei
+98,0,114,0x73c5,32,30,27,muat-slot,tidak,,R! You fiends of Wu have taken,R! Kalian Wu sudah merampas
+98,0,115,0x73e5,12,11,11,muat-slot,tidak,,C2Zhang Fei,C2Zhang Fei
+98,0,116,0x73f1,43,41,30,muat-slot,tidak,,R as well?! You shall pay for that!@03521,R juga?! Kau akan bayar!@03521
+98,0,117,0x741c,12,11,11,muat-slot,tidak,,C2Zhang Fei,C2Zhang Fei
+98,0,118,0x7428,33,31,24,muat-slot,tidak,,R! You will pay for that!@03522,R! Kau akan bayar!@03522
+98,0,119,0x7449,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+98,0,120,0x7453,68,66,54,muat-slot,tidak,,R! You fiends! You shall pay for what you did to my brother!@03523,R! Bajingan! Kau bayar perbuatanmu pada kakakku!@03523
+98,0,121,0x7497,14,13,13,muat-slot,tidak,,C2Zhuge Liang,C2Zhuge Liang
+98,0,122,0x74a5,89,88,58,muat-slot,tidak,,"R? How can that be? Curse you, Wu! I shall avenge him if it's the last thing I do!@03524",R? Bagaimana bisa? Terkutuk Wu! Kubalas kematiannya!@03524
+98,0,123,0x74fe,56,55,47,muat-slot,tidak,,"Hooray! We did it, my lord! The fighting is over!@03525","Hore! Kita berhasil, Tuanku! Perang usai!@03525"
+98,0,124,0x7536,74,73,71,muat-slot,tidak,,My friends! You fought well! Thank you! The land now belongs to us!@03526,Kalian bertarung hebat! Terima kasih! Negeri ini kini milik kita!@03526
+98,0,125,0x7580,55,53,33,muat-slot,tidak,,Let your voices be raised! We have won! There is only,Bersoraklah! Kita menang! Tinggal
+98,0,126,0x75b7,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+98,0,127,0x75c1,22,21,21,muat-slot,tidak,,R left to face!@03527,R untuk hadapi!@03527
+98,0,128,0x75d7,69,68,56,muat-slot,tidak,,"So you've gotten this far, huh? Well you won't go any further!@03096",Jadi kau sudah sampai sini? Kau takkan lebih jauh!@03096
+98,0,129,0x761c,74,73,62,muat-slot,tidak,,"The time has arrived! Ambush units, begin carrying out your orders!@03376","Saatnya tiba! Unit penyergap, mulai jalankan perintahmu!@03376"
+98,0,130,0x7666,91,90,83,muat-slot,tidak,,An ambush only works from surprise. Stay calm and focus on the enemy in front of us!@03366,Penyergapan hanya ampuh dengan kejutan. Tenang dan fokus pada musuh di depan!@03366
+98,0,131,0x76c1,81,80,67,muat-slot,tidak,,A force here as well? Send word! Concentrate first on the enemy before us!@03365,Pasukan di sini juga? Kabari! Fokus dulu pada musuh di depan!@03365
+98,0,132,0x7712,73,72,61,muat-slot,tidak,,It cannot be helped. We must open the path to the Stone Sentinels.@03530,Tak ada pilihan. Kita harus buka jalan ke Labirin Batu.@03530
+98,0,133,0x775b,75,74,60,muat-slot,tidak,,Hah! An ambush? You guys would've been better off staying in hiding!@03879,Hah! Penyergapan? Lebih baik kalian tetap bersembunyi!@03879
+98,0,134,0x77a6,78,77,59,muat-slot,tidak,,You went too far ahead. It's tough having to bail you out all the time.@03880,Kau terlalu maju. Susah selalu harus menyelamatkanmu.@03880
+98,0,135,0x77f4,96,94,71,muat-slot,tidak,,"You're the last person I expected to help me. Don't worry, I'll pay you back eventually.@03881","Kau orang terakhir yang kuduga membantuku. Tenang, nanti kubalas.@03881"
+98,0,136,0x7854,11,10,10,muat-slot,tidak,,C1Gan Ning,C1Gan Ning
+98,0,137,0x785f,80,79,63,muat-slot,tidak,,"R, you... you're too reckless. You're going to get us all killed someday.@03882","R, kau... Terlalu nekat. Nanti kau bikin kita semua mati.@03882"
+98,0,138,0x78af,94,93,69,muat-slot,tidak,,"Yeah, I just might... But, before I do, I'm gonna take a lot of the enemy down with me!@03883","Ya, mungkin... Tapi sebelum itu, kubawa banyak musuh bersamaku!@03883"
+98,0,139,0x790d,42,41,39,muat-slot,tidak,,Finally an end to this long battle.@03884,Akhirnya perang panjang ini usai.@03884
+98,0,140,0x7937,94,93,73,muat-slot,tidak,,"I should just accept things with him... If Wu is to survive, we need to stand together.@03885","Sebaiknya kuterima dia... Bila Wu mau bertahan, kita harus bersatu.@03885"
+98,0,141,0x7995,34,33,28,muat-slot,tidak,,Don't turn your back on me!@04158,Jangan membelakangiku!@04158
+98,0,142,0x79b7,32,31,24,muat-slot,tidak,,You're too inexperienced.@04159,Kau terlalu hijau.@04159
+98,0,143,0x79d7,33,32,28,muat-slot,tidak,,It's a fine time to fight!@04156,Waktu tepat bertarung!@04156
+98,0,144,0x79f8,160,18,13,muat-slot,tidak,,What a pity!@04157,Sayang!@04157
+98,0,145,0x7a98,8,6,6,muat-slot,tidak,,Defeat,Kalahi
+98,0,146,0x7aa0,9,4,4,muat-slot,tidak,,C2%s,C2%s
+98,0,147,0x7aa9,5,4,4,muat-slot,tidak,,C1%s,C1%s
+98,0,148,0x7aae,13,12,9,muat-slot,tidak,,R withdraws.,R mundur.
+98,0,149,0x7abb,72,70,44,muat-slot,tidak,,Break through the Stone Sentinel Maze within 5 min. after entering the,Tembus Labirin Batu dalam 5mnt setelah masuk
+98,0,150,0x7b03,16,12,11,muat-slot,tidak,,C4south gate,C4gerbang S
+98,0,151,0x7b13,6,4,4,muat-slot,tidak,,Take,Raih
+98,0,152,0x7b19,5,4,4,muat-slot,tidak,,C4%s,C4%s
+98,0,153,0x7b1e,4,2,2,muat-slot,tidak,,"R,","R,"
+98,0,154,0x7b22,5,4,4,muat-slot,tidak,,C4%s,C4%s
+98,0,155,0x7b27,7,5,5,muat-slot,tidak,,R and,R dan
+98,0,156,0x7b2e,5,4,4,muat-slot,tidak,,C4%s,C4%s
+98,0,157,0x7b33,14,12,12,muat-slot,tidak,,R in 15 min.,R 15mnt lagi
+98,0,158,0x7b41,5,4,4,muat-slot,tidak,,C1%s,C1%s
+98,0,159,0x7b46,7,5,5,muat-slot,tidak,,R and,R dan
+98,0,160,0x7b4d,5,4,4,muat-slot,tidak,,C1%s,C1%s
+98,0,161,0x7b52,758,18,15,muat-slot,tidak,,R do not withdraw.,R tidak mundur.
+98,0,162,0x7e48,48,22,17,muat-slot,tidak,,South Gate of the Maze,Gerbang S Labirin
+98,0,163,0x7e78,204,202,172,muat-slot,tidak,,"Your strategy is to defeat the massive enemy force expanding eastward in one fell swoop with a fire arrow attack. This is unlikely to succeed unless the engineers are able to fully prepare. Furthermore,","Siastramu: habisi pasukan musuh besar yang menyebar ke timur sekaligus dengan serangan panah api. Ini sulit berhasil bila para ahli teknik belum siap sepenuhnya. Lagi pula,"
+98,0,164,0x7f44,13,12,10,muat-slot,tidak,,C2Shu Forces,C2Pas. Shu
+98,0,165,0x7f51,145,143,103,muat-slot,tidak,,R are deploying in an unusual-looking formation down the middle. Seeing through their strategy will require the help of a wise officer from the,"R menempatkan formasi aneh di tengah. Untuk membaca siasat mereka, kau butuh bantuan perwira bijak dari"
+98,0,166,0x7fe2,142,11,9,muat-slot,tidak,,C1Wu Forces,C1Pas. Wu
+98,0,167,0x8070,28,20,18,muat-slot,tidak,,Fire Archer Overlook,Menara Pemanah Api
+99,0,0,0x132c,14,13,9,muat-slot,tidak,,Shu Main Camp,Kemah Shu
+99,0,1,0x133a,11,10,5,muat-slot,tidak,,North Post,Pos U
+99,0,2,0x1345,15,14,10,muat-slot,tidak,,Northeast Fort,Benteng TL
+99,0,3,0x1354,15,14,6,muat-slot,tidak,,Northeast Post,Pos TL
+99,0,4,0x1363,10,9,9,muat-slot,tidak,,West Fort,Benteng B
+99,0,5,0x136d,15,14,10,muat-slot,tidak,,East Watchpost,Pos Jaga T
+99,0,6,0x137c,10,9,5,muat-slot,tidak,,East Post,Pos T
+99,0,7,0x1386,15,14,6,muat-slot,tidak,,Southwest Post,Pos BD
+99,0,8,0x1395,15,14,6,muat-slot,tidak,,Southeast Post,Pos TG
+99,0,9,0x13a4,13,12,8,muat-slot,tidak,,Wu Main Camp,Kemah Wu
+99,0,10,0x13b1,18,17,14,muat-slot,tidak,,Second South Post,Pos Selatan II
+99,0,11,0x13c3,22669,16,13,muat-slot,tidak,,First South Post,Pos Selatan I
+99,0,12,0x6c50,7,5,2,muat-slot,tidak,,33The,33
+99,0,13,0x6c57,23,22,20,muat-slot,tidak,,C4east side of Yi Ling,C4sisi timur Yi Ling
+99,0,14,0x6c6e,65,61,38,muat-slot,tidak,,R is in flames! The Allied Forces have suffered heavy losses!,R terbakar! Pasukan Sekutu rugi besar!
+99,0,15,0x6caf,6,5,5,muat-slot,tidak,,C1Shu,C1Shu
+99,0,16,0x6cb5,34,33,24,muat-slot,tidak,,R reinforcements are approaching!,Bala bantuan R mendekat!
+99,0,17,0x6cd7,7,5,2,muat-slot,tidak,,23The,23
+99,0,18,0x6cde,12,11,9,muat-slot,tidak,,C2Wu Forces,C2Pas. Wu
+99,0,19,0x6cea,17,16,7,muat-slot,tidak,,R are advancing!,R maju!
+99,0,20,0x6cfb,7,5,2,muat-slot,tidak,,23The,23
+99,0,21,0x6d02,12,11,9,muat-slot,tidak,,C2Wu Forces,C2Pas. Wu
+99,0,22,0x6d0e,20,18,16,muat-slot,tidak,,R have invaded the,R menyerbu masuk
+99,0,23,0x6d22,25,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+99,0,24,0x6d3b,5,3,2,muat-slot,tidak,,23A,23
+99,0,25,0x6d40,5,4,4,muat-slot,tidak,,C2Wu,C2Wu
+99,0,26,0x6d45,32,28,24,muat-slot,tidak,,R raiding unit has appeared!,Unit penyerang R muncul!
+99,0,27,0x6d65,14,13,13,muat-slot,tidak,,C1Zhuge Liang,C1Zhuge Liang
+99,0,28,0x6d73,25,24,21,muat-slot,tidak,,R's Forces have arrived!,Pasukan R sudah tiba!
+99,0,29,0x6d8c,23,21,13,muat-slot,tidak,,00The entrance to the,00Pintu masuk
+99,0,30,0x6da3,22,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+99,0,31,0x6db9,14,13,12,muat-slot,tidak,,R has opened!,R sudah buka
+99,0,32,0x6dc7,7,5,2,muat-slot,tidak,,23The,23
+99,0,33,0x6dce,13,12,10,muat-slot,tidak,,C1Shu Forces,C1Pas. Shu
+99,0,34,0x6ddb,57,56,45,muat-slot,tidak,,R' morale has fallen due to the fall of their main camp!,Semangat R jatuh karena kemah utamanya jatuh!
+99,0,35,0x6e14,7,5,2,muat-slot,tidak,,11The,11
+99,0,36,0x6e1b,12,11,9,muat-slot,tidak,,C1Wu Forces,C1Pas. Wu
+99,0,37,0x6e27,21,19,16,muat-slot,tidak,,R have breached the,R sudah menembus
+99,0,38,0x6e3c,25,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+99,0,39,0x6e55,7,5,2,muat-slot,tidak,,23The,23
+99,0,40,0x6e5c,6,5,5,muat-slot,tidak,,C1Shu,C1Shu
+99,0,41,0x6e62,47,46,39,muat-slot,tidak,,R main force's spirit has fallen dramatically!,Semangat pasukan utama R jatuh drastis!
+99,0,42,0x6e91,7,5,2,muat-slot,tidak,,00The,00
+99,0,43,0x6e98,6,5,5,muat-slot,tidak,,C1Shu,C1Shu
+99,0,44,0x6e9e,33,31,22,muat-slot,tidak,,R main force is heading for the,Pasukan utama R menuju
+99,0,45,0x6ebf,25,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+99,0,46,0x6ed8,7,5,2,muat-slot,tidak,,11The,11
+99,0,47,0x6edf,6,5,5,muat-slot,tidak,,C1Shu,C1Shu
+99,0,48,0x6ee5,24,22,18,muat-slot,tidak,,R main force is at the,Pasukan utama R di
+99,0,49,0x6efd,28,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+99,0,50,0x6f19,6,5,5,muat-slot,tidak,,C1Shu,C1Shu
+99,0,51,0x6f1f,31,30,26,muat-slot,tidak,,R reinforcements have arrived!,Bala bantuan R sudah tiba!
+99,0,52,0x6f3e,12,10,9,muat-slot,tidak,,00The main,00Pasukan
+99,0,53,0x6f4a,12,11,10,muat-slot,tidak,,C1Shu Force,C1Pas. Shu
+99,0,54,0x6f56,22,20,8,muat-slot,tidak,,R is heading for the,R menuju
+99,0,55,0x6f6c,22,15,15,muat-slot,tidak,,C4Shu main camp,C4kemah ut. Shu
+99,0,56,0x6f82,9,8,8,muat-slot,tidak,,C2Lu Xun,C2Lu Xun
+99,0,57,0x6f8b,24,22,20,muat-slot,tidak,,R is investigating the,R sedang menyelidiki
+99,0,58,0x6fa3,25,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+99,0,59,0x6fbc,7,5,2,muat-slot,tidak,,23The,23
+99,0,60,0x6fc3,12,11,9,muat-slot,tidak,,C2Wu Forces,C2Pas. Wu
+99,0,61,0x6fcf,29,27,25,muat-slot,tidak,,R have breached part of the,R sudah menembus sebagian
+99,0,62,0x6fec,25,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+99,0,63,0x7005,7,5,2,muat-slot,tidak,,33The,33
+99,0,64,0x700c,12,11,9,muat-slot,tidak,,C2Wu Forces,C2Pas. Wu
+99,0,65,0x7018,32,30,27,muat-slot,tidak,,R have completely breached the,R sudah menembus seluruhnya
+99,0,66,0x7038,25,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+99,0,67,0x7051,7,5,2,muat-slot,tidak,,00The,00
+99,0,68,0x7058,12,11,9,muat-slot,tidak,,C2Wu Forces,C2Pas. Wu
+99,0,69,0x7064,27,25,18,muat-slot,tidak,,R are being slowed by the,R diperlambat oleh
+99,0,70,0x707f,25,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+99,0,71,0x7098,7,5,2,muat-slot,tidak,,23The,23
+99,0,72,0x709f,12,11,9,muat-slot,tidak,,C2Wu Forces,C2Pas. Wu
+99,0,73,0x70ab,32,28,26,muat-slot,tidak,,R are behaving suspiciously!,R bertingkah mencurigakan!
+99,0,74,0x70cb,9,8,8,muat-slot,tidak,,C2Lu Xun,C2Lu Xun
+99,0,75,0x70d4,35,33,25,muat-slot,tidak,,R's investigation has lowered the,Penyelidikan R menurunkan
+99,0,76,0x70f7,22,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+99,0,77,0x710d,19,18,14,muat-slot,tidak,,R's effectiveness!,Efektivitas R!
+99,0,78,0x7120,28,26,13,muat-slot,tidak,,41Drive back the attacking,41Usir mundur
+99,0,79,0x713c,15,11,9,muat-slot,tidak,,C2Wu Forces,C2Pas. Wu
+99,0,80,0x714b,7,5,2,muat-slot,tidak,,00The,00
+99,0,81,0x7152,6,5,5,muat-slot,tidak,,C1Shu,C1Shu
+99,0,82,0x7158,27,26,21,muat-slot,tidak,,R main force is advancing!,Pasukan utama R maju!
+99,0,83,0x7173,30,28,18,muat-slot,tidak,,00Defeat the officers of the,00Kalahkan perwira
+99,0,84,0x7191,12,11,9,muat-slot,tidak,,C2Wu Forces,C2Pas. Wu
+99,0,85,0x719d,17,15,15,muat-slot,tidak,,R and rally the,R dan kumpulkan
+99,0,86,0x71ae,16,12,10,muat-slot,tidak,,C1Shu Forces,C1Pas. Shu
+99,0,87,0x71be,21,19,10,muat-slot,tidak,,11The morale of the,11Semangat
+99,0,88,0x71d3,12,11,9,muat-slot,tidak,,C2Wu Forces,C2Pas. Wu
+99,0,89,0x71df,21,19,18,muat-slot,tidak,,R has fallen before,R jatuh di hadapan
+99,0,90,0x71f4,12,11,11,muat-slot,tidak,,C1Zhang Fei,C1Zhang Fei
+99,0,91,0x7200,14,10,8,muat-slot,tidak,,R's might!,Kuasa R!
+99,0,92,0x720e,11,10,10,muat-slot,tidak,,C1Zhao Yun,C1Zhao Yun
+99,0,93,0x7219,35,33,28,muat-slot,tidak,,R's rallying cry has inspired the,Teriakan semangat R membakar
+99,0,94,0x723c,19,12,10,muat-slot,tidak,,C1Shu Forces,C1Pas. Shu
+99,0,95,0x724f,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
+99,0,96,0x7259,19,17,15,muat-slot,tidak,,R is rallying the,R membangkitkan
+99,0,97,0x726c,132,12,10,muat-slot,tidak,,C1Shu Forces,C1Pas. Shu
+99,0,98,0x72f0,102,101,75,muat-slot,tidak,,"I shall avenge my brother, no matter what the cost! Forward! Leave nothing of Wu left standing!@03528","Kubalas kakakku, apa pun taruhannya! Maju! Jangan sisakan Wu berdiri!@03528"
+99,0,99,0x7356,79,78,61,muat-slot,tidak,,Those cowards from Wu are using fire?! I should have seen this coming...@03513,Pengecut Wu memakai api?! Harusnya kuduga sejak awal...@03513
+99,0,100,0x73a5,53,51,39,muat-slot,tidak,,The battle has turned in our favor! Forward! Attack,Perang berpihak pada kita! Maju! Serang
+99,0,101,0x73da,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
+99,0,102,0x73e4,21,20,20,muat-slot,tidak,,R's main camp!@03529,Kemah utama R!@03529
+99,0,103,0x73f9,73,72,61,muat-slot,tidak,,It cannot be helped. We must open the path to the Stone Sentinels.@03530,Tak ada pilihan. Kita harus buka jalan ke Labirin Batu.@03530
+99,0,104,0x7442,105,104,93,muat-slot,tidak,,"The Stone Sentinels will let us through, but confuse our enemies. It will give us time to regroup.@03531",Labirin Batu meloloskan kami tapi membingungkan musuh. Kita dapat waktu berkumpul lagi.@03531
+99,0,105,0x74ab,91,90,74,muat-slot,tidak,,The Stone Sentinels will let no one through but us. Those who enter will not return.@03518,Labirin Batu hanya membiarkan kami lewat. Yang masuk takkan kembali.@03518
+99,0,106,0x7506,63,61,46,muat-slot,tidak,,It was a fearsome trap. And yet I have made it through!@03519,Jebakan mengerikan. Tapi aku bisa lewat!@03519
+99,0,107,0x7545,14,13,13,muat-slot,tidak,,C1Shang Xiang,C1Shang Xiang
+99,0,108,0x7553,55,54,39,muat-slot,tidak,,R! You would turn your bow on your own brother?!@03532,R! Kau membidik kakakmu sendiri?!@03532
+99,0,109,0x758a,9,7,5,muat-slot,tidak,,Brother,Kakak
+99,0,110,0x7593,7,6,6,muat-slot,tidak,,C2Quan,C2Quan
+99,0,111,0x759a,25,23,21,muat-slot,tidak,,R! My life is with Lord,R! Hidupku untuk Tuan
+99,0,112,0x75b3,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
+99,0,113,0x75bd,55,54,54,muat-slot,tidak,,R. I have made my choice... I must live with it.@03533,R. Aku sudah pilih... Aku harus hidup dengannya.@03533
+99,0,114,0x75f4,13,11,8,muat-slot,tidak,,"Forgive me,","Maafkan,"
+99,0,115,0x7601,14,13,13,muat-slot,tidak,,C1Shang Xiang,C1Shang Xiang
+99,0,116,0x760f,68,67,61,muat-slot,tidak,,"R. For like you, I have also made my choice and must move on.@03534","R. Seperti kau, aku pun sudah memilih dan harus lanjut.@03534"
+99,0,117,0x7653,18,16,12,muat-slot,tidak,,Victory is ours!,Kita menang!
+99,0,118,0x7665,10,9,9,muat-slot,tidak,,C1Guan Yu,C1Guan Yu
+99,0,119,0x766f,28,27,24,muat-slot,tidak,,"R, were you watching?@03535","R, kau melihatnya?@03535"
+99,0,120,0x768b,88,87,65,muat-slot,tidak,,This place is obviously an enemy trap. But we must find a way to pass through it!@03516,Tempat ini jelas jebakan musuh. Tapi kita harus bisa lewat!@03516
+99,0,121,0x76e3,71,70,56,muat-slot,tidak,,Sorry to keep you waiting! Now step back and let me handle this!@03397,"Maaf membuatmu menunggu! Minggir, biar kuurus ini!@03397"
+99,0,122,0x772a,23,21,20,muat-slot,tidak,,Ah... I was too late.,Ah... Aku terlambat.
+99,0,123,0x7741,11,10,10,muat-slot,tidak,,C1Ma Liang,C1Ma Liang
+99,0,124,0x774c,43,41,39,muat-slot,tidak,,"R, it is up to us to open a path for Lord","R, kita yang harus buka jalan bagi Tuan"
+99,0,125,0x7777,10,9,9,muat-slot,tidak,,C1Liu Bei,C1Liu Bei
+99,0,126,0x7781,9,8,8,muat-slot,tidak,,R!@03515,R!@03515
+99,0,127,0x778a,68,67,65,muat-slot,tidak,,Our first priority is to bolster our army's flagging resolve.@03886,Prioritas pertama: kuatkan tekad pasukan kita yang melemah.@03886
+99,0,128,0x77ce,8,6,4,muat-slot,tidak,,Master,Tuan
+99,0,129,0x77d6,10,9,9,muat-slot,tidak,,C1Ma Chao,C1Ma Chao
+99,0,130,0x77e0,73,72,61,muat-slot,tidak,,"R, show the battlefield your might and lead our armies to victory!@03887","R, tunjukkan kekuatanmu dan pimpin pasukan kita menang!@03887"
+99,0,131,0x7829,12,10,6,muat-slot,tidak,,"Way to go,","Bagus,"
+99,0,132,0x7835,10,9,9,muat-slot,tidak,,C1Ma Chao,C1Ma Chao
+99,0,133,0x783f,68,67,46,muat-slot,tidak,,R! I'd hate to be one of the poor saps that gets in your way!@03888,R! Kasihan siapa pun yang menghalangimu!@03888
+99,0,134,0x7883,8,6,4,muat-slot,tidak,,Master,Tuan
+99,0,135,0x788b,10,9,9,muat-slot,tidak,,C1Ma Chao,C1Ma Chao
+99,0,136,0x7895,95,94,78,muat-slot,tidak,,"R, your ability with your sword is a work of art... I must strive to match your efforts!@03889","R, keahlian pedangmu bagai karya seni... Aku harus berusaha menyamainya!@03889"
+99,0,137,0x78f4,83,81,74,muat-slot,tidak,,"Come, treacherous Wu scum! I will impale your black hearts upon this blade!@03890","Ayo, sampah Wu pengkhianat! Kutembus hati hitammu dengan pedang ini!@03890"
+99,0,138,0x7947,10,9,9,muat-slot,tidak,,C1Ma Chao,C1Ma Chao
+99,0,139,0x7951,97,96,83,muat-slot,tidak,,"R, such luminous courage! Everyone, with such bravery on our side, we will surely triumph!@03891","R, keberanian yang cemerlang! Semua, dengan keberanian ini kita pasti menang!@03891"
+99,0,140,0x79b2,40,39,29,muat-slot,tidak,,Outta my way if you wish to live!@00369,Singkir bila mau hidup!@00369
+99,0,141,0x79da,83,82,60,muat-slot,tidak,,Forward! Attack with the power of the dragon and the swiftness of the eagle!@00323,Maju! Serang dengan kekuatan naga dan kecepatan elang!@00323
+99,0,142,0x7a2d,21,20,20,muat-slot,tidak,,I cannot lose!@04108,Aku tak kalah!@04108
+99,0,143,0x7a42,162,19,12,muat-slot,tidak,,Over already?@04109,Sudah?@04109
+99,0,144,0x7ae4,8,6,6,muat-slot,tidak,,Defeat,Kalahi
+99,0,145,0x7aec,9,4,4,muat-slot,tidak,,C2%s,C2%s
+99,0,146,0x7af5,5,4,4,muat-slot,tidak,,C1%s,C1%s
+99,0,147,0x7afa,13,12,9,muat-slot,tidak,,R withdraws.,R mundur.
+99,0,148,0x7b07,45,44,35,muat-slot,tidak,,At least 6 of your units survive for 10 min.,Sedikitnya 6 unitmu bertahan 10mnt.
+99,0,149,0x7b34,5,3,3,muat-slot,tidak,,The,The
+99,0,150,0x7b39,22,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+99,0,151,0x7b4f,33,32,28,muat-slot,tidak,,R does not fall to enemy forces.,R Tak jatuh ke tangan musuh.
+99,0,152,0x7b70,778,33,33,muat-slot,tidak,,Defeat all enemy units in 20 min.,Habiskan semua musuh dalam 20mnt.
+99,0,153,0x7e7a,42,19,12,muat-slot,tidak,,Stone Sentinel Maze,Labirin Batu
+99,0,154,0x7ea4,5,3,3,muat-slot,tidak,,The,The
+99,0,155,0x7ea9,13,12,10,muat-slot,tidak,,C1Shu Forces,C1Pas. Shu
+99,0,156,0x7eb6,140,138,99,muat-slot,tidak,,"R have an overwhelming advantage in numbers, but this has been dramatically reduced by an attack by the enemy using fire arrows. Since the","R punya keunggulan jumlah besar, tapi itu berkurang drastis akibat serangan panah api musuh. Karena"
+99,0,157,0x7f42,12,11,9,muat-slot,tidak,,C2Wu Forces,C2Pas. Wu
+99,0,158,0x7f4e,57,55,44,muat-slot,tidak,,R are likely to seize the opportunity to advance on the,R mungkin memanfaatkan peluang untuk maju ke
+99,0,159,0x7f87,23,22,22,muat-slot,tidak,,C4Shu Forces main camp,C4kemah utama Pas. Shu
+99,0,160,0x7f9e,12,10,8,muat-slot,tidak,,"R, use the","R, pakai"
+99,0,161,0x7faa,22,21,14,muat-slot,tidak,,C4Stone Sentinel Maze,C4Labirin Batu
+99,0,162,0x7fc0,257,130,126,muat-slot,tidak,,"R in the center to rescue your allies and surprise your enemies. This difficult situation will test your wits, wisdom and courage.","R di tengah untuk menyelamatkan sekutu dan mengejutkan musuh. Keadaan sulit ini akan menguji akal, kebijaksanaan, dan nyalimu."
+99,0,163,0x80c1,27,19,12,muat-slot,tidak,,Stone Sentinel Maze,Labirin Batu
 1450,0,1,0x98E,16,15,12,muat-slot,tidak,,Fall of the Han,Jatuhnya Han
 1450,0,2,0x99E,317,316,241,muat-slot,tidak,,"By the end of the 2nd Century, the once infallible Han Dynasty suffered from internal strife and corruption, and had become a shadow of its former self. The land fell into chaos, and the people, no longer able to rely on the authority of the Han, turned to a religious sect known as ""The Way of Peace"" for salvation.","Akhir abad ke-2, Dinasti Han tak tergoyahkan dulunya menderita perselisihan internal dan korupsi, jadi bayangan kejayaan dahulu. Negeri jatuh kacau, rakyat tak lagi andalkan kuasa Han, beralih sekte agama ""Jalan Perdamaian"" cari keselamatan."
 1450,0,3,0xB32,19,18,18,muat-slot,tidak,,Seeds of Rebellion,Awal Pemberontakan

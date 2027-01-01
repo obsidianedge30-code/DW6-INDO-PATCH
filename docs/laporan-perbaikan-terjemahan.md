@@ -971,3 +971,18 @@ Berkas: `translations/entry96-pesan-id.csv`, `translations/entry97-pesan-id.csv`
 | `So even rats struggle to defend their nest!` | `Bahkan tikus membela sarangnya! Cepat jebol gerbang itu!` |
 
 `Breach` → `Jebol`, `gates` → `gerbang`, gabungan dua gerbang ditulis `gerbang S & B Istana Fan`.
+
+### Batch kedelapan belas: entry 98 (168 string) & entry 99 (164 string) — selesai
+
+**Yi Ling** dan **Labirin Batu** (Stone Sentinel Maze) — serangan api Lu Xun vs Shu.
+Berkas: `translations/entry98-pesan-id.csv`, `translations/entry99-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `R is in flames! The Allied Forces have suffered heavy losses!` | `R terbakar! Pasukan Sekutu rugi besar!` |
+| `The Stone Sentinels will let no one through but us. Those who enter will not return.` | `Labirin Batu hanya membiarkan kami lewat. Yang masuk takkan kembali.` |
+| `R, you... you're too reckless. You're going to get us all killed someday.` | `R, kau... terlalu nekat. Nanti kau bikin kita semua mati.` |
+| `R! You would turn your bow on your own brother?!` | `R! Kau membidik kakakmu sendiri?!` |
+
+`Stone Sentinel Maze` → `Labirin Batu`, `fire attack position` → `titik serangan api`,
+`fire arrow attack` → `serangan panah api`, `brother` → `kakak`.

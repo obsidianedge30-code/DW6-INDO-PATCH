@@ -1,0 +1,165 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+99,0,0,0x132c,14,Shu Main Camp,Kemah Shu,YES,Entry99 pesan stage Yi Ling
+99,0,1,0x133a,11,North Post,Pos U,YES,Entry99 pesan stage Yi Ling
+99,0,2,0x1345,15,Northeast Fort,Benteng TL,YES,Entry99 pesan stage Yi Ling
+99,0,3,0x1354,15,Northeast Post,Pos TL,YES,Entry99 pesan stage Yi Ling
+99,0,4,0x1363,10,West Fort,Benteng B,YES,Entry99 pesan stage Yi Ling
+99,0,5,0x136d,15,East Watchpost,Pos Jaga T,YES,Entry99 pesan stage Yi Ling
+99,0,6,0x137c,10,East Post,Pos T,YES,Entry99 pesan stage Yi Ling
+99,0,7,0x1386,15,Southwest Post,Pos BD,YES,Entry99 pesan stage Yi Ling
+99,0,8,0x1395,15,Southeast Post,Pos TG,YES,Entry99 pesan stage Yi Ling
+99,0,9,0x13a4,13,Wu Main Camp,Kemah Wu,YES,Entry99 pesan stage Yi Ling
+99,0,10,0x13b1,18,Second South Post,Pos Selatan II,YES,Entry99 pesan stage Yi Ling
+99,0,11,0x13c3,22669,First South Post,Pos Selatan I,YES,Entry99 pesan stage Yi Ling
+99,0,12,0x6c50,7,33The,33,YES,Entry99 pesan stage Yi Ling
+99,0,13,0x6c57,23,C4east side of Yi Ling,C4sisi timur Yi Ling,YES,Entry99 pesan stage Yi Ling
+99,0,14,0x6c6e,65,R is in flames! The Allied Forces have suffered heavy losses!,R terbakar! Pasukan Sekutu rugi besar!,YES,Entry99 pesan stage Yi Ling
+99,0,15,0x6caf,6,C1Shu,C1Shu,YES,Entry99 pesan stage Yi Ling
+99,0,16,0x6cb5,34,R reinforcements are approaching!,Bala bantuan R mendekat!,YES,Entry99 pesan stage Yi Ling
+99,0,17,0x6cd7,7,23The,23,YES,Entry99 pesan stage Yi Ling
+99,0,18,0x6cde,12,C2Wu Forces,C2Pas. Wu,YES,Entry99 pesan stage Yi Ling
+99,0,19,0x6cea,17,R are advancing!,R maju!,YES,Entry99 pesan stage Yi Ling
+99,0,20,0x6cfb,7,23The,23,YES,Entry99 pesan stage Yi Ling
+99,0,21,0x6d02,12,C2Wu Forces,C2Pas. Wu,YES,Entry99 pesan stage Yi Ling
+99,0,22,0x6d0e,20,R have invaded the,R menyerbu masuk,YES,Entry99 pesan stage Yi Ling
+99,0,23,0x6d22,25,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry99 pesan stage Yi Ling
+99,0,24,0x6d3b,5,23A,23,YES,Entry99 pesan stage Yi Ling
+99,0,25,0x6d40,5,C2Wu,C2Wu,YES,Entry99 pesan stage Yi Ling
+99,0,26,0x6d45,32,R raiding unit has appeared!,Unit penyerang R muncul!,YES,Entry99 pesan stage Yi Ling
+99,0,27,0x6d65,14,C1Zhuge Liang,C1Zhuge Liang,YES,Entry99 pesan stage Yi Ling
+99,0,28,0x6d73,25,R's Forces have arrived!,Pasukan R sudah tiba!,YES,Entry99 pesan stage Yi Ling
+99,0,29,0x6d8c,23,00The entrance to the,00Pintu masuk,YES,Entry99 pesan stage Yi Ling
+99,0,30,0x6da3,22,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry99 pesan stage Yi Ling
+99,0,31,0x6db9,14,R has opened!,R sudah buka,YES,Entry99 pesan stage Yi Ling
+99,0,32,0x6dc7,7,23The,23,YES,Entry99 pesan stage Yi Ling
+99,0,33,0x6dce,13,C1Shu Forces,C1Pas. Shu,YES,Entry99 pesan stage Yi Ling
+99,0,34,0x6ddb,57,R' morale has fallen due to the fall of their main camp!,Semangat R jatuh karena kemah utamanya jatuh!,YES,Entry99 pesan stage Yi Ling
+99,0,35,0x6e14,7,11The,11,YES,Entry99 pesan stage Yi Ling
+99,0,36,0x6e1b,12,C1Wu Forces,C1Pas. Wu,YES,Entry99 pesan stage Yi Ling
+99,0,37,0x6e27,21,R have breached the,R sudah menembus,YES,Entry99 pesan stage Yi Ling
+99,0,38,0x6e3c,25,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry99 pesan stage Yi Ling
+99,0,39,0x6e55,7,23The,23,YES,Entry99 pesan stage Yi Ling
+99,0,40,0x6e5c,6,C1Shu,C1Shu,YES,Entry99 pesan stage Yi Ling
+99,0,41,0x6e62,47,R main force's spirit has fallen dramatically!,Semangat pasukan utama R jatuh drastis!,YES,Entry99 pesan stage Yi Ling
+99,0,42,0x6e91,7,00The,00,YES,Entry99 pesan stage Yi Ling
+99,0,43,0x6e98,6,C1Shu,C1Shu,YES,Entry99 pesan stage Yi Ling
+99,0,44,0x6e9e,33,R main force is heading for the,Pasukan utama R menuju,YES,Entry99 pesan stage Yi Ling
+99,0,45,0x6ebf,25,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry99 pesan stage Yi Ling
+99,0,46,0x6ed8,7,11The,11,YES,Entry99 pesan stage Yi Ling
+99,0,47,0x6edf,6,C1Shu,C1Shu,YES,Entry99 pesan stage Yi Ling
+99,0,48,0x6ee5,24,R main force is at the,Pasukan utama R di,YES,Entry99 pesan stage Yi Ling
+99,0,49,0x6efd,28,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry99 pesan stage Yi Ling
+99,0,50,0x6f19,6,C1Shu,C1Shu,YES,Entry99 pesan stage Yi Ling
+99,0,51,0x6f1f,31,R reinforcements have arrived!,Bala bantuan R sudah tiba!,YES,Entry99 pesan stage Yi Ling
+99,0,52,0x6f3e,12,00The main,00Pasukan,YES,Entry99 pesan stage Yi Ling
+99,0,53,0x6f4a,12,C1Shu Force,C1Pas. Shu,YES,Entry99 pesan stage Yi Ling
+99,0,54,0x6f56,22,R is heading for the,R menuju,YES,Entry99 pesan stage Yi Ling
+99,0,55,0x6f6c,22,C4Shu main camp,C4kemah ut. Shu,YES,Entry99 pesan stage Yi Ling
+99,0,56,0x6f82,9,C2Lu Xun,C2Lu Xun,YES,Entry99 pesan stage Yi Ling
+99,0,57,0x6f8b,24,R is investigating the,R sedang menyelidiki,YES,Entry99 pesan stage Yi Ling
+99,0,58,0x6fa3,25,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry99 pesan stage Yi Ling
+99,0,59,0x6fbc,7,23The,23,YES,Entry99 pesan stage Yi Ling
+99,0,60,0x6fc3,12,C2Wu Forces,C2Pas. Wu,YES,Entry99 pesan stage Yi Ling
+99,0,61,0x6fcf,29,R have breached part of the,R sudah menembus sebagian,YES,Entry99 pesan stage Yi Ling
+99,0,62,0x6fec,25,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry99 pesan stage Yi Ling
+99,0,63,0x7005,7,33The,33,YES,Entry99 pesan stage Yi Ling
+99,0,64,0x700c,12,C2Wu Forces,C2Pas. Wu,YES,Entry99 pesan stage Yi Ling
+99,0,65,0x7018,32,R have completely breached the,R sudah menembus seluruhnya,YES,Entry99 pesan stage Yi Ling
+99,0,66,0x7038,25,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry99 pesan stage Yi Ling
+99,0,67,0x7051,7,00The,00,YES,Entry99 pesan stage Yi Ling
+99,0,68,0x7058,12,C2Wu Forces,C2Pas. Wu,YES,Entry99 pesan stage Yi Ling
+99,0,69,0x7064,27,R are being slowed by the,R diperlambat oleh,YES,Entry99 pesan stage Yi Ling
+99,0,70,0x707f,25,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry99 pesan stage Yi Ling
+99,0,71,0x7098,7,23The,23,YES,Entry99 pesan stage Yi Ling
+99,0,72,0x709f,12,C2Wu Forces,C2Pas. Wu,YES,Entry99 pesan stage Yi Ling
+99,0,73,0x70ab,32,R are behaving suspiciously!,R bertingkah mencurigakan!,YES,Entry99 pesan stage Yi Ling
+99,0,74,0x70cb,9,C2Lu Xun,C2Lu Xun,YES,Entry99 pesan stage Yi Ling
+99,0,75,0x70d4,35,R's investigation has lowered the,Penyelidikan R menurunkan,YES,Entry99 pesan stage Yi Ling
+99,0,76,0x70f7,22,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry99 pesan stage Yi Ling
+99,0,77,0x710d,19,R's effectiveness!,Efektivitas R!,YES,Entry99 pesan stage Yi Ling
+99,0,78,0x7120,28,41Drive back the attacking,41Usir mundur,YES,Entry99 pesan stage Yi Ling
+99,0,79,0x713c,15,C2Wu Forces,C2Pas. Wu,YES,Entry99 pesan stage Yi Ling
+99,0,80,0x714b,7,00The,00,YES,Entry99 pesan stage Yi Ling
+99,0,81,0x7152,6,C1Shu,C1Shu,YES,Entry99 pesan stage Yi Ling
+99,0,82,0x7158,27,R main force is advancing!,Pasukan utama R maju!,YES,Entry99 pesan stage Yi Ling
+99,0,83,0x7173,30,00Defeat the officers of the,00Kalahkan perwira,YES,Entry99 pesan stage Yi Ling
+99,0,84,0x7191,12,C2Wu Forces,C2Pas. Wu,YES,Entry99 pesan stage Yi Ling
+99,0,85,0x719d,17,R and rally the,R dan kumpulkan,YES,Entry99 pesan stage Yi Ling
+99,0,86,0x71ae,16,C1Shu Forces,C1Pas. Shu,YES,Entry99 pesan stage Yi Ling
+99,0,87,0x71be,21,11The morale of the,11Semangat,YES,Entry99 pesan stage Yi Ling
+99,0,88,0x71d3,12,C2Wu Forces,C2Pas. Wu,YES,Entry99 pesan stage Yi Ling
+99,0,89,0x71df,21,R has fallen before,R jatuh di hadapan,YES,Entry99 pesan stage Yi Ling
+99,0,90,0x71f4,12,C1Zhang Fei,C1Zhang Fei,YES,Entry99 pesan stage Yi Ling
+99,0,91,0x7200,14,R's might!,Kuasa R!,YES,Entry99 pesan stage Yi Ling
+99,0,92,0x720e,11,C1Zhao Yun,C1Zhao Yun,YES,Entry99 pesan stage Yi Ling
+99,0,93,0x7219,35,R's rallying cry has inspired the,Teriakan semangat R membakar,YES,Entry99 pesan stage Yi Ling
+99,0,94,0x723c,19,C1Shu Forces,C1Pas. Shu,YES,Entry99 pesan stage Yi Ling
+99,0,95,0x724f,10,C1Liu Bei,C1Liu Bei,YES,Entry99 pesan stage Yi Ling
+99,0,96,0x7259,19,R is rallying the,R membangkitkan,YES,Entry99 pesan stage Yi Ling
+99,0,97,0x726c,132,C1Shu Forces,C1Pas. Shu,YES,Entry99 pesan stage Yi Ling
+99,0,98,0x72f0,102,"I shall avenge my brother, no matter what the cost! Forward! Leave nothing of Wu left standing!@03528","Kubalas kakakku, apa pun taruhannya! Maju! Jangan sisakan Wu berdiri!@03528",YES,Entry99 pesan stage Yi Ling
+99,0,99,0x7356,79,Those cowards from Wu are using fire?! I should have seen this coming...@03513,Pengecut Wu memakai api?! Harusnya kuduga sejak awal...@03513,YES,Entry99 pesan stage Yi Ling
+99,0,100,0x73a5,53,The battle has turned in our favor! Forward! Attack,Perang berpihak pada kita! Maju! Serang,YES,Entry99 pesan stage Yi Ling
+99,0,101,0x73da,10,C1Liu Bei,C1Liu Bei,YES,Entry99 pesan stage Yi Ling
+99,0,102,0x73e4,21,R's main camp!@03529,Kemah utama R!@03529,YES,Entry99 pesan stage Yi Ling
+99,0,103,0x73f9,73,It cannot be helped. We must open the path to the Stone Sentinels.@03530,Tak ada pilihan. Kita harus buka jalan ke Labirin Batu.@03530,YES,Entry99 pesan stage Yi Ling
+99,0,104,0x7442,105,"The Stone Sentinels will let us through, but confuse our enemies. It will give us time to regroup.@03531",Labirin Batu meloloskan kami tapi membingungkan musuh. Kita dapat waktu berkumpul lagi.@03531,YES,Entry99 pesan stage Yi Ling
+99,0,105,0x74ab,91,The Stone Sentinels will let no one through but us. Those who enter will not return.@03518,Labirin Batu hanya membiarkan kami lewat. Yang masuk takkan kembali.@03518,YES,Entry99 pesan stage Yi Ling
+99,0,106,0x7506,63,It was a fearsome trap. And yet I have made it through!@03519,Jebakan mengerikan. Tapi aku bisa lewat!@03519,YES,Entry99 pesan stage Yi Ling
+99,0,107,0x7545,14,C1Shang Xiang,C1Shang Xiang,YES,Entry99 pesan stage Yi Ling
+99,0,108,0x7553,55,R! You would turn your bow on your own brother?!@03532,R! Kau membidik kakakmu sendiri?!@03532,YES,Entry99 pesan stage Yi Ling
+99,0,109,0x758a,9,Brother,Kakak,YES,Entry99 pesan stage Yi Ling
+99,0,110,0x7593,7,C2Quan,C2Quan,YES,Entry99 pesan stage Yi Ling
+99,0,111,0x759a,25,R! My life is with Lord,R! Hidupku untuk Tuan,YES,Entry99 pesan stage Yi Ling
+99,0,112,0x75b3,10,C1Liu Bei,C1Liu Bei,YES,Entry99 pesan stage Yi Ling
+99,0,113,0x75bd,55,R. I have made my choice... I must live with it.@03533,R. Aku sudah pilih... Aku harus hidup dengannya.@03533,YES,Entry99 pesan stage Yi Ling
+99,0,114,0x75f4,13,"Forgive me,","Maafkan,",YES,Entry99 pesan stage Yi Ling
+99,0,115,0x7601,14,C1Shang Xiang,C1Shang Xiang,YES,Entry99 pesan stage Yi Ling
+99,0,116,0x760f,68,"R. For like you, I have also made my choice and must move on.@03534","R. Seperti kau, aku pun sudah memilih dan harus lanjut.@03534",YES,Entry99 pesan stage Yi Ling
+99,0,117,0x7653,18,Victory is ours!,Kita menang!,YES,Entry99 pesan stage Yi Ling
+99,0,118,0x7665,10,C1Guan Yu,C1Guan Yu,YES,Entry99 pesan stage Yi Ling
+99,0,119,0x766f,28,"R, were you watching?@03535","R, kau melihatnya?@03535",YES,Entry99 pesan stage Yi Ling
+99,0,120,0x768b,88,This place is obviously an enemy trap. But we must find a way to pass through it!@03516,Tempat ini jelas jebakan musuh. Tapi kita harus bisa lewat!@03516,YES,Entry99 pesan stage Yi Ling
+99,0,121,0x76e3,71,Sorry to keep you waiting! Now step back and let me handle this!@03397,"Maaf membuatmu menunggu! Minggir, biar kuurus ini!@03397",YES,Entry99 pesan stage Yi Ling
+99,0,122,0x772a,23,Ah... I was too late.,Ah... Aku terlambat.,YES,Entry99 pesan stage Yi Ling
+99,0,123,0x7741,11,C1Ma Liang,C1Ma Liang,YES,Entry99 pesan stage Yi Ling
+99,0,124,0x774c,43,"R, it is up to us to open a path for Lord","R, kita yang harus buka jalan bagi Tuan",YES,Entry99 pesan stage Yi Ling
+99,0,125,0x7777,10,C1Liu Bei,C1Liu Bei,YES,Entry99 pesan stage Yi Ling
+99,0,126,0x7781,9,R!@03515,R!@03515,YES,Entry99 pesan stage Yi Ling
+99,0,127,0x778a,68,Our first priority is to bolster our army's flagging resolve.@03886,Prioritas pertama: kuatkan tekad pasukan kita yang melemah.@03886,YES,Entry99 pesan stage Yi Ling
+99,0,128,0x77ce,8,Master,Tuan,YES,Entry99 pesan stage Yi Ling
+99,0,129,0x77d6,10,C1Ma Chao,C1Ma Chao,YES,Entry99 pesan stage Yi Ling
+99,0,130,0x77e0,73,"R, show the battlefield your might and lead our armies to victory!@03887","R, tunjukkan kekuatanmu dan pimpin pasukan kita menang!@03887",YES,Entry99 pesan stage Yi Ling
+99,0,131,0x7829,12,"Way to go,","Bagus,",YES,Entry99 pesan stage Yi Ling
+99,0,132,0x7835,10,C1Ma Chao,C1Ma Chao,YES,Entry99 pesan stage Yi Ling
+99,0,133,0x783f,68,R! I'd hate to be one of the poor saps that gets in your way!@03888,R! Kasihan siapa pun yang menghalangimu!@03888,YES,Entry99 pesan stage Yi Ling
+99,0,134,0x7883,8,Master,Tuan,YES,Entry99 pesan stage Yi Ling
+99,0,135,0x788b,10,C1Ma Chao,C1Ma Chao,YES,Entry99 pesan stage Yi Ling
+99,0,136,0x7895,95,"R, your ability with your sword is a work of art... I must strive to match your efforts!@03889","R, keahlian pedangmu bagai karya seni... Aku harus berusaha menyamainya!@03889",YES,Entry99 pesan stage Yi Ling
+99,0,137,0x78f4,83,"Come, treacherous Wu scum! I will impale your black hearts upon this blade!@03890","Ayo, sampah Wu pengkhianat! Kutembus hati hitammu dengan pedang ini!@03890",YES,Entry99 pesan stage Yi Ling
+99,0,138,0x7947,10,C1Ma Chao,C1Ma Chao,YES,Entry99 pesan stage Yi Ling
+99,0,139,0x7951,97,"R, such luminous courage! Everyone, with such bravery on our side, we will surely triumph!@03891","R, keberanian yang cemerlang! Semua, dengan keberanian ini kita pasti menang!@03891",YES,Entry99 pesan stage Yi Ling
+99,0,140,0x79b2,40,Outta my way if you wish to live!@00369,Singkir bila mau hidup!@00369,YES,Entry99 pesan stage Yi Ling
+99,0,141,0x79da,83,Forward! Attack with the power of the dragon and the swiftness of the eagle!@00323,Maju! Serang dengan kekuatan naga dan kecepatan elang!@00323,YES,Entry99 pesan stage Yi Ling
+99,0,142,0x7a2d,21,I cannot lose!@04108,Aku tak kalah!@04108,YES,Entry99 pesan stage Yi Ling
+99,0,143,0x7a42,162,Over already?@04109,Sudah?@04109,YES,Entry99 pesan stage Yi Ling
+99,0,144,0x7ae4,8,Defeat,Kalahi,YES,Entry99 pesan stage Yi Ling
+99,0,145,0x7aec,9,C2%s,C2%s,YES,Entry99 pesan stage Yi Ling
+99,0,146,0x7af5,5,C1%s,C1%s,YES,Entry99 pesan stage Yi Ling
+99,0,147,0x7afa,13,R withdraws.,R mundur.,YES,Entry99 pesan stage Yi Ling
+99,0,148,0x7b07,45,At least 6 of your units survive for 10 min.,Sedikitnya 6 unitmu bertahan 10mnt.,YES,Entry99 pesan stage Yi Ling
+99,0,149,0x7b34,5,The,The,YES,Entry99 pesan stage Yi Ling
+99,0,150,0x7b39,22,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry99 pesan stage Yi Ling
+99,0,151,0x7b4f,33,R does not fall to enemy forces.,R Tak jatuh ke tangan musuh.,YES,Entry99 pesan stage Yi Ling
+99,0,152,0x7b70,778,Defeat all enemy units in 20 min.,Habiskan semua musuh dalam 20mnt.,YES,Entry99 pesan stage Yi Ling
+99,0,153,0x7e7a,42,Stone Sentinel Maze,Labirin Batu,YES,Entry99 pesan stage Yi Ling
+99,0,154,0x7ea4,5,The,The,YES,Entry99 pesan stage Yi Ling
+99,0,155,0x7ea9,13,C1Shu Forces,C1Pas. Shu,YES,Entry99 pesan stage Yi Ling
+99,0,156,0x7eb6,140,"R have an overwhelming advantage in numbers, but this has been dramatically reduced by an attack by the enemy using fire arrows. Since the","R punya keunggulan jumlah besar, tapi itu berkurang drastis akibat serangan panah api musuh. Karena",YES,Entry99 pesan stage Yi Ling
+99,0,157,0x7f42,12,C2Wu Forces,C2Pas. Wu,YES,Entry99 pesan stage Yi Ling
+99,0,158,0x7f4e,57,R are likely to seize the opportunity to advance on the,R mungkin memanfaatkan peluang untuk maju ke,YES,Entry99 pesan stage Yi Ling
+99,0,159,0x7f87,23,C4Shu Forces main camp,C4kemah utama Pas. Shu,YES,Entry99 pesan stage Yi Ling
+99,0,160,0x7f9e,12,"R, use the","R, pakai",YES,Entry99 pesan stage Yi Ling
+99,0,161,0x7faa,22,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry99 pesan stage Yi Ling
+99,0,162,0x7fc0,257,"R in the center to rescue your allies and surprise your enemies. This difficult situation will test your wits, wisdom and courage.","R di tengah untuk menyelamatkan sekutu dan mengejutkan musuh. Keadaan sulit ini akan menguji akal, kebijaksanaan, dan nyalimu.",YES,Entry99 pesan stage Yi Ling
+99,0,163,0x80c1,27,Stone Sentinel Maze,Labirin Batu,YES,Entry99 pesan stage Yi Ling

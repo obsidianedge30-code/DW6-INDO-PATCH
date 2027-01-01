@@ -1,0 +1,169 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+98,0,0,0x132c,14,Shu Main Camp,Kemah Shu,YES,Entry98 pesan stage Yi Ling
+98,0,1,0x133a,11,North Post,Pos U,YES,Entry98 pesan stage Yi Ling
+98,0,2,0x1345,15,Northeast Fort,Benteng TL,YES,Entry98 pesan stage Yi Ling
+98,0,3,0x1354,15,Northeast Post,Pos TL,YES,Entry98 pesan stage Yi Ling
+98,0,4,0x1363,10,West Fort,Benteng B,YES,Entry98 pesan stage Yi Ling
+98,0,5,0x136d,15,East Watchpost,Pos Jaga T,YES,Entry98 pesan stage Yi Ling
+98,0,6,0x137c,10,East Post,Pos T,YES,Entry98 pesan stage Yi Ling
+98,0,7,0x1386,15,Southwest Post,Pos BD,YES,Entry98 pesan stage Yi Ling
+98,0,8,0x1395,15,Southeast Post,Pos TG,YES,Entry98 pesan stage Yi Ling
+98,0,9,0x13a4,13,Wu Main Camp,Kemah Wu,YES,Entry98 pesan stage Yi Ling
+98,0,10,0x13b1,18,Second South Post,Pos Selatan II,YES,Entry98 pesan stage Yi Ling
+98,0,11,0x13c3,21668,First South Post,Pos Selatan I,YES,Entry98 pesan stage Yi Ling
+98,0,12,0x6867,10,C1Zhu Ran,C1Zhu Ran,YES,Entry98 pesan stage Yi Ling
+98,0,13,0x6871,30,R's Forces are moving to the,Pasukan R bergerak ke,YES,Entry98 pesan stage Yi Ling
+98,0,14,0x688f,26,C4fire attack position,C4titik serangan api,YES,Entry98 pesan stage Yi Ling
+98,0,15,0x68a9,7,00The,00,YES,Entry98 pesan stage Yi Ling
+98,0,16,0x68b0,23,C4east side of Yi Ling,C4sisi timur Yi Ling,YES,Entry98 pesan stage Yi Ling
+98,0,17,0x68c7,16,R is in flames!,R terbakar!,YES,Entry98 pesan stage Yi Ling
+98,0,18,0x68d7,20,11The enemy on the,11Musuh di,YES,Entry98 pesan stage Yi Ling
+98,0,19,0x68eb,23,C4east side of Yi Ling,C4sisi timur Yi Ling,YES,Entry98 pesan stage Yi Ling
+98,0,20,0x6902,32,R has suffered heavy losses!,R rugi besar!,YES,Entry98 pesan stage Yi Ling
+98,0,21,0x6922,10,C1Zhu Ran,C1Zhu Ran,YES,Entry98 pesan stage Yi Ling
+98,0,22,0x692c,60,R's Forces have been decimated! The fire attack has failed!,Pasukan R hancur! Serangan api gagal!,YES,Entry98 pesan stage Yi Ling
+98,0,23,0x6968,23,00The entrance to the,00Pintu masuk,YES,Entry98 pesan stage Yi Ling
+98,0,24,0x697f,22,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry98 pesan stage Yi Ling
+98,0,25,0x6995,14,R has opened!,R sudah buka,YES,Entry98 pesan stage Yi Ling
+98,0,26,0x69a3,7,23The,23,YES,Entry98 pesan stage Yi Ling
+98,0,27,0x69aa,13,C2Shu Forces,C2Pas. Shu,YES,Entry98 pesan stage Yi Ling
+98,0,28,0x69b7,34,R have arrived as reinforcements!,R tiba sebagai bala bantuan!,YES,Entry98 pesan stage Yi Ling
+98,0,29,0x69d9,14,23The hidden,23Pasukan,YES,Entry98 pesan stage Yi Ling
+98,0,30,0x69e7,13,C2Shu Forces,C2Pas. Shu,YES,Entry98 pesan stage Yi Ling
+98,0,31,0x69f4,27,R have reemerged from the,R muncul lagi dari,YES,Entry98 pesan stage Yi Ling
+98,0,32,0x6a0f,25,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry98 pesan stage Yi Ling
+98,0,33,0x6a28,7,11The,11,YES,Entry98 pesan stage Yi Ling
+98,0,34,0x6a2f,13,C2Shu Forces,C2Pas. Shu,YES,Entry98 pesan stage Yi Ling
+98,0,35,0x6a3c,17,R hiding in the,R sembunyi di,YES,Entry98 pesan stage Yi Ling
+98,0,36,0x6a4d,22,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry98 pesan stage Yi Ling
+98,0,37,0x6a63,18,R have withdrawn!,R telah mundur!,YES,Entry98 pesan stage Yi Ling
+98,0,38,0x6a75,7,00The,00,YES,Entry98 pesan stage Yi Ling
+98,0,39,0x6a7c,12,C1Wu Forces,C1Pas. Wu,YES,Entry98 pesan stage Yi Ling
+98,0,40,0x6a88,17,R are advancing!,R maju!,YES,Entry98 pesan stage Yi Ling
+98,0,41,0x6a99,20,23Something in the,23Sesuatu di,YES,Entry98 pesan stage Yi Ling
+98,0,42,0x6aad,22,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry98 pesan stage Yi Ling
+98,0,43,0x6ac3,32,R is healing the Shu Forces!,R menyembuhkan Pas. Shu!,YES,Entry98 pesan stage Yi Ling
+98,0,44,0x6ae3,9,C2Wu Ban,C2Wu Ban,YES,Entry98 pesan stage Yi Ling
+98,0,45,0x6aec,26,R's Forces have appeared!,Pasukan R muncul!,YES,Entry98 pesan stage Yi Ling
+98,0,46,0x6b06,7,11The,11,YES,Entry98 pesan stage Yi Ling
+98,0,47,0x6b0d,22,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry98 pesan stage Yi Ling
+98,0,48,0x6b23,30,R has stopped functioning!,R tak berfungsi lagi!,YES,Entry98 pesan stage Yi Ling
+98,0,49,0x6b41,8,C2Ma Su,C2Ma Su,YES,Entry98 pesan stage Yi Ling
+98,0,50,0x6b49,26,R has withdrawn into the,R mundur ke dalam,YES,Entry98 pesan stage Yi Ling
+98,0,51,0x6b63,28,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry98 pesan stage Yi Ling
+98,0,52,0x6b7f,10,C2Fei Shi,C2Fei Shi,YES,Entry98 pesan stage Yi Ling
+98,0,53,0x6b89,26,R has withdrawn into the,R mundur ke dalam,YES,Entry98 pesan stage Yi Ling
+98,0,54,0x6ba3,28,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry98 pesan stage Yi Ling
+98,0,55,0x6bbf,11,C2Guan Suo,C2Guan Suo,YES,Entry98 pesan stage Yi Ling
+98,0,56,0x6bca,26,R has withdrawn into the,R mundur ke dalam,YES,Entry98 pesan stage Yi Ling
+98,0,57,0x6be4,28,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry98 pesan stage Yi Ling
+98,0,58,0x6c00,9,C2Ma Dai,C2Ma Dai,YES,Entry98 pesan stage Yi Ling
+98,0,59,0x6c09,26,R has withdrawn into the,R mundur ke dalam,YES,Entry98 pesan stage Yi Ling
+98,0,60,0x6c23,28,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry98 pesan stage Yi Ling
+98,0,61,0x6c3f,13,C2Huang Quan,C2Huang Quan,YES,Entry98 pesan stage Yi Ling
+98,0,62,0x6c4c,26,R has withdrawn into the,R mundur ke dalam,YES,Entry98 pesan stage Yi Ling
+98,0,63,0x6c66,28,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry98 pesan stage Yi Ling
+98,0,64,0x6c82,9,C2Li Yan,C2Li Yan,YES,Entry98 pesan stage Yi Ling
+98,0,65,0x6c8b,26,R has withdrawn into the,R mundur ke dalam,YES,Entry98 pesan stage Yi Ling
+98,0,66,0x6ca5,28,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry98 pesan stage Yi Ling
+98,0,67,0x6cc1,11,C2Zhang Yi,C2Zhang Yi,YES,Entry98 pesan stage Yi Ling
+98,0,68,0x6ccc,26,R has withdrawn into the,R mundur ke dalam,YES,Entry98 pesan stage Yi Ling
+98,0,69,0x6ce6,28,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry98 pesan stage Yi Ling
+98,0,70,0x6d02,13,C2Xiang Lang,C2Xiang Lang,YES,Entry98 pesan stage Yi Ling
+98,0,71,0x6d0f,26,R has withdrawn into the,R mundur ke dalam,YES,Entry98 pesan stage Yi Ling
+98,0,72,0x6d29,28,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry98 pesan stage Yi Ling
+98,0,73,0x6d45,14,C2Xiang Chong,C2Xiang Chong,YES,Entry98 pesan stage Yi Ling
+98,0,74,0x6d53,26,R has withdrawn into the,R mundur ke dalam,YES,Entry98 pesan stage Yi Ling
+98,0,75,0x6d6d,28,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry98 pesan stage Yi Ling
+98,0,76,0x6d89,12,C2Zhang Bao,C2Zhang Bao,YES,Entry98 pesan stage Yi Ling
+98,0,77,0x6d95,26,R has withdrawn into the,R mundur ke dalam,YES,Entry98 pesan stage Yi Ling
+98,0,78,0x6daf,25,C4Stone Sentinel Maze,C4Labirin Batu,YES,Entry98 pesan stage Yi Ling
+98,0,79,0x6dc8,8,23More,23Lagi,YES,Entry98 pesan stage Yi Ling
+98,0,80,0x6dd0,13,C2Shu Forces,C2Pas. Shu,YES,Entry98 pesan stage Yi Ling
+98,0,81,0x6ddd,199,R have come out of hiding!,R keluar dari sembunyi!,YES,Entry98 pesan stage Yi Ling
+98,0,82,0x6ea4,22,We only need to stop,Kita cukup hentikan,YES,Entry98 pesan stage Yi Ling
+98,0,83,0x6eba,10,C2Liu Bei,C2Liu Bei,YES,Entry98 pesan stage Yi Ling
+98,0,84,0x6ec4,43,R! Do not fear his forces. Forward!@03506,R! Jangan takut pasukannya. Maju!@03506,YES,Entry98 pesan stage Yi Ling
+98,0,85,0x6eef,10,C1Zhou Yu,C1Zhou Yu,YES,Entry98 pesan stage Yi Ling
+98,0,86,0x6ef9,4,"R,","R,",YES,Entry98 pesan stage Yi Ling
+98,0,87,0x6efd,7,C1Quan,C1Quan,YES,Entry98 pesan stage Yi Ling
+98,0,88,0x6f04,76,"R, everyone. Let's go! Let us end this chaos and forge our own world!@03507","R, semua. Ayo! Akhiri kekacauan ini dan ciptakan dunia kita!@03507",YES,Entry98 pesan stage Yi Ling
+98,0,89,0x6f50,78,"My lord, this is it! We must win and bring an end to this horrible war!@03508","Tuanku, inilah saatnya! Harus menang dan akhiri perang mengerikan ini!@03508",YES,Entry98 pesan stage Yi Ling
+98,0,90,0x6f9e,72,You are right. It is our duty to see an end to this age of chaos!@03509,Kau benar. Tugas kita mengakhiri zaman kekacauan ini!@03509,YES,Entry98 pesan stage Yi Ling
+98,0,91,0x6fe6,42,We will sweep aside the enemy with fire!,Kita sapu musuh dengan api!,YES,Entry98 pesan stage Yi Ling
+98,0,92,0x7010,10,C1Zhu Ran,C1Zhu Ran,YES,Entry98 pesan stage Yi Ling
+98,0,93,0x701a,79,R will move to the eastern shore. The rest of you will aid his advance!@03510,R akan ke pesisir timur. Kalian bantu kemajuannya!@03510,YES,Entry98 pesan stage Yi Ling
+98,0,94,0x7069,10,C1Zhu Ran,C1Zhu Ran,YES,Entry98 pesan stage Yi Ling
+98,0,95,0x7073,83,R's unit has been routed? That ends our chance to use fire. How unfortunate.@03511,Unit R terpukul? Peluang memakai api habis. Sayang sekali.@03511,YES,Entry98 pesan stage Yi Ling
+98,0,96,0x70c6,118,We are left with no choice but to use brute force. Inform the commanders! They are to rush the enemy main camp!@03512,Tak ada pilihan selain kekuatan kasar. Kabari para komandan! Mereka harus serbu kemah utama musuh!@03512,YES,Entry98 pesan stage Yi Ling
+98,0,97,0x713c,79,Those cowards from Wu are using fire?! I should have seen this coming...@03513,Pengecut Wu memakai api?! Harusnya kuduga sejak awal...@03513,YES,Entry98 pesan stage Yi Ling
+98,0,98,0x718b,69,Report from the scouts. An enemy force is approaching Yi Ling!@03514,Laporan pengintai. Pasukan musuh mendekat ke Yi Ling!@03514,YES,Entry98 pesan stage Yi Ling
+98,0,99,0x71d0,23,Ah... I was too late.,Ah... Aku terlambat.,YES,Entry98 pesan stage Yi Ling
+98,0,100,0x71e7,11,C2Ma Liang,C2Ma Liang,YES,Entry98 pesan stage Yi Ling
+98,0,101,0x71f2,43,"R, it is up to us to open a path for Lord","R, kita yang harus buka jalan bagi Tuan",YES,Entry98 pesan stage Yi Ling
+98,0,102,0x721d,10,C2Liu Bei,C2Liu Bei,YES,Entry98 pesan stage Yi Ling
+98,0,103,0x7227,9,R!@03515,R!@03515,YES,Entry98 pesan stage Yi Ling
+98,0,104,0x7230,88,This place is obviously an enemy trap. But we must find a way to pass through it!@03516,Tempat ini jelas jebakan musuh. Tapi kita harus bisa lewat!@03516,YES,Entry98 pesan stage Yi Ling
+98,0,105,0x7288,53,This place is fearsome indeed. Is this some trap of,Tempat ini sangat menakutkan. Apa ini jebakan,YES,Entry98 pesan stage Yi Ling
+98,0,106,0x72bd,14,C2Zhuge Liang,C2Zhuge Liang,YES,Entry98 pesan stage Yi Ling
+98,0,107,0x72cb,17,R's doing?@03517,R?@03517,YES,Entry98 pesan stage Yi Ling
+98,0,108,0x72dc,91,The Stone Sentinels will let no one through but us. Those who enter will not return.@03518,Labirin Batu hanya membiarkan kami lewat. Yang masuk takkan kembali.@03518,YES,Entry98 pesan stage Yi Ling
+98,0,109,0x7337,62,It was a fearsome trap. And yet I have made it through!@03519,Jebakan mengerikan. Tapi aku bisa lewat!@03519,YES,Entry98 pesan stage Yi Ling
+98,0,110,0x7375,26,We have made it through.,Kita berhasil lewat.,YES,Entry98 pesan stage Yi Ling
+98,0,111,0x738f,14,C2Zhuge Liang,C2Zhuge Liang,YES,Entry98 pesan stage Yi Ling
+98,0,112,0x739d,28,R's trap has failed!@03520,Jebakan R gagal!@03520,YES,Entry98 pesan stage Yi Ling
+98,0,113,0x73b9,12,C2Zhang Fei,C2Zhang Fei,YES,Entry98 pesan stage Yi Ling
+98,0,114,0x73c5,32,R! You fiends of Wu have taken,R! Kalian Wu sudah merampas,YES,Entry98 pesan stage Yi Ling
+98,0,115,0x73e5,12,C2Zhang Fei,C2Zhang Fei,YES,Entry98 pesan stage Yi Ling
+98,0,116,0x73f1,43,R as well?! You shall pay for that!@03521,R juga?! Kau akan bayar!@03521,YES,Entry98 pesan stage Yi Ling
+98,0,117,0x741c,12,C2Zhang Fei,C2Zhang Fei,YES,Entry98 pesan stage Yi Ling
+98,0,118,0x7428,33,R! You will pay for that!@03522,R! Kau akan bayar!@03522,YES,Entry98 pesan stage Yi Ling
+98,0,119,0x7449,10,C2Guan Yu,C2Guan Yu,YES,Entry98 pesan stage Yi Ling
+98,0,120,0x7453,68,R! You fiends! You shall pay for what you did to my brother!@03523,R! Bajingan! Kau bayar perbuatanmu pada kakakku!@03523,YES,Entry98 pesan stage Yi Ling
+98,0,121,0x7497,14,C2Zhuge Liang,C2Zhuge Liang,YES,Entry98 pesan stage Yi Ling
+98,0,122,0x74a5,89,"R? How can that be? Curse you, Wu! I shall avenge him if it's the last thing I do!@03524",R? Bagaimana bisa? Terkutuk Wu! Kubalas kematiannya!@03524,YES,Entry98 pesan stage Yi Ling
+98,0,123,0x74fe,56,"Hooray! We did it, my lord! The fighting is over!@03525","Hore! Kita berhasil, Tuanku! Perang usai!@03525",YES,Entry98 pesan stage Yi Ling
+98,0,124,0x7536,74,My friends! You fought well! Thank you! The land now belongs to us!@03526,Kalian bertarung hebat! Terima kasih! Negeri ini kini milik kita!@03526,YES,Entry98 pesan stage Yi Ling
+98,0,125,0x7580,55,Let your voices be raised! We have won! There is only,Bersoraklah! Kita menang! Tinggal,YES,Entry98 pesan stage Yi Ling
+98,0,126,0x75b7,10,C2Cao Cao,C2Cao Cao,YES,Entry98 pesan stage Yi Ling
+98,0,127,0x75c1,22,R left to face!@03527,R untuk hadapi!@03527,YES,Entry98 pesan stage Yi Ling
+98,0,128,0x75d7,69,"So you've gotten this far, huh? Well you won't go any further!@03096",Jadi kau sudah sampai sini? Kau takkan lebih jauh!@03096,YES,Entry98 pesan stage Yi Ling
+98,0,129,0x761c,74,"The time has arrived! Ambush units, begin carrying out your orders!@03376","Saatnya tiba! Unit penyergap, mulai jalankan perintahmu!@03376",YES,Entry98 pesan stage Yi Ling
+98,0,130,0x7666,91,An ambush only works from surprise. Stay calm and focus on the enemy in front of us!@03366,Penyergapan hanya ampuh dengan kejutan. Tenang dan fokus pada musuh di depan!@03366,YES,Entry98 pesan stage Yi Ling
+98,0,131,0x76c1,81,A force here as well? Send word! Concentrate first on the enemy before us!@03365,Pasukan di sini juga? Kabari! Fokus dulu pada musuh di depan!@03365,YES,Entry98 pesan stage Yi Ling
+98,0,132,0x7712,73,It cannot be helped. We must open the path to the Stone Sentinels.@03530,Tak ada pilihan. Kita harus buka jalan ke Labirin Batu.@03530,YES,Entry98 pesan stage Yi Ling
+98,0,133,0x775b,75,Hah! An ambush? You guys would've been better off staying in hiding!@03879,Hah! Penyergapan? Lebih baik kalian tetap bersembunyi!@03879,YES,Entry98 pesan stage Yi Ling
+98,0,134,0x77a6,78,You went too far ahead. It's tough having to bail you out all the time.@03880,Kau terlalu maju. Susah selalu harus menyelamatkanmu.@03880,YES,Entry98 pesan stage Yi Ling
+98,0,135,0x77f4,96,"You're the last person I expected to help me. Don't worry, I'll pay you back eventually.@03881","Kau orang terakhir yang kuduga membantuku. Tenang, nanti kubalas.@03881",YES,Entry98 pesan stage Yi Ling
+98,0,136,0x7854,11,C1Gan Ning,C1Gan Ning,YES,Entry98 pesan stage Yi Ling
+98,0,137,0x785f,80,"R, you... you're too reckless. You're going to get us all killed someday.@03882","R, kau... Terlalu nekat. Nanti kau bikin kita semua mati.@03882",YES,Entry98 pesan stage Yi Ling
+98,0,138,0x78af,94,"Yeah, I just might... But, before I do, I'm gonna take a lot of the enemy down with me!@03883","Ya, mungkin... Tapi sebelum itu, kubawa banyak musuh bersamaku!@03883",YES,Entry98 pesan stage Yi Ling
+98,0,139,0x790d,42,Finally an end to this long battle.@03884,Akhirnya perang panjang ini usai.@03884,YES,Entry98 pesan stage Yi Ling
+98,0,140,0x7937,94,"I should just accept things with him... If Wu is to survive, we need to stand together.@03885","Sebaiknya kuterima dia... Bila Wu mau bertahan, kita harus bersatu.@03885",YES,Entry98 pesan stage Yi Ling
+98,0,141,0x7995,34,Don't turn your back on me!@04158,Jangan membelakangiku!@04158,YES,Entry98 pesan stage Yi Ling
+98,0,142,0x79b7,32,You're too inexperienced.@04159,Kau terlalu hijau.@04159,YES,Entry98 pesan stage Yi Ling
+98,0,143,0x79d7,33,It's a fine time to fight!@04156,Waktu tepat bertarung!@04156,YES,Entry98 pesan stage Yi Ling
+98,0,144,0x79f8,160,What a pity!@04157,Sayang!@04157,YES,Entry98 pesan stage Yi Ling
+98,0,145,0x7a98,8,Defeat,Kalahi,YES,Entry98 pesan stage Yi Ling
+98,0,146,0x7aa0,9,C2%s,C2%s,YES,Entry98 pesan stage Yi Ling
+98,0,147,0x7aa9,5,C1%s,C1%s,YES,Entry98 pesan stage Yi Ling
+98,0,148,0x7aae,13,R withdraws.,R mundur.,YES,Entry98 pesan stage Yi Ling
+98,0,149,0x7abb,72,Break through the Stone Sentinel Maze within 5 min. after entering the,Tembus Labirin Batu dalam 5mnt setelah masuk,YES,Entry98 pesan stage Yi Ling
+98,0,150,0x7b03,16,C4south gate,C4gerbang S,YES,Entry98 pesan stage Yi Ling
+98,0,151,0x7b13,6,Take,Raih,YES,Entry98 pesan stage Yi Ling
+98,0,152,0x7b19,5,C4%s,C4%s,YES,Entry98 pesan stage Yi Ling
+98,0,153,0x7b1e,4,"R,","R,",YES,Entry98 pesan stage Yi Ling
+98,0,154,0x7b22,5,C4%s,C4%s,YES,Entry98 pesan stage Yi Ling
+98,0,155,0x7b27,7,R and,R dan,YES,Entry98 pesan stage Yi Ling
+98,0,156,0x7b2e,5,C4%s,C4%s,YES,Entry98 pesan stage Yi Ling
+98,0,157,0x7b33,14,R in 15 min.,R 15mnt lagi,YES,Entry98 pesan stage Yi Ling
+98,0,158,0x7b41,5,C1%s,C1%s,YES,Entry98 pesan stage Yi Ling
+98,0,159,0x7b46,7,R and,R dan,YES,Entry98 pesan stage Yi Ling
+98,0,160,0x7b4d,5,C1%s,C1%s,YES,Entry98 pesan stage Yi Ling
+98,0,161,0x7b52,758,R do not withdraw.,R tidak mundur.,YES,Entry98 pesan stage Yi Ling
+98,0,162,0x7e48,48,South Gate of the Maze,Gerbang S Labirin,YES,Entry98 pesan stage Yi Ling
+98,0,163,0x7e78,204,"Your strategy is to defeat the massive enemy force expanding eastward in one fell swoop with a fire arrow attack. This is unlikely to succeed unless the engineers are able to fully prepare. Furthermore,","Siastramu: habisi pasukan musuh besar yang menyebar ke timur sekaligus dengan serangan panah api. Ini sulit berhasil bila para ahli teknik belum siap sepenuhnya. Lagi pula,",YES,Entry98 pesan stage Yi Ling
+98,0,164,0x7f44,13,C2Shu Forces,C2Pas. Shu,YES,Entry98 pesan stage Yi Ling
+98,0,165,0x7f51,145,R are deploying in an unusual-looking formation down the middle. Seeing through their strategy will require the help of a wise officer from the,"R menempatkan formasi aneh di tengah. Untuk membaca siasat mereka, kau butuh bantuan perwira bijak dari",YES,Entry98 pesan stage Yi Ling
+98,0,166,0x7fe2,142,C1Wu Forces,C1Pas. Wu,YES,Entry98 pesan stage Yi Ling
+98,0,167,0x8070,28,Fire Archer Overlook,Menara Pemanah Api,YES,Entry98 pesan stage Yi Ling
