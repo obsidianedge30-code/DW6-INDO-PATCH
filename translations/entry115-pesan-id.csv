@@ -1,0 +1,174 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+115,0,0,0x132c,11,North Post,Pos U,YES,Entry115 pesan stage Qu E
+115,0,1,0x1337,15,Northeast Post,Pos TL,YES,Entry115 pesan stage Qu E
+115,0,2,0x1346,18,Central Watchpost,Pos Jaga Pusat,YES,Entry115 pesan stage Qu E
+115,0,3,0x1358,13,Central Post,Pos Pusat,YES,Entry115 pesan stage Qu E
+115,0,4,0x1365,10,West Post,Pos B,YES,Entry115 pesan stage Qu E
+115,0,5,0x136f,12,Qu E Castle,Istana Qu E,YES,Entry115 pesan stage Qu E
+115,0,6,0x137b,17,Qu E Castle Post,Pos Istana Qu E,YES,Entry115 pesan stage Qu E
+115,0,7,0x138c,20,Southwest Watchpost,Pos Jaga BD,YES,Entry115 pesan stage Qu E
+115,0,8,0x13a0,21096,South Post,Pos S,YES,Entry115 pesan stage Qu E
+115,0,9,0x6608,7,23The,23,YES,Entry115 pesan stage Qu E
+115,0,10,0x660f,22,C4southwest watchpost,C4pos jaga barat daya,YES,Entry115 pesan stage Qu E
+115,0,11,0x6625,30,R is in danger of falling!,R terancam jatuh!,YES,Entry115 pesan stage Qu E
+115,0,12,0x6643,19,C2Zhou Yu's Forces,C2Pasukan Zhou Yu,YES,Entry115 pesan stage Qu E
+115,0,13,0x6656,19,R have arrived!,R sudah tiba!,YES,Entry115 pesan stage Qu E
+115,0,14,0x6669,12,C1Chen Heng,C1Chen Heng,YES,Entry115 pesan stage Qu E
+115,0,15,0x6675,29,R has fled before the enemy!,R kabur dari musuh!,YES,Entry115 pesan stage Qu E
+115,0,16,0x6692,7,23The,23,YES,Entry115 pesan stage Qu E
+115,0,17,0x6699,19,C4Qu E Castle post,C4pos Istana Qu E,YES,Entry115 pesan stage Qu E
+115,0,18,0x66ac,30,R is in danger of falling!,R terancam jatuh!,YES,Entry115 pesan stage Qu E
+115,0,19,0x66ca,12,C1Wang Lang,C1Wang Lang,YES,Entry115 pesan stage Qu E
+115,0,20,0x66d6,29,R has fled before the enemy!,R kabur dari musuh!,YES,Entry115 pesan stage Qu E
+115,0,21,0x66f3,7,23The,23,YES,Entry115 pesan stage Qu E
+115,0,22,0x66fa,20,C4central watchpost,C4pos jaga pusat,YES,Entry115 pesan stage Qu E
+115,0,23,0x670e,30,R is in danger of falling!,R terancam jatuh!,YES,Entry115 pesan stage Qu E
+115,0,24,0x672c,12,C1Yan Baihu,C1Yan Baihu,YES,Entry115 pesan stage Qu E
+115,0,25,0x6738,29,R has fled before the enemy!,R kabur dari musuh!,YES,Entry115 pesan stage Qu E
+115,0,26,0x6755,7,23The,23,YES,Entry115 pesan stage Qu E
+115,0,27,0x675c,17,C4northeast post,C4pos timur laut,YES,Entry115 pesan stage Qu E
+115,0,28,0x676d,27,R is in danger of falling!,R terancam jatuh!,YES,Entry115 pesan stage Qu E
+115,0,29,0x6788,7,11The,11,YES,Entry115 pesan stage Qu E
+115,0,30,0x678f,22,C4southwest watchpost,C4pos jaga barat daya,YES,Entry115 pesan stage Qu E
+115,0,31,0x67a5,34,R has been successfully defended!,R berhasil dipertahankan!,YES,Entry115 pesan stage Qu E
+115,0,32,0x67c7,7,11The,11,YES,Entry115 pesan stage Qu E
+115,0,33,0x67ce,19,C4Qu E Castle post,C4pos Istana Qu E,YES,Entry115 pesan stage Qu E
+115,0,34,0x67e1,34,R has been successfully defended!,R berhasil dipertahankan!,YES,Entry115 pesan stage Qu E
+115,0,35,0x6803,7,11The,11,YES,Entry115 pesan stage Qu E
+115,0,36,0x680a,20,C4central watchpost,C4pos jaga pusat,YES,Entry115 pesan stage Qu E
+115,0,37,0x681e,34,R has been successfully defended!,R berhasil dipertahankan!,YES,Entry115 pesan stage Qu E
+115,0,38,0x6840,7,11The,11,YES,Entry115 pesan stage Qu E
+115,0,39,0x6847,17,C4northeast post,C4pos timur laut,YES,Entry115 pesan stage Qu E
+115,0,40,0x6858,37,R has been successfully defended!,R berhasil dipertahankan!,YES,Entry115 pesan stage Qu E
+115,0,41,0x687d,19,C2Zhou Yu's Forces,C2Pasukan Zhou Yu,YES,Entry115 pesan stage Qu E
+115,0,42,0x6890,20,R are advancing!,R maju!,YES,Entry115 pesan stage Qu E
+115,0,43,0x68a4,11,C1Liu Yong,C1Liu Yong,YES,Entry115 pesan stage Qu E
+115,0,44,0x68af,43,R has lost the will to fight and has fled!,R hilang semangat dan kabur!,YES,Entry115 pesan stage Qu E
+115,0,45,0x68da,17,11The morale of,11Semangat,YES,Entry115 pesan stage Qu E
+115,0,46,0x68eb,20,C1Liu Yong's Forces,C1Pasukan Liu Yong,YES,Entry115 pesan stage Qu E
+115,0,47,0x68ff,16,R is rising!,R naik!,YES,Entry115 pesan stage Qu E
+115,0,48,0x690f,9,C2Sun Ce,C2Sun Ce,YES,Entry115 pesan stage Qu E
+115,0,49,0x6918,33,R's main forces have arrived!,Pasukan utama R sudah tiba!,YES,Entry115 pesan stage Qu E
+115,0,50,0x6939,18,C2Sun Ce's Forces,C2Pasukan Sun Ce,YES,Entry115 pesan stage Qu E
+115,0,51,0x694b,41,R have launched a full-scale assault!,R melancarkan serangan besar!,YES,Entry115 pesan stage Qu E
+115,0,52,0x6974,9,C2Sun Ce,C2Sun Ce,YES,Entry115 pesan stage Qu E
+115,0,53,0x697d,18,R desires a duel!,R ingin duel!,YES,Entry115 pesan stage Qu E
+115,0,54,0x698f,10,00Defeat,00Kalahi,YES,Entry115 pesan stage Qu E
+115,0,55,0x6999,15,C2Sun Ce,C2Sun Ce,YES,Entry115 pesan stage Qu E
+115,0,56,0x69a8,18,C2Sun Ce's Forces,C2Pasukan Sun Ce,YES,Entry115 pesan stage Qu E
+115,0,57,0x69ba,21,R have retreated!,R telah mundur!,YES,Entry115 pesan stage Qu E
+115,0,58,0x69cf,14,C4Qu E Castle,C4Istana Qu E,YES,Entry115 pesan stage Qu E
+115,0,59,0x69dd,53,R is in danger of falling! Hurry to its aid at once!,R terancam jatuh! Cepat bantu!,YES,Entry115 pesan stage Qu E
+115,0,60,0x6a12,7,00The,00,YES,Entry115 pesan stage Qu E
+115,0,61,0x6a19,25,C4Southwestern Watchpost,C4Pos Jaga Barat Daya,YES,Entry115 pesan stage Qu E
+115,0,62,0x6a32,15,R is rallying!,R bangkit!,YES,Entry115 pesan stage Qu E
+115,0,63,0x6a41,23,11The soldiers at the,11Pasukan di,YES,Entry115 pesan stage Qu E
+115,0,64,0x6a58,25,C4Southwestern Watchpost,C4Pos Jaga Barat Daya,YES,Entry115 pesan stage Qu E
+115,0,65,0x6a71,17,R have defeated,R kalahkan,YES,Entry115 pesan stage Qu E
+115,0,66,0x6a82,12,C2Lu Fan,C2Lu Fan,YES,Entry115 pesan stage Qu E
+115,0,67,0x6a8e,7,00The,00,YES,Entry115 pesan stage Qu E
+115,0,68,0x6a95,20,C4Central Watchpost,C4Pos Jaga Pusat,YES,Entry115 pesan stage Qu E
+115,0,69,0x6aa9,15,R is rallying!,R bangkit!,YES,Entry115 pesan stage Qu E
+115,0,70,0x6ab8,23,11The soldiers at the,11Pasukan di,YES,Entry115 pesan stage Qu E
+115,0,71,0x6acf,20,C4Central Watchpost,C4Pos Jaga Pusat,YES,Entry115 pesan stage Qu E
+115,0,72,0x6ae3,17,R have defeated,R kalahkan,YES,Entry115 pesan stage Qu E
+115,0,73,0x6af4,14,C2Ling Cao,C2Ling Cao,YES,Entry115 pesan stage Qu E
+115,0,74,0x6b02,7,00The,00,YES,Entry115 pesan stage Qu E
+115,0,75,0x6b09,19,C4Qu E Castle Post,C4Pos Istana Qu E,YES,Entry115 pesan stage Qu E
+115,0,76,0x6b1c,18,R is rallying!,R bangkit!,YES,Entry115 pesan stage Qu E
+115,0,77,0x6b2e,18,C2Sun Ce's Forces,C2Pasukan Sun Ce,YES,Entry115 pesan stage Qu E
+115,0,78,0x6b40,33,R have temporarily retreated!,R mundur sementara!,YES,Entry115 pesan stage Qu E
+115,0,79,0x6b61,9,C2Sun Ce,C2Sun Ce,YES,Entry115 pesan stage Qu E
+115,0,80,0x6b6a,18,R is rallying!,R bangkit!,YES,Entry115 pesan stage Qu E
+115,0,81,0x6b7c,18,C2Sun Ce's forces,C2Pasukan Sun Ce,YES,Entry115 pesan stage Qu E
+115,0,82,0x6b8e,198,R have reappeared!,R muncul lagi!,YES,Entry115 pesan stage Qu E
+115,0,83,0x6c54,34,The enemy assault is relentless!,Serangan musuh tak henti!,YES,Entry115 pesan stage Qu E
+115,0,84,0x6c76,12,C1Taishi Ci,C1Taishi Ci,YES,Entry115 pesan stage Qu E
+115,0,85,0x6c82,23,R! Do something!@03929,R! Cepat!@03929,YES,Entry115 pesan stage Qu E
+115,0,86,0x6c99,56,Understood. I will repay the debt that I owe you.@03930,Baik. Aku akan membalas utangku padamu.@03930,YES,Entry115 pesan stage Qu E
+115,0,87,0x6cd1,74,More enemies?! I am afraid that we have no chance at victory now...@03931,Musuh lagi?! Sepertinya kita tak punya peluang menang sekarang...@03931,YES,Entry115 pesan stage Qu E
+115,0,88,0x6d1b,78,Why should I throw away my life?! This battle is lost. I'm out of here!@03932,Kenapa kubuang nyawaku?! Perang ini kalah. Aku pergi!@03932,YES,Entry115 pesan stage Qu E
+115,0,89,0x6d69,6,Lord,Tuan,YES,Entry115 pesan stage Qu E
+115,0,90,0x6d6f,12,C1Chen Heng,C1Chen Heng,YES,Entry115 pesan stage Qu E
+115,0,91,0x6d7b,46,R has left us?! Are we all that remain?@03933,R pergi?! Hanya kita yang tersisa?@03933,YES,Entry115 pesan stage Qu E
+115,0,92,0x6da9,28,There's no way we can beat,Kita tak mungkin kalahkan,YES,Entry115 pesan stage Qu E
+115,0,93,0x6dc5,9,C2Sun Ce,C2Sun Ce,YES,Entry115 pesan stage Qu E
+115,0,94,0x6dce,52,R! I refuse to throw my life away for the likes of,R! Aku tak mau mati untuk orang seperti,YES,Entry115 pesan stage Qu E
+115,0,95,0x6e02,11,C1Liu Yong,C1Liu Yong,YES,Entry115 pesan stage Qu E
+115,0,96,0x6e0d,9,R!@03934,R!@03934,YES,Entry115 pesan stage Qu E
+115,0,97,0x6e16,55,We've been abandoned... How will we survive now?@03935,Kita ditinggalkan... Bagaimana kita bertahan?@03935,YES,Entry115 pesan stage Qu E
+115,0,98,0x6e4d,72,I had no idea the enemy would be so fierce! I didn't sign on for this.,Aku tak tahu musuhnya sekuat ini! Aku tak minta ini.,YES,Entry115 pesan stage Qu E
+115,0,99,0x6e95,11,C1Liu Yong,C1Liu Yong,YES,Entry115 pesan stage Qu E
+115,0,100,0x6ea0,36,"R, you can fend for yourself!@03936","R, urus dirimu sendiri!@03936",YES,Entry115 pesan stage Qu E
+115,0,101,0x6ec4,6,Lord,Tuan,YES,Entry115 pesan stage Qu E
+115,0,102,0x6eca,8,C1Baihu,C1Baihu,YES,Entry115 pesan stage Qu E
+115,0,103,0x6ed2,49,R has fled the battle! What do we do now?!@03937,R kabur! Apa yang kita lakukan?@03937,YES,Entry115 pesan stage Qu E
+115,0,104,0x6f03,77,The men are being abandoned by their lords... I must go and save them.@03938,Pasukannya ditinggal tuan mereka... Aku harus menyelamatkan mereka.@03938,YES,Entry115 pesan stage Qu E
+115,0,105,0x6f50,95,"Thank you for saving us. Our lord may have abandoned us, but at least we have our lives.@03939","Terima kasih telah menyelamatkan kami. Tuan kami pergi, tapi setidaknya kami hidup.@03939",YES,Entry115 pesan stage Qu E
+115,0,106,0x6faf,24,We were lost when Lord,Kami hilang saat Tuan,YES,Entry115 pesan stage Qu E
+115,0,107,0x6fc7,12,C1Chen Heng,C1Chen Heng,YES,Entry115 pesan stage Qu E
+115,0,108,0x6fd3,60,"R left us... From now on, we will fight at your side!@03940","R pergi... Mulai kini, kami bertarung di sisimu!@03940",YES,Entry115 pesan stage Qu E
+115,0,109,0x700f,49,We are eternally grateful for rescuing us.@03941,Kami berterima kasih kau menolong kami.@03941,YES,Entry115 pesan stage Qu E
+115,0,110,0x7040,11,When Lord,Saat Tuan,YES,Entry115 pesan stage Qu E
+115,0,111,0x704b,12,C1Wang Lang,C1Wang Lang,YES,Entry115 pesan stage Qu E
+115,0,112,0x7057,80,"R ran, we lost all hope... But now, we will give our lives to defend you!@03942","R kabur, kami kehilangan harapan... Kini kami berikan nyawa untukmu!@03942",YES,Entry115 pesan stage Qu E
+115,0,113,0x70a7,60,We knew you would come! You have our eternal loyalty!@03943,Kami tahu kau akan datang! Kesetiaan kami selamanya!@03943,YES,Entry115 pesan stage Qu E
+115,0,114,0x70e3,77,My generals are abandoning me one by one... What hope is left for me?@03944,Jenderalku meninggalkanku satu per satu... Apa harapanku kini?@03944,YES,Entry115 pesan stage Qu E
+115,0,115,0x7130,12,C1Taishi Ci,C1Taishi Ci,YES,Entry115 pesan stage Qu E
+115,0,116,0x713c,90,"R, the rest I leave to you. I trust that you will bring honor to my name! Farewell!@03945","R, sisanya kuserahkan. Aku percaya kau akan mengharumkan namaku! Selamat!@03945",YES,Entry115 pesan stage Qu E
+115,0,117,0x7196,87,I leave the rest to you! I trust that you will bring honor to my name! Farewell!@03946,Sisanya kuserahkan! Aku percaya kau kan mengharumkan namaku! Selamat!@03946,YES,Entry115 pesan stage Qu E
+115,0,118,0x71ed,139,"So, the troops and I are all that remain. Yet, they still have the will to fight. That alone will be enough to propel us to victory.@03947",Jadi hanya aku dan pasukan yang tersisa. Namun mereka masih mau bertarung. Itu cukup membawa kita ke kemenangan.@03947,YES,Entry115 pesan stage Qu E
+115,0,119,0x7278,106,"Men! Listen to me! Together, we will show Sun Ce that none are fiercer than the sons of Jiang Dong!@03948",Pasukan! Dengar! Bersama kita tunjukkan bahwa tak ada yang lebih gagah dari putra Jiang Dong!@03948,YES,Entry115 pesan stage Qu E
+115,0,120,0x72e2,28,We hereby pledge to follow,Kami bersumpah mengikuti,YES,Entry115 pesan stage Qu E
+115,0,121,0x72fe,12,C1Taishi Ci,C1Taishi Ci,YES,Entry115 pesan stage Qu E
+115,0,122,0x730a,59,R! We will free Jiang Dong no matter what the cost!@03949,R! Kita bebaskan Jiang Dong apa pun caranya!@03949,YES,Entry115 pesan stage Qu E
+115,0,123,0x7345,12,C1Taishi Ci,C1Taishi Ci,YES,Entry115 pesan stage Qu E
+115,0,124,0x7351,65,"R, I ask you! Why do you remain when all others have fled?@03950","R, kau bertahan padahal yang lain kabur?@03950",YES,Entry115 pesan stage Qu E
+115,0,125,0x7392,128,Battle does not hinge solely on officers. I will fight on as long as there is a single man willing to fight alongside me.@03951,Perang tak hanya bergantung pada perwira. Aku tetap bertarung selama masih ada satu orang yang mau ikut.@03951,YES,Entry115 pesan stage Qu E
+115,0,126,0x7412,38,I heard that someone managed to whip,Kudengar ada yang bisa kalahkan,YES,Entry115 pesan stage Qu E
+115,0,127,0x7438,10,C2Zhou Yu,C2Zhou Yu,YES,Entry115 pesan stage Qu E
+115,0,128,0x7442,60,R in battle! I can't wait to see this guy for myself!@03952,R di perang! Aku tak sabar melihatnya!@03952,YES,Entry115 pesan stage Qu E
+115,0,129,0x747e,46,Sorry to keep you waiting! Here I come!@03953,Maaf membuatmu menunggu! Aku datang!@03953,YES,Entry115 pesan stage Qu E
+115,0,130,0x74ac,29,"I've heard a lot about you,","Banyak dengar tentangmu,",YES,Entry115 pesan stage Qu E
+115,0,131,0x74c9,12,C1Taishi Ci,C1Taishi Ci,YES,Entry115 pesan stage Qu E
+115,0,132,0x74d5,60,"R. Come on, let's see if you can live up to the hype!@03954","R. Ayo, buktikan kau sehebat kabar itu!@03954",YES,Entry115 pesan stage Qu E
+115,0,133,0x7511,81,"Are you the one I've been hearing about? Come on then, try me on for size!@03955","Kau yang selalu kudengar itu? Ayo, coba lawan aku!@03955",YES,Entry115 pesan stage Qu E
+115,0,134,0x7562,129,Interesting... He fights alongside his men rather than simply lead them. They must be overjoyed to be led by one so brave.@03956,"Menarik... Dia bertarung bersama pasukannya, bukan hanya memimpin. Mereka pasti senang dipimpin orang seberani itu.@03956",YES,Entry115 pesan stage Qu E
+115,0,135,0x75e3,8,Master,Tuan,YES,Entry115 pesan stage Qu E
+115,0,136,0x75eb,9,C2Sun Ce,C2Sun Ce,YES,Entry115 pesan stage Qu E
+115,0,137,0x75f4,42,"R, I happily accept your challenge!@03957","R, kuterma tantanganmu!@03957",YES,Entry115 pesan stage Qu E
+115,0,138,0x761e,95,"Tell you what. If I lose, we'll withdraw. So, be sure and give me everything you've got!@03958","Begini. Bila aku kalah, kami mundur. Jadi keluarkan seluruh tenagamu!@03958",YES,Entry115 pesan stage Qu E
+115,0,139,0x767d,99,"Woah, you are good. I lost fair and square. Very well, I'm a man of my word. Let's go, boys!@03959","Wah, kau hebat. Aku kalah adil. Baik, aku menepati janji. Ayo, kawan!@03959",YES,Entry115 pesan stage Qu E
+115,0,140,0x76e0,96,"Men, this victory is thanks to your bravery! I am in awe by the resolve you showed today.@03960","Pasukan, kemenangan ini berkat keberanianmu! Aku kagum pada tekadmu hari ini.@03960",YES,Entry115 pesan stage Qu E
+115,0,141,0x7740,14,"However, has","Namun, apa",YES,Entry115 pesan stage Qu E
+115,0,142,0x774e,9,C2Sun Ce,C2Sun Ce,YES,Entry115 pesan stage Qu E
+115,0,143,0x7757,99,R truly withdrawn his forces? To keep his word to even an enemy; he is an extraordinary man.@03961,R benar mundur? Menepati janji bahkan pada musuh; dia orang luar biasa.@03961,YES,Entry115 pesan stage Qu E
+115,0,144,0x77ba,54,That was fun! I look forward to doing it again!@02843,Itu seru! Kuharap bisa mengulanginya!@02843,YES,Entry115 pesan stage Qu E
+115,0,145,0x77f0,18,Come to me.@04106,Datanglah.@04106,YES,Entry115 pesan stage Qu E
+115,0,146,0x7802,32,You're not worth my time.@04107,Kau tak layak kuhadapi.@04107,YES,Entry115 pesan stage Qu E
+115,0,147,0x7822,59,My lord! The enemy main army will arrive any moment!@04068,Tuanku! Pasukan utama musuh segera tiba!@04068,YES,Entry115 pesan stage Qu E
+115,0,148,0x785d,50,Well done! But you won't beat me so easily!@02847,Bagus! Tapi kau takkan mudah mengalahkanku!@02847,YES,Entry115 pesan stage Qu E
+115,0,149,0x788f,169,Hey! You giving up?@04153,Hei! Kau menyerah?@04153,YES,Entry115 pesan stage Qu E
+115,0,150,0x7938,8,Defeat,Kalahi,YES,Entry115 pesan stage Qu E
+115,0,151,0x7940,9,C2%s,C2%s,YES,Entry115 pesan stage Qu E
+115,0,152,0x7949,5,C4%s,C4%s,YES,Entry115 pesan stage Qu E
+115,0,153,0x794e,10,R falls.,R jatuh.,YES,Entry115 pesan stage Qu E
+115,0,154,0x7958,5,C4%s,C4%s,YES,Entry115 pesan stage Qu E
+115,0,155,0x795d,4,"R,","R,",YES,Entry115 pesan stage Qu E
+115,0,156,0x7961,5,C4%s,C4%s,YES,Entry115 pesan stage Qu E
+115,0,157,0x7966,4,"R,","R,",YES,Entry115 pesan stage Qu E
+115,0,158,0x796a,5,C4%s,C4%s,YES,Entry115 pesan stage Qu E
+115,0,159,0x796f,7,R and,R dan,YES,Entry115 pesan stage Qu E
+115,0,160,0x7976,5,C4%s,C4%s,YES,Entry115 pesan stage Qu E
+115,0,161,0x797b,15,R do not fall.,R tak jatuh.,YES,Entry115 pesan stage Qu E
+115,0,162,0x798a,8,Defeat,Kalahi,YES,Entry115 pesan stage Qu E
+115,0,163,0x7992,5,C2%s,C2%s,YES,Entry115 pesan stage Qu E
+115,0,164,0x7997,7,R and,R dan,YES,Entry115 pesan stage Qu E
+115,0,165,0x799e,5,C2%s,C2%s,YES,Entry115 pesan stage Qu E
+115,0,166,0x79a3,13,R in 10 min.,R 10mnt lagi,YES,Entry115 pesan stage Qu E
+115,0,167,0x79b0,804,Player maintains at least 30%% Life.,Nyawa pemain tetap minimal 30%%.,YES,Entry115 pesan stage Qu E
+115,0,168,0x7cd4,84,"Under heavy attack from the enemy, the situation appears grim. The enemy commander","Di bawah serangan hebat musuh, keadaan tampak buruk. Komandan musuh",YES,Entry115 pesan stage Qu E
+115,0,169,0x7d28,9,C2Sun Ce,C2Sun Ce,YES,Entry115 pesan stage Qu E
+115,0,170,0x7d31,169,"R is approaching, leading the main force of his army. Your army, meanwhile, is little more than a collection of locals, and cannot be relied upon. The best way to keep",R mendekat memimpin pasukan utamanya. Sementara pasukanmu hanya kumpulan penduduk lokal dan tak bisa diandalkan. Cara terbaik menjaga,YES,Entry115 pesan stage Qu E
+115,0,171,0x7dda,14,C4Qu E Castle,C4Istana Qu E,YES,Entry115 pesan stage Qu E
+115,0,172,0x7de8,236,R safe is to focus on the defense of the allied bases on the front line. The battle is not lost yet.,R tetap aman: fokus mempertahankan markas sekutu di garis depan. Perang belum kalah.,YES,Entry115 pesan stage Qu E

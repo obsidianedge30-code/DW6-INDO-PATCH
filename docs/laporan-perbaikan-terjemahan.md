@@ -1061,3 +1061,23 @@ Berkas: `entry112`, `entry113`, `entry114` (`-pesan-id.csv`).
 | `You blithering idiot! You'll never interfere with me again!` | `Dasar bodoh! Kau takkan menggangguku lagi!` |
 
 `Base` → `Markas` (konsisten dengan glosarium pertempuran), `point` → `poin`.
+
+### Batch kedua puluh empat: entry 115 (173) + 116 (176) string — selesai
+
+Pertempuran Jiang Dong / Istana Qu E (Sun Ce menaklukkan tuan yang membelot) dan
+Guan Du (Cao Cao vs. Yuan Shao, Guan Yu menebas Yan Liang/Wen Chou, serbuan Wu Chao).
+Berkas: `entry115-pesan-id.csv`, `entry116-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `R has fled before the enemy!` | `R kabur dari musuh!` |
+| `We hereby pledge to follow` | `Kami bersumpah mengikuti` |
+| `At least 5 of your units survive until victory.` | `Sedikitnya 5 unitmu bertahan sampai menang.` |
+| `R, you will always be victorious in the end!` | `R, selalu menang akhirnya!` |
+
+`Post` → `Pos`, `Watchpost` → `Pos Jaga`, `Main Camp` → `Kemah Utama`,
+`Wu Chao Camp` → `Kemah W Chao`, `West/East Gate` → `Gerbang B/T Guan Du`,
+`cut down` → `sudah tebas`, `supplies have been burned` → `perbekalannya dibakar`,
+`Blue Dragon` → `Naga Biru`, nama tokoh/tempat dibiarkan asli.
+Delapan baris dipendekkan sebelum CSV ditulis agar muat slot (`@03929`, `@03937`,
+`@03941`, `@03948`, `@03957`, `@03718`, `@03734`).
