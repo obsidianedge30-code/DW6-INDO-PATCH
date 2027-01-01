@@ -1,0 +1,101 @@
+Entry,Section,Index,OffsetHex,SlotLen,Original,Translation,FitSlot,Notes
+95,0,0,0x132c,21,Fan Castle West Post,Pos Barat Istana Fan,YES,Entry95 pesan stage Fan Castle
+95,0,1,0x1341,21,Sun Jian's Main Camp,Kemah Utama Sun Jian,YES,Entry95 pesan stage Fan Castle
+95,0,2,0x1356,22,Fan Castle North Yard,Halaman Utara Fan,YES,Entry95 pesan stage Fan Castle
+95,0,3,0x136c,19,Alliance Main Camp,Kemah Sekutu Raya,YES,Entry95 pesan stage Fan Castle
+95,0,4,0x137f,22,Fan Castle South Yard,Halaman Selatan Fan,YES,Entry95 pesan stage Fan Castle
+95,0,5,0x1395,21,Fan Castle Watchpost,Pos Jaga Istana Fan,YES,Entry95 pesan stage Fan Castle
+95,0,6,0x13aa,22,Fan Castle South Post,Pos Slt. Istana Fan,YES,Entry95 pesan stage Fan Castle
+95,0,7,0x13c0,36,Fan Castle South Fort,Benteng S. Istana Fan,YES,Entry95 pesan stage Fan Castle
+95,0,8,0x13e4,21,Fan Castle West Gate,Gerbang B Istana Fan,YES,Entry95 pesan stage Fan Castle
+95,0,9,0x13f9,21706,Fan Castle South Gate,Gerbang S Istana Fan,YES,Entry95 pesan stage Fan Castle
+95,0,10,0x68c3,10,C2Guan Yu,C2Guan Yu,YES,Entry95 pesan stage Fan Castle
+95,0,11,0x68cd,7,R and,R dan,YES,Entry95 pesan stage Fan Castle
+95,0,12,0x68d4,12,C2Zhang Fei,C2Zhang Fei,YES,Entry95 pesan stage Fan Castle
+95,0,13,0x68e0,16,R are charging!,R menyerbu!,YES,Entry95 pesan stage Fan Castle
+95,0,14,0x68f0,7,00The,00,YES,Entry95 pesan stage Fan Castle
+95,0,15,0x68f7,16,C2Allied Forces,C2Pas. Sekutu,YES,Entry95 pesan stage Fan Castle
+95,0,16,0x6907,15,R have opened,R sudah buka,YES,Entry95 pesan stage Fan Castle
+95,0,17,0x6916,28,C4Fan Castle's west gate,C4gerbang B Istana Fan,YES,Entry95 pesan stage Fan Castle
+95,0,18,0x6932,7,00The,00,YES,Entry95 pesan stage Fan Castle
+95,0,19,0x6939,16,C2Allied Forces,C2Pas. Sekutu,YES,Entry95 pesan stage Fan Castle
+95,0,20,0x6949,15,R have opened,R sudah buka,YES,Entry95 pesan stage Fan Castle
+95,0,21,0x6958,32,C4Fan Castle's south gate,C4gerbang S Istana Fan,YES,Entry95 pesan stage Fan Castle
+95,0,22,0x6978,11,C2Xu Huang,C2Xu Huang,YES,Entry95 pesan stage Fan Castle
+95,0,23,0x6983,18,R has arrived!,R sudah tiba!,YES,Entry95 pesan stage Fan Castle
+95,0,24,0x6995,9,C2Xu Zhu,C2Xu Zhu,YES,Entry95 pesan stage Fan Castle
+95,0,25,0x699e,18,R has arrived!,R sudah tiba!,YES,Entry95 pesan stage Fan Castle
+95,0,26,0x69b0,10,C2Sima Yi,C2Sima Yi,YES,Entry95 pesan stage Fan Castle
+95,0,27,0x69ba,19,R has appeared!,R muncul!,YES,Entry95 pesan stage Fan Castle
+95,0,28,0x69cd,10,C2Liu Bei,C2Liu Bei,YES,Entry95 pesan stage Fan Castle
+95,0,29,0x69d7,18,R is inspired!,R semangat!,YES,Entry95 pesan stage Fan Castle
+95,0,30,0x69e9,11,C1Sun Jian,C1Sun Jian,YES,Entry95 pesan stage Fan Castle
+95,0,31,0x69f4,29,R's main force is advancing!,Pasukan utama R maju!,YES,Entry95 pesan stage Fan Castle
+95,0,32,0x6a11,7,00The,00,YES,Entry95 pesan stage Fan Castle
+95,0,33,0x6a18,16,C2Allied Forces,C2Pas. Sekutu,YES,Entry95 pesan stage Fan Castle
+95,0,34,0x6a28,17,R are moving to,R bergerak ke,YES,Entry95 pesan stage Fan Castle
+95,0,35,0x6a39,28,C4Fan Castle's west gate,C4gerbang B Istana Fan,YES,Entry95 pesan stage Fan Castle
+95,0,36,0x6a55,7,00The,00,YES,Entry95 pesan stage Fan Castle
+95,0,37,0x6a5c,16,C2Allied Forces,C2Pas. Sekutu,YES,Entry95 pesan stage Fan Castle
+95,0,38,0x6a6c,17,R are moving to,R bergerak ke,YES,Entry95 pesan stage Fan Castle
+95,0,39,0x6a7d,112,C4Fan Castle's south gate,C4gerbang S Istana Fan,YES,Entry95 pesan stage Fan Castle
+95,0,40,0x6aed,10,C2Liu Bei,C2Liu Bei,YES,Entry95 pesan stage Fan Castle
+95,0,41,0x6af7,75,R has holed up in Fan Castle! Move to the attack and draw them out!@03486,R bertahan di Istana Fan! Serang dan pancing keluar!@03486,YES,Entry95 pesan stage Fan Castle
+95,0,42,0x6b42,10,C2Liu Bei,C2Liu Bei,YES,Entry95 pesan stage Fan Castle
+95,0,43,0x6b4c,105,R is not proficient at defense. Let us send siege weapons to the main gate and attack from there!@03487,R tak mahir bertahan. Kirim senjata kepung ke gerbang utama dan serang dari sana!@03487,YES,Entry95 pesan stage Fan Castle
+95,0,44,0x6bb5,10,C2Liu Bei,C2Liu Bei,YES,Entry95 pesan stage Fan Castle
+95,0,45,0x6bbf,100,R is lasting longer than I anticipated. We cannot waste time! We must break through the gate!@03488,R bertahan lebih lama dari dugaanku. Jangan buang waktu! Jebol gerbangnya!@03488,YES,Entry95 pesan stage Fan Castle
+95,0,46,0x6c23,38,We can do nothing cooped up in here!,Kita tak bisa apa-apa di sini!,YES,Entry95 pesan stage Fan Castle
+95,0,47,0x6c49,12,C2Zhang Fei,C2Zhang Fei,YES,Entry95 pesan stage Fan Castle
+95,0,48,0x6c55,24,"R, let us attack!@03489","R, ayo serang!@03489",YES,Entry95 pesan stage Fan Castle
+95,0,49,0x6c6d,50,Right on! That's what I've been waiting to hear!,Bagus! Itu yang ingin kudengar!,YES,Entry95 pesan stage Fan Castle
+95,0,50,0x6c9f,11,C1Sun Jian,C1Sun Jian,YES,Entry95 pesan stage Fan Castle
+95,0,51,0x6caa,32,R! Leave or get pummeled!@03490,R! Pergi atau kupukul!@03490,YES,Entry95 pesan stage Fan Castle
+95,0,52,0x6cca,42,Concentrate our forces on the main gate!,Kumpulkan pasukan di gerbang utama!,YES,Entry95 pesan stage Fan Castle
+95,0,53,0x6cf4,10,C2Guan Yu,C2Guan Yu,YES,Entry95 pesan stage Fan Castle
+95,0,54,0x6cfe,4,R!,R!,YES,Entry95 pesan stage Fan Castle
+95,0,55,0x6d02,12,C2Zhang Fei,C2Zhang Fei,YES,Entry95 pesan stage Fan Castle
+95,0,56,0x6d0e,45,R! We will smash the enemy between us!@03491,R! Kita hantam musuh dari dua sisi!@03491,YES,Entry95 pesan stage Fan Castle
+95,0,57,0x6d3b,51,The gate has been opened! Charge the castle!@03492,Gerbang sudah terbuka! Serbu istana!@03492,YES,Entry95 pesan stage Fan Castle
+95,0,58,0x6d6e,8,Master,Tuan,YES,Entry95 pesan stage Fan Castle
+95,0,59,0x6d76,10,C2Liu Bei,C2Liu Bei,YES,Entry95 pesan stage Fan Castle
+95,0,60,0x6d80,67,"R, I have come to aid you! I shall deliver justice to the traitor","R, aku datang membantu! Kutegakkan keadilan bagi pengkhianat",YES,Entry95 pesan stage Fan Castle
+95,0,61,0x6dc3,11,C1Sun Jian,C1Sun Jian,YES,Entry95 pesan stage Fan Castle
+95,0,62,0x6dce,10,R!@03493,R!@03493,YES,Entry95 pesan stage Fan Castle
+95,0,63,0x6dd8,11,C1Sun Jian,C1Sun Jian,YES,Entry95 pesan stage Fan Castle
+95,0,64,0x6de3,52,R! I'm going to pound you! You're not nice! Master,R! Akan kupukul kau! Kau jahat! Tuan,YES,Entry95 pesan stage Fan Castle
+95,0,65,0x6e17,10,C2Cao Cao,C2Cao Cao,YES,Entry95 pesan stage Fan Castle
+95,0,66,0x6e21,21,R told me so!@03494,R bilang itu!@03494,YES,Entry95 pesan stage Fan Castle
+95,0,67,0x6e36,10,C2Guan Yu,C2Guan Yu,YES,Entry95 pesan stage Fan Castle
+95,0,68,0x6e40,4,R!,R!,YES,Entry95 pesan stage Fan Castle
+95,0,69,0x6e44,12,C2Zhang Fei,C2Zhang Fei,YES,Entry95 pesan stage Fan Castle
+95,0,70,0x6e50,54,R! I shall avenge my brothers with my own hand!@03495,R! Kubalas kakak-kakakku dengan tanganku!@03495,YES,Entry95 pesan stage Fan Castle
+95,0,71,0x6e86,57,We have won victory! There is only one enemy left.@03496,Kita menang! Tinggal satu musuh lagi.@03496,YES,Entry95 pesan stage Fan Castle
+95,0,72,0x6ebf,67,"My lord, word from the scouts. More enemies are approaching!@03479","Tuanku, kabar pengintai. Musuh lagi mendekat!@03479",YES,Entry95 pesan stage Fan Castle
+95,0,73,0x6f02,97,"You bring allies, lay plans, and still cannot find victory? Can you do nothing without me?@03481","Kau bawa sekutu, buat rencana, tetap tak menang? Tak bisa apa-apa tanpaku?@03481",YES,Entry95 pesan stage Fan Castle
+95,0,74,0x6f63,24,A new challenger!@04130,Penantang baru!@04130,YES,Entry95 pesan stage Fan Castle
+95,0,75,0x6f7b,157,We've won!@04131,Menang!@04131,YES,Entry95 pesan stage Fan Castle
+95,0,76,0x7018,8,Defeat,Kalahi,YES,Entry95 pesan stage Fan Castle
+95,0,77,0x7020,9,C2%s,C2%s,YES,Entry95 pesan stage Fan Castle
+95,0,78,0x7029,5,C1%s,C1%s,YES,Entry95 pesan stage Fan Castle
+95,0,79,0x702e,13,R withdraws.,R mundur.,YES,Entry95 pesan stage Fan Castle
+95,0,80,0x703b,6,Open,Buka,YES,Entry95 pesan stage Fan Castle
+95,0,81,0x7041,5,C4%s,C4%s,YES,Entry95 pesan stage Fan Castle
+95,0,82,0x7046,6,R or,"R,",YES,Entry95 pesan stage Fan Castle
+95,0,83,0x704c,5,C4%s,C4%s,YES,Entry95 pesan stage Fan Castle
+95,0,84,0x7051,12,R in 5 min.,R 5mnt lagi,YES,Entry95 pesan stage Fan Castle
+95,0,85,0x705d,8,Defeat,Kalahi,YES,Entry95 pesan stage Fan Castle
+95,0,86,0x7065,5,C2%s,C2%s,YES,Entry95 pesan stage Fan Castle
+95,0,87,0x706a,7,R and,R dan,YES,Entry95 pesan stage Fan Castle
+95,0,88,0x7071,5,C2%s,C2%s,YES,Entry95 pesan stage Fan Castle
+95,0,89,0x7076,13,R in 10 min.,R 10mnt lagi,YES,Entry95 pesan stage Fan Castle
+95,0,90,0x7083,801,Player maintains at least 30%% Life.,Nyawa pemain tetap minimal 30%%.,YES,Entry95 pesan stage Fan Castle
+95,0,91,0x73a4,39,Your first move should be against the,Langkah pertamamu sebaiknya ke,YES,Entry95 pesan stage Fan Castle
+95,0,92,0x73cb,12,C4west gate,C4gerbang B,YES,Entry95 pesan stage Fan Castle
+95,0,93,0x73d7,6,R or,"R,",YES,Entry95 pesan stage Fan Castle
+95,0,94,0x73dd,13,C4south gate,C4gerbang S,YES,Entry95 pesan stage Fan Castle
+95,0,95,0x73ea,238,"R. Lay siege to either one along with your allies. The enemy is intent on defending the castle and will put up a fierce resistance. Furthermore, other factions also consider this area to be a strategic point, so a faction other than the","R. Kepung salah satunya bersama sekutumu. Musuh berniat mempertahankan istana dan akan melawan hebat. Lagi pula, faksi lain juga menganggap daerah ini titik strategis, jadi faksi selain",YES,Entry95 pesan stage Fan Castle
+95,0,96,0x74d8,11,C2Shu Army,C2Pas. Shu,YES,Entry95 pesan stage Fan Castle
+95,0,97,0x74e3,190,R may very well try to interfere. Do not let your guard down.,R mungkin mencoba ikut campur. Jangan lengah.,YES,Entry95 pesan stage Fan Castle
+95,0,98,0x75a1,24,Fan Castle West Gate,Gerbang B Istana Fan,YES,Entry95 pesan stage Fan Castle
+95,0,99,0x75b9,23,Fan Castle South Gate,Gerbang S Istana Fan,YES,Entry95 pesan stage Fan Castle

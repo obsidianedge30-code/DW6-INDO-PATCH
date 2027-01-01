@@ -8788,6 +8788,308 @@ Letnan Kolonel"
 93,0,106,0x55be,64,62,53,muat-slot,tidak,,"R to a surprise attack. Furthermore, the enemy's ranks include","R diserang kejutan. Lagi pula, barisan musuh termasuk"
 93,0,107,0x55fe,13,12,12,muat-slot,tidak,,C2Zhang Jiao,C2Zhang Jiao
 93,0,108,0x560b,313,177,141,muat-slot,tidak,,"R, who is espousing The Way of Peace. He will no doubt use some form of trickery against you. Your best plan of action would be to quickly eliminate such trickery at its source.","R, yang mengusung Jalan Kedamaian. Dia pasti memakai semacam tipu daya melawanmu. Rencana terbaikmu: cepat habisi tipu daya itu di sumbernya."
+94,0,0,0x132c,21,20,20,muat-slot,tidak,,Fan Castle West Post,Pos Barat Istana Fan
+94,0,1,0x1341,14,13,9,muat-slot,tidak,,Shu Main Camp,Kemah Shu
+94,0,2,0x134f,22,21,17,muat-slot,tidak,,Fan Castle North Yard,Halaman Utara Fan
+94,0,3,0x1365,19,18,17,muat-slot,tidak,,Alliance Main Camp,Kemah Sekutu Raya
+94,0,4,0x1378,22,21,19,muat-slot,tidak,,Fan Castle South Yard,Halaman Selatan Fan
+94,0,5,0x138e,21,20,19,muat-slot,tidak,,Fan Castle Watchpost,Pos Jaga Istana Fan
+94,0,6,0x13a3,22,21,19,muat-slot,tidak,,Fan Castle South Post,Pos Slt. Istana Fan
+94,0,7,0x13b9,35,21,21,muat-slot,tidak,,Fan Castle South Fort,Benteng S. Istana Fan
+94,0,8,0x13dc,21,20,20,muat-slot,tidak,,Fan Castle West Gate,Gerbang B Istana Fan
+94,0,9,0x13f1,24642,21,20,muat-slot,tidak,,Fan Castle South Gate,Gerbang S Istana Fan
+94,0,10,0x7433,10,9,9,muat-slot,tidak,,C2Mi Fang,C2Mi Fang
+94,0,11,0x743d,7,5,5,muat-slot,tidak,,R and,R dan
+94,0,12,0x7444,12,11,11,muat-slot,tidak,,C2Fu Shiren,C2Fu Shiren
+94,0,13,0x7450,21,19,15,muat-slot,tidak,,R defected from the,R membelot dari
+94,0,14,0x7465,19,12,10,muat-slot,tidak,,C2Shu Forces,C2Pas. Shu
+94,0,15,0x7478,10,9,9,muat-slot,tidak,,C2Mi Fang,C2Mi Fang
+94,0,16,0x7482,15,11,8,muat-slot,tidak,,R defected!,R belot!
+94,0,17,0x7491,12,11,11,muat-slot,tidak,,C2Fu Shiren,C2Fu Shiren
+94,0,18,0x749d,15,11,8,muat-slot,tidak,,R defected!,R belot!
+94,0,19,0x74ac,25,24,22,muat-slot,tidak,,C4Fan Castle's west gate,C4gerbang B Istana Fan
+94,0,20,0x74c5,13,9,7,muat-slot,tidak,,R opened!,R buka!
+94,0,21,0x74d2,13,12,12,muat-slot,tidak,,C4Fan Castle,C4Istana Fan
+94,0,22,0x74df,14,13,13,muat-slot,tidak,,R is flooded!,R kebanjiran!
+94,0,23,0x74ed,7,5,2,muat-slot,tidak,,23The,23
+94,0,24,0x74f4,16,15,13,muat-slot,tidak,,C1Allied Forces,C1Pas. Sekutu
+94,0,25,0x7504,41,37,26,muat-slot,tidak,,R suffered heavy losses in the flood!,R rugi besar dalam banjir!
+94,0,26,0x752d,12,11,11,muat-slot,tidak,,C2Guan Ping,C2Guan Ping
+94,0,27,0x7539,15,11,9,muat-slot,tidak,,R appeared!,R muncul!
+94,0,28,0x7548,9,8,6,muat-slot,tidak,,C1Allied,C1Sek.
+94,0,29,0x7551,37,33,24,muat-slot,tidak,,R reinforcements are approaching!,Bala bantuan R mendekat!
+94,0,30,0x7576,9,8,8,muat-slot,tidak,,C1Lu Xun,C1Lu Xun
+94,0,31,0x757f,18,14,13,muat-slot,tidak,,R has arrived!,R sudah tiba!
+94,0,32,0x7591,9,8,6,muat-slot,tidak,,C1Allied,C1Sek.
+94,0,33,0x759a,34,30,26,muat-slot,tidak,,R reinforcements have arrived!,Bala bantuan R sudah tiba!
+94,0,34,0x75bc,10,9,9,muat-slot,tidak,,C1Lu Meng,C1Lu Meng
+94,0,35,0x75c6,18,14,13,muat-slot,tidak,,R has arrived!,R sudah tiba!
+94,0,36,0x75d8,11,10,10,muat-slot,tidak,,C1Gan Ning,C1Gan Ning
+94,0,37,0x75e3,15,14,13,muat-slot,tidak,,R has arrived!,R sudah tiba!
+94,0,38,0x75f2,7,5,2,muat-slot,tidak,,11The,11
+94,0,39,0x75f9,16,15,13,muat-slot,tidak,,C1Allied Forces,C1Pas. Sekutu
+94,0,40,0x7609,38,34,29,muat-slot,tidak,,R have launched an all-out attack!,R melancarkan serangan total!
+94,0,41,0x762f,12,11,11,muat-slot,tidak,,C2Guan Ping,C2Guan Ping
+94,0,42,0x763b,30,28,21,muat-slot,tidak,,R has appeared and is moving,R muncul dan bergerak
+94,0,43,0x7659,13,9,6,muat-slot,tidak,,C4upriver,C4hulu
+94,0,44,0x7666,39,37,35,muat-slot,tidak,,00Prevent the water attack by holding,00Cegah serangan air dengan menahan
+94,0,45,0x768d,12,11,11,muat-slot,tidak,,C2Guan Ping,C2Guan Ping
+94,0,46,0x7699,17,16,14,muat-slot,tidak,,R at the bridge!,R di jembatan!
+94,0,47,0x76aa,7,5,2,muat-slot,tidak,,11The,11
+94,0,48,0x76b1,16,15,13,muat-slot,tidak,,C1Allied Forces,C1Pas. Sekutu
+94,0,49,0x76c1,20,18,16,muat-slot,tidak,,R have stopped the,R sudah hentikan
+94,0,50,0x76d5,13,12,10,muat-slot,tidak,,C2Shu Forces,C2Pas. Shu
+94,0,51,0x76e2,17,16,15,muat-slot,tidak,,R' water attack!,Serangan air R!
+94,0,52,0x76f3,8,6,6,muat-slot,tidak,,23More,23Lagi
+94,0,53,0x76fb,6,5,5,muat-slot,tidak,,C2Shu,C2Shu
+94,0,54,0x7701,36,35,31,muat-slot,tidak,,R soldiers have come out of hiding!,Pasukan R keluar dari sembunyi!
+94,0,55,0x7725,7,5,2,muat-slot,tidak,,23The,23
+94,0,56,0x772c,13,12,10,muat-slot,tidak,,C2Shu Forces,C2Pas. Shu
+94,0,57,0x7739,35,34,29,muat-slot,tidak,,R have launched an all-out attack!,R melancarkan serangan total!
+94,0,58,0x775c,12,10,9,muat-slot,tidak,,00Approach,00Datangi
+94,0,59,0x7768,10,9,9,muat-slot,tidak,,C2Mi Fang,C2Mi Fang
+94,0,60,0x7772,6,4,2,muat-slot,tidak,,R or,"R,"
+94,0,61,0x7778,18,11,11,muat-slot,tidak,,C2Fu Shiren,C2Fu Shiren
+94,0,62,0x778a,12,11,11,muat-slot,tidak,,C2Guan Ping,C2Guan Ping
+94,0,63,0x7796,19,17,10,muat-slot,tidak,,R is charging the,R menyerbu
+94,0,64,0x77a9,30,26,20,muat-slot,tidak,,C4Allied Forces' main camp,C4kemah utama Sekutu
+94,0,65,0x77c7,28,26,20,muat-slot,tidak,,00Join with your allies in,00Gabung sekutumu di
+94,0,66,0x77e3,13,12,12,muat-slot,tidak,,C4Fan Castle,C4Istana Fan
+94,0,67,0x77f0,21,19,12,muat-slot,tidak,,R and eliminate the,R dan habisi
+94,0,68,0x7805,16,12,10,muat-slot,tidak,,C2Shu Forces,C2Pas. Shu
+94,0,69,0x7815,7,5,2,muat-slot,tidak,,00The,00
+94,0,70,0x781c,9,8,8,muat-slot,tidak,,C1allied,C1sekutu
+94,0,71,0x7825,30,26,21,muat-slot,tidak,,R main force is advancing!,Pasukan utama R maju!
+94,0,72,0x7843,10,9,9,muat-slot,tidak,,C2Mi Fang,C2Mi Fang
+94,0,73,0x784d,32,28,17,muat-slot,tidak,,R has decided not to defect!,R batal membelot!
+94,0,74,0x786d,12,11,11,muat-slot,tidak,,C2Fu Shiren,C2Fu Shiren
+94,0,75,0x7879,32,28,17,muat-slot,tidak,,R has decided not to defect!,R batal membelot!
+94,0,76,0x7899,10,9,9,muat-slot,tidak,,C2Mi Fang,C2Mi Fang
+94,0,77,0x78a3,7,5,5,muat-slot,tidak,,R and,R dan
+94,0,78,0x78aa,12,11,11,muat-slot,tidak,,C2Fu Shiren,C2Fu Shiren
+94,0,79,0x78b6,33,29,17,muat-slot,tidak,,R have decided not to defect!,R batal membelot!
+94,0,80,0x78d7,12,11,11,muat-slot,tidak,,C2Zhang Fei,C2Zhang Fei
+94,0,81,0x78e3,15,14,13,muat-slot,tidak,,R has arrived!,R sudah tiba!
+94,0,82,0x78f2,7,5,2,muat-slot,tidak,,23The,23
+94,0,83,0x78f9,16,15,13,muat-slot,tidak,,C1Allied Forces,C1Pas. Sekutu
+94,0,84,0x7909,28,26,16,muat-slot,tidak,,R have been annihilated at,R dimusnahkan di
+94,0,85,0x7925,28,24,22,muat-slot,tidak,,C4Fan Castle's west gate,C4gerbang B Istana Fan
+94,0,86,0x7941,7,5,2,muat-slot,tidak,,23The,23
+94,0,87,0x7948,16,15,13,muat-slot,tidak,,C1Allied Forces,C1Pas. Sekutu
+94,0,88,0x7958,28,26,16,muat-slot,tidak,,R have been annihilated at,R dimusnahkan di
+94,0,89,0x7974,29,25,22,muat-slot,tidak,,C4Fan Castle's south gate,C4gerbang S Istana Fan
+94,0,90,0x7991,18,16,13,muat-slot,tidak,,22Take care that,22Awas jangan
+94,0,91,0x79a3,10,9,9,muat-slot,tidak,,C1Cao Ren,C1Cao Ren
+94,0,92,0x79ad,17,16,8,muat-slot,tidak,,R is not routed!,R kalah!
+94,0,93,0x79be,18,16,13,muat-slot,tidak,,22Take care that,22Awas jangan
+94,0,94,0x79d0,10,9,9,muat-slot,tidak,,C1Cao Xiu,C1Cao Xiu
+94,0,95,0x79da,20,16,8,muat-slot,tidak,,R is not routed!,R kalah!
+94,0,96,0x79ee,10,9,9,muat-slot,tidak,,C2Mi Fang,C2Mi Fang
+94,0,97,0x79f8,7,5,5,muat-slot,tidak,,R and,R dan
+94,0,98,0x79ff,13,12,12,muat-slot,tidak,,C2Fu Shi Ren,C2Fu Shi Ren
+94,0,99,0x7a0c,27,25,20,muat-slot,tidak,,R are about to betray the,R akan membelot dari
+94,0,100,0x7a27,16,12,10,muat-slot,tidak,,C2Shu Forces,C2Pas. Shu
+94,0,101,0x7a37,26,24,14,muat-slot,tidak,,23Reinforcements for the,23Bala bantuan
+94,0,102,0x7a51,13,12,10,muat-slot,tidak,,C2Shu Forces,C2Pas. Shu
+94,0,103,0x7a5e,16,15,13,muat-slot,tidak,,R have arrived!,R sudah tiba!
+94,0,104,0x7a6e,7,5,2,muat-slot,tidak,,00The,00
+94,0,105,0x7a75,16,15,13,muat-slot,tidak,,C1Allied Forces,C1Pas. Sekutu
+94,0,106,0x7a85,44,42,33,muat-slot,tidak,,R are on the move toward the south gate of,R bergerak menuju gerbang selatan
+94,0,107,0x7ab1,191,12,12,muat-slot,tidak,,C4Fan Castle,C4Istana Fan
+94,0,108,0x7b70,12,10,5,muat-slot,tidak,,Do not let,Cegah
+94,0,109,0x7b7c,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+94,0,110,0x7b86,81,80,72,muat-slot,tidak,,R enter Fan Castle! Reinforcements will come! We must hold out until then!@03460,R masuk Istana Fan! Bala bantuan akan datang! Kita harus bertahan!@03460
+94,0,111,0x7bd7,47,45,36,muat-slot,tidak,,A number of Shu officers are not content with,Beberapa perwira Shu tak puas dengan
+94,0,112,0x7c06,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+94,0,113,0x7c10,58,57,55,muat-slot,tidak,,"R. When the time is right, they will join our side.@03461","R. Saat tepat, mereka akan bergabung dengan kita.@03461"
+94,0,114,0x7c4a,57,56,46,muat-slot,tidak,,My lord! The enemy is attacking the southern gate!@03462,Tuanku! Musuh menyerang gerbang selatan!@03462
+94,0,115,0x7c83,17,15,12,muat-slot,tidak,,I cannot follow,Aku tak ikut
+94,0,116,0x7c94,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+94,0,117,0x7c9e,35,34,28,muat-slot,tidak,,R any more. I will join you!@03463,R lagi. Aku bergabung!@03463
+94,0,118,0x7cc1,21,19,19,muat-slot,tidak,,I refuse to wilt in,Tak mau aku layu di
+94,0,119,0x7cd6,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+94,0,120,0x7ce0,64,63,41,muat-slot,tidak,,R's shadow any longer! I now pledge my allegiance to Wei!@03464,R lagi! Kini aku berbakti pada Wei!@03464
+94,0,121,0x7d20,92,91,75,muat-slot,tidak,,The waters have weakened the castle's defenses. Now is our chance to rush the castle!@03465,Air sudah melemahkan pertahanan istana. Kini saatnya menyerbu istana!@03465
+94,0,122,0x7d7c,59,57,53,muat-slot,tidak,,"Hmm... Using water to gain an advantage... I applaud you,","Hmm... Memakai air untuk unggul... Aku acungi jempol,"
+94,0,123,0x7db7,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+94,0,124,0x7dc1,39,38,34,muat-slot,tidak,,R! But that is as far as you go!@03466,R! Tapi sampai di situ saja!@03466
+94,0,125,0x7de8,62,60,42,muat-slot,tidak,,Sorry to have kept you waiting! We shall repel the forces of,Maaf membuatmu menunggu! Kami usir pasukan
+94,0,126,0x7e26,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+94,0,127,0x7e30,9,8,8,muat-slot,tidak,,R!@03467,R!@03467
+94,0,128,0x7e39,49,47,37,muat-slot,tidak,,We shall attack the common enemy of Wei and Wu!,Kita serang musuh bersama Wei dan Wu!
+94,0,129,0x7e6a,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+94,0,130,0x7e74,19,18,14,muat-slot,tidak,,R must fall!@03468,R jatuh!@03468
+94,0,131,0x7e87,31,30,29,muat-slot,tidak,,Our allies have arrived!@03469,Sekutu kita sudah tiba!@03469
+94,0,132,0x7ea6,64,62,61,muat-slot,tidak,,We have endured the worst! Now it is our turn to attack!@03470,Kita lewati yang terburuk! Kini giliran kita menyerang!@03470
+94,0,133,0x7ee6,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+94,0,134,0x7ef0,93,91,73,muat-slot,tidak,,R has fallen! The battle is ours! Our heartfelt thanks go to Wu for their assistance!@03471,R gugur! Perang jadi milik kita! Terima kasih sepenuh hati pada Wu!@03471
+94,0,135,0x7f4d,12,11,11,muat-slot,tidak,,C2Guan Ping,C2Guan Ping
+94,0,136,0x7f59,87,86,72,muat-slot,tidak,,R! Head upriver and alter its course so that the water flows towards Fan Castle!@03474,R! Pergi ke hulu dan ubah arusnya agar air mengalir ke Istana Fan!@03474
+94,0,137,0x7fb0,71,70,56,muat-slot,tidak,,Sorry to keep you waiting! Now step back and let me handle this!@03397,"Maaf membuatmu menunggu! Minggir, biar kuurus ini!@03397"
+94,0,138,0x7ff7,52,51,48,muat-slot,tidak,,"Sorry I'm late! I'll be right there, brother!@03349","Maaf terlambat! Aku segera ke sana, kakak!@03349"
+94,0,139,0x802b,73,72,59,muat-slot,tidak,,Reports from the scouts! Enemy reinforcements are headed this way!@03191,Laporan pengintai! Bala bantuan musuh menuju ke sini!@03191
+94,0,140,0x8074,78,77,61,muat-slot,tidak,,We have received word from our scouts. An unknown force is approaching!@03127,Kabar dari pengintai. Ada pasukan tak dikenal mendekat!@03127
+94,0,141,0x80c2,87,85,72,muat-slot,tidak,,"The counterattack will begin once our reinforcements arrive. Until then, do not allow","Serangan balik dimulai setelah bala bantuan tiba. Sampai saat itu, cegah"
+94,0,142,0x8119,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+94,0,143,0x8123,38,37,29,muat-slot,tidak,,R's forces to enter the castle.@03863,Pasukan R masuk istana.@03863
+94,0,144,0x8149,7,5,4,muat-slot,tidak,,Drive,Usir
+94,0,145,0x8150,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+94,0,146,0x815a,20,18,18,muat-slot,tidak,,R from Fan Castle!,R dari Istana Fan!
+94,0,147,0x816e,11,10,10,muat-slot,tidak,,C1Gan Ning,C1Gan Ning
+94,0,148,0x8179,4,2,2,muat-slot,tidak,,"R,","R,"
+94,0,149,0x817d,12,11,11,muat-slot,tidak,,C1Ling Tong,C1Ling Tong
+94,0,150,0x8189,41,40,36,muat-slot,tidak,,"R, I'm counting on the two of you!@03864","R, kuharap pada kalian berdua!@03864"
+94,0,151,0x81b2,122,121,98,muat-slot,tidak,,"In battle, my purpose is clear and my weapon sings true. I will protect Fan Castle until our reinforcements arrive!@03865","Di perang, tujuanku jelas dan senjataku tepat. Aku jaga Istana Fan sampai bala bantuan tiba!@03865"
+94,0,152,0x822c,39,37,33,muat-slot,tidak,,I have made arrangements with some of,Aku sudah sepakat dengan beberapa
+94,0,153,0x8253,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+94,0,154,0x825d,72,71,68,muat-slot,tidak,,R's generals to defect to our side. They merely await our signal.@03866,Jenderal R untuk membelot. Mereka hanya menunggu isyarat kami.@03866
+94,0,155,0x82a5,107,106,87,muat-slot,tidak,,Hmph... a flood attack. How droll. Rendezvous with the forces in the castle and eliminate the enemy!@03867,Hmph... Serangan banjir. Lucu. Bertemu dengan pasukan di istana dan habisi musuh!@03867
+94,0,156,0x8310,79,78,56,muat-slot,tidak,,Hold together! Help will arrive any moment! We mustn't give in just yet!@03868,Bertahan! Bantuan akan tiba! Jangan menyerah dulu!@03868
+94,0,157,0x835f,75,74,64,muat-slot,tidak,,A flood attack... I must go and assist our allies inside the castle.@03869,Serangan banjir... Aku harus bantu sekutu di dalam istana.@03869
+94,0,158,0x83aa,59,57,48,muat-slot,tidak,,"Enough of this. All forces, attack! The one who brings me","Cukup. Semua pasukan, serang! Siapa yang membawa"
+94,0,159,0x83e5,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+94,0,160,0x83ef,40,39,39,muat-slot,tidak,,R's head will be richly rewarded!@03870,Kepala R akan diberi hadiah besar@03870
+94,0,161,0x8417,76,74,60,muat-slot,tidak,,"Well fought, everyone. It's time to begin the counterattack. Charge!@03871",Kalian bertarung hebat. Saatnya serangan balik. Serbu!@03871
+94,0,162,0x8463,11,10,10,muat-slot,tidak,,C1Gan Ning,C1Gan Ning
+94,0,163,0x846e,4,2,2,muat-slot,tidak,,"R,","R,"
+94,0,164,0x8472,12,11,11,muat-slot,tidak,,C1Ling Tong,C1Ling Tong
+94,0,165,0x847e,68,66,59,muat-slot,tidak,,"R, move out! You two will need to work together in order to defeat","R, maju! Kalian berdua harus bekerja sama untuk mengalahkan"
+94,0,166,0x84c2,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+94,0,167,0x84cc,9,8,8,muat-slot,tidak,,R!@03872,R!@03872
+94,0,168,0x84d5,114,113,84,muat-slot,tidak,,You two will serve as the foundation of Wu's future. I'll finally be able to relax and enjoy life a little.@03873,Kalian berdua fondasi masa depan Wu. Akhirnya aku bisa santai menikmati hidup.@03873
+94,0,169,0x8547,51,50,45,muat-slot,tidak,,Hmph... It took you long enough to get here.@03874,Hmph... Lama sekali kau sampai di sini.@03874
+94,0,170,0x857a,38,37,32,muat-slot,tidak,,Ah! We've been waiting for you!@03875,Ah! Kami sudah menunggumu!@03875
+94,0,171,0x85a0,120,118,85,muat-slot,tidak,,I will stay the dark clouds threatening to engulf this land of Jing! For the dreams of my brothers must live on!@03876,Aku kan halau awan gelap yang mau menelan tanah Jing! Demi mimpi kakak-kakakku!@03876
+94,0,172,0x8618,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+94,0,173,0x8622,91,90,73,muat-slot,tidak,,"R, you fight with honor to the very end. I could not ask for a more worthy opponent!@03877","R, kau bertarung terhormat sampai akhir. Tak ada lawan lebih layak!@03877"
+94,0,174,0x867d,114,113,92,muat-slot,tidak,,The blight upon Jing is finally gone... The ashes of this so-called God of War shall pave my path to glory.@03878,Wabah di Jing akhirnya hilang... Abu Dewa Perang itu kan jadi jalan menuju kejayaanku.@03878
+94,0,175,0x86ef,16,15,12,muat-slot,tidak,,Fight me!@04116,Lawan!@04116
+94,0,176,0x86ff,32,31,24,muat-slot,tidak,,Flee while you still can!@04117,Kabur selagi bisa!@04117
+94,0,177,0x871f,33,32,28,muat-slot,tidak,,It's a fine time to fight!@04156,Waktu tepat bertarung!@04156
+94,0,178,0x8740,19,18,13,muat-slot,tidak,,What a pity!@04157,Sayang!@04157
+94,0,179,0x8753,245,102,79,muat-slot,tidak,,So the water attack has failed... Bring forth the siege weapons! We'll break down the main gate!@03475,Jadi serangan air gagal... Bawa senjata kepung! Kita jebol gerbang utama!@03475
+94,0,180,0x8848,8,6,6,muat-slot,tidak,,Defeat,Kalahi
+94,0,181,0x8850,9,4,4,muat-slot,tidak,,C2%s,C2%s
+94,0,182,0x8859,5,4,4,muat-slot,tidak,,C1%s,C1%s
+94,0,183,0x885e,13,12,9,muat-slot,tidak,,R withdraws.,R mundur.
+94,0,184,0x886b,6,4,4,muat-slot,tidak,,Take,Raih
+94,0,185,0x8871,5,4,4,muat-slot,tidak,,C4%s,C4%s
+94,0,186,0x8876,7,5,5,muat-slot,tidak,,R and,R dan
+94,0,187,0x887d,5,4,4,muat-slot,tidak,,C4%s,C4%s
+94,0,188,0x8882,14,12,12,muat-slot,tidak,,R in 10 min.,R 10mnt lagi
+94,0,189,0x8890,5,4,4,muat-slot,tidak,,C1%s,C1%s
+94,0,190,0x8895,21,20,15,muat-slot,tidak,,R does not withdraw.,R tidak mundur.
+94,0,191,0x88aa,18,16,15,muat-slot,tidak,,The bases inside,Pangkalan dalam
+94,0,192,0x88bc,13,12,12,muat-slot,tidak,,C4Fan Castle,C4Istana Fan
+94,0,193,0x88c9,779,14,12,muat-slot,tidak,,R do not fall.,R tak jatuh.
+94,0,194,0x8bd4,5,3,3,muat-slot,tidak,,The,The
+94,0,195,0x8bd9,13,12,7,muat-slot,tidak,,C2Shu Forces,C2. Shu
+94,0,196,0x8be6,25,23,22,muat-slot,tidak,,R are planning to flood,R Berencana membanjiri
+94,0,197,0x8bff,13,12,12,muat-slot,tidak,,C4Fan Castle,C4Istana Fan
+94,0,198,0x8c0c,86,84,50,muat-slot,tidak,,"R, and preventing them will be difficult. Your best chance would be to wear down the","R, dan mencegahnya sulit. Peluang terbaikmu: gerus"
+94,0,199,0x8c62,13,12,10,muat-slot,tidak,,C2Shu Forces,C2Pas. Shu
+94,0,200,0x8c6f,346,218,182,muat-slot,tidak,,R massed at the castle gate before they are ready to open the floodgate. Reinforcements are bound to come if you can hold out. This early move on your part will have a favorable impact on the final stage of the battle.,R yang berkumpul di gerbang istana sebelum mereka siap membuka pintu air. Bala bantuan pasti datang bila kau bertahan. Langkah awal ini akan berpengaruh baik pada tahap akhir perang.
+94,0,201,0x8dc9,15,10,10,muat-slot,tidak,,Fan Castle,Istana Fan
+95,0,0,0x132c,21,20,20,muat-slot,tidak,,Fan Castle West Post,Pos Barat Istana Fan
+95,0,1,0x1341,21,20,20,muat-slot,tidak,,Sun Jian's Main Camp,Kemah Utama Sun Jian
+95,0,2,0x1356,22,21,17,muat-slot,tidak,,Fan Castle North Yard,Halaman Utara Fan
+95,0,3,0x136c,19,18,17,muat-slot,tidak,,Alliance Main Camp,Kemah Sekutu Raya
+95,0,4,0x137f,22,21,19,muat-slot,tidak,,Fan Castle South Yard,Halaman Selatan Fan
+95,0,5,0x1395,21,20,19,muat-slot,tidak,,Fan Castle Watchpost,Pos Jaga Istana Fan
+95,0,6,0x13aa,22,21,19,muat-slot,tidak,,Fan Castle South Post,Pos Slt. Istana Fan
+95,0,7,0x13c0,36,21,21,muat-slot,tidak,,Fan Castle South Fort,Benteng S. Istana Fan
+95,0,8,0x13e4,21,20,20,muat-slot,tidak,,Fan Castle West Gate,Gerbang B Istana Fan
+95,0,9,0x13f9,21706,21,20,muat-slot,tidak,,Fan Castle South Gate,Gerbang S Istana Fan
+95,0,10,0x68c3,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+95,0,11,0x68cd,7,5,5,muat-slot,tidak,,R and,R dan
+95,0,12,0x68d4,12,11,11,muat-slot,tidak,,C2Zhang Fei,C2Zhang Fei
+95,0,13,0x68e0,16,15,11,muat-slot,tidak,,R are charging!,R menyerbu!
+95,0,14,0x68f0,7,5,2,muat-slot,tidak,,00The,00
+95,0,15,0x68f7,16,15,13,muat-slot,tidak,,C2Allied Forces,C2Pas. Sekutu
+95,0,16,0x6907,15,13,12,muat-slot,tidak,,R have opened,R sudah buka
+95,0,17,0x6916,28,24,22,muat-slot,tidak,,C4Fan Castle's west gate,C4gerbang B Istana Fan
+95,0,18,0x6932,7,5,2,muat-slot,tidak,,00The,00
+95,0,19,0x6939,16,15,13,muat-slot,tidak,,C2Allied Forces,C2Pas. Sekutu
+95,0,20,0x6949,15,13,12,muat-slot,tidak,,R have opened,R sudah buka
+95,0,21,0x6958,32,25,22,muat-slot,tidak,,C4Fan Castle's south gate,C4gerbang S Istana Fan
+95,0,22,0x6978,11,10,10,muat-slot,tidak,,C2Xu Huang,C2Xu Huang
+95,0,23,0x6983,18,14,13,muat-slot,tidak,,R has arrived!,R sudah tiba!
+95,0,24,0x6995,9,8,8,muat-slot,tidak,tag-nama-ganda,C2Xu Zhu,C2Xu Zhu
+95,0,25,0x699e,18,14,13,muat-slot,tidak,,R has arrived!,R sudah tiba!
+95,0,26,0x69b0,10,9,9,muat-slot,tidak,,C2Sima Yi,C2Sima Yi
+95,0,27,0x69ba,19,15,9,muat-slot,tidak,,R has appeared!,R muncul!
+95,0,28,0x69cd,10,9,9,muat-slot,tidak,,C2Liu Bei,C2Liu Bei
+95,0,29,0x69d7,18,14,11,muat-slot,tidak,,R is inspired!,R semangat!
+95,0,30,0x69e9,11,10,10,muat-slot,tidak,,C1Sun Jian,C1Sun Jian
+95,0,31,0x69f4,29,28,21,muat-slot,tidak,,R's main force is advancing!,Pasukan utama R maju!
+95,0,32,0x6a11,7,5,2,muat-slot,tidak,,00The,00
+95,0,33,0x6a18,16,15,13,muat-slot,tidak,,C2Allied Forces,C2Pas. Sekutu
+95,0,34,0x6a28,17,15,13,muat-slot,tidak,,R are moving to,R bergerak ke
+95,0,35,0x6a39,28,24,22,muat-slot,tidak,,C4Fan Castle's west gate,C4gerbang B Istana Fan
+95,0,36,0x6a55,7,5,2,muat-slot,tidak,,00The,00
+95,0,37,0x6a5c,16,15,13,muat-slot,tidak,,C2Allied Forces,C2Pas. Sekutu
+95,0,38,0x6a6c,17,15,13,muat-slot,tidak,,R are moving to,R bergerak ke
+95,0,39,0x6a7d,112,25,22,muat-slot,tidak,,C4Fan Castle's south gate,C4gerbang S Istana Fan
+95,0,40,0x6aed,10,9,9,muat-slot,tidak,,C2Liu Bei,C2Liu Bei
+95,0,41,0x6af7,75,73,58,muat-slot,tidak,,R has holed up in Fan Castle! Move to the attack and draw them out!@03486,R bertahan di Istana Fan! Serang dan pancing keluar!@03486
+95,0,42,0x6b42,10,9,9,muat-slot,tidak,,C2Liu Bei,C2Liu Bei
+95,0,43,0x6b4c,105,103,87,muat-slot,tidak,,R is not proficient at defense. Let us send siege weapons to the main gate and attack from there!@03487,R tak mahir bertahan. Kirim senjata kepung ke gerbang utama dan serang dari sana!@03487
+95,0,44,0x6bb5,10,9,9,muat-slot,tidak,,C2Liu Bei,C2Liu Bei
+95,0,45,0x6bbf,100,99,80,muat-slot,tidak,,R is lasting longer than I anticipated. We cannot waste time! We must break through the gate!@03488,R bertahan lebih lama dari dugaanku. Jangan buang waktu! Jebol gerbangnya!@03488
+95,0,46,0x6c23,38,36,30,muat-slot,tidak,,We can do nothing cooped up in here!,Kita tak bisa apa-apa di sini!
+95,0,47,0x6c49,12,11,11,muat-slot,tidak,,C2Zhang Fei,C2Zhang Fei
+95,0,48,0x6c55,24,23,20,muat-slot,tidak,,"R, let us attack!@03489","R, ayo serang!@03489"
+95,0,49,0x6c6d,50,48,31,muat-slot,tidak,,Right on! That's what I've been waiting to hear!,Bagus! Itu yang ingin kudengar!
+95,0,50,0x6c9f,11,10,10,muat-slot,tidak,,C1Sun Jian,C1Sun Jian
+95,0,51,0x6caa,32,31,28,muat-slot,tidak,,R! Leave or get pummeled!@03490,R! Pergi atau kupukul!@03490
+95,0,52,0x6cca,42,40,35,muat-slot,tidak,,Concentrate our forces on the main gate!,Kumpulkan pasukan di gerbang utama!
+95,0,53,0x6cf4,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+95,0,54,0x6cfe,4,2,2,muat-slot,tidak,,R!,R!
+95,0,55,0x6d02,12,11,11,muat-slot,tidak,,C2Zhang Fei,C2Zhang Fei
+95,0,56,0x6d0e,45,44,41,muat-slot,tidak,,R! We will smash the enemy between us!@03491,R! Kita hantam musuh dari dua sisi!@03491
+95,0,57,0x6d3b,51,50,42,muat-slot,tidak,,The gate has been opened! Charge the castle!@03492,Gerbang sudah terbuka! Serbu istana!@03492
+95,0,58,0x6d6e,8,6,4,muat-slot,tidak,,Master,Tuan
+95,0,59,0x6d76,10,9,9,muat-slot,tidak,,C2Liu Bei,C2Liu Bei
+95,0,60,0x6d80,67,65,60,muat-slot,tidak,,"R, I have come to aid you! I shall deliver justice to the traitor","R, aku datang membantu! Kutegakkan keadilan bagi pengkhianat"
+95,0,61,0x6dc3,11,10,10,muat-slot,tidak,,C1Sun Jian,C1Sun Jian
+95,0,62,0x6dce,10,8,8,muat-slot,tidak,,R!@03493,R!@03493
+95,0,63,0x6dd8,11,10,10,muat-slot,tidak,,C1Sun Jian,C1Sun Jian
+95,0,64,0x6de3,52,50,36,muat-slot,tidak,,R! I'm going to pound you! You're not nice! Master,R! Akan kupukul kau! Kau jahat! Tuan
+95,0,65,0x6e17,10,9,9,muat-slot,tidak,,C2Cao Cao,C2Cao Cao
+95,0,66,0x6e21,21,19,19,muat-slot,tidak,,R told me so!@03494,R bilang itu!@03494
+95,0,67,0x6e36,10,9,9,muat-slot,tidak,,C2Guan Yu,C2Guan Yu
+95,0,68,0x6e40,4,2,2,muat-slot,tidak,,R!,R!
+95,0,69,0x6e44,12,11,11,muat-slot,tidak,,C2Zhang Fei,C2Zhang Fei
+95,0,70,0x6e50,54,53,47,muat-slot,tidak,,R! I shall avenge my brothers with my own hand!@03495,R! Kubalas kakak-kakakku dengan tanganku!@03495
+95,0,71,0x6e86,57,56,43,muat-slot,tidak,,We have won victory! There is only one enemy left.@03496,Kita menang! Tinggal satu musuh lagi.@03496
+95,0,72,0x6ebf,67,66,51,muat-slot,tidak,,"My lord, word from the scouts. More enemies are approaching!@03479","Tuanku, kabar pengintai. Musuh lagi mendekat!@03479"
+95,0,73,0x6f02,97,96,80,muat-slot,tidak,,"You bring allies, lay plans, and still cannot find victory? Can you do nothing without me?@03481","Kau bawa sekutu, buat rencana, tetap tak menang? Tak bisa apa-apa tanpaku?@03481"
+95,0,74,0x6f63,24,23,21,muat-slot,tidak,,A new challenger!@04130,Penantang baru!@04130
+95,0,75,0x6f7b,157,16,13,muat-slot,tidak,,We've won!@04131,Menang!@04131
+95,0,76,0x7018,8,6,6,muat-slot,tidak,,Defeat,Kalahi
+95,0,77,0x7020,9,4,4,muat-slot,tidak,,C2%s,C2%s
+95,0,78,0x7029,5,4,4,muat-slot,tidak,,C1%s,C1%s
+95,0,79,0x702e,13,12,9,muat-slot,tidak,,R withdraws.,R mundur.
+95,0,80,0x703b,6,4,4,muat-slot,tidak,,Open,Buka
+95,0,81,0x7041,5,4,4,muat-slot,tidak,,C4%s,C4%s
+95,0,82,0x7046,6,4,2,muat-slot,tidak,,R or,"R,"
+95,0,83,0x704c,5,4,4,muat-slot,tidak,,C4%s,C4%s
+95,0,84,0x7051,12,11,11,muat-slot,tidak,,R in 5 min.,R 5mnt lagi
+95,0,85,0x705d,8,6,6,muat-slot,tidak,,Defeat,Kalahi
+95,0,86,0x7065,5,4,4,muat-slot,tidak,,C2%s,C2%s
+95,0,87,0x706a,7,5,5,muat-slot,tidak,,R and,R dan
+95,0,88,0x7071,5,4,4,muat-slot,tidak,,C2%s,C2%s
+95,0,89,0x7076,13,12,12,muat-slot,tidak,,R in 10 min.,R 10mnt lagi
+95,0,90,0x7083,801,36,32,muat-slot,tidak,,Player maintains at least 30%% Life.,Nyawa pemain tetap minimal 30%%.
+95,0,91,0x73a4,39,37,30,muat-slot,tidak,,Your first move should be against the,Langkah pertamamu sebaiknya ke
+95,0,92,0x73cb,12,11,11,muat-slot,tidak,,C4west gate,C4gerbang B
+95,0,93,0x73d7,6,4,2,muat-slot,tidak,,R or,"R,"
+95,0,94,0x73dd,13,12,11,muat-slot,tidak,,C4south gate,C4gerbang S
+95,0,95,0x73ea,238,236,185,muat-slot,tidak,,"R. Lay siege to either one along with your allies. The enemy is intent on defending the castle and will put up a fierce resistance. Furthermore, other factions also consider this area to be a strategic point, so a faction other than the","R. Kepung salah satunya bersama sekutumu. Musuh berniat mempertahankan istana dan akan melawan hebat. Lagi pula, faksi lain juga menganggap daerah ini titik strategis, jadi faksi selain"
+95,0,96,0x74d8,11,10,10,muat-slot,tidak,,C2Shu Army,C2Pas. Shu
+95,0,97,0x74e3,190,61,45,muat-slot,tidak,,R may very well try to interfere. Do not let your guard down.,R mungkin mencoba ikut campur. Jangan lengah.
+95,0,98,0x75a1,24,20,20,muat-slot,tidak,,Fan Castle West Gate,Gerbang B Istana Fan
+95,0,99,0x75b9,23,21,20,muat-slot,tidak,,Fan Castle South Gate,Gerbang S Istana Fan
 1450,0,1,0x98E,16,15,12,muat-slot,tidak,,Fall of the Han,Jatuhnya Han
 1450,0,2,0x99E,317,316,241,muat-slot,tidak,,"By the end of the 2nd Century, the once infallible Han Dynasty suffered from internal strife and corruption, and had become a shadow of its former self. The land fell into chaos, and the people, no longer able to rely on the authority of the Han, turned to a religious sect known as ""The Way of Peace"" for salvation.","Akhir abad ke-2, Dinasti Han tak tergoyahkan dulunya menderita perselisihan internal dan korupsi, jadi bayangan kejayaan dahulu. Negeri jatuh kacau, rakyat tak lagi andalkan kuasa Han, beralih sekte agama ""Jalan Perdamaian"" cari keselamatan."
 1450,0,3,0xB32,19,18,18,muat-slot,tidak,,Seeds of Rebellion,Awal Pemberontakan

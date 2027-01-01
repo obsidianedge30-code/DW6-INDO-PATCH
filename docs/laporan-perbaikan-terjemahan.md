@@ -942,3 +942,18 @@ Berkas: `translations/entry92-pesan-id.csv`, `translations/entry93-pesan-id.csv`
 
 `phantom soldiers` → `pasukan bayangan`, `The Way of Peace` → `Jalan Kedamaian`,
 `Yellow Turbans` → `Serban Kuning`.
+
+### Batch keenam belas: entry 94 (202 string) & entry 95 (100 string) — selesai
+
+**Fan Castle** — banjir besar, pembelotan Mi Fang/Fu Shiren, Guan Yu vs Wu-Wei.
+Berkas: `translations/entry94-pesan-id.csv`, `translations/entry95-pesan-id.csv`.
+
+| Sebelum | Sesudah |
+|---|---|
+| `R suffered heavy losses in the flood!` | `R rugi besar dalam banjir!` |
+| `I cannot follow` … `any more. I will join you!` | `Aku tak ikut` … `R lagi. Aku bergabung!` |
+| `The waters have weakened the castle's defenses. Now is our chance to rush the castle!` | `Air sudah melemahkan pertahanan istana. Kini saatnya menyerbu istana!` |
+| `I refuse to wilt in` … `'s shadow any longer! I now pledge my allegiance to Wei!` | `Tak mau aku layu di` … `R lagi! Kini aku berbakti pada Wei!` |
+
+`Fan Castle` → `Istana Fan`, `Yard` → `Halaman`, `floodgate` → `pintu air`,
+`up river` → `hulu`. Petunjuk misi (string panjang) diterjemahkan penuh.
